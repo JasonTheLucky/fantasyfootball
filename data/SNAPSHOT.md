@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-11-28T12:15:58.260569+00:00` |
-| Fetched at (CT) | **Sat Nov 28, 6:15 AM CST** |
+| Fetched at (UTC) | `2026-11-28T18:13:42.514141+00:00` |
+| Fetched at (CT) | **Sat Nov 28, 12:13 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **12** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 197 |
 | Available players (FA + waivers) | 866 |
 | Players in lookup index | 1063 |
-| Fetch duration | 10.36s |
+| Fetch duration | 11.72s |
 | ESPN calls | 41 |
-| Workflow run | `46143756878` |
+| Workflow run | `46174666284` |
 
 ## Freshness and completeness gates
 
@@ -79,7 +79,7 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (31)
+## Injury designations (30)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
@@ -112,7 +112,6 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Kelli's Top-Notch Team | Brock Purdy | QB | OUT | BENCH | NO |
 | 🔥Certified Dumpster Fire 🔥 | Tee Higgins | WR | QUESTIONABLE | WR | yes |
 | 🔥Certified Dumpster Fire 🔥 | Jalen McMillan | WR | INJURY_RESERVE | IR | NO |
-| Commanders of Chaos | Tetairoa McMillan | WR | QUESTIONABLE | WR | yes |
 | Commanders of Chaos | Dallas Goedert | TE | QUESTIONABLE | BENCH | NO |
 
 ## Available player pool by position
@@ -125,7 +124,18 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Sat Nov 28, 12:18 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Sat Nov 28, 6:15 AM CST`: 6 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+
+**Injury changes**
+
+| Name | From | To | Expected Return | Fantasy Team |
+| --- | --- | --- | --- | --- |
+| Darren Waller | QUESTIONABLE | - | - | - |
+| Davante Adams | - | IR | Dec 13 | Connor’s Team |
+| Davis Allen | DOUBTFUL | OUT | Jan 3 | - |
+| Mitchell Evans | QUESTIONABLE | - | - | - |
+| Tetairoa McMillan | QUESTIONABLE | - | - | Commanders of Chaos |
+| Tommy Tremble | QUESTIONABLE | - | - | - |
 
 ## Jason X
 
@@ -167,13 +177,14 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-76 players in this league's pool carry an NFL designation; 13 are on injured reserve (4 of them rostered). 4 affect Jason X.
+73 players in this league's pool carry an NFL designation; 14 are on injured reserve (5 of them rostered). 4 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
 | Player | Fantasy team | Expected return |
 | --- | --- | --- |
 | Alec Pierce | Connor’s Team | 2027-01-10 |
+| Davante Adams | Connor’s Team | 2026-12-13 |
 
 **In a fantasy IR slot without an NFL IR designation:** Isiah Pacheco (Auto Draft Champion), Kenneth Walker III (Burrow's Bunch), Lamar Jackson (Broken Hand Club), Travis Etienne Jr. (Connor’s Team).
 
