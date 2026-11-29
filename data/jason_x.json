@@ -274,9 +274,7 @@
           "cover": "Chig Okonkwo"
         }
       ],
-      "bench_on_bye": [
-        "Omar Cooper Jr."
-      ],
+      "bench_on_bye": [],
       "uncovered_slots": []
     },
     {
@@ -310,24 +308,47 @@
   ],
   "ir_outlook": {
     "ir_capacity": 1,
-    "ir_open": 1,
-    "ir_slot": [],
+    "ir_open": 0,
+    "ir_slot": [
+      {
+        "name": "Omar Cooper Jr.",
+        "position": "WR",
+        "designation": "OUT",
+        "on_nfl_ir": false,
+        "expected_return": "2026-12-13",
+        "expected_return_label": "Dec 13",
+        "days_until_expected_return": 15
+      }
+    ],
     "nfl_ir_on_active_roster": [],
     "move_to_ir_now": [],
-    "activation_plans": []
+    "activation_plans": [
+      {
+        "player": {
+          "name": "Omar Cooper Jr.",
+          "position": "WR",
+          "designation": "OUT",
+          "on_nfl_ir": false,
+          "expected_return": "2026-12-13",
+          "expected_return_label": "Dec 13",
+          "days_until_expected_return": 15
+        },
+        "roster_effect": "bench spot open: no drop needed"
+      }
+    ]
   },
   "waiver_rank": 8,
   "counts": {
     "total": 16,
     "starters": 9,
-    "bench": 7,
-    "injured_reserve": 0
+    "bench": 6,
+    "injured_reserve": 1
   },
   "capacity": {
     "bench_capacity": 7,
-    "bench_open": 0,
+    "bench_open": 1,
     "ir_capacity": 1,
-    "ir_open": 1
+    "ir_open": 0
   },
   "open_starting_slots": {},
   "roster_slot_counts": {
@@ -366,7 +387,7 @@
       "bye_week": 7,
       "projected_points": 22.9,
       "ros_projected_points": 147.86,
-      "percent_owned": 96.06,
+      "percent_owned": 96.09,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
       "upcoming": [
@@ -401,7 +422,7 @@
       "bye_week": 8,
       "projected_points": 18.09,
       "ros_projected_points": 115.47,
-      "percent_owned": 95.91,
+      "percent_owned": 95.93,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
       "upcoming": [
@@ -436,7 +457,7 @@
       "bye_week": 6,
       "projected_points": 14.55,
       "ros_projected_points": 87.45,
-      "percent_owned": 89.15,
+      "percent_owned": 89.12,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
       "upcoming": [
@@ -621,7 +642,7 @@
       "bye_week": 10,
       "projected_points": 9.32,
       "ros_projected_points": 62.6,
-      "percent_owned": 34.08,
+      "percent_owned": 34.05,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
       "upcoming": [
@@ -656,7 +677,7 @@
       "bye_week": 10,
       "projected_points": 6.35,
       "ros_projected_points": 47.38,
-      "percent_owned": 41.94,
+      "percent_owned": 41.95,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
       "upcoming": [
@@ -693,7 +714,7 @@
       "bye_week": 7,
       "projected_points": 0.0,
       "ros_projected_points": 98.97,
-      "percent_owned": 95.6,
+      "percent_owned": 95.54,
       "injury": {
         "designation": "OUT",
         "nfl_status": "Out",
@@ -771,7 +792,7 @@
       "bye_week": 7,
       "projected_points": 7.6,
       "ros_projected_points": 51.86,
-      "percent_owned": 7.29,
+      "percent_owned": 7.25,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
       "upcoming": [
@@ -806,7 +827,7 @@
       "bye_week": 6,
       "projected_points": 10.83,
       "ros_projected_points": 71.49,
-      "percent_owned": 38.09,
+      "percent_owned": 38.03,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
       "upcoming": [
@@ -868,43 +889,6 @@
       ]
     },
     {
-      "player_id": 4723820,
-      "name": "Omar Cooper Jr.",
-      "position": "WR",
-      "pro_team": "NYJ",
-      "lineup_slot": "BENCH",
-      "bye_week": 13,
-      "projected_points": 0.0,
-      "ros_projected_points": 45.66,
-      "percent_owned": 35.81,
-      "injury": {
-        "designation": "OUT",
-        "nfl_status": "Out",
-        "on_nfl_ir": false,
-        "expected_return": "2026-12-13",
-        "expected_return_label": "Dec 13",
-        "injury_type": "Ankle"
-      },
-      "on_nfl_ir": false,
-      "in_fantasy_ir_slot": false,
-      "upcoming": [
-        {
-          "scoring_period_id": 12,
-          "bye": false,
-          "opponent_pro_team_id": 15,
-          "opponent": "MIA",
-          "at_home": false,
-          "kickoff_utc": "2026-11-29T18:00:00+00:00",
-          "kickoff_ct": "Sun Nov 29, 12:00 PM CST",
-          "start_time_tbd": false
-        },
-        {
-          "scoring_period_id": 13,
-          "bye": true
-        }
-      ]
-    },
-    {
       "player_id": 3122840,
       "name": "Deshaun Watson",
       "position": "QB",
@@ -913,7 +897,7 @@
       "bye_week": 11,
       "projected_points": 20.81,
       "ros_projected_points": 120.6,
-      "percent_owned": 48.07,
+      "percent_owned": 48.73,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
       "upcoming": [
@@ -940,7 +924,45 @@
       ]
     }
   ],
-  "injured_reserve": [],
+  "injured_reserve": [
+    {
+      "player_id": 4723820,
+      "name": "Omar Cooper Jr.",
+      "position": "WR",
+      "pro_team": "NYJ",
+      "lineup_slot": "IR",
+      "bye_week": 13,
+      "projected_points": 0.0,
+      "ros_projected_points": 45.66,
+      "percent_owned": 35.57,
+      "injury": {
+        "designation": "OUT",
+        "nfl_status": "Out",
+        "on_nfl_ir": false,
+        "expected_return": "2026-12-13",
+        "expected_return_label": "Dec 13",
+        "injury_type": "Ankle"
+      },
+      "on_nfl_ir": false,
+      "in_fantasy_ir_slot": true,
+      "upcoming": [
+        {
+          "scoring_period_id": 12,
+          "bye": false,
+          "opponent_pro_team_id": 15,
+          "opponent": "MIA",
+          "at_home": false,
+          "kickoff_utc": "2026-11-29T18:00:00+00:00",
+          "kickoff_ct": "Sun Nov 29, 12:00 PM CST",
+          "start_time_tbd": false
+        },
+        {
+          "scoring_period_id": 13,
+          "bye": true
+        }
+      ]
+    }
+  ],
   "injury_designations": [
     {
       "name": "Christian Watson",
@@ -965,7 +987,7 @@
     },
     {
       "name": "Omar Cooper Jr.",
-      "lineup_slot": "BENCH",
+      "lineup_slot": "IR",
       "designation": "OUT",
       "expected_return": "Dec 13",
       "on_nfl_ir": false
@@ -983,13 +1005,13 @@
       ]
     }
   ],
-  "has_open_bench_spot": false,
-  "has_open_ir_spot": true,
+  "has_open_bench_spot": true,
+  "has_open_ir_spot": false,
   "usage": "Jason X's team, precomputed from this snapshot so the report does not have to rebuild it. starters, bench and injured_reserve are the current lineup; open_starting_slots and capacity give the roster-spot answer directly, and has_open_bench_spot is the flag that decides whether an add needs a drop. bye_pressure lists which starters are on bye in each of weeks_ahead. injury_designations is every designated player on the roster with the expected return. Every player carries bye_week, their upcoming opponents and projected_points, which is ESPN's projection for the current week and the only forward-looking number on the roster; a 0.0 is usually a bye or a player not expected to play rather than a missing value. faab_plan costs the bid tiers against the remaining balance so an unaffordable bid cannot be recommended, and current_matchup gives this week's opponent with the risk posture it implies, plus my_lineup_risk and opponent_lineup_risk: each side's starters who are designated or on bye, and the projected points hanging on game-time decisions. Players whose game has started are left out of those. season_outlook is the standings against the playoff cut line: cushion_games is games ahead of the first team out (negative when behind the last team in), status and guidance say what that implies, and standings lists all teams. bye_calendar runs from this week to the end of the season, naming each starter on bye, the best bench cover chosen on rest-of-season projection, and uncovered_slots where the roster has no answer. ir_outlook says what happens to the roster when each fantasy-IR player is activated: a swap with a player on NFL IR, an open bench spot, or a forced drop; swap_at_risk means the swap partner is due back no later. ros_projected_points is ESPN's rest-of-season projection.",
   "projection_scoring_period_id": 12,
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 12,
-  "fetched_at": "2026-11-28T18:13:30.790625+00:00",
-  "fetched_at_ct_label": "Sat Nov 28, 12:13 PM CST"
+  "fetched_at": "2026-11-29T00:33:31.476427+00:00",
+  "fetched_at_ct_label": "Sat Nov 28, 6:33 PM CST"
 }

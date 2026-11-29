@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-11-28T18:13:42.514141+00:00` |
-| Fetched at (CT) | **Sat Nov 28, 12:13 PM CST** |
+| Fetched at (UTC) | `2026-11-29T00:33:42.417917+00:00` |
+| Fetched at (CT) | **Sat Nov 28, 6:33 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **12** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 197 |
 | Available players (FA + waivers) | 866 |
 | Players in lookup index | 1063 |
-| Fetch duration | 11.72s |
+| Fetch duration | 10.94s |
 | ESPN calls | 41 |
-| Workflow run | `46174666284` |
+| Workflow run | `46206950497` |
 
 ## Freshness and completeness gates
 
@@ -47,7 +47,7 @@
 
 | # | Team | Owner | Roster | Start | Bench | IR | Bench open |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Jason X | Jason Prinsen | 16 | 9 | 7 | 0 | 0 |
+| 1 | Jason X | Jason Prinsen | 16 | 9 | 6 | 1 | 1 |
 | 2 | The Bye Week Boys | Ravinder Battu | 17 | 9 | 7 | 1 | 0 |
 | 3 | Auto Draft Champion | Amanda Spence | 16 | 9 | 6 | 1 | 1 |
 | 4 | Broken Hand Club | Jeffrey Clark | 17 | 9 | 7 | 1 | 0 |
@@ -79,27 +79,26 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (30)
+## Injury designations (29)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
 | Jason X | Brock Bowers | TE | QUESTIONABLE | TE | yes |
 | Jason X | Christian Watson | WR | QUESTIONABLE | WR | yes |
 | Jason X | Bhayshul Tuten | RB | OUT | BENCH | NO |
-| Jason X | Omar Cooper Jr. | WR | OUT | BENCH | NO |
+| Jason X | Omar Cooper Jr. | WR | OUT | IR | NO |
 | The Bye Week Boys | DeVonta Smith | WR | QUESTIONABLE | WR | yes |
 | The Bye Week Boys | Jeremiyah Love | RB | INJURY_RESERVE | IR | NO |
 | Auto Draft Champion | Michael Wilson | WR | INJURY_RESERVE | BENCH | NO |
 | Auto Draft Champion | Isiah Pacheco | RB | INJURY_RESERVE | IR | NO |
 | Broken Hand Club | Josh Jacobs | RB | OUT | BENCH | NO |
 | Broken Hand Club | Jordan Addison | WR | OUT | BENCH | NO |
-| Broken Hand Club | J.K. Dobbins | RB | SUSPENSION | BENCH | NO |
 | Broken Hand Club | Lamar Jackson | QB | INJURY_RESERVE | IR | NO |
 | Burrow's Bunch | Parker Washington | WR | OUT | BENCH | NO |
 | Burrow's Bunch | Kenneth Walker III | RB | OUT | IR | NO |
 | From Puka with Love | Romeo Doubs | WR | INJURY_RESERVE | IR | NO |
 | Connor’s Team | Drake Maye | QB | OUT | QB | yes |
-| Connor’s Team | A.J. Brown | WR | OUT | BENCH | NO |
+| Connor’s Team | A.J. Brown | WR | INJURY_RESERVE | BENCH | NO |
 | Connor’s Team | Davante Adams | WR | INJURY_RESERVE | BENCH | NO |
 | Connor’s Team | TreVeyon Henderson | RB | INJURY_RESERVE | BENCH | NO |
 | Connor’s Team | Alec Pierce | WR | INJURY_RESERVE | BENCH | NO |
@@ -124,22 +123,21 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Sat Nov 28, 6:15 AM CST`: 6 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Sat Nov 28, 12:13 PM CST`: 5 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| Darren Waller | QUESTIONABLE | - | - | - |
-| Davante Adams | - | IR | Dec 13 | Connor’s Team |
-| Davis Allen | DOUBTFUL | OUT | Jan 3 | - |
-| Mitchell Evans | QUESTIONABLE | - | - | - |
-| Tetairoa McMillan | QUESTIONABLE | - | - | Commanders of Chaos |
-| Tommy Tremble | QUESTIONABLE | - | - | - |
+| A.J. Brown | OUT | IR | Dec 27 | Connor’s Team |
+| Andrei Iosivas | IR-R | QUESTIONABLE | Nov 29 | - |
+| Davis Allen | OUT | IR | Jan 3 | - |
+| J.K. Dobbins | RESERVE-SUS | - | - | Broken Hand Club |
+| Raheim Sanders | IR-R | - | - | - |
 
 ## Jason X
 
-Record 7-4 · FAAB **$40** of $200 · waiver rank 8 · bench open **0** · IR open 1
+Record 7-4 · FAAB **$40** of $200 · waiver rank 8 · bench open **1** · IR open 0
 
 **This week:** vs 🔥Certified Dumpster Fire 🔥 — projected 149.4 to 117.94 (margin 31.46), win probability 0.68. Posture: **heavy favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
 
@@ -151,8 +149,6 @@ Record 7-4 · FAAB **$40** of $200 · waiver rank 8 · bench open **0** · IR op
 | starter at need | $5-9 | yes | yes |
 | flex upside | $2-4 | yes | yes |
 | stash | $1-2 | yes | yes |
-
-No open bench spot: any add needs a drop.
 
 | Slot | Player | Pos | Bye | Next | Proj | Status |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -177,23 +173,24 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-73 players in this league's pool carry an NFL designation; 14 are on injured reserve (5 of them rostered). 4 affect Jason X.
+71 players in this league's pool carry an NFL designation; 14 are on injured reserve (6 of them rostered). 4 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
 | Player | Fantasy team | Expected return |
 | --- | --- | --- |
+| A.J. Brown | Connor’s Team | 2026-12-27 |
 | Alec Pierce | Connor’s Team | 2027-01-10 |
 | Davante Adams | Connor’s Team | 2026-12-13 |
 
-**In a fantasy IR slot without an NFL IR designation:** Isiah Pacheco (Auto Draft Champion), Kenneth Walker III (Burrow's Bunch), Lamar Jackson (Broken Hand Club), Travis Etienne Jr. (Connor’s Team).
+**In a fantasy IR slot without an NFL IR designation:** Isiah Pacheco (Auto Draft Champion), Kenneth Walker III (Burrow's Bunch), Lamar Jackson (Broken Hand Club), Omar Cooper Jr. (Jason X), Travis Etienne Jr. (Connor’s Team).
 
 Jason X players with a designation:
 
 | Player | Slot | Designation | Expected return | Injury |
 | --- | --- | --- | --- | --- |
 | Bhayshul Tuten | BENCH | OUT | Dec 6 | Ankle |
-| Omar Cooper Jr. | BENCH | OUT | Dec 13 | Ankle |
+| Omar Cooper Jr. | IR | OUT | Dec 13 | Ankle |
 | Brock Bowers | TE | QUESTIONABLE | Nov 29 | Ankle |
 | Christian Watson | WR | QUESTIONABLE | Dec 6 | Concussion |
 
@@ -228,7 +225,7 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1186 total | 308 executed ownership changes | 607 lineup-only moves | 192 draft picks | 0 pending
+1187 total | 308 executed ownership changes | 608 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
