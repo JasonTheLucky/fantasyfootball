@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-11-29T06:19:49.791020+00:00` |
-| Fetched at (CT) | **Sun Nov 29, 12:19 AM CST** |
+| Fetched at (UTC) | `2026-11-29T12:16:10.700346+00:00` |
+| Fetched at (CT) | **Sun Nov 29, 6:16 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **12** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 198 |
 | Available players (FA + waivers) | 865 |
 | Players in lookup index | 1063 |
-| Fetch duration | 10.07s |
+| Fetch duration | 9.45s |
 | ESPN calls | 41 |
-| Workflow run | `46232955964` |
+| Workflow run | `46261352474` |
 
 ## Freshness and completeness gates
 
@@ -53,7 +53,7 @@
 | 4 | Broken Hand Club | Jeffrey Clark | 17 | 9 | 7 | 1 | 0 |
 | 5 | Burrow's Bunch | Norberto Vargas | 17 | 9 | 7 | 1 | 0 |
 | 6 | From Puka with Love | Brandon Daab | 16 | 9 | 6 | 1 | 1 |
-| 7 | Connor’s Team | Connor Hartland | 17 | 9 | 7 | 1 | 0 |
+| 7 | Connor’s Team | Connor Hartland | 17 | 8 | 8 | 1 | 0 |
 | 8 | Giant Packer Fan | Brian Seehafer | 16 | 9 | 7 | 0 | 0 |
 | 9 | Nicole's Gnarly Team | Nicole Brandau | 16 | 9 | 7 | 0 | 0 |
 | 10 | Kelli's Top-Notch Team | Kelli Medvesky | 16 | 9 | 7 | 0 | 0 |
@@ -97,9 +97,9 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Burrow's Bunch | Parker Washington | WR | OUT | BENCH | NO |
 | Burrow's Bunch | Kenneth Walker III | RB | OUT | IR | NO |
 | From Puka with Love | Romeo Doubs | WR | INJURY_RESERVE | IR | NO |
-| Connor’s Team | Drake Maye | QB | OUT | QB | yes |
 | Connor’s Team | A.J. Brown | WR | INJURY_RESERVE | BENCH | NO |
 | Connor’s Team | Davante Adams | WR | INJURY_RESERVE | BENCH | NO |
+| Connor’s Team | Drake Maye | QB | OUT | BENCH | NO |
 | Connor’s Team | TreVeyon Henderson | RB | INJURY_RESERVE | BENCH | NO |
 | Connor’s Team | Alec Pierce | WR | INJURY_RESERVE | BENCH | NO |
 | Giant Packer Fan | Denzel Boston | WR | QUESTIONABLE | BENCH | NO |
@@ -123,22 +123,7 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Sat Nov 28, 6:33 PM CST`: 0 injury change(s) (0 affecting Jason X), 2 newly available, 3 claimed, 0 moved between teams.
-
-**Newly available**
-
-| Name | Position | Pro Team | Dropped By |
-| --- | --- | --- | --- |
-| Deshaun Watson | QB | CLE | Jason X |
-| Mike Washington Jr. | RB | LV | The Bye Week Boys |
-
-**Claimed**
-
-| Name | Position | Pro Team | Added By |
-| --- | --- | --- | --- |
-| **Fernando Mendoza** | QB | LV | Jason X |
-| **Josh Cameron** | WR | JAX | Jason X |
-| Brian Thomas Jr. | WR | JAX | The Bye Week Boys |
+Compared with the snapshot taken `Sun Nov 29, 12:19 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 ## Jason X
 
@@ -232,7 +217,7 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1190 total | 311 executed ownership changes | 608 lineup-only moves | 192 draft picks | 0 pending
+1191 total | 311 executed ownership changes | 609 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
