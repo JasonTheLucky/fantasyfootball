@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-11-29T12:16:10.700346+00:00` |
-| Fetched at (CT) | **Sun Nov 29, 6:16 AM CST** |
+| Fetched at (UTC) | `2026-11-29T18:13:40.850037+00:00` |
+| Fetched at (CT) | **Sun Nov 29, 12:13 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **12** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 198 |
 | Available players (FA + waivers) | 865 |
 | Players in lookup index | 1063 |
-| Fetch duration | 9.45s |
+| Fetch duration | 10.53s |
 | ESPN calls | 41 |
-| Workflow run | `46261352474` |
+| Workflow run | `46293986015` |
 
 ## Freshness and completeness gates
 
@@ -36,12 +36,12 @@
 
 | Away | Pts | Home | Pts | Final |
 | --- | --- | --- | --- | --- |
-| The Bye Week Boys | 107.4 | Kelli's Top-Notch Team | 45.7 | NO |
-| 🔥Certified Dumpster Fire 🔥 | 16.5 | Jason X | 40.1 | NO |
-| Connor’s Team | 8.2 | Burrow's Bunch | 11.7 | NO |
-| Commanders of Chaos | 16.5 | Giant Packer Fan | 85.44 | NO |
-| From Puka with Love | 61.04 | Broken Hand Club | 33.02 | NO |
-| Auto Draft Champion | 20.7 | Nicole's Gnarly Team | 39.56 | NO |
+| The Bye Week Boys | 107.4 | Kelli's Top-Notch Team | 48.02 | NO |
+| 🔥Certified Dumpster Fire 🔥 | 39.5 | Jason X | 44.0 | NO |
+| Connor’s Team | 26.4 | Burrow's Bunch | 24.1 | NO |
+| Commanders of Chaos | 26.5 | Giant Packer Fan | 85.44 | NO |
+| From Puka with Love | 63.94 | Broken Hand Club | 45.02 | NO |
+| Auto Draft Champion | 20.7 | Nicole's Gnarly Team | 48.76 | NO |
 
 ## Rosters
 
@@ -83,8 +83,8 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
-| Jason X | Brock Bowers | TE | QUESTIONABLE | TE | yes |
 | Jason X | Christian Watson | WR | QUESTIONABLE | WR | yes |
+| Jason X | Brock Bowers | TE | QUESTIONABLE | BENCH | NO |
 | Jason X | Bhayshul Tuten | RB | OUT | BENCH | NO |
 | Jason X | Omar Cooper Jr. | WR | OUT | IR | NO |
 | The Bye Week Boys | DeVonta Smith | WR | QUESTIONABLE | WR | yes |
@@ -109,7 +109,7 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Kelli's Top-Notch Team | Saquon Barkley | RB | QUESTIONABLE | FLEX | yes |
 | Kelli's Top-Notch Team | Colston Loveland | TE | DOUBTFUL | TE | yes |
 | Kelli's Top-Notch Team | Brock Purdy | QB | OUT | BENCH | NO |
-| 🔥Certified Dumpster Fire 🔥 | Tee Higgins | WR | QUESTIONABLE | WR | yes |
+| 🔥Certified Dumpster Fire 🔥 | Tee Higgins | WR | OUT | BENCH | NO |
 | 🔥Certified Dumpster Fire 🔥 | Jalen McMillan | WR | INJURY_RESERVE | IR | NO |
 | Commanders of Chaos | Dallas Goedert | TE | QUESTIONABLE | BENCH | NO |
 
@@ -123,13 +123,30 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Sun Nov 29, 12:19 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Sun Nov 29, 6:16 AM CST`: 28 injury change(s) (2 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+
+**Injury changes**
+
+| Name | From | To | Expected Return | Fantasy Team |
+| --- | --- | --- | --- | --- |
+| **Bhayshul Tuten** | OUT | INACTIVE | Dec 6 | Jason X |
+| **Omar Cooper Jr.** | OUT | INACTIVE | Dec 13 | Jason X |
+| Adam Randall | - | INACTIVE | Dec 13 | - |
+| Andrei Iosivas | QUESTIONABLE | - | - | - |
+| Brevin Jordan | OUT | INACTIVE | Dec 6 | - |
+| CJ Donaldson | - | INACTIVE | Dec 6 | - |
+| Carson Wentz | - | INACTIVE | Dec 6 | - |
+| Drew Ogletree | QUESTIONABLE | - | - | - |
+| Elijah Sarratt | - | INACTIVE | Dec 13 | - |
+| Jack Strand | - | INACTIVE | Dec 6 | - |
+| Jahan Dotson | OUT | INACTIVE | Dec 6 | - |
+| Jared Wayne | OUT | INACTIVE | Dec 6 | - |
 
 ## Jason X
 
 Record 7-4 · FAAB **$40** of $200 · waiver rank 8 · bench open **0** · IR open 0
 
-**This week:** vs 🔥Certified Dumpster Fire 🔥 — projected 149.32 to 117.94 (margin 31.38), win probability 0.68. Posture: **heavy favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
+**This week:** vs 🔥Certified Dumpster Fire 🔥 — projected 145.0 to 122.56 (margin 22.44), win probability 0.64. Posture: **heavy favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
 
 **FAAB plan** — $40 remaining, $8 reserve, **$32 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -145,16 +162,14 @@ No open bench spot: any add needs a drop.
 | Slot | Player | Pos | Bye | Next | Proj | Status |
 | --- | --- | --- | --- | --- | --- | --- |
 | QB | Jayden Daniels | QB | W7 | @ ARI | 22.9 | - |
-| RB | Cam Skattebo | RB | W8 | @ IND | 18.09 | - |
+| RB | Cam Skattebo | RB | W8 | @ IND | 18.08 | - |
 | RB | Ollie Gordon II | RB | W6 | vs NYJ | 14.55 | - |
-| WR | Jaxon Smith-Njigba | WR | W11 | @ SF | 22.54 | - |
+| WR | Jaxon Smith-Njigba | WR | W11 | @ SF | 22.04 | - |
 | WR | Christian Watson | WR | W11 | @ LAR | 14.63 | QUESTIONABLE (back Dec 6) |
-| TE | Brock Bowers | TE | W13 | @ CLE | 15.56 | QUESTIONABLE (back Nov 29) |
+| TE | Chig Okonkwo | TE | W7 | @ ARI | 9.54 | - |
 | FLEX | Amon-Ra St. Brown | WR | W6 | vs CHI | 18.44 | - |
 | K | Chase McLaughlin | K | W10 | vs CAR | 9.32 | - |
-| D/ST | Buccaneers D/ST | D/ST | W10 | vs CAR | 6.25 | - |
-
-**Week 13 bye pressure:** Brock Bowers (TE).
+| D/ST | Buccaneers D/ST | D/ST | W10 | vs CAR | 6.27 | - |
 
 ## Upcoming NFL byes
 
@@ -165,7 +180,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-71 players in this league's pool carry an NFL designation; 14 are on injured reserve (6 of them rostered). 4 affect Jason X.
+80 players in this league's pool carry an NFL designation; 14 are on injured reserve (6 of them rostered). 4 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -181,9 +196,9 @@ Jason X players with a designation:
 
 | Player | Slot | Designation | Expected return | Injury |
 | --- | --- | --- | --- | --- |
-| Bhayshul Tuten | BENCH | OUT | Dec 6 | Ankle |
-| Omar Cooper Jr. | IR | OUT | Dec 13 | Ankle |
-| Brock Bowers | TE | QUESTIONABLE | Nov 29 | Ankle |
+| Bhayshul Tuten | BENCH | INACTIVE | Dec 6 | Ankle |
+| Brock Bowers | BENCH | QUESTIONABLE | Nov 29 | Ankle |
+| Omar Cooper Jr. | IR | INACTIVE | Dec 13 | Ankle |
 | Christian Watson | WR | QUESTIONABLE | Dec 6 | Concussion |
 
 ## Recent form (last 3 completed games)
@@ -192,11 +207,11 @@ Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]. Ranked 212 of 212 exp
 
 | Pos | Limit | Qualifying | Ranked | At limit |
 | --- | --- | --- | --- | --- |
-| QB | 24 | 58 | 24 | yes |
-| RB | 60 | 141 | 60 | yes |
-| WR | 60 | 208 | 60 | yes |
+| QB | 24 | 59 | 24 | yes |
+| RB | 60 | 142 | 60 | yes |
+| WR | 60 | 210 | 60 | yes |
 | TE | 24 | 131 | 24 | yes |
-| K | 24 | 36 | 24 | yes |
+| K | 24 | 37 | 24 | yes |
 | D/ST | 20 | 32 | 20 | yes |
 
 ESPN `appliedTotal` vs recomputed league scoring: max absolute delta **0.0** across 636 values (tolerance 0.01). `appliedTotal` is the authoritative value; this is drift detection only.
@@ -210,14 +225,14 @@ Top 5 overall by three-game average:
 | 1 | Jahmyr Gibbs | RB | DET | 10, 11, 12 | 42.73 | Giant Packer Fan |
 | 2 | Dak Prescott | QB | DAL | 10, 11, 12 | 33.29 | From Puka with Love |
 | 3 | Christian McCaffrey | RB | SF | 9, 10, 11 | 29.73 | Auto Draft Champion |
-| 4 | Joe Burrow | QB | CIN | 9, 10, 11 | 29.53 | Burrow's Bunch |
-| 5 | Brock Purdy | QB | SF | 9, 10, 11 | 28.38 | Kelli's Top-Notch Team |
+| 4 | Brock Purdy | QB | SF | 9, 10, 11 | 28.38 | Kelli's Top-Notch Team |
+| 5 | Puka Nacua | WR | LAR | 7, 8, 9 | 27.93 | WAIVERS |
 
 Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1191 total | 311 executed ownership changes | 609 lineup-only moves | 192 draft picks | 0 pending
+1194 total | 311 executed ownership changes | 612 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
