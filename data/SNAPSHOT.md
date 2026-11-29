@@ -4,18 +4,18 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-11-29T00:33:42.417917+00:00` |
-| Fetched at (CT) | **Sat Nov 28, 6:33 PM CST** |
+| Fetched at (UTC) | `2026-11-29T06:19:49.791020+00:00` |
+| Fetched at (CT) | **Sun Nov 29, 12:19 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **12** |
 | League id | `1787259003` |
 | Teams retrieved | 12 / 12 |
-| Rostered players | 197 |
-| Available players (FA + waivers) | 866 |
+| Rostered players | 198 |
+| Available players (FA + waivers) | 865 |
 | Players in lookup index | 1063 |
-| Fetch duration | 10.94s |
+| Fetch duration | 10.07s |
 | ESPN calls | 41 |
-| Workflow run | `46206950497` |
+| Workflow run | `46232955964` |
 
 ## Freshness and completeness gates
 
@@ -47,7 +47,7 @@
 
 | # | Team | Owner | Roster | Start | Bench | IR | Bench open |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Jason X | Jason Prinsen | 16 | 9 | 6 | 1 | 1 |
+| 1 | Jason X | Jason Prinsen | 17 | 9 | 7 | 1 | 0 |
 | 2 | The Bye Week Boys | Ravinder Battu | 17 | 9 | 7 | 1 | 0 |
 | 3 | Auto Draft Champion | Amanda Spence | 16 | 9 | 6 | 1 | 1 |
 | 4 | Broken Hand Club | Jeffrey Clark | 17 | 9 | 7 | 1 | 0 |
@@ -117,29 +117,34 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 
 | D/ST | K | QB | RB | TE | WR | Total |
 | --- | --- | --- | --- | --- | --- | --- |
-| 16 | 44 | 111 | 190 | 184 | 321 | 866 |
+| 16 | 44 | 111 | 191 | 184 | 319 | 865 |
 
 This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Availability is never inferred from a player's absence from the rosters above.
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Sat Nov 28, 12:13 PM CST`: 5 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Sat Nov 28, 6:33 PM CST`: 0 injury change(s) (0 affecting Jason X), 2 newly available, 3 claimed, 0 moved between teams.
 
-**Injury changes**
+**Newly available**
 
-| Name | From | To | Expected Return | Fantasy Team |
-| --- | --- | --- | --- | --- |
-| A.J. Brown | OUT | IR | Dec 27 | Connor’s Team |
-| Andrei Iosivas | IR-R | QUESTIONABLE | Nov 29 | - |
-| Davis Allen | OUT | IR | Jan 3 | - |
-| J.K. Dobbins | RESERVE-SUS | - | - | Broken Hand Club |
-| Raheim Sanders | IR-R | - | - | - |
+| Name | Position | Pro Team | Dropped By |
+| --- | --- | --- | --- |
+| Deshaun Watson | QB | CLE | Jason X |
+| Mike Washington Jr. | RB | LV | The Bye Week Boys |
+
+**Claimed**
+
+| Name | Position | Pro Team | Added By |
+| --- | --- | --- | --- |
+| **Fernando Mendoza** | QB | LV | Jason X |
+| **Josh Cameron** | WR | JAX | Jason X |
+| Brian Thomas Jr. | WR | JAX | The Bye Week Boys |
 
 ## Jason X
 
-Record 7-4 · FAAB **$40** of $200 · waiver rank 8 · bench open **1** · IR open 0
+Record 7-4 · FAAB **$40** of $200 · waiver rank 8 · bench open **0** · IR open 0
 
-**This week:** vs 🔥Certified Dumpster Fire 🔥 — projected 149.4 to 117.94 (margin 31.46), win probability 0.68. Posture: **heavy favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
+**This week:** vs 🔥Certified Dumpster Fire 🔥 — projected 149.32 to 117.94 (margin 31.38), win probability 0.68. Posture: **heavy favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
 
 **FAAB plan** — $40 remaining, $8 reserve, **$32 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -150,6 +155,8 @@ Record 7-4 · FAAB **$40** of $200 · waiver rank 8 · bench open **1** · IR op
 | flex upside | $2-4 | yes | yes |
 | stash | $1-2 | yes | yes |
 
+No open bench spot: any add needs a drop.
+
 | Slot | Player | Pos | Bye | Next | Proj | Status |
 | --- | --- | --- | --- | --- | --- | --- |
 | QB | Jayden Daniels | QB | W7 | @ ARI | 22.9 | - |
@@ -157,10 +164,10 @@ Record 7-4 · FAAB **$40** of $200 · waiver rank 8 · bench open **1** · IR op
 | RB | Ollie Gordon II | RB | W6 | vs NYJ | 14.55 | - |
 | WR | Jaxon Smith-Njigba | WR | W11 | @ SF | 22.54 | - |
 | WR | Christian Watson | WR | W11 | @ LAR | 14.63 | QUESTIONABLE (back Dec 6) |
-| TE | Brock Bowers | TE | W13 | @ CLE | 15.54 | QUESTIONABLE (back Nov 29) |
+| TE | Brock Bowers | TE | W13 | @ CLE | 15.56 | QUESTIONABLE (back Nov 29) |
 | FLEX | Amon-Ra St. Brown | WR | W6 | vs CHI | 18.44 | - |
 | K | Chase McLaughlin | K | W10 | vs CAR | 9.32 | - |
-| D/ST | Buccaneers D/ST | D/ST | W10 | vs CAR | 6.35 | - |
+| D/ST | Buccaneers D/ST | D/ST | W10 | vs CAR | 6.25 | - |
 
 **Week 13 bye pressure:** Brock Bowers (TE).
 
@@ -209,7 +216,7 @@ Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]. Ranked 212 of 212 exp
 
 ESPN `appliedTotal` vs recomputed league scoring: max absolute delta **0.0** across 636 values (tolerance 0.01). `appliedTotal` is the authoritative value; this is drift detection only.
 
-14 ranked player(s) are on `Jason X` (team id 1) and carry `is_jason_x`, which drives the pale-yellow row highlight in the daily PDF. 0 owner(s) unresolved.
+15 ranked player(s) are on `Jason X` (team id 1) and carry `is_jason_x`, which drives the pale-yellow row highlight in the daily PDF. 0 owner(s) unresolved.
 
 Top 5 overall by three-game average:
 
@@ -225,12 +232,15 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1187 total | 308 executed ownership changes | 608 lineup-only moves | 192 draft picks | 0 pending
+1190 total | 311 executed ownership changes | 608 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
 | When | Team | Type | Moves |
 | --- | --- | --- | --- |
+| 2026-11-29T03:29 | Jason X | FREEAGENT | ADD Fernando Mendoza, DROP Deshaun Watson |
+| 2026-11-29T01:57 | The Bye Week Boys | FREEAGENT | ADD Brian Thomas Jr., DROP Mike Washington Jr. |
+| 2026-11-29T01:11 | Jason X | FREEAGENT | ADD Josh Cameron |
 | 2026-11-27T23:42 | Kelli's Top-Notch Team | FREEAGENT | ADD J.J. McCarthy, DROP Chad Ryland |
 | 2026-11-26T16:48 | The Bye Week Boys | FREEAGENT | ADD Bam Knight, DROP Michael Mayer |
 | 2026-11-26T14:45 | Nicole's Gnarly Team | FREEAGENT | ADD Kyle Pitts Sr., DROP Dawson Knox |
@@ -240,9 +250,6 @@ Most recent ownership changes:
 | 2026-11-25T17:30 | Burrow's Bunch | FREEAGENT | ADD Konata Mumpfield |
 | 2026-11-25T13:30 | Jason X | FREEAGENT | ADD Deshaun Watson, DROP Bo Nix |
 | 2026-11-25T13:28 | Jason X | FREEAGENT | ADD Omar Cooper Jr., DROP Courtland Sutton |
-| 2026-11-25T08:46 | Broken Hand Club | WAIVER | ADD Chimere Dike, DROP Elic Ayomanor |
-| 2026-11-25T08:46 | Broken Hand Club | WAIVER | ADD Kimani Vidal |
-| 2026-11-25T08:46 | Burrow's Bunch | WAIVER | ADD Giants D/ST, DROP Bills D/ST |
 
 ## League format
 
