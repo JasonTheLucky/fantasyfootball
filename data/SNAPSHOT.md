@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-11-30T00:34:23.508946+00:00` |
-| Fetched at (CT) | **Sun Nov 29, 6:34 PM CST** |
+| Fetched at (UTC) | `2026-11-30T06:29:53.558656+00:00` |
+| Fetched at (CT) | **Mon Nov 30, 12:29 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **12** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 198 |
 | Available players (FA + waivers) | 866 |
 | Players in lookup index | 1064 |
-| Fetch duration | 9.41s |
+| Fetch duration | 10.6s |
 | ESPN calls | 41 |
-| Workflow run | `46329673539` |
+| Workflow run | `46366703246` |
 
 ## Freshness and completeness gates
 
@@ -37,11 +37,11 @@
 | Away | Pts | Home | Pts | Final |
 | --- | --- | --- | --- | --- |
 | The Bye Week Boys | 161.72 | Kelli's Top-Notch Team | 69.72 | NO |
-| 🔥Certified Dumpster Fire 🔥 | 140.04 | Jason X | 110.4 | NO |
-| Connor’s Team | 80.3 | Burrow's Bunch | 81.54 | NO |
-| Commanders of Chaos | 115.4 | Giant Packer Fan | 132.34 | NO |
+| 🔥Certified Dumpster Fire 🔥 | 153.04 | Jason X | 110.4 | NO |
+| Connor’s Team | 80.3 | Burrow's Bunch | 92.84 | NO |
+| Commanders of Chaos | 126.3 | Giant Packer Fan | 134.34 | NO |
 | From Puka with Love | 130.04 | Broken Hand Club | 97.72 | NO |
-| Auto Draft Champion | 98.92 | Nicole's Gnarly Team | 63.66 | NO |
+| Auto Draft Champion | 121.32 | Nicole's Gnarly Team | 63.66 | NO |
 
 ## Rosters
 
@@ -79,7 +79,7 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (35)
+## Injury designations (36)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
@@ -89,7 +89,7 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Jason X | Bhayshul Tuten | RB | OUT | BENCH | NO |
 | Jason X | Omar Cooper Jr. | WR | OUT | IR | NO |
 | The Bye Week Boys | DeVonta Smith | WR | QUESTIONABLE | WR | yes |
-| The Bye Week Boys | Bam Knight | RB | OUT | BENCH | NO |
+| The Bye Week Boys | Bam Knight | RB | QUESTIONABLE | BENCH | NO |
 | The Bye Week Boys | Jeremiyah Love | RB | INJURY_RESERVE | IR | NO |
 | Auto Draft Champion | Michael Wilson | WR | INJURY_RESERVE | BENCH | NO |
 | Auto Draft Champion | Isiah Pacheco | RB | INJURY_RESERVE | IR | NO |
@@ -103,6 +103,7 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Burrow's Bunch | Brenton Strange | TE | QUESTIONABLE | BENCH | NO |
 | Burrow's Bunch | Kenneth Walker III | RB | OUT | IR | NO |
 | From Puka with Love | Antonio Williams | WR | QUESTIONABLE | FLEX | yes |
+| From Puka with Love | Deebo Samuel Sr. | WR | QUESTIONABLE | BENCH | NO |
 | From Puka with Love | Romeo Doubs | WR | INJURY_RESERVE | IR | NO |
 | Connor’s Team | A.J. Brown | WR | INJURY_RESERVE | BENCH | NO |
 | Connor’s Team | Davante Adams | WR | INJURY_RESERVE | BENCH | NO |
@@ -129,30 +130,24 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Sun Nov 29, 12:13 PM CST`: 33 injury change(s) (2 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Sun Nov 29, 6:34 PM CST`: 6 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| **Brock Bowers** | QUESTIONABLE | INACTIVE | Dec 13 | Jason X |
-| **Cam Skattebo** | - | QUESTIONABLE | Dec 6 | Jason X |
-| Antonio Williams | - | QUESTIONABLE | Nov 29 | From Puka with Love |
-| Athan Kaliakmanis | - | INACTIVE | Dec 6 | - |
-| Bam Knight | - | OUT | Dec 6 | The Bye Week Boys |
-| Ben Skowronek | IR | - | - | - |
-| Brenen Thompson | DOUBTFUL | INACTIVE | Dec 6 | - |
-| Brenton Strange | - | QUESTIONABLE | Dec 6 | Burrow's Bunch |
-| Brock Purdy | OUT | INACTIVE | Dec 6 | Kelli's Top-Notch Team |
-| Carson Beck | OUT | INACTIVE | Dec 6 | - |
-| David Njoku | QUESTIONABLE | - | - | - |
-| Denzel Boston | QUESTIONABLE | INACTIVE | Dec 6 | Giant Packer Fan |
+| Bam Knight | OUT | QUESTIONABLE | Dec 6 | The Bye Week Boys |
+| Deebo Samuel Sr. | - | QUESTIONABLE | Dec 6 | From Puka with Love |
+| Deshaun Watson | - | QUESTIONABLE | Dec 6 | - |
+| Ian Thomas | - | QUESTIONABLE | Dec 13 | - |
+| Luke McCaffrey | OUT | QUESTIONABLE | Dec 6 | - |
+| Malachi Corley | - | QUESTIONABLE | Dec 6 | - |
 
 ## Jason X
 
 Record 7-4 · FAAB **$40** of $200 · waiver rank 8 · bench open **0** · IR open 0
 
-**This week:** vs 🔥Certified Dumpster Fire 🔥 — projected 125.88 to 147.18 (margin -21.3), win probability 0.01. Posture: **heavy underdog**. Chase ceiling: prefer upside over floor, since a safe lineup still loses.
+**This week:** vs 🔥Certified Dumpster Fire 🔥 — projected 125.79 to 153.04 (margin -27.25), win probability 0.01. Posture: **heavy underdog**. Chase ceiling: prefer upside over floor, since a safe lineup still loses.
 
 **FAAB plan** — $40 remaining, $8 reserve, **$32 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -186,7 +181,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-90 players in this league's pool carry an NFL designation; 12 are on injured reserve (6 of them rostered). 5 affect Jason X.
+94 players in this league's pool carry an NFL designation; 12 are on injured reserve (6 of them rostered). 5 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -217,7 +212,7 @@ Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]. Ranked 212 of 212 exp
 | QB | 24 | 60 | 24 | yes |
 | RB | 60 | 142 | 60 | yes |
 | WR | 60 | 211 | 60 | yes |
-| TE | 24 | 131 | 24 | yes |
+| TE | 24 | 132 | 24 | yes |
 | K | 24 | 37 | 24 | yes |
 | D/ST | 20 | 32 | 20 | yes |
 
