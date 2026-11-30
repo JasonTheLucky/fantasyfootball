@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-11-30T06:29:53.558656+00:00` |
-| Fetched at (CT) | **Mon Nov 30, 12:29 AM CST** |
+| Fetched at (UTC) | `2026-11-30T12:18:06.521640+00:00` |
+| Fetched at (CT) | **Mon Nov 30, 6:18 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **12** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 198 |
 | Available players (FA + waivers) | 866 |
 | Players in lookup index | 1064 |
-| Fetch duration | 10.6s |
+| Fetch duration | 8.63s |
 | ESPN calls | 41 |
-| Workflow run | `46366703246` |
+| Workflow run | `46417260287` |
 
 ## Freshness and completeness gates
 
@@ -130,18 +130,13 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Sun Nov 29, 6:34 PM CST`: 6 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Mon Nov 30, 12:29 AM CST`: 1 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| Bam Knight | OUT | QUESTIONABLE | Dec 6 | The Bye Week Boys |
-| Deebo Samuel Sr. | - | QUESTIONABLE | Dec 6 | From Puka with Love |
-| Deshaun Watson | - | QUESTIONABLE | Dec 6 | - |
-| Ian Thomas | - | QUESTIONABLE | Dec 13 | - |
-| Luke McCaffrey | OUT | QUESTIONABLE | Dec 6 | - |
-| Malachi Corley | - | QUESTIONABLE | Dec 6 | - |
+| Deshaun Watson | QUESTIONABLE | DOUBTFUL | Dec 6 | - |
 
 ## Jason X
 
