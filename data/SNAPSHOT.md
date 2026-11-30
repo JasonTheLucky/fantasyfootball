@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-11-30T12:18:06.521640+00:00` |
-| Fetched at (CT) | **Mon Nov 30, 6:18 AM CST** |
+| Fetched at (UTC) | `2026-11-30T18:15:48.110811+00:00` |
+| Fetched at (CT) | **Mon Nov 30, 12:15 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **12** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 198 |
 | Available players (FA + waivers) | 866 |
 | Players in lookup index | 1064 |
-| Fetch duration | 8.63s |
+| Fetch duration | 11.41s |
 | ESPN calls | 41 |
-| Workflow run | `46417260287` |
+| Workflow run | `46482292312` |
 
 ## Freshness and completeness gates
 
@@ -96,13 +96,13 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Broken Hand Club | Kimani Vidal | RB | QUESTIONABLE | FLEX | yes |
 | Broken Hand Club | Josh Jacobs | RB | OUT | BENCH | NO |
 | Broken Hand Club | Jordan Addison | WR | OUT | BENCH | NO |
-| Broken Hand Club | Malik Washington | WR | QUESTIONABLE | BENCH | NO |
+| Broken Hand Club | Malik Washington | WR | OUT | BENCH | NO |
 | Broken Hand Club | Lamar Jackson | QB | INJURY_RESERVE | IR | NO |
 | Burrow's Bunch | Joe Burrow | QB | QUESTIONABLE | QB | yes |
 | Burrow's Bunch | Parker Washington | WR | OUT | BENCH | NO |
 | Burrow's Bunch | Brenton Strange | TE | QUESTIONABLE | BENCH | NO |
 | Burrow's Bunch | Kenneth Walker III | RB | OUT | IR | NO |
-| From Puka with Love | Antonio Williams | WR | QUESTIONABLE | FLEX | yes |
+| From Puka with Love | Antonio Williams | WR | DOUBTFUL | FLEX | yes |
 | From Puka with Love | Deebo Samuel Sr. | WR | QUESTIONABLE | BENCH | NO |
 | From Puka with Love | Romeo Doubs | WR | INJURY_RESERVE | IR | NO |
 | Connor’s Team | A.J. Brown | WR | INJURY_RESERVE | BENCH | NO |
@@ -114,7 +114,7 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Nicole's Gnarly Team | Caleb Williams | QB | QUESTIONABLE | BENCH | NO |
 | Nicole's Gnarly Team | RJ Harvey | RB | INJURY_RESERVE | BENCH | NO |
 | Kelli's Top-Notch Team | Saquon Barkley | RB | QUESTIONABLE | FLEX | yes |
-| Kelli's Top-Notch Team | Colston Loveland | TE | DOUBTFUL | TE | yes |
+| Kelli's Top-Notch Team | Colston Loveland | TE | OUT | TE | yes |
 | Kelli's Top-Notch Team | Brock Purdy | QB | OUT | BENCH | NO |
 | 🔥Certified Dumpster Fire 🔥 | Tee Higgins | WR | OUT | BENCH | NO |
 | 🔥Certified Dumpster Fire 🔥 | Jalen McMillan | WR | INJURY_RESERVE | IR | NO |
@@ -130,13 +130,24 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Mon Nov 30, 12:29 AM CST`: 1 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Mon Nov 30, 6:18 AM CST`: 61 injury change(s) (3 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| Deshaun Watson | QUESTIONABLE | DOUBTFUL | Dec 6 | - |
+| **Bhayshul Tuten** | INACTIVE | QUESTIONABLE | Dec 6 | Jason X |
+| **Brock Bowers** | INACTIVE | QUESTIONABLE | Dec 13 | Jason X |
+| **Omar Cooper Jr.** | INACTIVE | QUESTIONABLE | Dec 13 | Jason X |
+| Adam Randall | INACTIVE | - | - | - |
+| Antonio Williams | QUESTIONABLE | DOUBTFUL | Dec 6 | From Puka with Love |
+| Athan Kaliakmanis | INACTIVE | - | - | - |
+| Brenen Thompson | INACTIVE | QUESTIONABLE | Dec 6 | - |
+| Brevin Jordan | INACTIVE | QUESTIONABLE | Dec 6 | - |
+| Brock Purdy | INACTIVE | QUESTIONABLE | Dec 6 | Kelli's Top-Notch Team |
+| CJ Donaldson | INACTIVE | - | - | - |
+| Carson Beck | INACTIVE | QUESTIONABLE | Dec 6 | - |
+| Carson Wentz | INACTIVE | - | - | - |
 
 ## Jason X
 
@@ -176,7 +187,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-94 players in this league's pool carry an NFL designation; 12 are on injured reserve (6 of them rostered). 5 affect Jason X.
+64 players in this league's pool carry an NFL designation; 13 are on injured reserve (6 of them rostered). 5 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -192,9 +203,9 @@ Jason X players with a designation:
 
 | Player | Slot | Designation | Expected return | Injury |
 | --- | --- | --- | --- | --- |
-| Bhayshul Tuten | BENCH | INACTIVE | Dec 6 | Ankle |
-| Brock Bowers | BENCH | INACTIVE | Dec 13 | Ankle |
-| Omar Cooper Jr. | IR | INACTIVE | Dec 13 | Ankle |
+| Bhayshul Tuten | BENCH | QUESTIONABLE | Dec 6 | Ankle |
+| Brock Bowers | BENCH | QUESTIONABLE | Dec 13 | Ankle |
+| Omar Cooper Jr. | IR | QUESTIONABLE | Dec 13 | Ankle |
 | Cam Skattebo | RB | QUESTIONABLE | Dec 6 | Calf |
 | Christian Watson | WR | QUESTIONABLE | Dec 6 | Concussion |
 
@@ -206,7 +217,7 @@ Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]. Ranked 212 of 212 exp
 | --- | --- | --- | --- | --- |
 | QB | 24 | 60 | 24 | yes |
 | RB | 60 | 142 | 60 | yes |
-| WR | 60 | 211 | 60 | yes |
+| WR | 60 | 210 | 60 | yes |
 | TE | 24 | 132 | 24 | yes |
 | K | 24 | 37 | 24 | yes |
 | D/ST | 20 | 32 | 20 | yes |
