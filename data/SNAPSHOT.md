@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-01T12:24:26.346655+00:00` |
-| Fetched at (CT) | **Tue Dec 1, 6:24 AM CST** |
+| Fetched at (UTC) | `2026-12-01T18:19:52.310128+00:00` |
+| Fetched at (CT) | **Tue Dec 1, 12:19 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **13** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 198 |
 | Available players (FA + waivers) | 866 |
 | Players in lookup index | 1064 |
-| Fetch duration | 14.15s |
+| Fetch duration | 10.44s |
 | ESPN calls | 44 |
-| Workflow run | `46645751433` |
+| Workflow run | `46713396127` |
 
 ## Freshness and completeness gates
 
@@ -79,14 +79,15 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (38)
+## Injury designations (39)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
-| Jason X | Cam Skattebo | RB | QUESTIONABLE | RB | yes |
+| Jason X | Bhayshul Tuten | RB | QUESTIONABLE | RB | yes |
 | Jason X | Christian Watson | WR | QUESTIONABLE | WR | yes |
 | Jason X | Brock Bowers | TE | OUT | BENCH | NO |
-| Jason X | Bhayshul Tuten | RB | OUT | BENCH | NO |
+| Jason X | Cam Skattebo | RB | QUESTIONABLE | BENCH | NO |
+| Jason X | Treylon Burks | WR | QUESTIONABLE | BENCH | NO |
 | Jason X | Omar Cooper Jr. | WR | OUT | IR | NO |
 | The Bye Week Boys | DeVonta Smith | WR | QUESTIONABLE | WR | yes |
 | The Bye Week Boys | Bam Knight | RB | DOUBTFUL | BENCH | NO |
@@ -95,12 +96,12 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Auto Draft Champion | Michael Wilson | WR | INJURY_RESERVE | BENCH | NO |
 | Auto Draft Champion | Isiah Pacheco | RB | INJURY_RESERVE | IR | NO |
 | Broken Hand Club | Kimani Vidal | RB | DOUBTFUL | FLEX | yes |
-| Broken Hand Club | Josh Jacobs | RB | OUT | BENCH | NO |
-| Broken Hand Club | Jordan Addison | WR | OUT | BENCH | NO |
+| Broken Hand Club | Josh Jacobs | RB | QUESTIONABLE | BENCH | NO |
+| Broken Hand Club | Jordan Addison | WR | QUESTIONABLE | BENCH | NO |
 | Broken Hand Club | Malik Washington | WR | OUT | BENCH | NO |
 | Broken Hand Club | Lamar Jackson | QB | INJURY_RESERVE | IR | NO |
 | Burrow's Bunch | Joe Burrow | QB | QUESTIONABLE | QB | yes |
-| Burrow's Bunch | Parker Washington | WR | OUT | BENCH | NO |
+| Burrow's Bunch | Parker Washington | WR | QUESTIONABLE | BENCH | NO |
 | Burrow's Bunch | Brenton Strange | TE | QUESTIONABLE | BENCH | NO |
 | From Puka with Love | Deebo Samuel Sr. | WR | QUESTIONABLE | FLEX | yes |
 | From Puka with Love | Antonio Williams | WR | DOUBTFUL | BENCH | NO |
@@ -111,14 +112,14 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Connor’s Team | Davante Adams | WR | INJURY_RESERVE | BENCH | NO |
 | Connor’s Team | TreVeyon Henderson | RB | INJURY_RESERVE | BENCH | NO |
 | Connor’s Team | Alec Pierce | WR | INJURY_RESERVE | BENCH | NO |
-| Giant Packer Fan | Denzel Boston | WR | OUT | BENCH | NO |
+| Giant Packer Fan | Denzel Boston | WR | QUESTIONABLE | BENCH | NO |
 | Nicole's Gnarly Team | Caleb Williams | QB | QUESTIONABLE | BENCH | NO |
 | Nicole's Gnarly Team | RJ Harvey | RB | INJURY_RESERVE | BENCH | NO |
 | Kelli's Top-Notch Team | Saquon Barkley | RB | QUESTIONABLE | FLEX | yes |
 | Kelli's Top-Notch Team | Colston Loveland | TE | OUT | TE | yes |
-| Kelli's Top-Notch Team | Brock Purdy | QB | OUT | BENCH | NO |
+| Kelli's Top-Notch Team | Brock Purdy | QB | QUESTIONABLE | BENCH | NO |
 | 🔥Certified Dumpster Fire 🔥 | Kyren Williams | RB | QUESTIONABLE | RB | yes |
-| 🔥Certified Dumpster Fire 🔥 | Tee Higgins | WR | OUT | BENCH | NO |
+| 🔥Certified Dumpster Fire 🔥 | Tee Higgins | WR | QUESTIONABLE | BENCH | NO |
 | 🔥Certified Dumpster Fire 🔥 | Jalen McMillan | WR | INJURY_RESERVE | IR | NO |
 | Commanders of Chaos | Dallas Goedert | TE | QUESTIONABLE | BENCH | NO |
 
@@ -132,13 +133,23 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Tue Dec 1, 12:28 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Tue Dec 1, 6:24 AM CST`: 5 injury change(s) (1 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+
+**Injury changes**
+
+| Name | From | To | Expected Return | Fantasy Team |
+| --- | --- | --- | --- | --- |
+| **Treylon Burks** | - | QUESTIONABLE | Dec 6 | Jason X |
+| Brenen Thompson | - | QUESTIONABLE | Dec 6 | - |
+| Easton Stick | INACTIVE | - | - | - |
+| Haynes King | INACTIVE | - | - | - |
+| Seth McGowan | DOUBTFUL | QUESTIONABLE | Dec 13 | - |
 
 ## Jason X
 
 Record 7-5 · FAAB **$40** of $200 · waiver rank 10 · bench open **0** · IR open 0
 
-**This week:** vs Kelli's Top-Notch Team — projected 136.96 to 95.34 (margin 41.62), win probability 0.71. Posture: **heavy favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
+**This week:** vs Kelli's Top-Notch Team — projected 141.29 to 96.59 (margin 44.7), win probability 0.72. Posture: **heavy favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
 
 **FAAB plan** — $40 remaining, $8 reserve, **$32 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -153,15 +164,15 @@ No open bench spot: any add needs a drop.
 
 | Slot | Player | Pos | Bye | Next | Proj | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| QB | Jayden Daniels | QB | W7 | @ TEN | 23.86 | - |
-| RB | Cam Skattebo | RB | W8 | vs SF | 11.6 | QUESTIONABLE (back Dec 6) |
-| RB | Ollie Gordon II | RB | W6 | @ DEN | 14.17 | - |
-| WR | Jaxon Smith-Njigba | WR | W11 | vs DAL | 25.81 | - |
-| WR | Christian Watson | WR | W11 | @ NO | 14.59 | QUESTIONABLE (back Dec 6) |
-| TE | Chig Okonkwo | TE | W7 | @ TEN | 9.72 | - |
-| FLEX | Amon-Ra St. Brown | WR | W6 | @ ATL | 19.44 | - |
-| K | Chase McLaughlin | K | W10 | vs LAC | 9.72 | - |
-| D/ST | Buccaneers D/ST | D/ST | W10 | vs LAC | 8.05 | - |
+| QB | Jayden Daniels | QB | W7 | @ TEN | 23.82 | - |
+| RB | Bhayshul Tuten | RB | W7 | @ CHI | 17.38 | QUESTIONABLE (back Dec 6) |
+| RB | Ollie Gordon II | RB | W6 | @ DEN | 14.11 | - |
+| WR | Christian Watson | WR | W11 | @ NO | 14.57 | QUESTIONABLE (back Dec 6) |
+| WR | Amon-Ra St. Brown | WR | W6 | @ ATL | 19.42 | - |
+| TE | Chig Okonkwo | TE | W7 | @ TEN | 9.71 | - |
+| FLEX | Jaxon Smith-Njigba | WR | W11 | vs DAL | 25.79 | - |
+| K | Chase McLaughlin | K | W10 | vs LAC | 9.13 | - |
+| D/ST | Buccaneers D/ST | D/ST | W10 | vs LAC | 7.35 | - |
 
 ## Upcoming NFL byes
 
@@ -172,7 +183,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-68 players in this league's pool carry an NFL designation; 15 are on injured reserve (7 of them rostered). 5 affect Jason X.
+68 players in this league's pool carry an NFL designation; 15 are on injured reserve (7 of them rostered). 6 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -188,10 +199,11 @@ Jason X players with a designation:
 
 | Player | Slot | Designation | Expected return | Injury |
 | --- | --- | --- | --- | --- |
-| Bhayshul Tuten | BENCH | QUESTIONABLE | Dec 6 | Ankle |
 | Brock Bowers | BENCH | QUESTIONABLE | Dec 13 | Ankle |
+| Cam Skattebo | BENCH | QUESTIONABLE | Dec 6 | Calf |
+| Treylon Burks | BENCH | QUESTIONABLE | Dec 6 | Hip |
 | Omar Cooper Jr. | IR | QUESTIONABLE | Dec 13 | Ankle |
-| Cam Skattebo | RB | QUESTIONABLE | Dec 6 | Calf |
+| Bhayshul Tuten | RB | QUESTIONABLE | Dec 6 | Ankle |
 | Christian Watson | WR | QUESTIONABLE | Dec 6 | Concussion |
 
 ## Recent form (last 3 completed games)
@@ -225,7 +237,7 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1198 total | 311 executed ownership changes | 616 lineup-only moves | 192 draft picks | 0 pending
+1199 total | 311 executed ownership changes | 617 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 

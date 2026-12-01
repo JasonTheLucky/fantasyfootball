@@ -1,19 +1,105 @@
 {
   "usage": "What changed since the previous snapshot, which is the delta the daily report's 'last ~24 hours' framing needs. Compared against the player_index.json present when this run started, so the window is one snapshot interval (roughly six hours), not exactly 24 hours: previous_snapshot_at says when. injury_changes is the highest-value list and is sorted with Jason X players first; direction is new, changed or cleared. became_available are players dropped by a rival and now addable. became_rostered are players claimed, which is how a target you were considering disappears. changed_team is a trade or a waiver move between teams. comparable is false on a first run or when no previous snapshot was present, in which case every list is empty and absence of change must not be reported as stability.",
   "comparable": true,
-  "previous_snapshot_at": "2026-12-01T06:28:16.292167+00:00",
-  "previous_snapshot_at_ct": "Tue Dec 1, 12:28 AM CST",
-  "previous_scoring_period_id": 12,
+  "previous_snapshot_at": "2026-12-01T12:24:26.346655+00:00",
+  "previous_snapshot_at_ct": "Tue Dec 1, 6:24 AM CST",
+  "previous_scoring_period_id": 13,
   "counts": {
-    "injury_changes": 0,
-    "jason_x_injury_changes": 0,
+    "injury_changes": 5,
+    "jason_x_injury_changes": 1,
     "became_available": 0,
     "became_rostered": 0,
     "changed_team": 0,
     "new_to_pool": 0
   },
-  "injury_changes": [],
-  "jason_x_injury_changes": [],
+  "injury_changes": [
+    {
+      "player_id": 4567156,
+      "name": "Treylon Burks",
+      "position": "WR",
+      "pro_team": "WSH",
+      "from": null,
+      "to": "QUESTIONABLE",
+      "expected_return": "Dec 6",
+      "on_nfl_ir": false,
+      "fantasy_status": "ROSTERED",
+      "fantasy_team": "Jason X",
+      "is_jason_x": true,
+      "direction": "new"
+    },
+    {
+      "player_id": 4685553,
+      "name": "Brenen Thompson",
+      "position": "WR",
+      "pro_team": "LAC",
+      "from": null,
+      "to": "QUESTIONABLE",
+      "expected_return": "Dec 6",
+      "on_nfl_ir": false,
+      "fantasy_status": "AVAILABLE",
+      "fantasy_team": null,
+      "is_jason_x": false,
+      "direction": "new"
+    },
+    {
+      "player_id": 3120590,
+      "name": "Easton Stick",
+      "position": "QB",
+      "pro_team": "TB",
+      "from": "INACTIVE",
+      "to": null,
+      "expected_return": null,
+      "on_nfl_ir": false,
+      "fantasy_status": "AVAILABLE",
+      "fantasy_team": null,
+      "is_jason_x": false,
+      "direction": "cleared"
+    },
+    {
+      "player_id": 4428993,
+      "name": "Haynes King",
+      "position": "QB",
+      "pro_team": "CAR",
+      "from": "INACTIVE",
+      "to": null,
+      "expected_return": null,
+      "on_nfl_ir": false,
+      "fantasy_status": "AVAILABLE",
+      "fantasy_team": null,
+      "is_jason_x": false,
+      "direction": "cleared"
+    },
+    {
+      "player_id": 4686468,
+      "name": "Seth McGowan",
+      "position": "RB",
+      "pro_team": "IND",
+      "from": "DOUBTFUL",
+      "to": "QUESTIONABLE",
+      "expected_return": "Dec 13",
+      "on_nfl_ir": false,
+      "fantasy_status": "AVAILABLE",
+      "fantasy_team": null,
+      "is_jason_x": false,
+      "direction": "changed"
+    }
+  ],
+  "jason_x_injury_changes": [
+    {
+      "player_id": 4567156,
+      "name": "Treylon Burks",
+      "position": "WR",
+      "pro_team": "WSH",
+      "from": null,
+      "to": "QUESTIONABLE",
+      "expected_return": "Dec 6",
+      "on_nfl_ir": false,
+      "fantasy_status": "ROSTERED",
+      "fantasy_team": "Jason X",
+      "is_jason_x": true,
+      "direction": "new"
+    }
+  ],
   "became_available": [],
   "became_rostered": [],
   "changed_team": [],
@@ -21,6 +107,6 @@
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 13,
-  "fetched_at": "2026-12-01T12:24:12.195982+00:00",
-  "fetched_at_ct_label": "Tue Dec 1, 6:24 AM CST"
+  "fetched_at": "2026-12-01T18:19:41.872357+00:00",
+  "fetched_at_ct_label": "Tue Dec 1, 12:19 PM CST"
 }
