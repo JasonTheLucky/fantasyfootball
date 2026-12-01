@@ -1,9 +1,9 @@
 {
   "counts": {
-    "total": 1196,
+    "total": 1198,
     "ownership_changes": 390,
     "executed_ownership_changes": 311,
-    "lineup_only_moves": 614,
+    "lineup_only_moves": 616,
     "draft_picks": 192,
     "pending": 0,
     "failed": 44,
@@ -13845,6 +13845,74 @@
   ],
   "lineup_only_moves": [
     {
+      "id": "9cda3542-c2c2-43bf-b46d-a26687fcbcaf",
+      "type": "ROSTER",
+      "status": "EXECUTED",
+      "execution_type": "EXECUTE",
+      "is_pending": false,
+      "scoring_period_id": 13,
+      "team_id": 6,
+      "team": "From Puka with Love",
+      "bid_amount": 0,
+      "proposed_date": "2026-12-01T10:41:46.013000+00:00",
+      "processed_date": null,
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "LINEUP",
+          "player_id": 3126486,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "BENCH",
+          "to_slot": "FLEX",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        },
+        {
+          "item_type": "LINEUP",
+          "player_id": 5081432,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "FLEX",
+          "to_slot": "BENCH",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
+      "id": "21746833-ed93-45b0-97ea-f5b6a43f70bb",
+      "type": "ROSTER",
+      "status": "EXECUTED",
+      "execution_type": "EXECUTE",
+      "is_pending": false,
+      "scoring_period_id": 13,
+      "team_id": 7,
+      "team": "Connor\u2019s Team",
+      "bid_amount": 0,
+      "proposed_date": "2026-12-01T09:03:53.604000+00:00",
+      "processed_date": null,
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "LINEUP",
+          "player_id": 4431452,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "BENCH",
+          "to_slot": "QB",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
       "id": "7aa21997-d342-4941-a7db-5a3cbd700c5f",
       "type": "FUTURE_ROSTER",
       "status": "EXECUTED",
@@ -15061,34 +15129,6 @@
       ]
     },
     {
-      "id": "db2db3ca-9414-4cb8-bd60-eeef82fea455",
-      "type": "ROSTER",
-      "status": "EXECUTED",
-      "execution_type": "EXECUTE",
-      "is_pending": false,
-      "scoring_period_id": 12,
-      "team_id": 7,
-      "team": "Connor\u2019s Team",
-      "bid_amount": 0,
-      "proposed_date": "2026-11-24T08:08:25.402000+00:00",
-      "processed_date": null,
-      "is_league_manager": false,
-      "items": [
-        {
-          "item_type": "LINEUP",
-          "player_id": 4385690,
-          "from_team_id": 0,
-          "from_team": null,
-          "to_team_id": 0,
-          "to_team": null,
-          "from_slot": "BENCH",
-          "to_slot": "TE",
-          "overall_pick_number": 0,
-          "is_keeper": false
-        }
-      ]
-    },
-    {
       "id": "c8b7c09b-f223-486e-87e4-559e35b1c989",
       "type": "ROSTER",
       "status": "EXECUTED",
@@ -15353,6 +15393,34 @@
         {
           "item_type": "LINEUP",
           "player_id": 4361411,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "BENCH",
+          "to_slot": "TE",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
+      "id": "db2db3ca-9414-4cb8-bd60-eeef82fea455",
+      "type": "ROSTER",
+      "status": "EXECUTED",
+      "execution_type": "EXECUTE",
+      "is_pending": false,
+      "scoring_period_id": 12,
+      "team_id": 7,
+      "team": "Connor\u2019s Team",
+      "bid_amount": 0,
+      "proposed_date": "2026-11-24T08:08:25.402000+00:00",
+      "processed_date": null,
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "LINEUP",
+          "player_id": 4385690,
           "from_team_id": 0,
           "from_team": null,
           "to_team_id": 0,
@@ -58384,7 +58452,7 @@
     }
   ],
   "rows_per_scoring_period": {
-    "0": 57,
+    "0": 2,
     "1": 238,
     "2": 56,
     "3": 68,
@@ -58396,10 +58464,11 @@
     "9": 91,
     "10": 82,
     "11": 86,
-    "12": 57
+    "12": 57,
+    "13": 2
   },
   "league_id": "1787259003",
   "season": 2026,
-  "scoring_period_id": 12,
-  "fetched_at": "2026-12-01T06:28:06.275878+00:00"
+  "scoring_period_id": 13,
+  "fetched_at": "2026-12-01T12:24:12.195982+00:00"
 }

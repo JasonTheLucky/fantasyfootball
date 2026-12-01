@@ -4,18 +4,18 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-01T06:28:16.292167+00:00` |
-| Fetched at (CT) | **Tue Dec 1, 12:28 AM CST** |
+| Fetched at (UTC) | `2026-12-01T12:24:26.346655+00:00` |
+| Fetched at (CT) | **Tue Dec 1, 6:24 AM CST** |
 | DATA STATUS | **PASS** |
-| Scoring period (week) | **12** |
+| Scoring period (week) | **13** |
 | League id | `1787259003` |
 | Teams retrieved | 12 / 12 |
 | Rostered players | 198 |
 | Available players (FA + waivers) | 866 |
 | Players in lookup index | 1064 |
-| Fetch duration | 10.02s |
-| ESPN calls | 41 |
-| Workflow run | `46590642009` |
+| Fetch duration | 14.15s |
+| ESPN calls | 44 |
+| Workflow run | `46645751433` |
 
 ## Freshness and completeness gates
 
@@ -32,16 +32,16 @@
 | NFL injury report retrieved | yes |
 | NFL schedule and byes retrieved | yes |
 
-## Week 12 matchups
+## Week 13 matchups
 
 | Away | Pts | Home | Pts | Final |
 | --- | --- | --- | --- | --- |
-| The Bye Week Boys | 161.72 | Kelli's Top-Notch Team | 115.72 | NO |
-| 🔥Certified Dumpster Fire 🔥 | 153.04 | Jason X | 106.4 | NO |
-| Connor’s Team | 86.6 | Burrow's Bunch | 92.84 | NO |
-| Commanders of Chaos | 140.0 | Giant Packer Fan | 168.04 | NO |
-| From Puka with Love | 130.04 | Broken Hand Club | 97.72 | NO |
-| Auto Draft Champion | 121.32 | Nicole's Gnarly Team | 84.06 | NO |
+| Kelli's Top-Notch Team | 0.0 | Jason X | 0.0 | NO |
+| Burrow's Bunch | 0.0 | The Bye Week Boys | 0.0 | NO |
+| Giant Packer Fan | 0.0 | 🔥Certified Dumpster Fire 🔥 | 0.0 | NO |
+| Broken Hand Club | 0.0 | Connor’s Team | 0.0 | NO |
+| Nicole's Gnarly Team | 0.0 | Commanders of Chaos | 0.0 | NO |
+| Auto Draft Champion | 0.0 | From Puka with Love | 0.0 | NO |
 
 ## Rosters
 
@@ -53,7 +53,7 @@
 | 4 | Broken Hand Club | Jeffrey Clark | 17 | 9 | 7 | 1 | 0 |
 | 5 | Burrow's Bunch | Norberto Vargas | 17 | 9 | 7 | 1 | 0 |
 | 6 | From Puka with Love | Brandon Daab | 16 | 9 | 6 | 1 | 1 |
-| 7 | Connor’s Team | Connor Hartland | 17 | 8 | 8 | 1 | 0 |
+| 7 | Connor’s Team | Connor Hartland | 17 | 9 | 7 | 1 | 0 |
 | 8 | Giant Packer Fan | Brian Seehafer | 16 | 9 | 7 | 0 | 0 |
 | 9 | Nicole's Gnarly Team | Nicole Brandau | 16 | 9 | 7 | 0 | 0 |
 | 10 | Kelli's Top-Notch Team | Kelli Medvesky | 16 | 9 | 7 | 0 | 0 |
@@ -64,18 +64,18 @@
 
 | Team | Remaining | Spent | % left | Waiver rank |
 | --- | --- | --- | --- | --- |
-| Nicole's Gnarly Team | **$200** | $0 | 100.0% | 3 |
-| Commanders of Chaos | **$200** | $0 | 100.0% | 2 |
-| Auto Draft Champion | **$198** | $2 | 99.0% | 6 |
-| Kelli's Top-Notch Team | **$198** | $2 | 99.0% | 4 |
-| Giant Packer Fan | **$195** | $5 | 97.5% | 7 |
+| Nicole's Gnarly Team | **$200** | $0 | 100.0% | 4 |
+| Commanders of Chaos | **$200** | $0 | 100.0% | 3 |
+| Auto Draft Champion | **$198** | $2 | 99.0% | 7 |
+| Kelli's Top-Notch Team | **$198** | $2 | 99.0% | 5 |
+| Giant Packer Fan | **$195** | $5 | 97.5% | 11 |
 | Connor’s Team | **$179** | $21 | 89.5% | 1 |
-| 🔥Certified Dumpster Fire 🔥 | **$171** | $29 | 85.5% | 5 |
-| Burrow's Bunch | **$144** | $56 | 72.0% | 11 |
-| From Puka with Love | **$95** | $105 | 47.5% | 9 |
-| The Bye Week Boys | **$69** | $131 | 34.5% | 10 |
-| Jason X | **$40** | $160 | 20.0% | 8 |
-| Broken Hand Club | **$25** | $175 | 12.5% | 12 |
+| 🔥Certified Dumpster Fire 🔥 | **$171** | $29 | 85.5% | 8 |
+| Burrow's Bunch | **$144** | $56 | 72.0% | 12 |
+| From Puka with Love | **$95** | $105 | 47.5% | 6 |
+| The Bye Week Boys | **$69** | $131 | 34.5% | 9 |
+| Jason X | **$40** | $160 | 20.0% | 10 |
+| Broken Hand Club | **$25** | $175 | 12.5% | 2 |
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
@@ -102,13 +102,13 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Burrow's Bunch | Joe Burrow | QB | QUESTIONABLE | QB | yes |
 | Burrow's Bunch | Parker Washington | WR | OUT | BENCH | NO |
 | Burrow's Bunch | Brenton Strange | TE | QUESTIONABLE | BENCH | NO |
-| From Puka with Love | Antonio Williams | WR | DOUBTFUL | FLEX | yes |
-| From Puka with Love | Deebo Samuel Sr. | WR | QUESTIONABLE | BENCH | NO |
+| From Puka with Love | Deebo Samuel Sr. | WR | QUESTIONABLE | FLEX | yes |
+| From Puka with Love | Antonio Williams | WR | DOUBTFUL | BENCH | NO |
 | From Puka with Love | Romeo Doubs | WR | INJURY_RESERVE | IR | NO |
+| Connor’s Team | Drake Maye | QB | OUT | QB | yes |
 | Connor’s Team | Kenny Gainwell | RB | QUESTIONABLE | FLEX | yes |
 | Connor’s Team | A.J. Brown | WR | INJURY_RESERVE | BENCH | NO |
 | Connor’s Team | Davante Adams | WR | INJURY_RESERVE | BENCH | NO |
-| Connor’s Team | Drake Maye | QB | OUT | BENCH | NO |
 | Connor’s Team | TreVeyon Henderson | RB | INJURY_RESERVE | BENCH | NO |
 | Connor’s Team | Alec Pierce | WR | INJURY_RESERVE | BENCH | NO |
 | Giant Packer Fan | Denzel Boston | WR | OUT | BENCH | NO |
@@ -132,22 +132,13 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Mon Nov 30, 6:45 PM CST`: 4 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
-
-**Injury changes**
-
-| Name | From | To | Expected Return | Fantasy Team |
-| --- | --- | --- | --- | --- |
-| Brenen Thompson | QUESTIONABLE | - | - | - |
-| De'Zhaun Stribling | IR | - | - | - |
-| Dyami Brown | - | IR | Dec 13 | - |
-| Kenny Gainwell | - | QUESTIONABLE | Dec 6 | Connor’s Team |
+Compared with the snapshot taken `Tue Dec 1, 12:28 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 ## Jason X
 
-Record 7-4 · FAAB **$40** of $200 · waiver rank 8 · bench open **0** · IR open 0
+Record 7-5 · FAAB **$40** of $200 · waiver rank 10 · bench open **0** · IR open 0
 
-**This week:** vs 🔥Certified Dumpster Fire 🔥 — projected 106.4 to 153.04 (margin -46.64), win probability 0.0. Posture: **heavy underdog**. Chase ceiling: prefer upside over floor, since a safe lineup still loses.
+**This week:** vs Kelli's Top-Notch Team — projected 136.96 to 95.34 (margin 41.62), win probability 0.71. Posture: **heavy favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
 
 **FAAB plan** — $40 remaining, $8 reserve, **$32 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -162,15 +153,15 @@ No open bench spot: any add needs a drop.
 
 | Slot | Player | Pos | Bye | Next | Proj | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| QB | Jayden Daniels | QB | W7 | @ ARI | 22.88 | - |
-| RB | Cam Skattebo | RB | W8 | @ IND | 18.07 | QUESTIONABLE (back Dec 6) |
-| RB | Ollie Gordon II | RB | W6 | vs NYJ | 14.54 | - |
-| WR | Jaxon Smith-Njigba | WR | W11 | @ SF | 22.04 | - |
-| WR | Christian Watson | WR | W11 | @ LAR | 14.05 | QUESTIONABLE (back Dec 6) |
-| TE | Chig Okonkwo | TE | W7 | @ ARI | 9.53 | - |
-| FLEX | Amon-Ra St. Brown | WR | W6 | vs CHI | 18.57 | - |
-| K | Chase McLaughlin | K | W10 | vs CAR | 9.32 | - |
-| D/ST | Buccaneers D/ST | D/ST | W10 | vs CAR | 6.07 | - |
+| QB | Jayden Daniels | QB | W7 | @ TEN | 23.86 | - |
+| RB | Cam Skattebo | RB | W8 | vs SF | 11.6 | QUESTIONABLE (back Dec 6) |
+| RB | Ollie Gordon II | RB | W6 | @ DEN | 14.17 | - |
+| WR | Jaxon Smith-Njigba | WR | W11 | vs DAL | 25.81 | - |
+| WR | Christian Watson | WR | W11 | @ NO | 14.59 | QUESTIONABLE (back Dec 6) |
+| TE | Chig Okonkwo | TE | W7 | @ TEN | 9.72 | - |
+| FLEX | Amon-Ra St. Brown | WR | W6 | @ ATL | 19.44 | - |
+| K | Chase McLaughlin | K | W10 | vs LAC | 9.72 | - |
+| D/ST | Buccaneers D/ST | D/ST | W10 | vs LAC | 8.05 | - |
 
 ## Upcoming NFL byes
 
@@ -205,7 +196,7 @@ Jason X players with a designation:
 
 ## Recent form (last 3 completed games)
 
-Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]. Ranked 212 of 212 expected.
+Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]. Ranked 212 of 212 expected.
 
 | Pos | Limit | Qualifying | Ranked | At limit |
 | --- | --- | --- | --- | --- |
@@ -234,7 +225,7 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1196 total | 311 executed ownership changes | 614 lineup-only moves | 192 draft picks | 0 pending
+1198 total | 311 executed ownership changes | 616 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
