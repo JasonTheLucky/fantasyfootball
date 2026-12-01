@@ -48,7 +48,7 @@
   "counts": {
     "QB": {
       "limit": 24,
-      "qualifying": 60,
+      "qualifying": 59,
       "ranked": 24,
       "sufficient": true,
       "weeks_used": [
@@ -183,7 +183,7 @@
   "diagnostics": {
     "players_seen": 1064,
     "weekly_values_collected": 5455,
-    "excluded_out_for_season": 1,
+    "excluded_out_for_season": 2,
     "espn_requests": 24,
     "page_size": 1000,
     "invalid_values": 0,
@@ -191,6 +191,13 @@
     "zero_point_games_kept": 1542
   },
   "excluded_out_for_season": [
+    {
+      "player_id": 3122840,
+      "name": "Deshaun Watson",
+      "position": "QB",
+      "designation": "OUT",
+      "expected_return": "2027-02-15"
+    },
     {
       "player_id": 4569603,
       "name": "Malik Washington",
@@ -212,7 +219,6 @@
       4036378,
       4431611,
       4360698,
-      3122840,
       3917315,
       4038941,
       4837248,
@@ -1164,43 +1170,6 @@
         "is_jason_x": false
       },
       {
-        "player_id": 3122840,
-        "name": "Deshaun Watson",
-        "position": "QB",
-        "pro_team": "CLE",
-        "games": [
-          {
-            "scoring_period_id": 8,
-            "points": 13.16
-          },
-          {
-            "scoring_period_id": 10,
-            "points": 23.38
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 17.4
-          }
-        ],
-        "avg_3_game_exact": 17.98,
-        "avg_3_game": 17.98,
-        "avg_3_game_display": "17.98",
-        "rank": 12,
-        "owner_label": "WAIVERS",
-        "owner_team_id": null,
-        "fantasy_status": "AVAILABLE",
-        "is_jason_x": false,
-        "injury": {
-          "designation": "DOUBTFUL",
-          "nfl_status": "Doubtful",
-          "on_nfl_ir": false,
-          "expected_return": "2026-12-06",
-          "expected_return_label": "Dec 6",
-          "injury_type": "Knee"
-        },
-        "on_nfl_ir": false
-      },
-      {
         "player_id": 3917315,
         "name": "Kyler Murray",
         "position": "QB",
@@ -1222,7 +1191,7 @@
         "avg_3_game_exact": 17.353333333333335,
         "avg_3_game": 17.353333,
         "avg_3_game_display": "17.35",
-        "rank": 13,
+        "rank": 12,
         "owner_label": "Auto Draft Champion",
         "owner_team_id": 3,
         "fantasy_status": "ROSTERED",
@@ -1250,7 +1219,7 @@
         "avg_3_game_exact": 17.040000000000003,
         "avg_3_game": 17.04,
         "avg_3_game_display": "17.04",
-        "rank": 14,
+        "rank": 13,
         "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -1287,7 +1256,7 @@
         "avg_3_game_exact": 16.919999999999998,
         "avg_3_game": 16.92,
         "avg_3_game_display": "16.92",
-        "rank": 15,
+        "rank": 14,
         "owner_label": "Jason X",
         "owner_team_id": 1,
         "fantasy_status": "ROSTERED",
@@ -1315,7 +1284,7 @@
         "avg_3_game_exact": 16.18,
         "avg_3_game": 16.18,
         "avg_3_game_display": "16.18",
-        "rank": 16,
+        "rank": 15,
         "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -1343,7 +1312,7 @@
         "avg_3_game_exact": 15.493333333333332,
         "avg_3_game": 15.493333,
         "avg_3_game_display": "15.49",
-        "rank": 17,
+        "rank": 16,
         "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -1380,7 +1349,7 @@
         "avg_3_game_exact": 15.326666666666668,
         "avg_3_game": 15.326667,
         "avg_3_game_display": "15.33",
-        "rank": 18,
+        "rank": 17,
         "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -1408,7 +1377,7 @@
         "avg_3_game_exact": 15.32,
         "avg_3_game": 15.32,
         "avg_3_game_display": "15.32",
-        "rank": 19,
+        "rank": 18,
         "owner_label": "Kelli's Top-Notch Team",
         "owner_team_id": 10,
         "fantasy_status": "ROSTERED",
@@ -1436,7 +1405,7 @@
         "avg_3_game_exact": 14.973333333333334,
         "avg_3_game": 14.973333,
         "avg_3_game_display": "14.97",
-        "rank": 20,
+        "rank": 19,
         "owner_label": "Jason X",
         "owner_team_id": 1,
         "fantasy_status": "ROSTERED",
@@ -1464,7 +1433,7 @@
         "avg_3_game_exact": 14.799999999999999,
         "avg_3_game": 14.8,
         "avg_3_game_display": "14.80",
-        "rank": 21,
+        "rank": 20,
         "owner_label": "Commanders of Chaos",
         "owner_team_id": 12,
         "fantasy_status": "ROSTERED",
@@ -1492,7 +1461,7 @@
         "avg_3_game_exact": 14.58,
         "avg_3_game": 14.58,
         "avg_3_game_display": "14.58",
-        "rank": 22,
+        "rank": 21,
         "owner_label": "Connor\u2019s Team",
         "owner_team_id": 7,
         "fantasy_status": "ROSTERED",
@@ -1529,7 +1498,7 @@
         "avg_3_game_exact": 13.713333333333333,
         "avg_3_game": 13.713333,
         "avg_3_game_display": "13.71",
-        "rank": 23,
+        "rank": 22,
         "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -1557,10 +1526,38 @@
         "avg_3_game_exact": 13.626666666666667,
         "avg_3_game": 13.626667,
         "avg_3_game_display": "13.63",
-        "rank": 24,
+        "rank": 23,
         "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 3918298,
+        "name": "Josh Allen",
+        "position": "QB",
+        "pro_team": "BUF",
+        "games": [
+          {
+            "scoring_period_id": 10,
+            "points": 22.34
+          },
+          {
+            "scoring_period_id": 11,
+            "points": 14.16
+          },
+          {
+            "scoring_period_id": 12,
+            "points": 3.54
+          }
+        ],
+        "avg_3_game_exact": 13.346666666666666,
+        "avg_3_game": 13.346667,
+        "avg_3_game_display": "13.35",
+        "rank": 24,
+        "owner_label": "Giant Packer Fan",
+        "owner_team_id": 8,
+        "fantasy_status": "ROSTERED",
         "is_jason_x": false
       }
     ],
@@ -1872,15 +1869,6 @@
         "owner_team_id": 5,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false,
-        "injury": {
-          "designation": "QUESTIONABLE",
-          "nfl_status": "Out",
-          "on_nfl_ir": false,
-          "expected_return": "2026-12-03",
-          "expected_return_label": "Dec 3",
-          "injury_type": "Groin"
-        },
-        "on_nfl_ir": false,
         "in_fantasy_ir_slot": true
       },
       {
@@ -2468,7 +2456,16 @@
         "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
-        "is_jason_x": false
+        "is_jason_x": false,
+        "injury": {
+          "designation": "IR",
+          "nfl_status": "Injured Reserve",
+          "on_nfl_ir": true,
+          "expected_return": "2026-12-06",
+          "expected_return_label": "Dec 6",
+          "injury_type": "Hamstring"
+        },
+        "on_nfl_ir": true
       },
       {
         "player_id": 4568490,
@@ -2524,7 +2521,16 @@
         "owner_label": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
         "owner_team_id": 11,
         "fantasy_status": "ROSTERED",
-        "is_jason_x": false
+        "is_jason_x": false,
+        "injury": {
+          "designation": "QUESTIONABLE",
+          "nfl_status": "Questionable",
+          "on_nfl_ir": false,
+          "expected_return": "2026-12-03",
+          "expected_return_label": "Dec 3",
+          "injury_type": "Toe"
+        },
+        "on_nfl_ir": false
       },
       {
         "player_id": 4241474,
@@ -3273,8 +3279,8 @@
         "fantasy_status": "ROSTERED",
         "is_jason_x": false,
         "injury": {
-          "designation": "QUESTIONABLE",
-          "nfl_status": "Questionable",
+          "designation": "DOUBTFUL",
+          "nfl_status": "Doubtful",
           "on_nfl_ir": false,
           "expected_return": "2026-12-06",
           "expected_return_label": "Dec 6",
@@ -4127,7 +4133,7 @@
           "on_nfl_ir": false,
           "expected_return": "2026-12-06",
           "expected_return_label": "Dec 6",
-          "injury_type": "Knee"
+          "injury_type": "Knee - Meniscus"
         },
         "on_nfl_ir": false
       },
@@ -5653,11 +5659,11 @@
         "fantasy_status": "ROSTERED",
         "is_jason_x": false,
         "injury": {
-          "designation": "DOUBTFUL",
-          "nfl_status": "Doubtful",
+          "designation": "OUT",
+          "nfl_status": "Out",
           "on_nfl_ir": false,
-          "expected_return": "2026-12-06",
-          "expected_return_label": "Dec 6",
+          "expected_return": "2026-12-25",
+          "expected_return_label": "Dec 25",
           "injury_type": "Knee"
         },
         "on_nfl_ir": false
@@ -7043,5 +7049,5 @@
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 12,
-  "fetched_at": "2026-11-30T18:15:36.701402+00:00"
+  "fetched_at": "2026-12-01T00:44:53.216499+00:00"
 }

@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-11-30T18:15:48.110811+00:00` |
-| Fetched at (CT) | **Mon Nov 30, 12:15 PM CST** |
+| Fetched at (UTC) | `2026-12-01T00:45:05.678440+00:00` |
+| Fetched at (CT) | **Mon Nov 30, 6:45 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **12** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 198 |
 | Available players (FA + waivers) | 866 |
 | Players in lookup index | 1064 |
-| Fetch duration | 11.41s |
+| Fetch duration | 12.46s |
 | ESPN calls | 41 |
-| Workflow run | `46482292312` |
+| Workflow run | `46547707988` |
 
 ## Freshness and completeness gates
 
@@ -79,7 +79,7 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (36)
+## Injury designations (37)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
@@ -89,11 +89,12 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Jason X | Bhayshul Tuten | RB | OUT | BENCH | NO |
 | Jason X | Omar Cooper Jr. | WR | OUT | IR | NO |
 | The Bye Week Boys | DeVonta Smith | WR | QUESTIONABLE | WR | yes |
-| The Bye Week Boys | Bam Knight | RB | QUESTIONABLE | BENCH | NO |
+| The Bye Week Boys | Bam Knight | RB | DOUBTFUL | BENCH | NO |
 | The Bye Week Boys | Jeremiyah Love | RB | INJURY_RESERVE | IR | NO |
+| Auto Draft Champion | Tyler Shough | QB | QUESTIONABLE | QB | yes |
 | Auto Draft Champion | Michael Wilson | WR | INJURY_RESERVE | BENCH | NO |
 | Auto Draft Champion | Isiah Pacheco | RB | INJURY_RESERVE | IR | NO |
-| Broken Hand Club | Kimani Vidal | RB | QUESTIONABLE | FLEX | yes |
+| Broken Hand Club | Kimani Vidal | RB | DOUBTFUL | FLEX | yes |
 | Broken Hand Club | Josh Jacobs | RB | OUT | BENCH | NO |
 | Broken Hand Club | Jordan Addison | WR | OUT | BENCH | NO |
 | Broken Hand Club | Malik Washington | WR | OUT | BENCH | NO |
@@ -101,7 +102,6 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Burrow's Bunch | Joe Burrow | QB | QUESTIONABLE | QB | yes |
 | Burrow's Bunch | Parker Washington | WR | OUT | BENCH | NO |
 | Burrow's Bunch | Brenton Strange | TE | QUESTIONABLE | BENCH | NO |
-| Burrow's Bunch | Kenneth Walker III | RB | OUT | IR | NO |
 | From Puka with Love | Antonio Williams | WR | DOUBTFUL | FLEX | yes |
 | From Puka with Love | Deebo Samuel Sr. | WR | QUESTIONABLE | BENCH | NO |
 | From Puka with Love | Romeo Doubs | WR | INJURY_RESERVE | IR | NO |
@@ -116,6 +116,7 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Kelli's Top-Notch Team | Saquon Barkley | RB | QUESTIONABLE | FLEX | yes |
 | Kelli's Top-Notch Team | Colston Loveland | TE | OUT | TE | yes |
 | Kelli's Top-Notch Team | Brock Purdy | QB | OUT | BENCH | NO |
+| 🔥Certified Dumpster Fire 🔥 | Kyren Williams | RB | QUESTIONABLE | RB | yes |
 | 🔥Certified Dumpster Fire 🔥 | Tee Higgins | WR | OUT | BENCH | NO |
 | 🔥Certified Dumpster Fire 🔥 | Jalen McMillan | WR | INJURY_RESERVE | IR | NO |
 | Commanders of Chaos | Dallas Goedert | TE | QUESTIONABLE | BENCH | NO |
@@ -130,24 +131,24 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Mon Nov 30, 6:18 AM CST`: 61 injury change(s) (3 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Mon Nov 30, 12:15 PM CST`: 16 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| **Bhayshul Tuten** | INACTIVE | QUESTIONABLE | Dec 6 | Jason X |
-| **Brock Bowers** | INACTIVE | QUESTIONABLE | Dec 13 | Jason X |
-| **Omar Cooper Jr.** | INACTIVE | QUESTIONABLE | Dec 13 | Jason X |
-| Adam Randall | INACTIVE | - | - | - |
-| Antonio Williams | QUESTIONABLE | DOUBTFUL | Dec 6 | From Puka with Love |
-| Athan Kaliakmanis | INACTIVE | - | - | - |
-| Brenen Thompson | INACTIVE | QUESTIONABLE | Dec 6 | - |
-| Brevin Jordan | INACTIVE | QUESTIONABLE | Dec 6 | - |
-| Brock Purdy | INACTIVE | QUESTIONABLE | Dec 6 | Kelli's Top-Notch Team |
-| CJ Donaldson | INACTIVE | - | - | - |
-| Carson Beck | INACTIVE | QUESTIONABLE | Dec 6 | - |
-| Carson Wentz | INACTIVE | - | - | - |
+| Bam Knight | QUESTIONABLE | DOUBTFUL | Dec 6 | The Bye Week Boys |
+| Ben VanSumeren | IR | - | - | - |
+| Colston Loveland | DOUBTFUL | OUT | Dec 25 | Kelli's Top-Notch Team |
+| Deshaun Watson | DOUBTFUL | OUT | out for the season | - |
+| Easton Stick | - | INACTIVE | Dec 6 | - |
+| Feleipe Franks | QUESTIONABLE | - | - | - |
+| Harrison Wallace III | - | QUESTIONABLE | Dec 6 | - |
+| Haynes King | - | INACTIVE | Dec 6 | - |
+| Kenneth Walker III | QUESTIONABLE | - | - | Burrow's Bunch |
+| Kimani Vidal | QUESTIONABLE | DOUBTFUL | Dec 6 | Broken Hand Club |
+| Kyren Williams | - | QUESTIONABLE | Dec 3 | 🔥Certified Dumpster Fire 🔥 |
+| Lamar Jackson | - | IR | Dec 27 | Broken Hand Club |
 
 ## Jason X
 
@@ -187,7 +188,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-64 players in this league's pool carry an NFL designation; 13 are on injured reserve (6 of them rostered). 5 affect Jason X.
+68 players in this league's pool carry an NFL designation; 15 are on injured reserve (7 of them rostered). 5 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -197,7 +198,7 @@ No open bench spot: any add needs a drop.
 | Alec Pierce | Connor’s Team | 2027-01-10 |
 | Davante Adams | Connor’s Team | 2026-12-13 |
 
-**In a fantasy IR slot without an NFL IR designation:** Isiah Pacheco (Auto Draft Champion), Kenneth Walker III (Burrow's Bunch), Lamar Jackson (Broken Hand Club), Omar Cooper Jr. (Jason X), Travis Etienne Jr. (Connor’s Team).
+**In a fantasy IR slot without an NFL IR designation:** Isiah Pacheco (Auto Draft Champion), Kenneth Walker III (Burrow's Bunch), Omar Cooper Jr. (Jason X), Travis Etienne Jr. (Connor’s Team).
 
 Jason X players with a designation:
 
@@ -215,7 +216,7 @@ Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]. Ranked 212 of 212 exp
 
 | Pos | Limit | Qualifying | Ranked | At limit |
 | --- | --- | --- | --- | --- |
-| QB | 24 | 60 | 24 | yes |
+| QB | 24 | 59 | 24 | yes |
 | RB | 60 | 142 | 60 | yes |
 | WR | 60 | 210 | 60 | yes |
 | TE | 24 | 132 | 24 | yes |
