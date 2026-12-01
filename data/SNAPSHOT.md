@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-01T18:19:52.310128+00:00` |
-| Fetched at (CT) | **Tue Dec 1, 12:19 PM CST** |
+| Fetched at (UTC) | `2026-12-01T23:14:37.585368+00:00` |
+| Fetched at (CT) | **Tue Dec 1, 5:14 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **13** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 198 |
 | Available players (FA + waivers) | 866 |
 | Players in lookup index | 1064 |
-| Fetch duration | 10.44s |
+| Fetch duration | 10.63s |
 | ESPN calls | 44 |
-| Workflow run | `46713396127` |
+| Workflow run | `46767789463` |
 
 ## Freshness and completeness gates
 
@@ -92,13 +92,13 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | The Bye Week Boys | DeVonta Smith | WR | QUESTIONABLE | WR | yes |
 | The Bye Week Boys | Bam Knight | RB | DOUBTFUL | BENCH | NO |
 | The Bye Week Boys | Jeremiyah Love | RB | INJURY_RESERVE | IR | NO |
-| Auto Draft Champion | Tyler Shough | QB | QUESTIONABLE | QB | yes |
+| Auto Draft Champion | Tyler Shough | QB | OUT | QB | yes |
 | Auto Draft Champion | Michael Wilson | WR | INJURY_RESERVE | BENCH | NO |
 | Auto Draft Champion | Isiah Pacheco | RB | INJURY_RESERVE | IR | NO |
 | Broken Hand Club | Kimani Vidal | RB | DOUBTFUL | FLEX | yes |
 | Broken Hand Club | Josh Jacobs | RB | QUESTIONABLE | BENCH | NO |
 | Broken Hand Club | Jordan Addison | WR | QUESTIONABLE | BENCH | NO |
-| Broken Hand Club | Malik Washington | WR | OUT | BENCH | NO |
+| Broken Hand Club | Malik Washington | WR | INJURY_RESERVE | BENCH | NO |
 | Broken Hand Club | Lamar Jackson | QB | INJURY_RESERVE | IR | NO |
 | Burrow's Bunch | Joe Burrow | QB | QUESTIONABLE | QB | yes |
 | Burrow's Bunch | Parker Washington | WR | QUESTIONABLE | BENCH | NO |
@@ -133,23 +133,23 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Tue Dec 1, 6:24 AM CST`: 5 injury change(s) (1 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Tue Dec 1, 12:19 PM CST`: 5 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| **Treylon Burks** | - | QUESTIONABLE | Dec 6 | Jason X |
-| Brenen Thompson | - | QUESTIONABLE | Dec 6 | - |
-| Easton Stick | INACTIVE | - | - | - |
-| Haynes King | INACTIVE | - | - | - |
-| Seth McGowan | DOUBTFUL | QUESTIONABLE | Dec 13 | - |
+| Deshaun Watson | OUT | IR | out for the season | - |
+| Drew Lock | - | IR | Jan 3 | - |
+| Kenny Yeboah | - | QUESTIONABLE | Dec 13 | - |
+| Malik Washington | OUT | IR | out for the season | Broken Hand Club |
+| Tyler Shough | QUESTIONABLE | OUT | Jan 3 | Auto Draft Champion |
 
 ## Jason X
 
 Record 7-5 · FAAB **$40** of $200 · waiver rank 10 · bench open **0** · IR open 0
 
-**This week:** vs Kelli's Top-Notch Team — projected 141.29 to 96.59 (margin 44.7), win probability 0.72. Posture: **heavy favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
+**This week:** vs Kelli's Top-Notch Team — projected 141.2 to 96.59 (margin 44.61), win probability 0.72. Posture: **heavy favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
 
 **FAAB plan** — $40 remaining, $8 reserve, **$32 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -167,7 +167,7 @@ No open bench spot: any add needs a drop.
 | QB | Jayden Daniels | QB | W7 | @ TEN | 23.82 | - |
 | RB | Bhayshul Tuten | RB | W7 | @ CHI | 17.38 | QUESTIONABLE (back Dec 6) |
 | RB | Ollie Gordon II | RB | W6 | @ DEN | 14.11 | - |
-| WR | Christian Watson | WR | W11 | @ NO | 14.57 | QUESTIONABLE (back Dec 6) |
+| WR | Christian Watson | WR | W11 | @ NO | 14.48 | QUESTIONABLE (back Dec 6) |
 | WR | Amon-Ra St. Brown | WR | W6 | @ ATL | 19.42 | - |
 | TE | Chig Okonkwo | TE | W7 | @ TEN | 9.71 | - |
 | FLEX | Jaxon Smith-Njigba | WR | W11 | vs DAL | 25.79 | - |
@@ -183,7 +183,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-68 players in this league's pool carry an NFL designation; 15 are on injured reserve (7 of them rostered). 6 affect Jason X.
+70 players in this league's pool carry an NFL designation; 18 are on injured reserve (8 of them rostered). 6 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -192,6 +192,7 @@ No open bench spot: any add needs a drop.
 | A.J. Brown | Connor’s Team | 2026-12-27 |
 | Alec Pierce | Connor’s Team | 2027-01-10 |
 | Davante Adams | Connor’s Team | 2026-12-13 |
+| Malik Washington | Broken Hand Club | 2027-02-15 |
 
 **In a fantasy IR slot without an NFL IR designation:** Isiah Pacheco (Auto Draft Champion), Kenneth Walker III (Burrow's Bunch), Omar Cooper Jr. (Jason X), Travis Etienne Jr. (Connor’s Team).
 
@@ -237,7 +238,7 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1199 total | 311 executed ownership changes | 617 lineup-only moves | 192 draft picks | 0 pending
+1201 total | 311 executed ownership changes | 619 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
