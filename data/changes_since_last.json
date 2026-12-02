@@ -1,18 +1,47 @@
 {
   "usage": "What changed since the previous snapshot, which is the delta the daily report's 'last ~24 hours' framing needs. Compared against the player_index.json present when this run started, so the window is one snapshot interval (roughly six hours), not exactly 24 hours: previous_snapshot_at says when. injury_changes is the highest-value list and is sorted with Jason X players first; direction is new, changed or cleared. became_available are players dropped by a rival and now addable. became_rostered are players claimed, which is how a target you were considering disappears. changed_team is a trade or a waiver move between teams. comparable is false on a first run or when no previous snapshot was present, in which case every list is empty and absence of change must not be reported as stability.",
   "comparable": true,
-  "previous_snapshot_at": "2026-12-01T23:14:37.585368+00:00",
-  "previous_snapshot_at_ct": "Tue Dec 1, 5:14 PM CST",
+  "previous_snapshot_at": "2026-12-02T00:39:58.565232+00:00",
+  "previous_snapshot_at_ct": "Tue Dec 1, 6:39 PM CST",
   "previous_scoring_period_id": 13,
   "counts": {
-    "injury_changes": 0,
+    "injury_changes": 2,
     "jason_x_injury_changes": 0,
     "became_available": 0,
     "became_rostered": 0,
     "changed_team": 0,
     "new_to_pool": 0
   },
-  "injury_changes": [],
+  "injury_changes": [
+    {
+      "player_id": 4429835,
+      "name": "George Holani",
+      "position": "RB",
+      "pro_team": "SEA",
+      "from": "IR",
+      "to": null,
+      "expected_return": null,
+      "on_nfl_ir": false,
+      "fantasy_status": "AVAILABLE",
+      "fantasy_team": null,
+      "is_jason_x": false,
+      "direction": "cleared"
+    },
+    {
+      "player_id": 4044144,
+      "name": "Kenny Yeboah",
+      "position": "TE",
+      "pro_team": "ARI",
+      "from": "QUESTIONABLE",
+      "to": null,
+      "expected_return": null,
+      "on_nfl_ir": false,
+      "fantasy_status": "AVAILABLE",
+      "fantasy_team": null,
+      "is_jason_x": false,
+      "direction": "cleared"
+    }
+  ],
   "jason_x_injury_changes": [],
   "became_available": [],
   "became_rostered": [],
@@ -21,6 +50,6 @@
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 13,
-  "fetched_at": "2026-12-02T00:39:44.969385+00:00",
-  "fetched_at_ct_label": "Tue Dec 1, 6:39 PM CST"
+  "fetched_at": "2026-12-02T06:27:10.859920+00:00",
+  "fetched_at_ct_label": "Wed Dec 2, 12:27 AM CST"
 }

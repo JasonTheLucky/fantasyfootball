@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-02T00:39:58.565232+00:00` |
-| Fetched at (CT) | **Tue Dec 1, 6:39 PM CST** |
+| Fetched at (UTC) | `2026-12-02T06:27:21.082693+00:00` |
+| Fetched at (CT) | **Wed Dec 2, 12:27 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **13** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 198 |
 | Available players (FA + waivers) | 866 |
 | Players in lookup index | 1064 |
-| Fetch duration | 13.6s |
+| Fetch duration | 10.22s |
 | ESPN calls | 44 |
-| Workflow run | `46780756646` |
+| Workflow run | `46824724695` |
 
 ## Freshness and completeness gates
 
@@ -133,7 +133,14 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Tue Dec 1, 5:14 PM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Tue Dec 1, 6:39 PM CST`: 2 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+
+**Injury changes**
+
+| Name | From | To | Expected Return | Fantasy Team |
+| --- | --- | --- | --- | --- |
+| George Holani | IR | - | - | - |
+| Kenny Yeboah | QUESTIONABLE | - | - | - |
 
 ## Jason X
 
@@ -173,7 +180,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-70 players in this league's pool carry an NFL designation; 18 are on injured reserve (8 of them rostered). 6 affect Jason X.
+68 players in this league's pool carry an NFL designation; 17 are on injured reserve (8 of them rostered). 6 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
