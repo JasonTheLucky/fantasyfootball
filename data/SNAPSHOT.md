@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-01T23:14:37.585368+00:00` |
-| Fetched at (CT) | **Tue Dec 1, 5:14 PM CST** |
+| Fetched at (UTC) | `2026-12-02T00:39:58.565232+00:00` |
+| Fetched at (CT) | **Tue Dec 1, 6:39 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **13** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 198 |
 | Available players (FA + waivers) | 866 |
 | Players in lookup index | 1064 |
-| Fetch duration | 10.63s |
+| Fetch duration | 13.6s |
 | ESPN calls | 44 |
-| Workflow run | `46767789463` |
+| Workflow run | `46780756646` |
 
 ## Freshness and completeness gates
 
@@ -133,17 +133,7 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Tue Dec 1, 12:19 PM CST`: 5 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
-
-**Injury changes**
-
-| Name | From | To | Expected Return | Fantasy Team |
-| --- | --- | --- | --- | --- |
-| Deshaun Watson | OUT | IR | out for the season | - |
-| Drew Lock | - | IR | Jan 3 | - |
-| Kenny Yeboah | - | QUESTIONABLE | Dec 13 | - |
-| Malik Washington | OUT | IR | out for the season | Broken Hand Club |
-| Tyler Shough | QUESTIONABLE | OUT | Jan 3 | Auto Draft Champion |
+Compared with the snapshot taken `Tue Dec 1, 5:14 PM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 ## Jason X
 
