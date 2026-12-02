@@ -1,55 +1,124 @@
 {
   "usage": "What changed since the previous snapshot, which is the delta the daily report's 'last ~24 hours' framing needs. Compared against the player_index.json present when this run started, so the window is one snapshot interval (roughly six hours), not exactly 24 hours: previous_snapshot_at says when. injury_changes is the highest-value list and is sorted with Jason X players first; direction is new, changed or cleared. became_available are players dropped by a rival and now addable. became_rostered are players claimed, which is how a target you were considering disappears. changed_team is a trade or a waiver move between teams. comparable is false on a first run or when no previous snapshot was present, in which case every list is empty and absence of change must not be reported as stability.",
   "comparable": true,
-  "previous_snapshot_at": "2026-12-02T00:39:58.565232+00:00",
-  "previous_snapshot_at_ct": "Tue Dec 1, 6:39 PM CST",
+  "previous_snapshot_at": "2026-12-02T06:27:21.082693+00:00",
+  "previous_snapshot_at_ct": "Wed Dec 2, 12:27 AM CST",
   "previous_scoring_period_id": 13,
   "counts": {
-    "injury_changes": 2,
+    "injury_changes": 0,
     "jason_x_injury_changes": 0,
-    "became_available": 0,
-    "became_rostered": 0,
+    "became_available": 6,
+    "became_rostered": 6,
     "changed_team": 0,
     "new_to_pool": 0
   },
-  "injury_changes": [
+  "injury_changes": [],
+  "jason_x_injury_changes": [],
+  "became_available": [
     {
-      "player_id": 4429835,
-      "name": "George Holani",
-      "position": "RB",
-      "pro_team": "SEA",
-      "from": "IR",
-      "to": null,
-      "expected_return": null,
-      "on_nfl_ir": false,
-      "fantasy_status": "AVAILABLE",
-      "fantasy_team": null,
-      "is_jason_x": false,
-      "direction": "cleared"
+      "player_id": 4432773,
+      "name": "Brian Thomas Jr.",
+      "position": "WR",
+      "pro_team": "JAX",
+      "dropped_by": "The Bye Week Boys",
+      "now": "WAIVERS"
     },
     {
-      "player_id": 4044144,
-      "name": "Kenny Yeboah",
+      "player_id": 4837248,
+      "name": "Fernando Mendoza",
+      "position": "QB",
+      "pro_team": "LV",
+      "dropped_by": "Jason X",
+      "now": "WAIVERS"
+    },
+    {
+      "player_id": 4603186,
+      "name": "Jack Bech",
+      "position": "WR",
+      "pro_team": "LV",
+      "dropped_by": "From Puka with Love",
+      "now": "WAIVERS"
+    },
+    {
+      "player_id": 3124679,
+      "name": "Jason Sanders",
+      "position": "K",
+      "pro_team": "NYJ",
+      "dropped_by": "The Bye Week Boys",
+      "now": "WAIVERS"
+    },
+    {
+      "player_id": 3116164,
+      "name": "Mike Gesicki",
       "position": "TE",
-      "pro_team": "ARI",
-      "from": "QUESTIONABLE",
-      "to": null,
-      "expected_return": null,
-      "on_nfl_ir": false,
-      "fantasy_status": "AVAILABLE",
-      "fantasy_team": null,
-      "is_jason_x": false,
-      "direction": "cleared"
+      "pro_team": "CIN",
+      "dropped_by": "The Bye Week Boys",
+      "now": "WAIVERS"
+    },
+    {
+      "player_id": 4361411,
+      "name": "Pat Freiermuth",
+      "position": "TE",
+      "pro_team": "PIT",
+      "dropped_by": "The Bye Week Boys",
+      "now": "WAIVERS"
     }
   ],
-  "jason_x_injury_changes": [],
-  "became_available": [],
-  "became_rostered": [],
+  "became_rostered": [
+    {
+      "player_id": 4688380,
+      "name": "Cam Ward",
+      "position": "QB",
+      "pro_team": "TEN",
+      "added_by": "Jason X",
+      "is_jason_x": true
+    },
+    {
+      "player_id": 17427,
+      "name": "Cairo Santos",
+      "position": "K",
+      "pro_team": "CHI",
+      "added_by": "The Bye Week Boys",
+      "is_jason_x": false
+    },
+    {
+      "player_id": 4682648,
+      "name": "Malachi Fields",
+      "position": "WR",
+      "pro_team": "NYG",
+      "added_by": "From Puka with Love",
+      "is_jason_x": false
+    },
+    {
+      "player_id": 4685504,
+      "name": "Sam Roush",
+      "position": "TE",
+      "pro_team": "CHI",
+      "added_by": "The Bye Week Boys",
+      "is_jason_x": false
+    },
+    {
+      "player_id": 4360516,
+      "name": "Tyrone Tracy Jr.",
+      "position": "RB",
+      "pro_team": "NYG",
+      "added_by": "The Bye Week Boys",
+      "is_jason_x": false
+    },
+    {
+      "player_id": 4431545,
+      "name": "Will Shipley",
+      "position": "RB",
+      "pro_team": "PHI",
+      "added_by": "The Bye Week Boys",
+      "is_jason_x": false
+    }
+  ],
   "changed_team": [],
   "new_to_pool": [],
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 13,
-  "fetched_at": "2026-12-02T06:27:10.859920+00:00",
-  "fetched_at_ct_label": "Wed Dec 2, 12:27 AM CST"
+  "fetched_at": "2026-12-02T12:23:21.974114+00:00",
+  "fetched_at_ct_label": "Wed Dec 2, 6:23 AM CST"
 }

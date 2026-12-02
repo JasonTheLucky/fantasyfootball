@@ -3,7 +3,7 @@
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 13,
-  "fetched_at": "2026-12-02T06:27:10.859920+00:00",
+  "fetched_at": "2026-12-02T12:23:21.974114+00:00",
   "complete": true,
   "team_count": 12,
   "positions": [
@@ -51,7 +51,7 @@
       "playoff_seed": 1,
       "record": "10-2",
       "faab_remaining": 144,
-      "waiver_rank": 12,
+      "waiver_rank": 10,
       "ranks": {
         "QB": 5,
         "RB": 2,
@@ -75,9 +75,9 @@
       "playoff_seed": 2,
       "record": "8-4",
       "faab_remaining": 195,
-      "waiver_rank": 11,
+      "waiver_rank": 9,
       "ranks": {
-        "QB": 3,
+        "QB": 4,
         "RB": 1,
         "WR": 8,
         "TE": 2,
@@ -85,7 +85,6 @@
         "D/ST": 1
       },
       "strongest": [
-        "QB",
         "RB",
         "TE",
         "K",
@@ -100,9 +99,9 @@
       "playoff_seed": 3,
       "record": "7-5",
       "faab_remaining": 40,
-      "waiver_rank": 10,
+      "waiver_rank": 8,
       "ranks": {
-        "QB": 4,
+        "QB": 3,
         "RB": 6,
         "WR": 1,
         "TE": 1,
@@ -110,6 +109,7 @@
         "D/ST": 9
       },
       "strongest": [
+        "QB",
         "WR",
         "TE"
       ],
@@ -121,13 +121,13 @@
       "is_jason_x": false,
       "playoff_seed": 4,
       "record": "7-5",
-      "faab_remaining": 69,
-      "waiver_rank": 9,
+      "faab_remaining": 51,
+      "waiver_rank": 12,
       "ranks": {
         "QB": 7,
         "RB": 12,
         "WR": 7,
-        "TE": 11,
+        "TE": 12,
         "K": 7,
         "D/ST": 4
       },
@@ -144,7 +144,7 @@
       "playoff_seed": 5,
       "record": "7-5",
       "faab_remaining": 171,
-      "waiver_rank": 8,
+      "waiver_rank": 7,
       "ranks": {
         "QB": 2,
         "RB": 7,
@@ -169,7 +169,7 @@
       "playoff_seed": 6,
       "record": "7-5",
       "faab_remaining": 198,
-      "waiver_rank": 7,
+      "waiver_rank": 6,
       "ranks": {
         "QB": 11,
         "RB": 4,
@@ -191,8 +191,8 @@
       "is_jason_x": false,
       "playoff_seed": 7,
       "record": "6-6",
-      "faab_remaining": 95,
-      "waiver_rank": 6,
+      "faab_remaining": 45,
+      "waiver_rank": 11,
       "ranks": {
         "QB": 10,
         "RB": 5,
@@ -310,7 +310,7 @@
         "QB": 12,
         "RB": 11,
         "WR": 4,
-        "TE": 12,
+        "TE": 11,
         "K": 1,
         "D/ST": 8
       },
@@ -336,7 +336,7 @@
     "QB": "Connor\u2019s Team",
     "RB": "The Bye Week Boys",
     "WR": "Auto Draft Champion",
-    "TE": "Connor\u2019s Team",
+    "TE": "The Bye Week Boys",
     "K": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
     "D/ST": "From Puka with Love"
   },
@@ -397,6 +397,32 @@
       },
       {
         "rank": 3,
+        "team_id": 1,
+        "team_name": "Jason X",
+        "is_jason_x": true,
+        "score": 141.3,
+        "depth_score": 19.8,
+        "players": [
+          {
+            "player_id": 4426348,
+            "name": "Jayden Daniels",
+            "position": "QB",
+            "pro_team": "WSH",
+            "ros_projected_points": 121.5,
+            "weight": 1.0
+          },
+          {
+            "player_id": 4688380,
+            "name": "Cam Ward",
+            "position": "QB",
+            "pro_team": "TEN",
+            "ros_projected_points": 98.8,
+            "weight": 0.2
+          }
+        ]
+      },
+      {
+        "rank": 4,
         "team_id": 8,
         "team_name": "Giant Packer Fan",
         "is_jason_x": false,
@@ -417,32 +443,6 @@
             "position": "QB",
             "pro_team": "GB",
             "ros_projected_points": 103.0,
-            "weight": 0.2
-          }
-        ]
-      },
-      {
-        "rank": 4,
-        "team_id": 1,
-        "team_name": "Jason X",
-        "is_jason_x": true,
-        "score": 139.7,
-        "depth_score": 18.2,
-        "players": [
-          {
-            "player_id": 4426348,
-            "name": "Jayden Daniels",
-            "position": "QB",
-            "pro_team": "WSH",
-            "ros_projected_points": 121.5,
-            "weight": 1.0
-          },
-          {
-            "player_id": 4837248,
-            "name": "Fernando Mendoza",
-            "position": "QB",
-            "pro_team": "LV",
-            "ros_projected_points": 91.0,
             "weight": 0.2
           }
         ]
@@ -1525,8 +1525,8 @@
         "team_id": 6,
         "team_name": "From Puka with Love",
         "is_jason_x": false,
-        "score": 185.1,
-        "depth_score": 41.9,
+        "score": 188.8,
+        "depth_score": 45.7,
         "players": [
           {
             "player_id": 3126486,
@@ -1546,19 +1546,19 @@
             "weight": 1.0
           },
           {
+            "player_id": 4682648,
+            "name": "Malachi Fields",
+            "position": "WR",
+            "pro_team": "NYG",
+            "ros_projected_points": 61.9,
+            "weight": 0.5
+          },
+          {
             "player_id": 4372016,
             "name": "Jaylen Waddle",
             "position": "WR",
             "pro_team": "DEN",
             "ros_projected_points": 58.9,
-            "weight": 0.5
-          },
-          {
-            "player_id": 4366031,
-            "name": "Tank Dell",
-            "position": "WR",
-            "pro_team": "HOU",
-            "ros_projected_points": 49.9,
             "weight": 0.25
           }
         ]
@@ -1898,32 +1898,6 @@
       },
       {
         "rank": 11,
-        "team_id": 2,
-        "team_name": "The Bye Week Boys",
-        "is_jason_x": false,
-        "score": 50.0,
-        "depth_score": 7.7,
-        "players": [
-          {
-            "player_id": 3116164,
-            "name": "Mike Gesicki",
-            "position": "TE",
-            "pro_team": "CIN",
-            "ros_projected_points": 42.3,
-            "weight": 1.0
-          },
-          {
-            "player_id": 4361411,
-            "name": "Pat Freiermuth",
-            "position": "TE",
-            "pro_team": "PIT",
-            "ros_projected_points": 38.4,
-            "weight": 0.2
-          }
-        ]
-      },
-      {
-        "rank": 12,
         "team_id": 7,
         "team_name": "Connor\u2019s Team",
         "is_jason_x": false,
@@ -1936,6 +1910,24 @@
             "position": "TE",
             "pro_team": "BUF",
             "ros_projected_points": 47.5,
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "rank": 12,
+        "team_id": 2,
+        "team_name": "The Bye Week Boys",
+        "is_jason_x": false,
+        "score": 19.2,
+        "depth_score": 0.0,
+        "players": [
+          {
+            "player_id": 4685504,
+            "name": "Sam Roush",
+            "position": "TE",
+            "pro_team": "CHI",
+            "ros_projected_points": 19.2,
             "weight": 1.0
           }
         ]
@@ -2055,15 +2047,15 @@
         "team_id": 2,
         "team_name": "The Bye Week Boys",
         "is_jason_x": false,
-        "score": 54.1,
+        "score": 52.7,
         "depth_score": 0.0,
         "players": [
           {
-            "player_id": 3124679,
-            "name": "Jason Sanders",
+            "player_id": 17427,
+            "name": "Cairo Santos",
             "position": "K",
-            "pro_team": "NYJ",
-            "ros_projected_points": 54.1,
+            "pro_team": "CHI",
+            "ros_projected_points": 52.7,
             "weight": 1.0
           }
         ]
@@ -2476,11 +2468,11 @@
     ],
     "jason_spare": [
       {
-        "player_id": 4837248,
-        "name": "Fernando Mendoza",
+        "player_id": 4688380,
+        "name": "Cam Ward",
         "position": "QB",
-        "pro_team": "LV",
-        "ros_projected_points": 91.0
+        "pro_team": "TEN",
+        "ros_projected_points": 98.8
       },
       {
         "player_id": 4696981,
@@ -2537,6 +2529,110 @@
     ],
     "partners": [
       {
+        "team_id": 3,
+        "team_name": "Auto Draft Champion",
+        "mutual": true,
+        "mutual_trades_found": 10,
+        "best_trade": {
+          "shape": "2-for-1",
+          "jason_gives": [
+            {
+              "player_id": 4882093,
+              "name": "Bhayshul Tuten",
+              "position": "RB",
+              "pro_team": "JAX",
+              "ros_projected_points": 101.5,
+              "designation": "QUESTIONABLE"
+            },
+            {
+              "player_id": 4688380,
+              "name": "Cam Ward",
+              "position": "QB",
+              "pro_team": "TEN",
+              "ros_projected_points": 98.8
+            }
+          ],
+          "jason_gets": {
+            "player_id": 3117251,
+            "name": "Christian McCaffrey",
+            "position": "RB",
+            "pro_team": "SF",
+            "ros_projected_points": 119.5
+          },
+          "jason_gain": 18.0,
+          "their_gain": 19.4,
+          "frees_jason_roster_spots": 1,
+          "their_roster_spots_needed": 1,
+          "their_bench_open": 1
+        },
+        "other_trades": [
+          {
+            "shape": "2-for-1",
+            "jason_gives": [
+              {
+                "player_id": 4248528,
+                "name": "Christian Watson",
+                "position": "WR",
+                "pro_team": "GB",
+                "ros_projected_points": 86.4,
+                "designation": "QUESTIONABLE"
+              },
+              {
+                "player_id": 4426348,
+                "name": "Jayden Daniels",
+                "position": "QB",
+                "pro_team": "WSH",
+                "ros_projected_points": 121.5
+              }
+            ],
+            "jason_gets": {
+              "player_id": 3117251,
+              "name": "Christian McCaffrey",
+              "position": "RB",
+              "pro_team": "SF",
+              "ros_projected_points": 119.5
+            },
+            "jason_gain": 10.4,
+            "their_gain": 27.1,
+            "frees_jason_roster_spots": 1,
+            "their_roster_spots_needed": 1,
+            "their_bench_open": 1
+          },
+          {
+            "shape": "2-for-1",
+            "jason_gives": [
+              {
+                "player_id": 4426348,
+                "name": "Jayden Daniels",
+                "position": "QB",
+                "pro_team": "WSH",
+                "ros_projected_points": 121.5
+              },
+              {
+                "player_id": 4696981,
+                "name": "Cam Skattebo",
+                "position": "RB",
+                "pro_team": "NYG",
+                "ros_projected_points": 76.0,
+                "designation": "QUESTIONABLE"
+              }
+            ],
+            "jason_gets": {
+              "player_id": 3117251,
+              "name": "Christian McCaffrey",
+              "position": "RB",
+              "pro_team": "SF",
+              "ros_projected_points": 119.5
+            },
+            "jason_gain": 10.4,
+            "their_gain": 16.7,
+            "frees_jason_roster_spots": 1,
+            "their_roster_spots_needed": 1,
+            "their_bench_open": 1
+          }
+        ]
+      },
+      {
         "team_id": 7,
         "team_name": "Connor\u2019s Team",
         "mutual": true,
@@ -2553,11 +2649,11 @@
               "designation": "QUESTIONABLE"
             },
             {
-              "player_id": 4837248,
-              "name": "Fernando Mendoza",
+              "player_id": 4688380,
+              "name": "Cam Ward",
               "position": "QB",
-              "pro_team": "LV",
-              "ros_projected_points": 91.0
+              "pro_team": "TEN",
+              "ros_projected_points": 98.8
             }
           ],
           "jason_gets": {
@@ -2568,7 +2664,7 @@
             "ros_projected_points": 103.9
           },
           "jason_gain": 17.5,
-          "their_gain": 73.5,
+          "their_gain": 81.3,
           "frees_jason_roster_spots": 1,
           "their_roster_spots_needed": 1,
           "their_bench_open": 0
@@ -2586,11 +2682,11 @@
                 "designation": "QUESTIONABLE"
               },
               {
-                "player_id": 4837248,
-                "name": "Fernando Mendoza",
+                "player_id": 4688380,
+                "name": "Cam Ward",
                 "position": "QB",
-                "pro_team": "LV",
-                "ros_projected_points": 91.0
+                "pro_team": "TEN",
+                "ros_projected_points": 98.8
               }
             ],
             "jason_gets": {
@@ -2601,7 +2697,7 @@
               "ros_projected_points": 103.9
             },
             "jason_gain": 17.5,
-            "their_gain": 63.1,
+            "their_gain": 70.9,
             "frees_jason_roster_spots": 1,
             "their_roster_spots_needed": 1,
             "their_bench_open": 0
@@ -2617,11 +2713,11 @@
                 "ros_projected_points": 62.8
               },
               {
-                "player_id": 4837248,
-                "name": "Fernando Mendoza",
+                "player_id": 4688380,
+                "name": "Cam Ward",
                 "position": "QB",
-                "pro_team": "LV",
-                "ros_projected_points": 91.0
+                "pro_team": "TEN",
+                "ros_projected_points": 98.8
               }
             ],
             "jason_gets": {
@@ -2632,7 +2728,7 @@
               "ros_projected_points": 103.9
             },
             "jason_gain": 17.5,
-            "their_gain": 49.9,
+            "their_gain": 57.7,
             "frees_jason_roster_spots": 1,
             "their_roster_spots_needed": 1,
             "their_bench_open": 0
@@ -2643,7 +2739,7 @@
         "team_id": 2,
         "team_name": "The Bye Week Boys",
         "mutual": true,
-        "mutual_trades_found": 1,
+        "mutual_trades_found": 3,
         "best_trade": {
           "shape": "2-for-1",
           "jason_gives": [
@@ -2656,12 +2752,11 @@
               "designation": "QUESTIONABLE"
             },
             {
-              "player_id": 4696981,
-              "name": "Cam Skattebo",
-              "position": "RB",
-              "pro_team": "NYG",
-              "ros_projected_points": 76.0,
-              "designation": "QUESTIONABLE"
+              "player_id": 4360635,
+              "name": "Chig Okonkwo",
+              "position": "TE",
+              "pro_team": "WSH",
+              "ros_projected_points": 52.1
             }
           ],
           "jason_gets": {
@@ -2673,83 +2768,44 @@
             "designation": "QUESTIONABLE"
           },
           "jason_gain": 14.0,
-          "their_gain": 13.7,
+          "their_gain": 19.0,
           "frees_jason_roster_spots": 1,
           "their_roster_spots_needed": 1,
           "their_bench_open": 0
-        },
-        "other_trades": []
-      },
-      {
-        "team_id": 3,
-        "team_name": "Auto Draft Champion",
-        "mutual": true,
-        "mutual_trades_found": 5,
-        "best_trade": {
-          "shape": "2-for-1",
-          "jason_gives": [
-            {
-              "player_id": 4882093,
-              "name": "Bhayshul Tuten",
-              "position": "RB",
-              "pro_team": "JAX",
-              "ros_projected_points": 101.5,
-              "designation": "QUESTIONABLE"
-            },
-            {
-              "player_id": 4837248,
-              "name": "Fernando Mendoza",
-              "position": "QB",
-              "pro_team": "LV",
-              "ros_projected_points": 91.0
-            }
-          ],
-          "jason_gets": {
-            "player_id": 3117251,
-            "name": "Christian McCaffrey",
-            "position": "RB",
-            "pro_team": "SF",
-            "ros_projected_points": 119.5
-          },
-          "jason_gain": 18.0,
-          "their_gain": 11.6,
-          "frees_jason_roster_spots": 1,
-          "their_roster_spots_needed": 1,
-          "their_bench_open": 1
         },
         "other_trades": [
           {
             "shape": "2-for-1",
             "jason_gives": [
               {
-                "player_id": 4882093,
-                "name": "Bhayshul Tuten",
-                "position": "RB",
-                "pro_team": "JAX",
-                "ros_projected_points": 101.5,
-                "designation": "QUESTIONABLE"
+                "player_id": 4360635,
+                "name": "Chig Okonkwo",
+                "position": "TE",
+                "pro_team": "WSH",
+                "ros_projected_points": 52.1
               },
               {
-                "player_id": 4248528,
-                "name": "Christian Watson",
-                "position": "WR",
-                "pro_team": "GB",
-                "ros_projected_points": 86.4,
+                "player_id": 4696981,
+                "name": "Cam Skattebo",
+                "position": "RB",
+                "pro_team": "NYG",
+                "ros_projected_points": 76.0,
                 "designation": "QUESTIONABLE"
               }
             ],
             "jason_gets": {
-              "player_id": 3117251,
-              "name": "Christian McCaffrey",
-              "position": "RB",
-              "pro_team": "SF",
-              "ros_projected_points": 119.5
+              "player_id": 4241478,
+              "name": "DeVonta Smith",
+              "position": "WR",
+              "pro_team": "PHI",
+              "ros_projected_points": 100.4,
+              "designation": "QUESTIONABLE"
             },
-            "jason_gain": 7.6,
-            "their_gain": 6.5,
+            "jason_gain": 14.0,
+            "their_gain": 15.2,
             "frees_jason_roster_spots": 1,
             "their_roster_spots_needed": 1,
-            "their_bench_open": 1
+            "their_bench_open": 0
           },
           {
             "shape": "2-for-1",
@@ -2763,25 +2819,27 @@
                 "designation": "QUESTIONABLE"
               },
               {
-                "player_id": 4837248,
-                "name": "Fernando Mendoza",
-                "position": "QB",
-                "pro_team": "LV",
-                "ros_projected_points": 91.0
+                "player_id": 4696981,
+                "name": "Cam Skattebo",
+                "position": "RB",
+                "pro_team": "NYG",
+                "ros_projected_points": 76.0,
+                "designation": "QUESTIONABLE"
               }
             ],
             "jason_gets": {
-              "player_id": 4361370,
-              "name": "Chris Olave",
+              "player_id": 4241478,
+              "name": "DeVonta Smith",
               "position": "WR",
-              "pro_team": "NO",
-              "ros_projected_points": 92.6
+              "pro_team": "PHI",
+              "ros_projected_points": 100.4,
+              "designation": "QUESTIONABLE"
             },
-            "jason_gain": 6.2,
-            "their_gain": 23.4,
+            "jason_gain": 14.0,
+            "their_gain": 13.7,
             "frees_jason_roster_spots": 1,
             "their_roster_spots_needed": 1,
-            "their_bench_open": 1
+            "their_bench_open": 0
           }
         ]
       },
@@ -2818,7 +2876,7 @@
             "ros_projected_points": 93.8
           },
           "jason_gain": 7.4,
-          "their_gain": 9.8,
+          "their_gain": 6.7,
           "frees_jason_roster_spots": 1,
           "their_roster_spots_needed": 1,
           "their_bench_open": 1

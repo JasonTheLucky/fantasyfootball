@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-02T06:27:21.082693+00:00` |
-| Fetched at (CT) | **Wed Dec 2, 12:27 AM CST** |
+| Fetched at (UTC) | `2026-12-02T12:23:32.317986+00:00` |
+| Fetched at (CT) | **Wed Dec 2, 6:23 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **13** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 198 |
 | Available players (FA + waivers) | 866 |
 | Players in lookup index | 1064 |
-| Fetch duration | 10.22s |
+| Fetch duration | 10.34s |
 | ESPN calls | 44 |
-| Workflow run | `46824724695` |
+| Workflow run | `46880570478` |
 
 ## Freshness and completeness gates
 
@@ -66,20 +66,20 @@
 | --- | --- | --- | --- | --- |
 | Nicole's Gnarly Team | **$200** | $0 | 100.0% | 4 |
 | Commanders of Chaos | **$200** | $0 | 100.0% | 3 |
-| Auto Draft Champion | **$198** | $2 | 99.0% | 7 |
+| Auto Draft Champion | **$198** | $2 | 99.0% | 6 |
 | Kelli's Top-Notch Team | **$198** | $2 | 99.0% | 5 |
-| Giant Packer Fan | **$195** | $5 | 97.5% | 11 |
+| Giant Packer Fan | **$195** | $5 | 97.5% | 9 |
 | Connor’s Team | **$179** | $21 | 89.5% | 1 |
-| 🔥Certified Dumpster Fire 🔥 | **$171** | $29 | 85.5% | 8 |
-| Burrow's Bunch | **$144** | $56 | 72.0% | 12 |
-| From Puka with Love | **$95** | $105 | 47.5% | 6 |
-| The Bye Week Boys | **$69** | $131 | 34.5% | 9 |
-| Jason X | **$40** | $160 | 20.0% | 10 |
+| 🔥Certified Dumpster Fire 🔥 | **$171** | $29 | 85.5% | 7 |
+| Burrow's Bunch | **$144** | $56 | 72.0% | 10 |
+| The Bye Week Boys | **$51** | $149 | 25.5% | 12 |
+| From Puka with Love | **$45** | $155 | 22.5% | 11 |
+| Jason X | **$40** | $160 | 20.0% | 8 |
 | Broken Hand Club | **$25** | $175 | 12.5% | 2 |
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (39)
+## Injury designations (40)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
@@ -91,6 +91,7 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Jason X | Omar Cooper Jr. | WR | OUT | IR | NO |
 | The Bye Week Boys | DeVonta Smith | WR | QUESTIONABLE | WR | yes |
 | The Bye Week Boys | Bam Knight | RB | DOUBTFUL | BENCH | NO |
+| The Bye Week Boys | Tyrone Tracy Jr. | RB | INJURY_RESERVE | BENCH | NO |
 | The Bye Week Boys | Jeremiyah Love | RB | INJURY_RESERVE | IR | NO |
 | Auto Draft Champion | Tyler Shough | QB | OUT | QB | yes |
 | Auto Draft Champion | Michael Wilson | WR | INJURY_RESERVE | BENCH | NO |
@@ -127,24 +128,39 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 
 | D/ST | K | QB | RB | TE | WR | Total |
 | --- | --- | --- | --- | --- | --- | --- |
-| 16 | 44 | 111 | 192 | 184 | 319 | 866 |
+| 16 | 44 | 111 | 190 | 185 | 320 | 866 |
 
 This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Availability is never inferred from a player's absence from the rosters above.
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Tue Dec 1, 6:39 PM CST`: 2 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Wed Dec 2, 12:27 AM CST`: 0 injury change(s) (0 affecting Jason X), 6 newly available, 6 claimed, 0 moved between teams.
 
-**Injury changes**
+**Newly available**
 
-| Name | From | To | Expected Return | Fantasy Team |
-| --- | --- | --- | --- | --- |
-| George Holani | IR | - | - | - |
-| Kenny Yeboah | QUESTIONABLE | - | - | - |
+| Name | Position | Pro Team | Dropped By |
+| --- | --- | --- | --- |
+| Brian Thomas Jr. | WR | JAX | The Bye Week Boys |
+| Fernando Mendoza | QB | LV | Jason X |
+| Jack Bech | WR | LV | From Puka with Love |
+| Jason Sanders | K | NYJ | The Bye Week Boys |
+| Mike Gesicki | TE | CIN | The Bye Week Boys |
+| Pat Freiermuth | TE | PIT | The Bye Week Boys |
+
+**Claimed**
+
+| Name | Position | Pro Team | Added By |
+| --- | --- | --- | --- |
+| **Cam Ward** | QB | TEN | Jason X |
+| Cairo Santos | K | CHI | The Bye Week Boys |
+| Malachi Fields | WR | NYG | From Puka with Love |
+| Sam Roush | TE | CHI | The Bye Week Boys |
+| Tyrone Tracy Jr. | RB | NYG | The Bye Week Boys |
+| Will Shipley | RB | PHI | The Bye Week Boys |
 
 ## Jason X
 
-Record 7-5 · FAAB **$40** of $200 · waiver rank 10 · bench open **0** · IR open 0
+Record 7-5 · FAAB **$40** of $200 · waiver rank 8 · bench open **0** · IR open 0
 
 **This week:** vs Kelli's Top-Notch Team — projected 141.2 to 96.59 (margin 44.61), win probability 0.72. Posture: **heavy favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
 
@@ -180,7 +196,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-68 players in this league's pool carry an NFL designation; 17 are on injured reserve (8 of them rostered). 6 affect Jason X.
+68 players in this league's pool carry an NFL designation; 17 are on injured reserve (9 of them rostered). 6 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -190,6 +206,7 @@ No open bench spot: any add needs a drop.
 | Alec Pierce | Connor’s Team | 2027-01-10 |
 | Davante Adams | Connor’s Team | 2026-12-13 |
 | Malik Washington | Broken Hand Club | 2027-02-15 |
+| Tyrone Tracy Jr. | The Bye Week Boys | 2026-12-06 |
 
 **In a fantasy IR slot without an NFL IR designation:** Isiah Pacheco (Auto Draft Champion), Kenneth Walker III (Burrow's Bunch), Omar Cooper Jr. (Jason X), Travis Etienne Jr. (Connor’s Team).
 
@@ -235,24 +252,24 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1201 total | 311 executed ownership changes | 619 lineup-only moves | 192 draft picks | 0 pending
+1210 total | 317 executed ownership changes | 620 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
 | When | Team | Type | Moves |
 | --- | --- | --- | --- |
+| 2026-12-02T08:15 | Jason X | FREEAGENT | ADD Cam Ward, DROP Fernando Mendoza |
+| 2026-12-02T08:07 | The Bye Week Boys | WAIVER | ADD Tyrone Tracy Jr., DROP Brian Thomas Jr. |
+| 2026-12-02T08:07 | The Bye Week Boys | WAIVER | ADD Cairo Santos, DROP Jason Sanders |
+| 2026-12-02T08:07 | The Bye Week Boys | WAIVER | ADD Sam Roush, DROP Mike Gesicki |
+| 2026-12-02T08:07 | The Bye Week Boys | WAIVER | ADD Will Shipley, DROP Pat Freiermuth |
+| 2026-12-02T08:07 | From Puka with Love | WAIVER | ADD Malachi Fields, DROP Jack Bech |
 | 2026-11-29T03:29 | Jason X | FREEAGENT | ADD Fernando Mendoza, DROP Deshaun Watson |
 | 2026-11-29T01:57 | The Bye Week Boys | FREEAGENT | ADD Brian Thomas Jr., DROP Mike Washington Jr. |
 | 2026-11-29T01:11 | Jason X | FREEAGENT | ADD Josh Cameron |
 | 2026-11-27T23:42 | Kelli's Top-Notch Team | FREEAGENT | ADD J.J. McCarthy, DROP Chad Ryland |
 | 2026-11-26T16:48 | The Bye Week Boys | FREEAGENT | ADD Bam Knight, DROP Michael Mayer |
 | 2026-11-26T14:45 | Nicole's Gnarly Team | FREEAGENT | ADD Kyle Pitts Sr., DROP Dawson Knox |
-| 2026-11-26T04:27 | Broken Hand Club | FREEAGENT | ADD Austin Ekeler, DROP Darren Waller |
-| 2026-11-25T19:35 | The Bye Week Boys | FREEAGENT | ADD Jason Sanders, DROP Wil Lutz |
-| 2026-11-25T17:31 | Burrow's Bunch | FREEAGENT | ADD Dominic Zvada, DROP Cairo Santos |
-| 2026-11-25T17:30 | Burrow's Bunch | FREEAGENT | ADD Konata Mumpfield |
-| 2026-11-25T13:30 | Jason X | FREEAGENT | ADD Deshaun Watson, DROP Bo Nix |
-| 2026-11-25T13:28 | Jason X | FREEAGENT | ADD Omar Cooper Jr., DROP Courtland Sutton |
 
 ## League format
 
