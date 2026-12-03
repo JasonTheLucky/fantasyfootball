@@ -3414,6 +3414,7 @@ def main(argv: list[str] | None = None) -> int:
             "name": settings.get("name"),
             "size": expected_team_count,
             "scoring_period_id": scoring_period_id,
+            "fetched_at": started_at.isoformat(),
             "scoring_period_detail": period_detail,
             "status": status,
             "scoring_type": (settings.get("scoringSettings") or {}).get("scoringType"),
