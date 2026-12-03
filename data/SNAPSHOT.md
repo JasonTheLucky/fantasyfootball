@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-03T00:27:59.121657+00:00` |
-| Fetched at (CT) | **Wed Dec 2, 6:27 PM CST** |
+| Fetched at (UTC) | `2026-12-03T00:42:19.341426+00:00` |
+| Fetched at (CT) | **Wed Dec 2, 6:42 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **13** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 198 |
 | Available players (FA + waivers) | 866 |
 | Players in lookup index | 1064 |
-| Fetch duration | 11.41s |
+| Fetch duration | 11.51s |
 | ESPN calls | 44 |
-| Workflow run | `47003452251` |
+| Workflow run | `47005416354` |
 
 ## Freshness and completeness gates
 
@@ -145,47 +145,13 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Wed Dec 2, 12:20 PM CST`: 39 injury change(s) (1 affecting Jason X), 6 newly available, 7 claimed, 0 moved between teams.
+Compared with the snapshot taken `Wed Dec 2, 6:27 PM CST`: 1 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| **Ollie Gordon II** | - | QUESTIONABLE | Dec 6 | Jason X |
-| A.J. Brown | IR | - | - | Connor’s Team |
-| Austin Ekeler | - | QUESTIONABLE | Dec 6 | Broken Hand Club |
-| Caleb Williams | QUESTIONABLE | - | - | Nicole's Gnarly Team |
-| Carnell Tate | - | QUESTIONABLE | Dec 6 | Connor’s Team |
-| Carson Beck | QUESTIONABLE | DOUBTFUL | Dec 6 | - |
-| Dallas Goedert | QUESTIONABLE | DOUBTFUL | Dec 6 | Commanders of Chaos |
-| Darren Waller | - | QUESTIONABLE | Dec 6 | - |
-| David Montgomery | - | QUESTIONABLE | Dec 6 | 🔥Certified Dumpster Fire 🔥 |
-| David Njoku | - | QUESTIONABLE | Dec 6 | - |
-| De'Zhaun Stribling | - | IR | Dec 27 | - |
-| Derius Davis | QUESTIONABLE | - | - | - |
-
-**Newly available**
-
-| Name | Position | Pro Team | Dropped By |
-| --- | --- | --- | --- |
-| Bam Knight | RB | ARI | The Bye Week Boys |
-| Jaguars D/ST | D/ST | JAX | Broken Hand Club |
-| Kimani Vidal | RB | LAC | Broken Hand Club |
-| Kirk Cousins | QB | MIN | 🔥Certified Dumpster Fire 🔥 |
-| Malik Washington | WR | MIA | Broken Hand Club |
-| Will Reichard | K | MIN | Broken Hand Club |
-
-**Claimed**
-
-| Name | Position | Pro Team | Added By |
-| --- | --- | --- | --- |
-| Bills D/ST | D/ST | BUF | Broken Hand Club |
-| Brandon McManus | K | LAR | Broken Hand Club |
-| Devin Singletary | RB | NYG | Broken Hand Club |
-| Drew Stevens | K | WSH | 🔥Certified Dumpster Fire 🔥 |
-| Jonathon Brooks | RB | CAR | The Bye Week Boys |
-| Mack Hollins | WR | NE | Broken Hand Club |
-| Sam Darnold | QB | SEA | Auto Draft Champion |
+| Derius Davis | - | QUESTIONABLE | Dec 6 | - |
 
 ## Jason X
 
@@ -225,7 +191,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-92 players in this league's pool carry an NFL designation; 23 are on injured reserve (12 of them rostered). 7 affect Jason X.
+93 players in this league's pool carry an NFL designation; 23 are on injured reserve (12 of them rostered). 7 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
