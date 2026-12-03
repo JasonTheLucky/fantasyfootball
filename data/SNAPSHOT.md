@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-03T00:42:19.341426+00:00` |
-| Fetched at (CT) | **Wed Dec 2, 6:42 PM CST** |
+| Fetched at (UTC) | `2026-12-03T06:28:22.282537+00:00` |
+| Fetched at (CT) | **Thu Dec 3, 12:28 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **13** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 198 |
 | Available players (FA + waivers) | 866 |
 | Players in lookup index | 1064 |
-| Fetch duration | 11.51s |
+| Fetch duration | 11.52s |
 | ESPN calls | 44 |
-| Workflow run | `47005416354` |
+| Workflow run | `47050239870` |
 
 ## Freshness and completeness gates
 
@@ -125,7 +125,7 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Nicole's Gnarly Team | RJ Harvey | RB | INJURY_RESERVE | BENCH | NO |
 | Nicole's Gnarly Team | Jerry Jeudy | WR | QUESTIONABLE | BENCH | NO |
 | Kelli's Top-Notch Team | Saquon Barkley | RB | QUESTIONABLE | FLEX | yes |
-| Kelli's Top-Notch Team | Colston Loveland | TE | OUT | TE | yes |
+| Kelli's Top-Notch Team | Colston Loveland | TE | OUT | BENCH | NO |
 | Kelli's Top-Notch Team | Marvin Harrison Jr. | WR | QUESTIONABLE | BENCH | NO |
 | Kelli's Top-Notch Team | Brock Purdy | QB | QUESTIONABLE | BENCH | NO |
 | 🔥Certified Dumpster Fire 🔥 | Tee Higgins | WR | QUESTIONABLE | BENCH | NO |
@@ -139,25 +139,37 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 
 | D/ST | K | QB | RB | TE | WR | Total |
 | --- | --- | --- | --- | --- | --- | --- |
-| 16 | 43 | 111 | 190 | 185 | 321 | 866 |
+| 16 | 42 | 111 | 190 | 186 | 321 | 866 |
 
 This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Availability is never inferred from a player's absence from the rosters above.
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Wed Dec 2, 6:27 PM CST`: 1 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Wed Dec 2, 6:42 PM CST`: 1 injury change(s) (0 affecting Jason X), 1 newly available, 1 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| Derius Davis | - | QUESTIONABLE | Dec 6 | - |
+| Jalen Royals | OUT | IR | Jan 3 | - |
+
+**Newly available**
+
+| Name | Position | Pro Team | Dropped By |
+| --- | --- | --- | --- |
+| AJ Barner | TE | SEA | Kelli's Top-Notch Team |
+
+**Claimed**
+
+| Name | Position | Pro Team | Added By |
+| --- | --- | --- | --- |
+| Justin Tucker | K | KC | Kelli's Top-Notch Team |
 
 ## Jason X
 
 Record 7-5 · FAAB **$40** of $200 · waiver rank 8 · bench open **0** · IR open 0
 
-**This week:** vs Kelli's Top-Notch Team — projected 116.31 to 96.49 (margin 19.82), win probability 0.61. Posture: **heavy favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
+**This week:** vs Kelli's Top-Notch Team — projected 116.31 to 107.86 (margin 8.45), win probability 0.55. Posture: **favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
 
 **FAAB plan** — $40 remaining, $8 reserve, **$32 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -191,7 +203,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-93 players in this league's pool carry an NFL designation; 23 are on injured reserve (12 of them rostered). 7 affect Jason X.
+93 players in this league's pool carry an NFL designation; 24 are on injured reserve (12 of them rostered). 7 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -250,12 +262,13 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1234 total | 329 executed ownership changes | 632 lineup-only moves | 192 draft picks | 0 pending
+1238 total | 330 executed ownership changes | 635 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
 | When | Team | Type | Moves |
 | --- | --- | --- | --- |
+| 2026-12-03T01:21 | Kelli's Top-Notch Team | FREEAGENT | ADD Justin Tucker, DROP AJ Barner |
 | 2026-12-02T19:21 | The Bye Week Boys | FREEAGENT | ADD Jonathon Brooks, DROP Bam Knight |
 | 2026-12-02T19:02 | Auto Draft Champion | FREEAGENT | ADD Sam Darnold |
 | 2026-12-02T18:32 | Broken Hand Club | FREEAGENT | ADD Brandon McManus, DROP Will Reichard |
@@ -267,7 +280,6 @@ Most recent ownership changes:
 | 2026-12-02T18:25 | 🔥Certified Dumpster Fire 🔥 | FREEAGENT | ADD Drew Stevens, DROP Kirk Cousins |
 | 2026-12-02T16:39 | Burrow's Bunch | FREEAGENT | ADD Eagles D/ST, DROP Giants D/ST |
 | 2026-12-02T16:39 | Burrow's Bunch | ROSTER | DROP Konata Mumpfield |
-| 2026-12-02T13:11 | The Bye Week Boys | FREEAGENT | ADD Tank Bigsby, DROP Alvin Kamara |
 
 ## League format
 
