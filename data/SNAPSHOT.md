@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-03T06:28:22.282537+00:00` |
-| Fetched at (CT) | **Thu Dec 3, 12:28 AM CST** |
+| Fetched at (UTC) | `2026-12-03T12:23:22.554308+00:00` |
+| Fetched at (CT) | **Thu Dec 3, 6:23 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **13** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 198 |
 | Available players (FA + waivers) | 866 |
 | Players in lookup index | 1064 |
-| Fetch duration | 11.52s |
+| Fetch duration | 11.2s |
 | ESPN calls | 44 |
-| Workflow run | `47050239870` |
+| Workflow run | `47105052106` |
 
 ## Freshness and completeness gates
 
@@ -145,25 +145,7 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Wed Dec 2, 6:42 PM CST`: 1 injury change(s) (0 affecting Jason X), 1 newly available, 1 claimed, 0 moved between teams.
-
-**Injury changes**
-
-| Name | From | To | Expected Return | Fantasy Team |
-| --- | --- | --- | --- | --- |
-| Jalen Royals | OUT | IR | Jan 3 | - |
-
-**Newly available**
-
-| Name | Position | Pro Team | Dropped By |
-| --- | --- | --- | --- |
-| AJ Barner | TE | SEA | Kelli's Top-Notch Team |
-
-**Claimed**
-
-| Name | Position | Pro Team | Added By |
-| --- | --- | --- | --- |
-| Justin Tucker | K | KC | Kelli's Top-Notch Team |
+Compared with the snapshot taken `Thu Dec 3, 12:28 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 ## Jason X
 
