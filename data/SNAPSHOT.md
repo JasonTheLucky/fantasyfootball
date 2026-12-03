@@ -4,18 +4,18 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-02T18:20:55.572596+00:00` |
-| Fetched at (CT) | **Wed Dec 2, 12:20 PM CST** |
+| Fetched at (UTC) | `2026-12-03T00:27:59.121657+00:00` |
+| Fetched at (CT) | **Wed Dec 2, 6:27 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **13** |
 | League id | `1787259003` |
 | Teams retrieved | 12 / 12 |
-| Rostered players | 197 |
-| Available players (FA + waivers) | 867 |
+| Rostered players | 198 |
+| Available players (FA + waivers) | 866 |
 | Players in lookup index | 1064 |
-| Fetch duration | 14.32s |
+| Fetch duration | 11.41s |
 | ESPN calls | 44 |
-| Workflow run | `46938779183` |
+| Workflow run | `47003452251` |
 
 ## Freshness and completeness gates
 
@@ -49,7 +49,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Jason X | Jason Prinsen | 17 | 9 | 7 | 1 | 0 |
 | 2 | The Bye Week Boys | Ravinder Battu | 17 | 9 | 7 | 1 | 0 |
-| 3 | Auto Draft Champion | Amanda Spence | 16 | 9 | 6 | 1 | 1 |
+| 3 | Auto Draft Champion | Amanda Spence | 17 | 9 | 7 | 1 | 0 |
 | 4 | Broken Hand Club | Jeffrey Clark | 17 | 9 | 7 | 1 | 0 |
 | 5 | Burrow's Bunch | Norberto Vargas | 16 | 9 | 7 | 0 | 0 |
 | 6 | From Puka with Love | Brandon Daab | 16 | 9 | 6 | 1 | 1 |
@@ -79,100 +79,119 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (43)
+## Injury designations (51)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
 | Jason X | Bhayshul Tuten | RB | QUESTIONABLE | RB | yes |
 | Jason X | Christian Watson | WR | QUESTIONABLE | WR | yes |
+| Jason X | Ollie Gordon II | RB | QUESTIONABLE | RB | yes |
 | Jason X | Brock Bowers | TE | OUT | BENCH | NO |
 | Jason X | Cam Skattebo | RB | QUESTIONABLE | BENCH | NO |
 | Jason X | Treylon Burks | WR | QUESTIONABLE | BENCH | NO |
 | Jason X | Omar Cooper Jr. | WR | OUT | IR | NO |
 | The Bye Week Boys | DeVonta Smith | WR | QUESTIONABLE | WR | yes |
-| The Bye Week Boys | Bam Knight | RB | DOUBTFUL | BENCH | NO |
+| The Bye Week Boys | Will Shipley | RB | QUESTIONABLE | BENCH | NO |
 | The Bye Week Boys | Tyrone Tracy Jr. | RB | INJURY_RESERVE | BENCH | NO |
 | The Bye Week Boys | Tank Bigsby | RB | INJURY_RESERVE | BENCH | NO |
 | The Bye Week Boys | Jeremiyah Love | RB | INJURY_RESERVE | IR | NO |
-| Auto Draft Champion | Tyler Shough | QB | OUT | QB | yes |
 | Auto Draft Champion | Michael Wilson | WR | INJURY_RESERVE | BENCH | NO |
+| Auto Draft Champion | Tyler Shough | QB | OUT | BENCH | NO |
 | Auto Draft Champion | Isiah Pacheco | RB | INJURY_RESERVE | IR | NO |
-| Broken Hand Club | Kimani Vidal | RB | DOUBTFUL | FLEX | yes |
-| Broken Hand Club | Josh Jacobs | RB | QUESTIONABLE | BENCH | NO |
-| Broken Hand Club | Jordan Addison | WR | QUESTIONABLE | BENCH | NO |
-| Broken Hand Club | Malik Washington | WR | INJURY_RESERVE | BENCH | NO |
+| Broken Hand Club | Josh Jacobs | RB | QUESTIONABLE | RB | yes |
+| Broken Hand Club | Jordan Addison | WR | QUESTIONABLE | FLEX | yes |
+| Broken Hand Club | Malik Nabers | WR | QUESTIONABLE | WR | yes |
 | Broken Hand Club | Chimere Dike | WR | QUESTIONABLE | BENCH | NO |
+| Broken Hand Club | Austin Ekeler | RB | QUESTIONABLE | BENCH | NO |
+| Broken Hand Club | Mack Hollins | WR | QUESTIONABLE | BENCH | NO |
 | Broken Hand Club | Lamar Jackson | QB | INJURY_RESERVE | IR | NO |
 | Burrow's Bunch | Joe Burrow | QB | QUESTIONABLE | QB | yes |
+| Burrow's Bunch | KC Concepcion | WR | QUESTIONABLE | WR | yes |
 | Burrow's Bunch | Parker Washington | WR | QUESTIONABLE | BENCH | NO |
 | Burrow's Bunch | Brenton Strange | TE | QUESTIONABLE | BENCH | NO |
 | From Puka with Love | Deebo Samuel Sr. | WR | QUESTIONABLE | FLEX | yes |
 | From Puka with Love | Antonio Williams | WR | OUT | BENCH | NO |
 | From Puka with Love | Romeo Doubs | WR | INJURY_RESERVE | IR | NO |
 | Connor’s Team | Drake Maye | QB | OUT | QB | yes |
-| Connor’s Team | Kenny Gainwell | RB | QUESTIONABLE | FLEX | yes |
+| Connor’s Team | Kenny Gainwell | RB | INJURY_RESERVE | FLEX | yes |
+| Connor’s Team | Carnell Tate | WR | QUESTIONABLE | WR | yes |
+| Connor’s Team | Matthew Golden | WR | QUESTIONABLE | WR | yes |
 | Connor’s Team | A.J. Brown | WR | INJURY_RESERVE | BENCH | NO |
 | Connor’s Team | Davante Adams | WR | INJURY_RESERVE | BENCH | NO |
 | Connor’s Team | TreVeyon Henderson | RB | INJURY_RESERVE | BENCH | NO |
 | Connor’s Team | Alec Pierce | WR | INJURY_RESERVE | BENCH | NO |
 | Giant Packer Fan | Denzel Boston | WR | QUESTIONABLE | BENCH | NO |
-| Nicole's Gnarly Team | Caleb Williams | QB | QUESTIONABLE | BENCH | NO |
+| Nicole's Gnarly Team | Mike Evans | WR | QUESTIONABLE | FLEX | yes |
 | Nicole's Gnarly Team | RJ Harvey | RB | INJURY_RESERVE | BENCH | NO |
+| Nicole's Gnarly Team | Jerry Jeudy | WR | QUESTIONABLE | BENCH | NO |
 | Kelli's Top-Notch Team | Saquon Barkley | RB | QUESTIONABLE | FLEX | yes |
 | Kelli's Top-Notch Team | Colston Loveland | TE | OUT | TE | yes |
+| Kelli's Top-Notch Team | Marvin Harrison Jr. | WR | QUESTIONABLE | BENCH | NO |
 | Kelli's Top-Notch Team | Brock Purdy | QB | QUESTIONABLE | BENCH | NO |
-| 🔥Certified Dumpster Fire 🔥 | Kyren Williams | RB | QUESTIONABLE | RB | yes |
 | 🔥Certified Dumpster Fire 🔥 | Tee Higgins | WR | QUESTIONABLE | BENCH | NO |
+| 🔥Certified Dumpster Fire 🔥 | David Montgomery | RB | QUESTIONABLE | BENCH | NO |
 | 🔥Certified Dumpster Fire 🔥 | Jalen McMillan | WR | INJURY_RESERVE | IR | NO |
 | Commanders of Chaos | Harold Fannin Jr. | TE | QUESTIONABLE | TE | yes |
-| Commanders of Chaos | Dallas Goedert | TE | QUESTIONABLE | BENCH | NO |
+| Commanders of Chaos | Jakobi Meyers | WR | QUESTIONABLE | BENCH | NO |
+| Commanders of Chaos | Dallas Goedert | TE | DOUBTFUL | BENCH | NO |
 
 ## Available player pool by position
 
 | D/ST | K | QB | RB | TE | WR | Total |
 | --- | --- | --- | --- | --- | --- | --- |
-| 16 | 44 | 111 | 190 | 185 | 321 | 867 |
+| 16 | 43 | 111 | 190 | 185 | 321 | 866 |
 
 This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Availability is never inferred from a player's absence from the rosters above.
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Wed Dec 2, 6:23 AM CST`: 9 injury change(s) (0 affecting Jason X), 3 newly available, 2 claimed, 0 moved between teams.
+Compared with the snapshot taken `Wed Dec 2, 12:20 PM CST`: 39 injury change(s) (1 affecting Jason X), 6 newly available, 7 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| Antonio Williams | DOUBTFUL | OUT | Dec 20 | From Puka with Love |
-| Chimere Dike | - | QUESTIONABLE | Dec 6 | Broken Hand Club |
-| Dyami Brown | IR | IR-R | Dec 6 | - |
-| Harold Fannin Jr. | - | QUESTIONABLE | Dec 6 | Commanders of Chaos |
-| Isiah Pacheco | - | IR-R | Dec 13 | Auto Draft Champion |
-| Jalen Royals | QUESTIONABLE | OUT | Dec 13 | - |
-| Jameis Winston | - | QUESTIONABLE | Dec 6 | - |
-| Jonathon Brooks | IR-R | - | - | - |
-| Tank Bigsby | - | IR | Dec 6 | The Bye Week Boys |
+| **Ollie Gordon II** | - | QUESTIONABLE | Dec 6 | Jason X |
+| A.J. Brown | IR | - | - | Connor’s Team |
+| Austin Ekeler | - | QUESTIONABLE | Dec 6 | Broken Hand Club |
+| Caleb Williams | QUESTIONABLE | - | - | Nicole's Gnarly Team |
+| Carnell Tate | - | QUESTIONABLE | Dec 6 | Connor’s Team |
+| Carson Beck | QUESTIONABLE | DOUBTFUL | Dec 6 | - |
+| Dallas Goedert | QUESTIONABLE | DOUBTFUL | Dec 6 | Commanders of Chaos |
+| Darren Waller | - | QUESTIONABLE | Dec 6 | - |
+| David Montgomery | - | QUESTIONABLE | Dec 6 | 🔥Certified Dumpster Fire 🔥 |
+| David Njoku | - | QUESTIONABLE | Dec 6 | - |
+| De'Zhaun Stribling | - | IR | Dec 27 | - |
+| Derius Davis | QUESTIONABLE | - | - | - |
 
 **Newly available**
 
 | Name | Position | Pro Team | Dropped By |
 | --- | --- | --- | --- |
-| Alvin Kamara | RB | NO | The Bye Week Boys |
-| Giants D/ST | D/ST | NYG | Burrow's Bunch |
-| Konata Mumpfield | WR | LAR | Burrow's Bunch |
+| Bam Knight | RB | ARI | The Bye Week Boys |
+| Jaguars D/ST | D/ST | JAX | Broken Hand Club |
+| Kimani Vidal | RB | LAC | Broken Hand Club |
+| Kirk Cousins | QB | MIN | 🔥Certified Dumpster Fire 🔥 |
+| Malik Washington | WR | MIA | Broken Hand Club |
+| Will Reichard | K | MIN | Broken Hand Club |
 
 **Claimed**
 
 | Name | Position | Pro Team | Added By |
 | --- | --- | --- | --- |
-| Eagles D/ST | D/ST | PHI | Burrow's Bunch |
-| Tank Bigsby | RB | PHI | The Bye Week Boys |
+| Bills D/ST | D/ST | BUF | Broken Hand Club |
+| Brandon McManus | K | LAR | Broken Hand Club |
+| Devin Singletary | RB | NYG | Broken Hand Club |
+| Drew Stevens | K | WSH | 🔥Certified Dumpster Fire 🔥 |
+| Jonathon Brooks | RB | CAR | The Bye Week Boys |
+| Mack Hollins | WR | NE | Broken Hand Club |
+| Sam Darnold | QB | SEA | Auto Draft Champion |
 
 ## Jason X
 
 Record 7-5 · FAAB **$40** of $200 · waiver rank 8 · bench open **0** · IR open 0
 
-**This week:** vs Kelli's Top-Notch Team — projected 133.7 to 96.59 (margin 37.11), win probability 0.69. Posture: **heavy favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
+**This week:** vs Kelli's Top-Notch Team — projected 116.31 to 96.49 (margin 19.82), win probability 0.61. Posture: **heavy favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
 
 **FAAB plan** — $40 remaining, $8 reserve, **$32 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -188,10 +207,10 @@ No open bench spot: any add needs a drop.
 | Slot | Player | Pos | Bye | Next | Proj | Status |
 | --- | --- | --- | --- | --- | --- | --- |
 | QB | Cam Ward | QB | W9 | vs WSH | 16.31 | - |
-| RB | Bhayshul Tuten | RB | W7 | @ CHI | 17.38 | QUESTIONABLE (back Dec 6) |
-| RB | Ollie Gordon II | RB | W6 | @ DEN | 14.11 | - |
+| RB | Bhayshul Tuten | RB | W7 | @ CHI | 0.0 | QUESTIONABLE (back Dec 6) |
+| RB | Ollie Gordon II | RB | W6 | @ DEN | 14.11 | QUESTIONABLE (back Dec 6) |
 | WR | Christian Watson | WR | W11 | @ NO | 14.48 | QUESTIONABLE (back Dec 6) |
-| WR | Amon-Ra St. Brown | WR | W6 | @ ATL | 19.42 | - |
+| WR | Amon-Ra St. Brown | WR | W6 | @ ATL | 19.41 | - |
 | TE | Chig Okonkwo | TE | W7 | @ TEN | 9.71 | - |
 | FLEX | Jaxon Smith-Njigba | WR | W11 | vs DAL | 25.79 | - |
 | K | Chase McLaughlin | K | W10 | vs LAC | 9.13 | - |
@@ -206,17 +225,18 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-72 players in this league's pool carry an NFL designation; 18 are on injured reserve (11 of them rostered). 6 affect Jason X.
+92 players in this league's pool carry an NFL designation; 23 are on injured reserve (12 of them rostered). 7 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
 | Player | Fantasy team | Expected return |
 | --- | --- | --- |
-| A.J. Brown | Connor’s Team | 2026-12-27 |
 | Alec Pierce | Connor’s Team | 2027-01-10 |
 | Davante Adams | Connor’s Team | 2026-12-13 |
-| Malik Washington | Broken Hand Club | 2027-02-15 |
+| Kenny Gainwell | Connor’s Team | 2027-01-03 |
+| RJ Harvey | Nicole's Gnarly Team | 2026-12-06 |
 | Tank Bigsby | The Bye Week Boys | 2026-12-06 |
+| TreVeyon Henderson | Connor’s Team | 2026-12-21 |
 | Tyrone Tracy Jr. | The Bye Week Boys | 2026-12-06 |
 
 **In a fantasy IR slot without an NFL IR designation:** Omar Cooper Jr. (Jason X), Travis Etienne Jr. (Connor’s Team).
@@ -230,6 +250,7 @@ Jason X players with a designation:
 | Treylon Burks | BENCH | QUESTIONABLE | Dec 6 | Hip |
 | Omar Cooper Jr. | IR | QUESTIONABLE | Dec 13 | Ankle |
 | Bhayshul Tuten | RB | QUESTIONABLE | Dec 6 | Ankle |
+| Ollie Gordon II | RB | QUESTIONABLE | Dec 6 | Ankle |
 | Christian Watson | WR | QUESTIONABLE | Dec 6 | Concussion |
 
 ## Recent form (last 3 completed games)
@@ -263,24 +284,24 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1216 total | 320 executed ownership changes | 623 lineup-only moves | 192 draft picks | 0 pending
+1234 total | 329 executed ownership changes | 632 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
 | When | Team | Type | Moves |
 | --- | --- | --- | --- |
+| 2026-12-02T19:21 | The Bye Week Boys | FREEAGENT | ADD Jonathon Brooks, DROP Bam Knight |
+| 2026-12-02T19:02 | Auto Draft Champion | FREEAGENT | ADD Sam Darnold |
+| 2026-12-02T18:32 | Broken Hand Club | FREEAGENT | ADD Brandon McManus, DROP Will Reichard |
+| 2026-12-02T18:31 | Broken Hand Club | FREEAGENT | ADD Bills D/ST, DROP Jaguars D/ST |
+| 2026-12-02T18:30 | Broken Hand Club | FREEAGENT | ADD Mack Hollins |
+| 2026-12-02T18:30 | Broken Hand Club | FREEAGENT | ADD Devin Singletary |
+| 2026-12-02T18:29 | Broken Hand Club | ROSTER | DROP Malik Washington |
+| 2026-12-02T18:28 | Broken Hand Club | ROSTER | DROP Kimani Vidal |
+| 2026-12-02T18:25 | 🔥Certified Dumpster Fire 🔥 | FREEAGENT | ADD Drew Stevens, DROP Kirk Cousins |
 | 2026-12-02T16:39 | Burrow's Bunch | FREEAGENT | ADD Eagles D/ST, DROP Giants D/ST |
 | 2026-12-02T16:39 | Burrow's Bunch | ROSTER | DROP Konata Mumpfield |
 | 2026-12-02T13:11 | The Bye Week Boys | FREEAGENT | ADD Tank Bigsby, DROP Alvin Kamara |
-| 2026-12-02T08:15 | Jason X | FREEAGENT | ADD Cam Ward, DROP Fernando Mendoza |
-| 2026-12-02T08:07 | The Bye Week Boys | WAIVER | ADD Tyrone Tracy Jr., DROP Brian Thomas Jr. |
-| 2026-12-02T08:07 | The Bye Week Boys | WAIVER | ADD Cairo Santos, DROP Jason Sanders |
-| 2026-12-02T08:07 | The Bye Week Boys | WAIVER | ADD Sam Roush, DROP Mike Gesicki |
-| 2026-12-02T08:07 | The Bye Week Boys | WAIVER | ADD Will Shipley, DROP Pat Freiermuth |
-| 2026-12-02T08:07 | From Puka with Love | WAIVER | ADD Malachi Fields, DROP Jack Bech |
-| 2026-11-29T03:29 | Jason X | FREEAGENT | ADD Fernando Mendoza, DROP Deshaun Watson |
-| 2026-11-29T01:57 | The Bye Week Boys | FREEAGENT | ADD Brian Thomas Jr., DROP Mike Washington Jr. |
-| 2026-11-29T01:11 | Jason X | FREEAGENT | ADD Josh Cameron |
 
 ## League format
 
