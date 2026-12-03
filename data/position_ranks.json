@@ -3,7 +3,7 @@
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 13,
-  "fetched_at": "2026-12-03T12:23:11.354831+00:00",
+  "fetched_at": "2026-12-03T18:17:13.896874+00:00",
   "complete": true,
   "team_count": 12,
   "positions": [
@@ -107,14 +107,16 @@
         "WR": 1,
         "TE": 1,
         "K": 9,
-        "D/ST": 9
+        "D/ST": 10
       },
       "strongest": [
         "QB",
         "WR",
         "TE"
       ],
-      "weakest": []
+      "weakest": [
+        "D/ST"
+      ]
     },
     {
       "team_id": 2,
@@ -198,14 +200,13 @@
         "WR": 10,
         "TE": 4,
         "K": 10,
-        "D/ST": 12
+        "D/ST": 9
       },
       "strongest": [],
       "weakest": [
         "QB",
         "WR",
-        "K",
-        "D/ST"
+        "K"
       ]
     },
     {
@@ -222,7 +223,7 @@
         "WR": 11,
         "TE": 9,
         "K": 4,
-        "D/ST": 10
+        "D/ST": 11
       },
       "strongest": [
         "QB",
@@ -247,7 +248,7 @@
         "WR": 3,
         "TE": 8,
         "K": 6,
-        "D/ST": 11
+        "D/ST": 12
       },
       "strongest": [
         "WR"
@@ -339,7 +340,7 @@
     "WR": "Auto Draft Champion",
     "TE": "The Bye Week Boys",
     "K": "Auto Draft Champion",
-    "D/ST": "From Puka with Love"
+    "D/ST": "Nicole's Gnarly Team"
   },
   "by_position": {
     "QB": [
@@ -2333,6 +2334,32 @@
       },
       {
         "rank": 9,
+        "team_id": 6,
+        "team_name": "From Puka with Love",
+        "is_jason_x": false,
+        "score": 35.7,
+        "depth_score": 5.5,
+        "players": [
+          {
+            "player_id": -16009,
+            "name": "Packers D/ST",
+            "position": "D/ST",
+            "pro_team": "GB",
+            "ros_projected_points": 30.2,
+            "weight": 1.0
+          },
+          {
+            "player_id": -16003,
+            "name": "Bears D/ST",
+            "position": "D/ST",
+            "pro_team": "CHI",
+            "ros_projected_points": 27.3,
+            "weight": 0.2
+          }
+        ]
+      },
+      {
+        "rank": 10,
         "team_id": 1,
         "team_name": "Jason X",
         "is_jason_x": true,
@@ -2350,7 +2377,7 @@
         ]
       },
       {
-        "rank": 10,
+        "rank": 11,
         "team_id": 10,
         "team_name": "Kelli's Top-Notch Team",
         "is_jason_x": false,
@@ -2368,7 +2395,7 @@
         ]
       },
       {
-        "rank": 11,
+        "rank": 12,
         "team_id": 9,
         "team_name": "Nicole's Gnarly Team",
         "is_jason_x": false,
@@ -2381,24 +2408,6 @@
             "position": "D/ST",
             "pro_team": "BAL",
             "ros_projected_points": 30.2,
-            "weight": 1.0
-          }
-        ]
-      },
-      {
-        "rank": 12,
-        "team_id": 6,
-        "team_name": "From Puka with Love",
-        "is_jason_x": false,
-        "score": 27.3,
-        "depth_score": 0.0,
-        "players": [
-          {
-            "player_id": -16003,
-            "name": "Bears D/ST",
-            "position": "D/ST",
-            "pro_team": "CHI",
-            "ros_projected_points": 27.3,
             "weight": 1.0
           }
         ]
@@ -2508,14 +2517,6 @@
         "ros_projected_points": 50.7
       },
       {
-        "player_id": 4567156,
-        "name": "Treylon Burks",
-        "position": "WR",
-        "pro_team": "WSH",
-        "ros_projected_points": 43.0,
-        "designation": "QUESTIONABLE"
-      },
-      {
         "player_id": 4879194,
         "name": "Josh Cameron",
         "position": "WR",
@@ -2529,6 +2530,13 @@
         "pro_team": "NYJ",
         "ros_projected_points": 41.4,
         "designation": "QUESTIONABLE"
+      },
+      {
+        "player_id": 2576336,
+        "name": "Ameer Abdullah",
+        "position": "RB",
+        "pro_team": "JAX",
+        "ros_projected_points": 9.4
       }
     ],
     "partners": [
@@ -2575,19 +2583,19 @@
             "shape": "2-for-1",
             "jason_gives": [
               {
-                "player_id": 4688380,
-                "name": "Cam Ward",
-                "position": "QB",
-                "pro_team": "TEN",
-                "ros_projected_points": 98.8
-              },
-              {
                 "player_id": 4696981,
                 "name": "Cam Skattebo",
                 "position": "RB",
                 "pro_team": "NYG",
                 "ros_projected_points": 76.0,
                 "designation": "QUESTIONABLE"
+              },
+              {
+                "player_id": 4688380,
+                "name": "Cam Ward",
+                "position": "QB",
+                "pro_team": "TEN",
+                "ros_projected_points": 98.8
               }
             ],
             "jason_gets": {
@@ -2681,19 +2689,19 @@
             "shape": "2-for-1",
             "jason_gives": [
               {
-                "player_id": 4360635,
-                "name": "Chig Okonkwo",
-                "position": "TE",
-                "pro_team": "WSH",
-                "ros_projected_points": 52.1
-              },
-              {
                 "player_id": 4696981,
                 "name": "Cam Skattebo",
                 "position": "RB",
                 "pro_team": "NYG",
                 "ros_projected_points": 76.0,
                 "designation": "QUESTIONABLE"
+              },
+              {
+                "player_id": 4360635,
+                "name": "Chig Okonkwo",
+                "position": "TE",
+                "pro_team": "WSH",
+                "ros_projected_points": 52.1
               }
             ],
             "jason_gets": {
@@ -2714,19 +2722,19 @@
             "shape": "2-for-1",
             "jason_gives": [
               {
-                "player_id": 4248528,
-                "name": "Christian Watson",
-                "position": "WR",
-                "pro_team": "GB",
-                "ros_projected_points": 86.4,
-                "designation": "QUESTIONABLE"
-              },
-              {
                 "player_id": 4696981,
                 "name": "Cam Skattebo",
                 "position": "RB",
                 "pro_team": "NYG",
                 "ros_projected_points": 76.0,
+                "designation": "QUESTIONABLE"
+              },
+              {
+                "player_id": 4248528,
+                "name": "Christian Watson",
+                "position": "WR",
+                "pro_team": "GB",
+                "ros_projected_points": 86.4,
                 "designation": "QUESTIONABLE"
               }
             ],
@@ -2755,19 +2763,19 @@
           "shape": "2-for-1",
           "jason_gives": [
             {
-              "player_id": 4374302,
-              "name": "Amon-Ra St. Brown",
-              "position": "WR",
-              "pro_team": "DET",
-              "ros_projected_points": 114.2
-            },
-            {
               "player_id": 4696981,
               "name": "Cam Skattebo",
               "position": "RB",
               "pro_team": "NYG",
               "ros_projected_points": 76.0,
               "designation": "QUESTIONABLE"
+            },
+            {
+              "player_id": 4374302,
+              "name": "Amon-Ra St. Brown",
+              "position": "WR",
+              "pro_team": "DET",
+              "ros_projected_points": 114.2
             }
           ],
           "jason_gets": {
@@ -2812,19 +2820,19 @@
             "shape": "2-for-1",
             "jason_gives": [
               {
-                "player_id": 4248528,
-                "name": "Christian Watson",
-                "position": "WR",
-                "pro_team": "GB",
-                "ros_projected_points": 86.4,
-                "designation": "QUESTIONABLE"
-              },
-              {
                 "player_id": 4696981,
                 "name": "Cam Skattebo",
                 "position": "RB",
                 "pro_team": "NYG",
                 "ros_projected_points": 76.0,
+                "designation": "QUESTIONABLE"
+              },
+              {
+                "player_id": 4248528,
+                "name": "Christian Watson",
+                "position": "WR",
+                "pro_team": "GB",
+                "ros_projected_points": 86.4,
                 "designation": "QUESTIONABLE"
               }
             ],
@@ -2916,19 +2924,19 @@
             "shape": "2-for-1",
             "jason_gives": [
               {
-                "player_id": 4374302,
-                "name": "Amon-Ra St. Brown",
-                "position": "WR",
-                "pro_team": "DET",
-                "ros_projected_points": 114.2
-              },
-              {
                 "player_id": 4696981,
                 "name": "Cam Skattebo",
                 "position": "RB",
                 "pro_team": "NYG",
                 "ros_projected_points": 76.0,
                 "designation": "QUESTIONABLE"
+              },
+              {
+                "player_id": 4374302,
+                "name": "Amon-Ra St. Brown",
+                "position": "WR",
+                "pro_team": "DET",
+                "ros_projected_points": 114.2
               }
             ],
             "jason_gets": {
@@ -2955,19 +2963,19 @@
           "shape": "2-for-1",
           "jason_gives": [
             {
+              "player_id": 4374302,
+              "name": "Amon-Ra St. Brown",
+              "position": "WR",
+              "pro_team": "DET",
+              "ros_projected_points": 114.2
+            },
+            {
               "player_id": 4882093,
               "name": "Bhayshul Tuten",
               "position": "RB",
               "pro_team": "JAX",
               "ros_projected_points": 84.1,
               "designation": "QUESTIONABLE"
-            },
-            {
-              "player_id": 4374302,
-              "name": "Amon-Ra St. Brown",
-              "position": "WR",
-              "pro_team": "DET",
-              "ros_projected_points": 114.2
             }
           ],
           "jason_gets": {
@@ -2981,26 +2989,26 @@
           "their_gain": 7.3,
           "frees_jason_roster_spots": 1,
           "their_roster_spots_needed": 1,
-          "their_bench_open": 1
+          "their_bench_open": 0
         },
         "other_trades": [
           {
             "shape": "2-for-1",
             "jason_gives": [
               {
-                "player_id": 4248528,
-                "name": "Christian Watson",
-                "position": "WR",
-                "pro_team": "GB",
-                "ros_projected_points": 86.4,
-                "designation": "QUESTIONABLE"
-              },
-              {
                 "player_id": 4696981,
                 "name": "Cam Skattebo",
                 "position": "RB",
                 "pro_team": "NYG",
                 "ros_projected_points": 76.0,
+                "designation": "QUESTIONABLE"
+              },
+              {
+                "player_id": 4248528,
+                "name": "Christian Watson",
+                "position": "WR",
+                "pro_team": "GB",
+                "ros_projected_points": 86.4,
                 "designation": "QUESTIONABLE"
               }
             ],
@@ -3015,7 +3023,7 @@
             "their_gain": 6.7,
             "frees_jason_roster_spots": 1,
             "their_roster_spots_needed": 1,
-            "their_bench_open": 1
+            "their_bench_open": 0
           }
         ]
       },
@@ -3028,19 +3036,19 @@
           "shape": "2-for-1",
           "jason_gives": [
             {
-              "player_id": 4882093,
-              "name": "Bhayshul Tuten",
-              "position": "RB",
-              "pro_team": "JAX",
-              "ros_projected_points": 84.1,
-              "designation": "QUESTIONABLE"
-            },
-            {
               "player_id": 4248528,
               "name": "Christian Watson",
               "position": "WR",
               "pro_team": "GB",
               "ros_projected_points": 86.4,
+              "designation": "QUESTIONABLE"
+            },
+            {
+              "player_id": 4882093,
+              "name": "Bhayshul Tuten",
+              "position": "RB",
+              "pro_team": "JAX",
+              "ros_projected_points": 84.1,
               "designation": "QUESTIONABLE"
             }
           ],
@@ -3062,19 +3070,19 @@
             "shape": "2-for-1",
             "jason_gives": [
               {
-                "player_id": 4432665,
-                "name": "Brock Bowers",
-                "position": "TE",
-                "pro_team": "LV",
-                "ros_projected_points": 79.9,
-                "designation": "QUESTIONABLE"
-              },
-              {
                 "player_id": 4696981,
                 "name": "Cam Skattebo",
                 "position": "RB",
                 "pro_team": "NYG",
                 "ros_projected_points": 76.0,
+                "designation": "QUESTIONABLE"
+              },
+              {
+                "player_id": 4432665,
+                "name": "Brock Bowers",
+                "position": "TE",
+                "pro_team": "LV",
+                "ros_projected_points": 79.9,
                 "designation": "QUESTIONABLE"
               }
             ],
