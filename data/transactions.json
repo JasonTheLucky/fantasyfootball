@@ -1,16 +1,28 @@
 {
   "counts": {
-    "total": 1261,
-    "ownership_changes": 416,
-    "executed_ownership_changes": 335,
+    "total": 1262,
+    "ownership_changes": 417,
+    "executed_ownership_changes": 336,
     "lineup_only_moves": 653,
     "draft_picks": 192,
     "pending": 0,
     "failed": 46,
-    "waiver_bids": 108,
-    "waiver_bids_won": 70
+    "waiver_bids": 109,
+    "waiver_bids_won": 71
   },
   "waiver_bids": [
+    {
+      "team_id": 7,
+      "team": "Connor\u2019s Team",
+      "bid_amount": 21,
+      "status": "EXECUTED",
+      "succeeded": true,
+      "scoring_period_id": 13,
+      "date": "2026-12-04T08:05:54.075000+00:00",
+      "players_added": [
+        14880
+      ]
+    },
     {
       "team_id": 2,
       "team": "The Bye Week Boys",
@@ -1309,6 +1321,46 @@
     }
   ],
   "executed_ownership_changes": [
+    {
+      "id": "94514da9-34ab-4bc4-864a-19cbe1de144d",
+      "type": "WAIVER",
+      "status": "EXECUTED",
+      "execution_type": "PROCESS",
+      "is_pending": false,
+      "scoring_period_id": 13,
+      "team_id": 7,
+      "team": "Connor\u2019s Team",
+      "bid_amount": 21,
+      "proposed_date": "2026-12-04T08:05:53.838000+00:00",
+      "processed_date": "2026-12-04T08:05:54.075000+00:00",
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "ADD",
+          "player_id": 14880,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 7,
+          "to_team": "Connor\u2019s Team",
+          "from_slot": null,
+          "to_slot": "QB",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        },
+        {
+          "item_type": "DROP",
+          "player_id": 4360698,
+          "from_team_id": 7,
+          "from_team": "Connor\u2019s Team",
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "QB",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
     {
       "id": "402d28cb-dbeb-4c94-b1e3-58f73044854b",
       "type": "FREEAGENT",
@@ -41583,6 +41635,46 @@
   ],
   "all_ownership_changes": [
     {
+      "id": "94514da9-34ab-4bc4-864a-19cbe1de144d",
+      "type": "WAIVER",
+      "status": "EXECUTED",
+      "execution_type": "PROCESS",
+      "is_pending": false,
+      "scoring_period_id": 13,
+      "team_id": 7,
+      "team": "Connor\u2019s Team",
+      "bid_amount": 21,
+      "proposed_date": "2026-12-04T08:05:53.838000+00:00",
+      "processed_date": "2026-12-04T08:05:54.075000+00:00",
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "ADD",
+          "player_id": 14880,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 7,
+          "to_team": "Connor\u2019s Team",
+          "from_slot": null,
+          "to_slot": "QB",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        },
+        {
+          "item_type": "DROP",
+          "player_id": 4360698,
+          "from_team_id": 7,
+          "from_team": "Connor\u2019s Team",
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "QB",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
       "id": "402d28cb-dbeb-4c94-b1e3-58f73044854b",
       "type": "FREEAGENT",
       "status": "EXECUTED",
@@ -61892,7 +61984,7 @@
     }
   ],
   "rows_per_scoring_period": {
-    "0": 65,
+    "0": 66,
     "1": 238,
     "2": 56,
     "3": 68,
@@ -61905,10 +61997,10 @@
     "10": 82,
     "11": 86,
     "12": 57,
-    "13": 65
+    "13": 66
   },
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 13,
-  "fetched_at": "2026-12-04T06:20:05.937615+00:00"
+  "fetched_at": "2026-12-04T12:17:44.936885+00:00"
 }

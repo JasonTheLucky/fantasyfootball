@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-04T06:20:17.341888+00:00` |
-| Fetched at (CT) | **Fri Dec 4, 12:20 AM CST** |
+| Fetched at (UTC) | `2026-12-04T12:17:55.708683+00:00` |
+| Fetched at (CT) | **Fri Dec 4, 6:17 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **13** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 199 |
 | Available players (FA + waivers) | 865 |
 | Players in lookup index | 1064 |
-| Fetch duration | 11.4s |
+| Fetch duration | 10.77s |
 | ESPN calls | 44 |
-| Workflow run | `47280471274` |
+| Workflow run | `47332884406` |
 
 ## Freshness and completeness gates
 
@@ -64,18 +64,18 @@
 
 | Team | Remaining | Spent | % left | Waiver rank |
 | --- | --- | --- | --- | --- |
-| Nicole's Gnarly Team | **$200** | $0 | 100.0% | 4 |
-| Commanders of Chaos | **$200** | $0 | 100.0% | 3 |
-| Auto Draft Champion | **$198** | $2 | 99.0% | 6 |
-| Kelli's Top-Notch Team | **$198** | $2 | 99.0% | 5 |
-| Giant Packer Fan | **$195** | $5 | 97.5% | 9 |
-| Connor’s Team | **$179** | $21 | 89.5% | 1 |
-| 🔥Certified Dumpster Fire 🔥 | **$171** | $29 | 85.5% | 7 |
-| Burrow's Bunch | **$144** | $56 | 72.0% | 10 |
-| The Bye Week Boys | **$51** | $149 | 25.5% | 12 |
-| From Puka with Love | **$45** | $155 | 22.5% | 11 |
-| Jason X | **$40** | $160 | 20.0% | 8 |
-| Broken Hand Club | **$25** | $175 | 12.5% | 2 |
+| Nicole's Gnarly Team | **$200** | $0 | 100.0% | 3 |
+| Commanders of Chaos | **$200** | $0 | 100.0% | 2 |
+| Auto Draft Champion | **$198** | $2 | 99.0% | 5 |
+| Kelli's Top-Notch Team | **$198** | $2 | 99.0% | 4 |
+| Giant Packer Fan | **$195** | $5 | 97.5% | 8 |
+| 🔥Certified Dumpster Fire 🔥 | **$171** | $29 | 85.5% | 6 |
+| Connor’s Team | **$158** | $42 | 79.0% | 12 |
+| Burrow's Bunch | **$144** | $56 | 72.0% | 9 |
+| The Bye Week Boys | **$51** | $149 | 25.5% | 11 |
+| From Puka with Love | **$45** | $155 | 22.5% | 10 |
+| Jason X | **$40** | $160 | 20.0% | 7 |
+| Broken Hand Club | **$25** | $175 | 12.5% | 1 |
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
@@ -145,29 +145,23 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Thu Dec 3, 6:47 PM CST`: 1 injury change(s) (0 affecting Jason X), 1 newly available, 1 claimed, 0 moved between teams.
-
-**Injury changes**
-
-| Name | From | To | Expected Return | Fantasy Team |
-| --- | --- | --- | --- | --- |
-| Matthew Stafford | - | QUESTIONABLE | Dec 13 | Commanders of Chaos |
+Compared with the snapshot taken `Fri Dec 4, 12:20 AM CST`: 0 injury change(s) (0 affecting Jason X), 1 newly available, 1 claimed, 0 moved between teams.
 
 **Newly available**
 
 | Name | Position | Pro Team | Dropped By |
 | --- | --- | --- | --- |
-| TreVeyon Henderson | RB | NE | Connor’s Team |
+| Joe Milton III | QB | PHI | Connor’s Team |
 
 **Claimed**
 
 | Name | Position | Pro Team | Added By |
 | --- | --- | --- | --- |
-| Joe Milton III | QB | PHI | Connor’s Team |
+| Kirk Cousins | QB | MIN | Connor’s Team |
 
 ## Jason X
 
-Record 7-5 · FAAB **$40** of $200 · waiver rank 8 · bench open **0** · IR open 0
+Record 7-5 · FAAB **$40** of $200 · waiver rank 7 · bench open **0** · IR open 0
 
 **This week:** vs Kelli's Top-Notch Team — projected 116.31 to 109.98 (margin 6.33), win probability 0.54. Posture: **favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
 
@@ -259,12 +253,13 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1261 total | 335 executed ownership changes | 653 lineup-only moves | 192 draft picks | 0 pending
+1262 total | 336 executed ownership changes | 653 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
 | When | Team | Type | Moves |
 | --- | --- | --- | --- |
+| 2026-12-04T08:05 | Connor’s Team | WAIVER | ADD Kirk Cousins, DROP Joe Milton III |
 | 2026-12-04T02:55 | Connor’s Team | FREEAGENT | ADD Joe Milton III |
 | 2026-12-04T02:55 | Connor’s Team | ROSTER | DROP TreVeyon Henderson |
 | 2026-12-04T00:44 | Nicole's Gnarly Team | FREEAGENT | ADD Cardinals D/ST, DROP Harrison Butker |
@@ -276,7 +271,6 @@ Most recent ownership changes:
 | 2026-12-02T18:32 | Broken Hand Club | FREEAGENT | ADD Brandon McManus, DROP Will Reichard |
 | 2026-12-02T18:31 | Broken Hand Club | FREEAGENT | ADD Bills D/ST, DROP Jaguars D/ST |
 | 2026-12-02T18:30 | Broken Hand Club | FREEAGENT | ADD Mack Hollins |
-| 2026-12-02T18:30 | Broken Hand Club | FREEAGENT | ADD Devin Singletary |
 
 ## League format
 
