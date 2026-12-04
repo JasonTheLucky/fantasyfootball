@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-04T12:17:55.708683+00:00` |
-| Fetched at (CT) | **Fri Dec 4, 6:17 AM CST** |
+| Fetched at (UTC) | `2026-12-04T18:14:31.375903+00:00` |
+| Fetched at (CT) | **Fri Dec 4, 12:14 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **13** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 199 |
 | Available players (FA + waivers) | 865 |
 | Players in lookup index | 1064 |
-| Fetch duration | 10.77s |
+| Fetch duration | 14.23s |
 | ESPN calls | 44 |
-| Workflow run | `47332884406` |
+| Workflow run | `47395526789` |
 
 ## Freshness and completeness gates
 
@@ -83,9 +83,9 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
-| Jason X | Cam Skattebo | RB | QUESTIONABLE | RB | yes |
 | Jason X | Christian Watson | WR | QUESTIONABLE | WR | yes |
 | Jason X | Brock Bowers | TE | OUT | BENCH | NO |
+| Jason X | Cam Skattebo | RB | QUESTIONABLE | BENCH | NO |
 | Jason X | Bhayshul Tuten | RB | QUESTIONABLE | BENCH | NO |
 | Jason X | Omar Cooper Jr. | WR | OUT | IR | NO |
 | The Bye Week Boys | DeVonta Smith | WR | QUESTIONABLE | WR | yes |
@@ -99,7 +99,7 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Broken Hand Club | Josh Jacobs | RB | QUESTIONABLE | RB | yes |
 | Broken Hand Club | Jordan Addison | WR | QUESTIONABLE | FLEX | yes |
 | Broken Hand Club | Malik Nabers | WR | QUESTIONABLE | WR | yes |
-| Broken Hand Club | Chimere Dike | WR | QUESTIONABLE | BENCH | NO |
+| Broken Hand Club | Chimere Dike | WR | OUT | BENCH | NO |
 | Broken Hand Club | Austin Ekeler | RB | QUESTIONABLE | BENCH | NO |
 | Broken Hand Club | Mack Hollins | WR | QUESTIONABLE | BENCH | NO |
 | Broken Hand Club | Lamar Jackson | QB | INJURY_RESERVE | IR | NO |
@@ -145,25 +145,26 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Fri Dec 4, 12:20 AM CST`: 0 injury change(s) (0 affecting Jason X), 1 newly available, 1 claimed, 0 moved between teams.
+Compared with the snapshot taken `Fri Dec 4, 6:17 AM CST`: 8 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
-**Newly available**
+**Injury changes**
 
-| Name | Position | Pro Team | Dropped By |
-| --- | --- | --- | --- |
-| Joe Milton III | QB | PHI | Connor’s Team |
-
-**Claimed**
-
-| Name | Position | Pro Team | Added By |
-| --- | --- | --- | --- |
-| Kirk Cousins | QB | MIN | Connor’s Team |
+| Name | From | To | Expected Return | Fantasy Team |
+| --- | --- | --- | --- | --- |
+| Bam Knight | DOUBTFUL | OUT | Dec 20 | - |
+| Carson Beck | DOUBTFUL | OUT | Dec 20 | - |
+| Chimere Dike | QUESTIONABLE | OUT | out for the season | Broken Hand Club |
+| Darren Waller | QUESTIONABLE | - | - | - |
+| Feleipe Franks | - | QUESTIONABLE | Dec 6 | - |
+| Jared Wayne | QUESTIONABLE | OUT | Dec 13 | - |
+| Luke McCaffrey | QUESTIONABLE | OUT | Dec 13 | - |
+| Tommy Tremble | QUESTIONABLE | - | - | - |
 
 ## Jason X
 
 Record 7-5 · FAAB **$40** of $200 · waiver rank 7 · bench open **0** · IR open 0
 
-**This week:** vs Kelli's Top-Notch Team — projected 116.31 to 109.98 (margin 6.33), win probability 0.54. Posture: **favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
+**This week:** vs Kelli's Top-Notch Team — projected 124.26 to 109.98 (margin 14.28), win probability 0.58. Posture: **favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
 
 **FAAB plan** — $40 remaining, $8 reserve, **$32 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -179,8 +180,8 @@ No open bench spot: any add needs a drop.
 | Slot | Player | Pos | Bye | Next | Proj | Status |
 | --- | --- | --- | --- | --- | --- | --- |
 | QB | Cam Ward | QB | W9 | vs WSH | 16.31 | - |
-| RB | Cam Skattebo | RB | W8 | vs SF | 0.0 | QUESTIONABLE (back Dec 6) |
 | RB | Ollie Gordon II | RB | W6 | @ DEN | 14.11 | - |
+| RB | Rico Dowdle | RB | W9 | vs HOU | 7.95 | - |
 | WR | Christian Watson | WR | W11 | @ NO | 14.48 | QUESTIONABLE (back Dec 6) |
 | WR | Amon-Ra St. Brown | WR | W6 | @ ATL | 19.41 | - |
 | TE | Chig Okonkwo | TE | W7 | @ TEN | 9.71 | - |
@@ -197,7 +198,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-106 players in this league's pool carry an NFL designation; 25 are on injured reserve (12 of them rostered). 5 affect Jason X.
+105 players in this league's pool carry an NFL designation; 25 are on injured reserve (12 of them rostered). 5 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -218,8 +219,8 @@ Jason X players with a designation:
 | --- | --- | --- | --- | --- |
 | Bhayshul Tuten | BENCH | QUESTIONABLE | Dec 6 | Ankle |
 | Brock Bowers | BENCH | QUESTIONABLE | Dec 13 | Ankle |
+| Cam Skattebo | BENCH | QUESTIONABLE | Dec 6 | Calf |
 | Omar Cooper Jr. | IR | QUESTIONABLE | Dec 13 | Ankle |
-| Cam Skattebo | RB | QUESTIONABLE | Dec 6 | Calf |
 | Christian Watson | WR | QUESTIONABLE | Dec 6 | Concussion |
 
 ## Recent form (last 3 completed games)
@@ -230,7 +231,7 @@ Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]. Ranked 212 of 212
 | --- | --- | --- | --- | --- |
 | QB | 24 | 58 | 24 | yes |
 | RB | 60 | 142 | 60 | yes |
-| WR | 60 | 211 | 60 | yes |
+| WR | 60 | 210 | 60 | yes |
 | TE | 24 | 132 | 24 | yes |
 | K | 24 | 37 | 24 | yes |
 | D/ST | 20 | 32 | 20 | yes |
@@ -253,7 +254,7 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1262 total | 336 executed ownership changes | 653 lineup-only moves | 192 draft picks | 0 pending
+1263 total | 336 executed ownership changes | 654 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
