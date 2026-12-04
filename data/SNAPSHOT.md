@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-04T00:47:27.230018+00:00` |
-| Fetched at (CT) | **Thu Dec 3, 6:47 PM CST** |
+| Fetched at (UTC) | `2026-12-04T06:20:17.341888+00:00` |
+| Fetched at (CT) | **Fri Dec 4, 12:20 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **13** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 199 |
 | Available players (FA + waivers) | 865 |
 | Players in lookup index | 1064 |
-| Fetch duration | 10.95s |
+| Fetch duration | 11.4s |
 | ESPN calls | 44 |
-| Workflow run | `47238583654` |
+| Workflow run | `47280471274` |
 
 ## Freshness and completeness gates
 
@@ -36,11 +36,11 @@
 
 | Away | Pts | Home | Pts | Final |
 | --- | --- | --- | --- | --- |
-| Kelli's Top-Notch Team | 0.0 | Jason X | 0.0 | NO |
-| Burrow's Bunch | 0.0 | The Bye Week Boys | 0.0 | NO |
-| Giant Packer Fan | 0.0 | 🔥Certified Dumpster Fire 🔥 | 0.0 | NO |
-| Broken Hand Club | 0.0 | Connor’s Team | 0.0 | NO |
-| Nicole's Gnarly Team | 0.0 | Commanders of Chaos | 0.0 | NO |
+| Kelli's Top-Notch Team | 9.0 | Jason X | 0.0 | NO |
+| Burrow's Bunch | 19.0 | The Bye Week Boys | 0.0 | NO |
+| Giant Packer Fan | 6.4 | 🔥Certified Dumpster Fire 🔥 | 6.5 | NO |
+| Broken Hand Club | 3.0 | Connor’s Team | 0.0 | NO |
+| Nicole's Gnarly Team | 15.0 | Commanders of Chaos | 19.44 | NO |
 | Auto Draft Champion | 0.0 | From Puka with Love | 0.0 | NO |
 
 ## Rosters
@@ -109,14 +109,13 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | From Puka with Love | Deebo Samuel Sr. | WR | QUESTIONABLE | FLEX | yes |
 | From Puka with Love | Antonio Williams | WR | OUT | BENCH | NO |
 | From Puka with Love | Romeo Doubs | WR | INJURY_RESERVE | IR | NO |
-| Connor’s Team | Drake Maye | QB | OUT | QB | yes |
-| Connor’s Team | Kenny Gainwell | RB | INJURY_RESERVE | FLEX | yes |
 | Connor’s Team | Carnell Tate | WR | QUESTIONABLE | WR | yes |
 | Connor’s Team | Matthew Golden | WR | QUESTIONABLE | WR | yes |
 | Connor’s Team | A.J. Brown | WR | INJURY_RESERVE | BENCH | NO |
 | Connor’s Team | Davante Adams | WR | INJURY_RESERVE | BENCH | NO |
-| Connor’s Team | TreVeyon Henderson | RB | INJURY_RESERVE | BENCH | NO |
+| Connor’s Team | Drake Maye | QB | OUT | BENCH | NO |
 | Connor’s Team | Alec Pierce | WR | INJURY_RESERVE | BENCH | NO |
+| Connor’s Team | Kenny Gainwell | RB | INJURY_RESERVE | IR | NO |
 | Giant Packer Fan | Denzel Boston | WR | QUESTIONABLE | BENCH | NO |
 | Nicole's Gnarly Team | Mike Evans | WR | QUESTIONABLE | FLEX | yes |
 | Nicole's Gnarly Team | RJ Harvey | RB | INJURY_RESERVE | BENCH | NO |
@@ -131,6 +130,7 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | 🔥Certified Dumpster Fire 🔥 | David Montgomery | RB | QUESTIONABLE | BENCH | NO |
 | 🔥Certified Dumpster Fire 🔥 | Jalen McMillan | WR | INJURY_RESERVE | IR | NO |
 | Commanders of Chaos | Harold Fannin Jr. | TE | QUESTIONABLE | TE | yes |
+| Commanders of Chaos | Matthew Stafford | QB | QUESTIONABLE | QB | yes |
 | Commanders of Chaos | Jadarian Price | RB | QUESTIONABLE | BENCH | NO |
 | Commanders of Chaos | Jakobi Meyers | WR | QUESTIONABLE | BENCH | NO |
 | Commanders of Chaos | Dallas Goedert | TE | DOUBTFUL | BENCH | NO |
@@ -139,48 +139,37 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 
 | D/ST | K | QB | RB | TE | WR | Total |
 | --- | --- | --- | --- | --- | --- | --- |
-| 14 | 43 | 111 | 189 | 186 | 322 | 865 |
+| 14 | 43 | 110 | 190 | 186 | 322 | 865 |
 
 This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Availability is never inferred from a player's absence from the rosters above.
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Thu Dec 3, 12:17 PM CST`: 16 injury change(s) (1 affecting Jason X), 1 newly available, 1 claimed, 0 moved between teams.
+Compared with the snapshot taken `Thu Dec 3, 6:47 PM CST`: 1 injury change(s) (0 affecting Jason X), 1 newly available, 1 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| **Ollie Gordon II** | QUESTIONABLE | - | - | Jason X |
-| Cooper Kupp | - | QUESTIONABLE | Dec 7 | - |
-| DK Metcalf | - | QUESTIONABLE | Dec 6 | 🔥Certified Dumpster Fire 🔥 |
-| Garrett Nussmeier | - | INACTIVE | Dec 13 | - |
-| Harrison Butker | - | INACTIVE | Dec 13 | - |
-| Jadarian Price | - | QUESTIONABLE | Dec 7 | Commanders of Chaos |
-| James Cook III | - | QUESTIONABLE | Dec 6 | Kelli's Top-Notch Team |
-| Jeremiyah Love | IR | IR-R | Dec 20 | The Bye Week Boys |
-| Joe Burrow | QUESTIONABLE | - | - | Burrow's Bunch |
-| Jonnu Smith | - | QUESTIONABLE | Dec 6 | - |
-| KaVontae Turpin | - | QUESTIONABLE | Dec 7 | - |
-| Michael Pittman Jr. | - | QUESTIONABLE | Dec 6 | - |
+| Matthew Stafford | - | QUESTIONABLE | Dec 13 | Commanders of Chaos |
 
 **Newly available**
 
 | Name | Position | Pro Team | Dropped By |
 | --- | --- | --- | --- |
-| Harrison Butker | K | KC | Nicole's Gnarly Team |
+| TreVeyon Henderson | RB | NE | Connor’s Team |
 
 **Claimed**
 
 | Name | Position | Pro Team | Added By |
 | --- | --- | --- | --- |
-| Cardinals D/ST | D/ST | ARI | Nicole's Gnarly Team |
+| Joe Milton III | QB | PHI | Connor’s Team |
 
 ## Jason X
 
 Record 7-5 · FAAB **$40** of $200 · waiver rank 8 · bench open **0** · IR open 0
 
-**This week:** vs Kelli's Top-Notch Team — projected 116.31 to 108.55 (margin 7.76), win probability 0.54. Posture: **favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
+**This week:** vs Kelli's Top-Notch Team — projected 116.31 to 109.98 (margin 6.33), win probability 0.54. Posture: **favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
 
 **FAAB plan** — $40 remaining, $8 reserve, **$32 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -214,7 +203,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-105 players in this league's pool carry an NFL designation; 25 are on injured reserve (13 of them rostered). 5 affect Jason X.
+106 players in this league's pool carry an NFL designation; 25 are on injured reserve (12 of them rostered). 5 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -223,13 +212,11 @@ No open bench spot: any add needs a drop.
 | A.J. Brown | Connor’s Team | 2026-12-27 |
 | Alec Pierce | Connor’s Team | 2027-01-10 |
 | Davante Adams | Connor’s Team | 2026-12-13 |
-| Kenny Gainwell | Connor’s Team | 2027-01-03 |
 | RJ Harvey | Nicole's Gnarly Team | 2026-12-06 |
 | Tank Bigsby | The Bye Week Boys | 2026-12-06 |
-| TreVeyon Henderson | Connor’s Team | 2026-12-21 |
 | Tyrone Tracy Jr. | The Bye Week Boys | 2026-12-06 |
 
-**In a fantasy IR slot without an NFL IR designation:** Omar Cooper Jr. (Jason X), Travis Etienne Jr. (Connor’s Team).
+**In a fantasy IR slot without an NFL IR designation:** Omar Cooper Jr. (Jason X).
 
 Jason X players with a designation:
 
@@ -249,7 +236,7 @@ Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]. Ranked 212 of 212
 | --- | --- | --- | --- | --- |
 | QB | 24 | 58 | 24 | yes |
 | RB | 60 | 142 | 60 | yes |
-| WR | 60 | 210 | 60 | yes |
+| WR | 60 | 211 | 60 | yes |
 | TE | 24 | 132 | 24 | yes |
 | K | 24 | 37 | 24 | yes |
 | D/ST | 20 | 32 | 20 | yes |
@@ -272,12 +259,14 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1255 total | 333 executed ownership changes | 649 lineup-only moves | 192 draft picks | 0 pending
+1261 total | 335 executed ownership changes | 653 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
 | When | Team | Type | Moves |
 | --- | --- | --- | --- |
+| 2026-12-04T02:55 | Connor’s Team | FREEAGENT | ADD Joe Milton III |
+| 2026-12-04T02:55 | Connor’s Team | ROSTER | DROP TreVeyon Henderson |
 | 2026-12-04T00:44 | Nicole's Gnarly Team | FREEAGENT | ADD Cardinals D/ST, DROP Harrison Butker |
 | 2026-12-03T18:12 | Jason X | FREEAGENT | ADD Ameer Abdullah, DROP Treylon Burks |
 | 2026-12-03T14:45 | From Puka with Love | FREEAGENT | ADD Packers D/ST |
@@ -288,8 +277,6 @@ Most recent ownership changes:
 | 2026-12-02T18:31 | Broken Hand Club | FREEAGENT | ADD Bills D/ST, DROP Jaguars D/ST |
 | 2026-12-02T18:30 | Broken Hand Club | FREEAGENT | ADD Mack Hollins |
 | 2026-12-02T18:30 | Broken Hand Club | FREEAGENT | ADD Devin Singletary |
-| 2026-12-02T18:29 | Broken Hand Club | ROSTER | DROP Malik Washington |
-| 2026-12-02T18:28 | Broken Hand Club | ROSTER | DROP Kimani Vidal |
 
 ## League format
 

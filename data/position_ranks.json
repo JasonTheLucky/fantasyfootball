@@ -3,7 +3,7 @@
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 13,
-  "fetched_at": "2026-12-04T00:47:16.284838+00:00",
+  "fetched_at": "2026-12-04T06:20:05.937615+00:00",
   "complete": true,
   "team_count": 12,
   "positions": [
@@ -173,7 +173,7 @@
       "faab_remaining": 198,
       "waiver_rank": 6,
       "ranks": {
-        "QB": 11,
+        "QB": 12,
         "RB": 4,
         "WR": 12,
         "TE": 5,
@@ -309,7 +309,7 @@
       "faab_remaining": 179,
       "waiver_rank": 1,
       "ranks": {
-        "QB": 12,
+        "QB": 11,
         "RB": 11,
         "WR": 4,
         "TE": 11,
@@ -335,7 +335,7 @@
     "D/ST": "Giant Packer Fan"
   },
   "laggards": {
-    "QB": "Connor\u2019s Team",
+    "QB": "Auto Draft Champion",
     "RB": "The Bye Week Boys",
     "WR": "Auto Draft Champion",
     "TE": "The Bye Week Boys",
@@ -525,6 +525,7 @@
             "position": "QB",
             "pro_team": "LAR",
             "ros_projected_points": 83.5,
+            "designation": "QUESTIONABLE",
             "weight": 0.2
           }
         ]
@@ -576,6 +577,33 @@
       },
       {
         "rank": 11,
+        "team_id": 7,
+        "team_name": "Connor\u2019s Team",
+        "is_jason_x": false,
+        "score": 86.7,
+        "depth_score": 0.0,
+        "players": [
+          {
+            "player_id": 4360698,
+            "name": "Joe Milton III",
+            "position": "QB",
+            "pro_team": "PHI",
+            "ros_projected_points": 86.7,
+            "weight": 1.0
+          },
+          {
+            "player_id": 4431452,
+            "name": "Drake Maye",
+            "position": "QB",
+            "pro_team": "NE",
+            "ros_projected_points": 0.0,
+            "designation": "OUT",
+            "weight": 0.2
+          }
+        ]
+      },
+      {
+        "rank": 12,
         "team_id": 3,
         "team_name": "Auto Draft Champion",
         "is_jason_x": false,
@@ -597,25 +625,6 @@
             "pro_team": "MIN",
             "ros_projected_points": 0.0,
             "weight": 0.2
-          }
-        ]
-      },
-      {
-        "rank": 12,
-        "team_id": 7,
-        "team_name": "Connor\u2019s Team",
-        "is_jason_x": false,
-        "score": 0.0,
-        "depth_score": 0.0,
-        "players": [
-          {
-            "player_id": 4431452,
-            "name": "Drake Maye",
-            "position": "QB",
-            "pro_team": "NE",
-            "ros_projected_points": 0.0,
-            "designation": "OUT",
-            "weight": 1.0
           }
         ]
       }
@@ -2548,111 +2557,6 @@
     ],
     "partners": [
       {
-        "team_id": 7,
-        "team_name": "Connor\u2019s Team",
-        "mutual": true,
-        "mutual_trades_found": 4,
-        "best_trade": {
-          "shape": "2-for-1",
-          "jason_gives": [
-            {
-              "player_id": 4248528,
-              "name": "Christian Watson",
-              "position": "WR",
-              "pro_team": "GB",
-              "ros_projected_points": 86.4,
-              "designation": "QUESTIONABLE"
-            },
-            {
-              "player_id": 4688380,
-              "name": "Cam Ward",
-              "position": "QB",
-              "pro_team": "TEN",
-              "ros_projected_points": 98.8
-            }
-          ],
-          "jason_gets": {
-            "player_id": 4701936,
-            "name": "Matthew Golden",
-            "position": "WR",
-            "pro_team": "GB",
-            "ros_projected_points": 103.9,
-            "designation": "QUESTIONABLE"
-          },
-          "jason_gain": 17.5,
-          "their_gain": 81.3,
-          "frees_jason_roster_spots": 1,
-          "their_roster_spots_needed": 1,
-          "their_bench_open": 0
-        },
-        "other_trades": [
-          {
-            "shape": "2-for-1",
-            "jason_gives": [
-              {
-                "player_id": 4688380,
-                "name": "Cam Ward",
-                "position": "QB",
-                "pro_team": "TEN",
-                "ros_projected_points": 98.8
-              },
-              {
-                "player_id": 4869645,
-                "name": "Caleb Douglas",
-                "position": "WR",
-                "pro_team": "MIA",
-                "ros_projected_points": 62.8
-              }
-            ],
-            "jason_gets": {
-              "player_id": 4701936,
-              "name": "Matthew Golden",
-              "position": "WR",
-              "pro_team": "GB",
-              "ros_projected_points": 103.9,
-              "designation": "QUESTIONABLE"
-            },
-            "jason_gain": 17.5,
-            "their_gain": 57.7,
-            "frees_jason_roster_spots": 1,
-            "their_roster_spots_needed": 1,
-            "their_bench_open": 0
-          },
-          {
-            "shape": "2-for-1",
-            "jason_gives": [
-              {
-                "player_id": 4360635,
-                "name": "Chig Okonkwo",
-                "position": "TE",
-                "pro_team": "WSH",
-                "ros_projected_points": 52.1
-              },
-              {
-                "player_id": 4688380,
-                "name": "Cam Ward",
-                "position": "QB",
-                "pro_team": "TEN",
-                "ros_projected_points": 98.8
-              }
-            ],
-            "jason_gets": {
-              "player_id": 4701936,
-              "name": "Matthew Golden",
-              "position": "WR",
-              "pro_team": "GB",
-              "ros_projected_points": 103.9,
-              "designation": "QUESTIONABLE"
-            },
-            "jason_gain": 17.5,
-            "their_gain": 56.2,
-            "frees_jason_roster_spots": 1,
-            "their_roster_spots_needed": 1,
-            "their_bench_open": 0
-          }
-        ]
-      },
-      {
         "team_id": 2,
         "team_name": "The Bye Week Boys",
         "mutual": true,
@@ -2838,6 +2742,14 @@
       {
         "team_id": 6,
         "team_name": "From Puka with Love",
+        "mutual": false,
+        "mutual_trades_found": 0,
+        "best_trade": null,
+        "other_trades": []
+      },
+      {
+        "team_id": 7,
+        "team_name": "Connor\u2019s Team",
         "mutual": false,
         "mutual_trades_found": 0,
         "best_trade": null,
