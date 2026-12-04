@@ -49,7 +49,7 @@
   "counts": {
     "QB": {
       "limit": 24,
-      "qualifying": 59,
+      "qualifying": 58,
       "ranked": 24,
       "sufficient": true,
       "weeks_used": [
@@ -183,7 +183,7 @@
   "diagnostics": {
     "players_seen": 1064,
     "weekly_values_collected": 5486,
-    "excluded_out_for_season": 2,
+    "excluded_out_for_season": 3,
     "espn_requests": 26,
     "page_size": 1000,
     "invalid_values": 0,
@@ -194,6 +194,13 @@
     {
       "player_id": 3122840,
       "name": "Deshaun Watson",
+      "position": "QB",
+      "designation": "IR",
+      "expected_return": "2027-02-15"
+    },
+    {
+      "player_id": 3924327,
+      "name": "Drew Lock",
       "position": "QB",
       "designation": "IR",
       "expected_return": "2027-02-15"
@@ -239,7 +246,6 @@
       12483,
       4360423,
       14880,
-      3924327,
       4685201,
       4426338,
       4038524,
@@ -925,16 +931,7 @@
         "owner_label": "Burrow's Bunch",
         "owner_team_id": 5,
         "fantasy_status": "ROSTERED",
-        "is_jason_x": false,
-        "injury": {
-          "designation": "QUESTIONABLE",
-          "nfl_status": "Questionable",
-          "on_nfl_ir": false,
-          "expected_return": "2026-12-06",
-          "expected_return_label": "Dec 6",
-          "injury_type": "Ankle"
-        },
-        "on_nfl_ir": false
+        "is_jason_x": false
       },
       {
         "player_id": 3139477,
@@ -1831,7 +1828,16 @@
         "owner_label": "Kelli's Top-Notch Team",
         "owner_team_id": 10,
         "fantasy_status": "ROSTERED",
-        "is_jason_x": false
+        "is_jason_x": false,
+        "injury": {
+          "designation": "QUESTIONABLE",
+          "nfl_status": "Questionable",
+          "on_nfl_ir": false,
+          "expected_return": "2026-12-06",
+          "expected_return_label": "Dec 6",
+          "injury_type": "Illness"
+        },
+        "on_nfl_ir": false
       },
       {
         "player_id": 4567048,
@@ -2176,16 +2182,7 @@
         "owner_label": "Jason X",
         "owner_team_id": 1,
         "fantasy_status": "ROSTERED",
-        "is_jason_x": true,
-        "injury": {
-          "designation": "QUESTIONABLE",
-          "nfl_status": "Questionable",
-          "on_nfl_ir": false,
-          "expected_return": "2026-12-06",
-          "expected_return_label": "Dec 6",
-          "injury_type": "Ankle"
-        },
-        "on_nfl_ir": false
+        "is_jason_x": true
       },
       {
         "player_id": 4038441,
@@ -2641,7 +2638,16 @@
         "owner_label": "Commanders of Chaos",
         "owner_team_id": 12,
         "fantasy_status": "ROSTERED",
-        "is_jason_x": false
+        "is_jason_x": false,
+        "injury": {
+          "designation": "QUESTIONABLE",
+          "nfl_status": "Questionable",
+          "on_nfl_ir": false,
+          "expected_return": "2026-12-07",
+          "expected_return_label": "Dec 7",
+          "injury_type": "Knee"
+        },
+        "on_nfl_ir": false
       },
       {
         "player_id": 4362619,
@@ -4811,7 +4817,16 @@
         "owner_label": "FREE AGENT",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
-        "is_jason_x": false
+        "is_jason_x": false,
+        "injury": {
+          "designation": "QUESTIONABLE",
+          "nfl_status": "Questionable",
+          "on_nfl_ir": false,
+          "expected_return": "2026-12-07",
+          "expected_return_label": "Dec 7",
+          "injury_type": "Hip"
+        },
+        "on_nfl_ir": false
       },
       {
         "player_id": 5220680,
@@ -5016,7 +5031,16 @@
         "owner_label": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
         "owner_team_id": 11,
         "fantasy_status": "ROSTERED",
-        "is_jason_x": false
+        "is_jason_x": false,
+        "injury": {
+          "designation": "QUESTIONABLE",
+          "nfl_status": "Questionable",
+          "on_nfl_ir": false,
+          "expected_return": "2026-12-06",
+          "expected_return_label": "Dec 6",
+          "injury_type": "Groin"
+        },
+        "on_nfl_ir": false
       },
       {
         "player_id": 4428331,
@@ -5688,7 +5712,16 @@
         "owner_label": "FREE AGENT",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
-        "is_jason_x": false
+        "is_jason_x": false,
+        "injury": {
+          "designation": "QUESTIONABLE",
+          "nfl_status": "Questionable",
+          "on_nfl_ir": false,
+          "expected_return": "2026-12-06",
+          "expected_return_label": "Dec 6",
+          "injury_type": "Illness"
+        },
+        "on_nfl_ir": false
       },
       {
         "player_id": 4367209,
@@ -7173,5 +7206,5 @@
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 13,
-  "fetched_at": "2026-12-03T18:17:13.896874+00:00"
+  "fetched_at": "2026-12-04T00:47:16.284838+00:00"
 }
