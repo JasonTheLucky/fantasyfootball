@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-05T12:15:52.850675+00:00` |
-| Fetched at (CT) | **Sat Dec 5, 6:15 AM CST** |
+| Fetched at (UTC) | `2026-12-05T18:13:25.477709+00:00` |
+| Fetched at (CT) | **Sat Dec 5, 12:13 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **13** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 199 |
 | Available players (FA + waivers) | 865 |
 | Players in lookup index | 1064 |
-| Fetch duration | 10.98s |
+| Fetch duration | 10.82s |
 | ESPN calls | 44 |
-| Workflow run | `47518674714` |
+| Workflow run | `47552372032` |
 
 ## Freshness and completeness gates
 
@@ -135,25 +135,25 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Sat Dec 5, 12:18 AM CST`: 0 injury change(s) (0 affecting Jason X), 1 newly available, 1 claimed, 0 moved between teams.
+Compared with the snapshot taken `Sat Dec 5, 6:15 AM CST`: 0 injury change(s) (0 affecting Jason X), 1 newly available, 1 claimed, 0 moved between teams.
 
 **Newly available**
 
 | Name | Position | Pro Team | Dropped By |
 | --- | --- | --- | --- |
-| Greg Desrosiers Jr. | RB | NYG | The Bye Week Boys |
+| Will Shipley | RB | PHI | The Bye Week Boys |
 
 **Claimed**
 
 | Name | Position | Pro Team | Added By |
 | --- | --- | --- | --- |
-| Joe Milton III | QB | PHI | The Bye Week Boys |
+| Sean Tucker | RB | TB | The Bye Week Boys |
 
 ## Jason X
 
 Record 7-5 · FAAB **$40** of $200 · waiver rank 7 · bench open **0** · IR open 0
 
-**This week:** vs Kelli's Top-Notch Team — projected 124.93 to 113.48 (margin 11.45), win probability 0.56. Posture: **favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
+**This week:** vs Kelli's Top-Notch Team — projected 123.31 to 113.43 (margin 9.88), win probability 0.55. Posture: **favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
 
 **FAAB plan** — $40 remaining, $8 reserve, **$32 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -168,15 +168,15 @@ No open bench spot: any add needs a drop.
 
 | Slot | Player | Pos | Bye | Next | Proj | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| QB | Cam Ward | QB | W9 | vs WSH | 16.55 | - |
+| QB | Cam Ward | QB | W9 | vs WSH | 15.52 | - |
 | RB | Ollie Gordon II | RB | W6 | @ DEN | 14.11 | - |
 | RB | Rico Dowdle | RB | W9 | vs HOU | 7.95 | - |
 | WR | Christian Watson | WR | W11 | @ NO | 15.21 | QUESTIONABLE (back Dec 6) |
 | WR | Amon-Ra St. Brown | WR | W6 | @ ATL | 19.42 | - |
-| TE | Chig Okonkwo | TE | W7 | @ TEN | 9.61 | - |
+| TE | Chig Okonkwo | TE | W7 | @ TEN | 9.07 | - |
 | FLEX | Jaxon Smith-Njigba | WR | W11 | vs DAL | 25.79 | - |
 | K | Chase McLaughlin | K | W10 | vs LAC | 9.13 | - |
-| D/ST | Buccaneers D/ST | D/ST | W10 | vs LAC | 7.17 | - |
+| D/ST | Buccaneers D/ST | D/ST | W10 | vs LAC | 7.11 | - |
 
 ## Upcoming NFL byes
 
@@ -216,7 +216,7 @@ Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]. Ranked 212 of 212
 
 | Pos | Limit | Qualifying | Ranked | At limit |
 | --- | --- | --- | --- | --- |
-| QB | 24 | 57 | 24 | yes |
+| QB | 24 | 58 | 24 | yes |
 | RB | 60 | 142 | 60 | yes |
 | WR | 60 | 210 | 60 | yes |
 | TE | 24 | 132 | 24 | yes |
@@ -241,12 +241,13 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1268 total | 339 executed ownership changes | 656 lineup-only moves | 192 draft picks | 0 pending
+1269 total | 340 executed ownership changes | 656 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
 | When | Team | Type | Moves |
 | --- | --- | --- | --- |
+| 2026-12-05T15:06 | The Bye Week Boys | FREEAGENT | ADD Sean Tucker, DROP Will Shipley |
 | 2026-12-05T08:24 | The Bye Week Boys | WAIVER | ADD Joe Milton III, DROP Greg Desrosiers Jr. |
 | 2026-12-04T21:49 | The Bye Week Boys | FREEAGENT | ADD Greg Desrosiers Jr., DROP Tyrone Tracy Jr. |
 | 2026-12-04T21:15 | Broken Hand Club | FREEAGENT | ADD Elic Ayomanor, DROP Chimere Dike |
@@ -258,7 +259,6 @@ Most recent ownership changes:
 | 2026-12-03T14:45 | From Puka with Love | FREEAGENT | ADD Packers D/ST |
 | 2026-12-03T01:21 | Kelli's Top-Notch Team | FREEAGENT | ADD Justin Tucker, DROP AJ Barner |
 | 2026-12-02T19:21 | The Bye Week Boys | FREEAGENT | ADD Jonathon Brooks, DROP Bam Knight |
-| 2026-12-02T19:02 | Auto Draft Champion | FREEAGENT | ADD Sam Darnold |
 
 ## League format
 
