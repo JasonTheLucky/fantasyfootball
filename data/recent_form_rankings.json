@@ -50,12 +50,10 @@
   "counts": {
     "QB": {
       "limit": 24,
-      "qualifying": 58,
+      "qualifying": 57,
       "ranked": 24,
       "sufficient": true,
       "weeks_used": [
-        3,
-        4,
         5,
         7,
         8,
@@ -190,7 +188,7 @@
   "diagnostics": {
     "players_seen": 1064,
     "weekly_values_collected": 5517,
-    "excluded_out_for_season": 4,
+    "excluded_out_for_season": 6,
     "espn_requests": 26,
     "page_size": 1000,
     "invalid_values": 0,
@@ -209,6 +207,20 @@
       "player_id": 3924327,
       "name": "Drew Lock",
       "position": "QB",
+      "designation": "IR",
+      "expected_return": "2027-02-15"
+    },
+    {
+      "player_id": 4040715,
+      "name": "Jalen Hurts",
+      "position": "QB",
+      "designation": "IR",
+      "expected_return": "2027-02-15"
+    },
+    {
+      "player_id": 4240603,
+      "name": "Malik Davis",
+      "position": "RB",
       "designation": "IR",
       "expected_return": "2027-02-15"
     },
@@ -251,7 +263,6 @@
       4426348,
       4431452,
       3052587,
-      4040715,
       15864,
       3918298,
       3916387,
@@ -1516,34 +1527,6 @@
         "is_jason_x": false
       },
       {
-        "player_id": 4040715,
-        "name": "Jalen Hurts",
-        "position": "QB",
-        "pro_team": "PHI",
-        "games": [
-          {
-            "scoring_period_id": 3,
-            "points": 12.62
-          },
-          {
-            "scoring_period_id": 4,
-            "points": 13.52
-          },
-          {
-            "scoring_period_id": 5,
-            "points": 15.0
-          }
-        ],
-        "avg_3_game_exact": 13.713333333333333,
-        "avg_3_game": 13.713333,
-        "avg_3_game_display": "13.71",
-        "rank": 23,
-        "owner_label": "FREE AGENT",
-        "owner_team_id": null,
-        "fantasy_status": "AVAILABLE",
-        "is_jason_x": false
-      },
-      {
         "player_id": 15864,
         "name": "Geno Smith",
         "position": "QB",
@@ -1565,10 +1548,38 @@
         "avg_3_game_exact": 13.626666666666667,
         "avg_3_game": 13.626667,
         "avg_3_game_display": "13.63",
-        "rank": 24,
+        "rank": 23,
         "owner_label": "FREE AGENT",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 3918298,
+        "name": "Josh Allen",
+        "position": "QB",
+        "pro_team": "BUF",
+        "games": [
+          {
+            "scoring_period_id": 10,
+            "points": 22.34
+          },
+          {
+            "scoring_period_id": 11,
+            "points": 14.16
+          },
+          {
+            "scoring_period_id": 12,
+            "points": 3.54
+          }
+        ],
+        "avg_3_game_exact": 13.346666666666666,
+        "avg_3_game": 13.346667,
+        "avg_3_game_display": "13.35",
+        "rank": 24,
+        "owner_label": "Giant Packer Fan",
+        "owner_team_id": 8,
+        "fantasy_status": "ROSTERED",
         "is_jason_x": false
       }
     ],
@@ -4451,16 +4462,7 @@
         "owner_label": "Connor\u2019s Team",
         "owner_team_id": 7,
         "fantasy_status": "ROSTERED",
-        "is_jason_x": false,
-        "injury": {
-          "designation": "IR",
-          "nfl_status": "Injured Reserve",
-          "on_nfl_ir": true,
-          "expected_return": "2026-12-13",
-          "expected_return_label": "Dec 13",
-          "injury_type": "Hamstring"
-        },
-        "on_nfl_ir": true
+        "is_jason_x": false
       },
       {
         "player_id": 4569618,
@@ -7130,5 +7132,5 @@
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 13,
-  "fetched_at": "2026-12-05T00:29:50.867031+00:00"
+  "fetched_at": "2026-12-05T06:18:09.183188+00:00"
 }

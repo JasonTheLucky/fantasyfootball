@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-05T00:30:02.096323+00:00` |
-| Fetched at (CT) | **Fri Dec 4, 6:30 PM CST** |
+| Fetched at (UTC) | `2026-12-05T06:18:22.003659+00:00` |
+| Fetched at (CT) | **Sat Dec 5, 12:18 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **13** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 199 |
 | Available players (FA + waivers) | 865 |
 | Players in lookup index | 1064 |
-| Fetch duration | 11.23s |
+| Fetch duration | 12.82s |
 | ESPN calls | 44 |
-| Workflow run | `47454762940` |
+| Workflow run | `47488201562` |
 
 ## Freshness and completeness gates
 
@@ -135,38 +135,17 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Fri Dec 4, 12:14 PM CST`: 41 injury change(s) (2 affecting Jason X), 2 newly available, 2 claimed, 0 moved between teams.
+Compared with the snapshot taken `Fri Dec 4, 6:30 PM CST`: 5 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| **Bhayshul Tuten** | QUESTIONABLE | OUT | Dec 14 | Jason X |
-| **Cam Skattebo** | QUESTIONABLE | OUT | Dec 13 | Jason X |
-| Austin Ekeler | QUESTIONABLE | - | - | Broken Hand Club |
-| Brenen Thompson | QUESTIONABLE | OUT | Dec 13 | - |
-| Brenton Strange | QUESTIONABLE | OUT | Dec 14 | Burrow's Bunch |
-| Brevin Jordan | QUESTIONABLE | - | - | - |
-| Camden Brown | - | QUESTIONABLE | Dec 7 | - |
-| DK Metcalf | QUESTIONABLE | - | - | 🔥Certified Dumpster Fire 🔥 |
-| Dallas Goedert | DOUBTFUL | OUT | Dec 13 | Commanders of Chaos |
-| David Montgomery | QUESTIONABLE | - | - | 🔥Certified Dumpster Fire 🔥 |
-| Deebo Samuel Sr. | QUESTIONABLE | OUT | Dec 13 | From Puka with Love |
-| Derius Davis | QUESTIONABLE | OUT | Dec 13 | - |
-
-**Newly available**
-
-| Name | Position | Pro Team | Dropped By |
-| --- | --- | --- | --- |
-| Chimere Dike | WR | TEN | Broken Hand Club |
-| Tyrone Tracy Jr. | RB | NYG | The Bye Week Boys |
-
-**Claimed**
-
-| Name | Position | Pro Team | Added By |
-| --- | --- | --- | --- |
-| Elic Ayomanor | WR | TEN | Broken Hand Club |
-| Greg Desrosiers Jr. | RB | NYG | The Bye Week Boys |
+| Davante Adams | IR | - | - | Connor’s Team |
+| Davis Allen | IR | - | - | - |
+| Jalen Hurts | - | IR | out for the season | - |
+| LaJohntay Wester | OUT | - | - | - |
+| Malik Davis | - | IR | out for the season | - |
 
 ## Jason X
 
@@ -206,7 +185,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-90 players in this league's pool carry an NFL designation; 26 are on injured reserve (11 of them rostered). 5 affect Jason X.
+89 players in this league's pool carry an NFL designation; 26 are on injured reserve (10 of them rostered). 5 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -214,7 +193,6 @@ No open bench spot: any add needs a drop.
 | --- | --- | --- |
 | A.J. Brown | Connor’s Team | 2026-12-27 |
 | Alec Pierce | Connor’s Team | 2027-01-10 |
-| Davante Adams | Connor’s Team | 2026-12-13 |
 | RJ Harvey | Nicole's Gnarly Team | 2026-12-06 |
 | Tank Bigsby | The Bye Week Boys | 2026-12-06 |
 
@@ -236,7 +214,7 @@ Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]. Ranked 212 of 212
 
 | Pos | Limit | Qualifying | Ranked | At limit |
 | --- | --- | --- | --- | --- |
-| QB | 24 | 58 | 24 | yes |
+| QB | 24 | 57 | 24 | yes |
 | RB | 60 | 142 | 60 | yes |
 | WR | 60 | 210 | 60 | yes |
 | TE | 24 | 132 | 24 | yes |
