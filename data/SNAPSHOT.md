@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-05T06:18:22.003659+00:00` |
-| Fetched at (CT) | **Sat Dec 5, 12:18 AM CST** |
+| Fetched at (UTC) | `2026-12-05T12:15:52.850675+00:00` |
+| Fetched at (CT) | **Sat Dec 5, 6:15 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **13** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 199 |
 | Available players (FA + waivers) | 865 |
 | Players in lookup index | 1064 |
-| Fetch duration | 12.82s |
+| Fetch duration | 10.98s |
 | ESPN calls | 44 |
-| Workflow run | `47488201562` |
+| Workflow run | `47518674714` |
 
 ## Freshness and completeness gates
 
@@ -70,9 +70,9 @@
 | Kelli's Top-Notch Team | **$198** | $2 | 99.0% | 4 |
 | Giant Packer Fan | **$195** | $5 | 97.5% | 8 |
 | 🔥Certified Dumpster Fire 🔥 | **$171** | $29 | 85.5% | 6 |
-| Connor’s Team | **$158** | $42 | 79.0% | 12 |
+| Connor’s Team | **$158** | $42 | 79.0% | 11 |
 | Burrow's Bunch | **$144** | $56 | 72.0% | 9 |
-| The Bye Week Boys | **$51** | $149 | 25.5% | 11 |
+| The Bye Week Boys | **$51** | $149 | 25.5% | 12 |
 | From Puka with Love | **$45** | $155 | 22.5% | 10 |
 | Jason X | **$40** | $160 | 20.0% | 7 |
 | Broken Hand Club | **$25** | $175 | 12.5% | 1 |
@@ -129,23 +129,25 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 
 | D/ST | K | QB | RB | TE | WR | Total |
 | --- | --- | --- | --- | --- | --- | --- |
-| 14 | 43 | 110 | 190 | 186 | 322 | 865 |
+| 14 | 43 | 109 | 191 | 186 | 322 | 865 |
 
 This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Availability is never inferred from a player's absence from the rosters above.
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Fri Dec 4, 6:30 PM CST`: 5 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Sat Dec 5, 12:18 AM CST`: 0 injury change(s) (0 affecting Jason X), 1 newly available, 1 claimed, 0 moved between teams.
 
-**Injury changes**
+**Newly available**
 
-| Name | From | To | Expected Return | Fantasy Team |
-| --- | --- | --- | --- | --- |
-| Davante Adams | IR | - | - | Connor’s Team |
-| Davis Allen | IR | - | - | - |
-| Jalen Hurts | - | IR | out for the season | - |
-| LaJohntay Wester | OUT | - | - | - |
-| Malik Davis | - | IR | out for the season | - |
+| Name | Position | Pro Team | Dropped By |
+| --- | --- | --- | --- |
+| Greg Desrosiers Jr. | RB | NYG | The Bye Week Boys |
+
+**Claimed**
+
+| Name | Position | Pro Team | Added By |
+| --- | --- | --- | --- |
+| Joe Milton III | QB | PHI | The Bye Week Boys |
 
 ## Jason X
 
@@ -239,12 +241,13 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1267 total | 338 executed ownership changes | 656 lineup-only moves | 192 draft picks | 0 pending
+1268 total | 339 executed ownership changes | 656 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
 | When | Team | Type | Moves |
 | --- | --- | --- | --- |
+| 2026-12-05T08:24 | The Bye Week Boys | WAIVER | ADD Joe Milton III, DROP Greg Desrosiers Jr. |
 | 2026-12-04T21:49 | The Bye Week Boys | FREEAGENT | ADD Greg Desrosiers Jr., DROP Tyrone Tracy Jr. |
 | 2026-12-04T21:15 | Broken Hand Club | FREEAGENT | ADD Elic Ayomanor, DROP Chimere Dike |
 | 2026-12-04T08:05 | Connor’s Team | WAIVER | ADD Kirk Cousins, DROP Joe Milton III |
@@ -256,7 +259,6 @@ Most recent ownership changes:
 | 2026-12-03T01:21 | Kelli's Top-Notch Team | FREEAGENT | ADD Justin Tucker, DROP AJ Barner |
 | 2026-12-02T19:21 | The Bye Week Boys | FREEAGENT | ADD Jonathon Brooks, DROP Bam Knight |
 | 2026-12-02T19:02 | Auto Draft Champion | FREEAGENT | ADD Sam Darnold |
-| 2026-12-02T18:32 | Broken Hand Club | FREEAGENT | ADD Brandon McManus, DROP Will Reichard |
 
 ## League format
 
