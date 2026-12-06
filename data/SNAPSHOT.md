@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-06T00:32:46.829355+00:00` |
-| Fetched at (CT) | **Sat Dec 5, 6:32 PM CST** |
+| Fetched at (UTC) | `2026-12-06T06:19:08.681069+00:00` |
+| Fetched at (CT) | **Sun Dec 6, 12:19 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **13** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 199 |
 | Available players (FA + waivers) | 865 |
 | Players in lookup index | 1064 |
-| Fetch duration | 9.75s |
+| Fetch duration | 10.41s |
 | ESPN calls | 44 |
-| Workflow run | `47588303294` |
+| Workflow run | `47617282938` |
 
 ## Freshness and completeness gates
 
@@ -133,30 +133,13 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Sat Dec 5, 12:13 PM CST`: 13 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
-
-**Injury changes**
-
-| Name | From | To | Expected Return | Fantasy Team |
-| --- | --- | --- | --- | --- |
-| Brenen Thompson | OUT | IR | Jan 3 | - |
-| Brock Purdy | QUESTIONABLE | - | - | Kelli's Top-Notch Team |
-| Camden Brown | QUESTIONABLE | - | - | - |
-| Chimere Dike | OUT | IR | out for the season | - |
-| Cooper Kupp | QUESTIONABLE | - | - | - |
-| Dyami Brown | IR-R | - | - | - |
-| Harold Fannin Jr. | QUESTIONABLE | - | - | Commanders of Chaos |
-| Jadarian Price | QUESTIONABLE | OUT | out for the season | Commanders of Chaos |
-| Jake Ferguson | QUESTIONABLE | OUT | Dec 20 | - |
-| Jalen McMillan | IR-R | QUESTIONABLE | Dec 6 | 🔥Certified Dumpster Fire 🔥 |
-| Jonathan Mingo | QUESTIONABLE | OUT | Dec 20 | - |
-| RJ Harvey | IR-R | QUESTIONABLE | Dec 6 | Nicole's Gnarly Team |
+Compared with the snapshot taken `Sat Dec 5, 6:32 PM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 ## Jason X
 
 Record 7-5 · FAAB **$40** of $200 · waiver rank 7 · bench open **0** · IR open 0
 
-**This week:** vs Kelli's Top-Notch Team — projected 131.09 to 112.24 (margin 18.85), win probability 0.6. Posture: **heavy favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
+**This week:** vs Kelli's Top-Notch Team — projected 131.19 to 117.68 (margin 13.51), win probability 0.57. Posture: **favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
 
 **FAAB plan** — $40 remaining, $8 reserve, **$32 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -173,11 +156,11 @@ No open bench spot: any add needs a drop.
 | --- | --- | --- | --- | --- | --- | --- |
 | QB | Jayden Daniels | QB | W7 | @ TEN | 22.6 | - |
 | RB | Ollie Gordon II | RB | W6 | @ DEN | 14.11 | - |
-| RB | Ameer Abdullah | RB | W7 | @ CHI | 8.65 | - |
+| RB | Ameer Abdullah | RB | W7 | @ CHI | 8.67 | - |
 | WR | Christian Watson | WR | W11 | @ NO | 15.21 | QUESTIONABLE (back Dec 6) |
-| WR | Amon-Ra St. Brown | WR | W6 | @ ATL | 19.42 | - |
-| TE | Chig Okonkwo | TE | W7 | @ TEN | 9.07 | - |
-| FLEX | Jaxon Smith-Njigba | WR | W11 | vs DAL | 25.79 | - |
+| WR | Amon-Ra St. Brown | WR | W6 | @ ATL | 19.43 | - |
+| TE | Chig Okonkwo | TE | W7 | @ TEN | 9.08 | - |
+| FLEX | Jaxon Smith-Njigba | WR | W11 | vs DAL | 25.86 | - |
 | K | Chase McLaughlin | K | W10 | vs LAC | 9.13 | - |
 | D/ST | Buccaneers D/ST | D/ST | W10 | vs LAC | 7.11 | - |
 
@@ -243,7 +226,7 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1271 total | 340 executed ownership changes | 658 lineup-only moves | 192 draft picks | 0 pending
+1272 total | 340 executed ownership changes | 659 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
