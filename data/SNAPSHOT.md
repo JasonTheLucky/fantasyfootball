@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-06T06:19:08.681069+00:00` |
-| Fetched at (CT) | **Sun Dec 6, 12:19 AM CST** |
+| Fetched at (UTC) | `2026-12-06T12:15:22.701355+00:00` |
+| Fetched at (CT) | **Sun Dec 6, 6:15 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **13** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 199 |
 | Available players (FA + waivers) | 865 |
 | Players in lookup index | 1064 |
-| Fetch duration | 10.41s |
+| Fetch duration | 12.34s |
 | ESPN calls | 44 |
-| Workflow run | `47617282938` |
+| Workflow run | `47648182438` |
 
 ## Freshness and completeness gates
 
@@ -95,15 +95,15 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Auto Draft Champion | Tyler Shough | QB | OUT | BENCH | NO |
 | Auto Draft Champion | Isiah Pacheco | RB | INJURY_RESERVE | IR | NO |
 | Broken Hand Club | Josh Jacobs | RB | QUESTIONABLE | FLEX | yes |
-| Broken Hand Club | Malik Nabers | WR | QUESTIONABLE | WR | yes |
-| Broken Hand Club | Jordan Addison | WR | QUESTIONABLE | BENCH | NO |
+| Broken Hand Club | Jordan Addison | WR | QUESTIONABLE | WR | yes |
+| Broken Hand Club | Malik Nabers | WR | QUESTIONABLE | BENCH | NO |
 | Broken Hand Club | Lamar Jackson | QB | INJURY_RESERVE | IR | NO |
 | Burrow's Bunch | Joe Burrow | QB | QUESTIONABLE | QB | yes |
 | Burrow's Bunch | Parker Washington | WR | OUT | BENCH | NO |
 | Burrow's Bunch | Brenton Strange | TE | OUT | BENCH | NO |
-| From Puka with Love | Deebo Samuel Sr. | WR | OUT | FLEX | yes |
 | From Puka with Love | Tank Dell | WR | QUESTIONABLE | BENCH | NO |
 | From Puka with Love | Antonio Williams | WR | OUT | BENCH | NO |
+| From Puka with Love | Deebo Samuel Sr. | WR | OUT | BENCH | NO |
 | From Puka with Love | Romeo Doubs | WR | QUESTIONABLE | IR | NO |
 | Connor’s Team | Carnell Tate | WR | QUESTIONABLE | WR | yes |
 | Connor’s Team | Matthew Golden | WR | QUESTIONABLE | WR | yes |
@@ -133,7 +133,7 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Sat Dec 5, 6:32 PM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Sun Dec 6, 12:19 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 ## Jason X
 
@@ -226,7 +226,7 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1272 total | 340 executed ownership changes | 659 lineup-only moves | 192 draft picks | 0 pending
+1274 total | 340 executed ownership changes | 661 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
