@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-05T18:13:25.477709+00:00` |
-| Fetched at (CT) | **Sat Dec 5, 12:13 PM CST** |
+| Fetched at (UTC) | `2026-12-06T00:32:46.829355+00:00` |
+| Fetched at (CT) | **Sat Dec 5, 6:32 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **13** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 199 |
 | Available players (FA + waivers) | 865 |
 | Players in lookup index | 1064 |
-| Fetch duration | 10.82s |
+| Fetch duration | 9.75s |
 | ESPN calls | 44 |
-| Workflow run | `47552372032` |
+| Workflow run | `47588303294` |
 
 ## Freshness and completeness gates
 
@@ -79,7 +79,7 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (41)
+## Injury designations (39)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
@@ -104,7 +104,7 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | From Puka with Love | Deebo Samuel Sr. | WR | OUT | FLEX | yes |
 | From Puka with Love | Tank Dell | WR | QUESTIONABLE | BENCH | NO |
 | From Puka with Love | Antonio Williams | WR | OUT | BENCH | NO |
-| From Puka with Love | Romeo Doubs | WR | INJURY_RESERVE | IR | NO |
+| From Puka with Love | Romeo Doubs | WR | QUESTIONABLE | IR | NO |
 | Connor’s Team | Carnell Tate | WR | QUESTIONABLE | WR | yes |
 | Connor’s Team | Matthew Golden | WR | QUESTIONABLE | WR | yes |
 | Connor’s Team | A.J. Brown | WR | INJURY_RESERVE | BENCH | NO |
@@ -114,15 +114,13 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Connor’s Team | Kenny Gainwell | RB | INJURY_RESERVE | IR | NO |
 | Giant Packer Fan | Denzel Boston | WR | QUESTIONABLE | BENCH | NO |
 | Nicole's Gnarly Team | Mike Evans | WR | QUESTIONABLE | FLEX | yes |
-| Nicole's Gnarly Team | RJ Harvey | RB | INJURY_RESERVE | BENCH | NO |
+| Nicole's Gnarly Team | RJ Harvey | RB | QUESTIONABLE | BENCH | NO |
 | Kelli's Top-Notch Team | Colston Loveland | TE | OUT | BENCH | NO |
 | Kelli's Top-Notch Team | Marvin Harrison Jr. | WR | QUESTIONABLE | BENCH | NO |
-| Kelli's Top-Notch Team | Brock Purdy | QB | QUESTIONABLE | BENCH | NO |
 | 🔥Certified Dumpster Fire 🔥 | Tee Higgins | WR | QUESTIONABLE | BENCH | NO |
-| 🔥Certified Dumpster Fire 🔥 | Jalen McMillan | WR | INJURY_RESERVE | IR | NO |
-| Commanders of Chaos | Harold Fannin Jr. | TE | QUESTIONABLE | TE | yes |
+| 🔥Certified Dumpster Fire 🔥 | Jalen McMillan | WR | QUESTIONABLE | IR | NO |
 | Commanders of Chaos | Matthew Stafford | QB | QUESTIONABLE | QB | yes |
-| Commanders of Chaos | Jadarian Price | RB | QUESTIONABLE | BENCH | NO |
+| Commanders of Chaos | Jadarian Price | RB | OUT | BENCH | NO |
 | Commanders of Chaos | Dallas Goedert | TE | OUT | BENCH | NO |
 
 ## Available player pool by position
@@ -135,25 +133,30 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Sat Dec 5, 6:15 AM CST`: 0 injury change(s) (0 affecting Jason X), 1 newly available, 1 claimed, 0 moved between teams.
+Compared with the snapshot taken `Sat Dec 5, 12:13 PM CST`: 13 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
-**Newly available**
+**Injury changes**
 
-| Name | Position | Pro Team | Dropped By |
-| --- | --- | --- | --- |
-| Will Shipley | RB | PHI | The Bye Week Boys |
-
-**Claimed**
-
-| Name | Position | Pro Team | Added By |
-| --- | --- | --- | --- |
-| Sean Tucker | RB | TB | The Bye Week Boys |
+| Name | From | To | Expected Return | Fantasy Team |
+| --- | --- | --- | --- | --- |
+| Brenen Thompson | OUT | IR | Jan 3 | - |
+| Brock Purdy | QUESTIONABLE | - | - | Kelli's Top-Notch Team |
+| Camden Brown | QUESTIONABLE | - | - | - |
+| Chimere Dike | OUT | IR | out for the season | - |
+| Cooper Kupp | QUESTIONABLE | - | - | - |
+| Dyami Brown | IR-R | - | - | - |
+| Harold Fannin Jr. | QUESTIONABLE | - | - | Commanders of Chaos |
+| Jadarian Price | QUESTIONABLE | OUT | out for the season | Commanders of Chaos |
+| Jake Ferguson | QUESTIONABLE | OUT | Dec 20 | - |
+| Jalen McMillan | IR-R | QUESTIONABLE | Dec 6 | 🔥Certified Dumpster Fire 🔥 |
+| Jonathan Mingo | QUESTIONABLE | OUT | Dec 20 | - |
+| RJ Harvey | IR-R | QUESTIONABLE | Dec 6 | Nicole's Gnarly Team |
 
 ## Jason X
 
 Record 7-5 · FAAB **$40** of $200 · waiver rank 7 · bench open **0** · IR open 0
 
-**This week:** vs Kelli's Top-Notch Team — projected 123.31 to 113.43 (margin 9.88), win probability 0.55. Posture: **favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
+**This week:** vs Kelli's Top-Notch Team — projected 131.09 to 112.24 (margin 18.85), win probability 0.6. Posture: **heavy favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
 
 **FAAB plan** — $40 remaining, $8 reserve, **$32 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -168,9 +171,9 @@ No open bench spot: any add needs a drop.
 
 | Slot | Player | Pos | Bye | Next | Proj | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| QB | Cam Ward | QB | W9 | vs WSH | 15.52 | - |
+| QB | Jayden Daniels | QB | W7 | @ TEN | 22.6 | - |
 | RB | Ollie Gordon II | RB | W6 | @ DEN | 14.11 | - |
-| RB | Rico Dowdle | RB | W9 | vs HOU | 7.95 | - |
+| RB | Ameer Abdullah | RB | W7 | @ CHI | 8.65 | - |
 | WR | Christian Watson | WR | W11 | @ NO | 15.21 | QUESTIONABLE (back Dec 6) |
 | WR | Amon-Ra St. Brown | WR | W6 | @ ATL | 19.42 | - |
 | TE | Chig Okonkwo | TE | W7 | @ TEN | 9.07 | - |
@@ -187,7 +190,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-89 players in this league's pool carry an NFL designation; 26 are on injured reserve (10 of them rostered). 5 affect Jason X.
+84 players in this league's pool carry an NFL designation; 24 are on injured reserve (7 of them rostered). 5 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -195,10 +198,9 @@ No open bench spot: any add needs a drop.
 | --- | --- | --- |
 | A.J. Brown | Connor’s Team | 2026-12-27 |
 | Alec Pierce | Connor’s Team | 2027-01-10 |
-| RJ Harvey | Nicole's Gnarly Team | 2026-12-06 |
-| Tank Bigsby | The Bye Week Boys | 2026-12-06 |
+| Tank Bigsby | The Bye Week Boys | 2026-12-13 |
 
-**In a fantasy IR slot without an NFL IR designation:** Omar Cooper Jr. (Jason X).
+**In a fantasy IR slot without an NFL IR designation:** Jalen McMillan (🔥Certified Dumpster Fire 🔥), Omar Cooper Jr. (Jason X), Romeo Doubs (From Puka with Love).
 
 Jason X players with a designation:
 
@@ -217,7 +219,7 @@ Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]. Ranked 212 of 212
 | Pos | Limit | Qualifying | Ranked | At limit |
 | --- | --- | --- | --- | --- |
 | QB | 24 | 58 | 24 | yes |
-| RB | 60 | 142 | 60 | yes |
+| RB | 60 | 141 | 60 | yes |
 | WR | 60 | 210 | 60 | yes |
 | TE | 24 | 132 | 24 | yes |
 | K | 24 | 37 | 24 | yes |
@@ -241,7 +243,7 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1269 total | 340 executed ownership changes | 656 lineup-only moves | 192 draft picks | 0 pending
+1271 total | 340 executed ownership changes | 658 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 

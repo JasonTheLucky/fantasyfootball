@@ -66,7 +66,7 @@
     },
     "RB": {
       "limit": 60,
-      "qualifying": 142,
+      "qualifying": 141,
       "ranked": 60,
       "sufficient": true,
       "weeks_used": [
@@ -188,7 +188,7 @@
   "diagnostics": {
     "players_seen": 1064,
     "weekly_values_collected": 5517,
-    "excluded_out_for_season": 5,
+    "excluded_out_for_season": 6,
     "espn_requests": 26,
     "page_size": 1000,
     "invalid_values": 0,
@@ -211,6 +211,13 @@
       "expected_return": "2027-02-15"
     },
     {
+      "player_id": 4685512,
+      "name": "Jadarian Price",
+      "position": "RB",
+      "designation": "OUT",
+      "expected_return": "2027-07-01"
+    },
+    {
       "player_id": 4240603,
       "name": "Malik Davis",
       "position": "RB",
@@ -221,7 +228,7 @@
       "player_id": 4431268,
       "name": "Chimere Dike",
       "position": "WR",
-      "designation": "OUT",
+      "designation": "IR",
       "expected_return": "2027-02-15"
     },
     {
@@ -329,7 +336,6 @@
       4685702,
       4360238,
       4426385,
-      4685512,
       4362619,
       4371733,
       4686468,
@@ -913,16 +919,7 @@
         "owner_label": "Kelli's Top-Notch Team",
         "owner_team_id": 10,
         "fantasy_status": "ROSTERED",
-        "is_jason_x": false,
-        "injury": {
-          "designation": "QUESTIONABLE",
-          "nfl_status": "Questionable",
-          "on_nfl_ir": false,
-          "expected_return": "2026-12-06",
-          "expected_return_label": "Dec 6",
-          "injury_type": "Personal"
-        },
-        "on_nfl_ir": false
+        "is_jason_x": false
       },
       {
         "player_id": 3915511,
@@ -2457,8 +2454,8 @@
           "designation": "IR-R",
           "nfl_status": "Injured Reserve",
           "on_nfl_ir": true,
-          "expected_return": "2026-12-06",
-          "expected_return_label": "Dec 6",
+          "expected_return": "2026-12-13",
+          "expected_return_label": "Dec 13",
           "injury_type": "Hamstring"
         },
         "on_nfl_ir": true
@@ -2491,14 +2488,14 @@
         "fantasy_status": "ROSTERED",
         "is_jason_x": false,
         "injury": {
-          "designation": "IR-R",
-          "nfl_status": "Injured Reserve",
-          "on_nfl_ir": true,
+          "designation": "QUESTIONABLE",
+          "nfl_status": "Questionable",
+          "on_nfl_ir": false,
           "expected_return": "2026-12-06",
           "expected_return_label": "Dec 6",
           "injury_type": "Knee"
         },
-        "on_nfl_ir": true
+        "on_nfl_ir": false
       },
       {
         "player_id": 4241474,
@@ -2613,43 +2610,6 @@
         "is_jason_x": false
       },
       {
-        "player_id": 4685512,
-        "name": "Jadarian Price",
-        "position": "RB",
-        "pro_team": "SEA",
-        "games": [
-          {
-            "scoring_period_id": 9,
-            "points": 11.8
-          },
-          {
-            "scoring_period_id": 10,
-            "points": 11.4
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 4.4
-          }
-        ],
-        "avg_3_game_exact": 9.200000000000001,
-        "avg_3_game": 9.2,
-        "avg_3_game_display": "9.20",
-        "rank": 36,
-        "owner_label": "Commanders of Chaos",
-        "owner_team_id": 12,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false,
-        "injury": {
-          "designation": "QUESTIONABLE",
-          "nfl_status": "Questionable",
-          "on_nfl_ir": false,
-          "expected_return": "2026-12-07",
-          "expected_return_label": "Dec 7",
-          "injury_type": "Knee"
-        },
-        "on_nfl_ir": false
-      },
-      {
         "player_id": 4362619,
         "name": "Chris Rodriguez Jr.",
         "position": "RB",
@@ -2671,7 +2631,7 @@
         "avg_3_game_exact": 9.133333333333333,
         "avg_3_game": 9.133333,
         "avg_3_game_display": "9.13",
-        "rank": 37,
+        "rank": 36,
         "owner_label": "The Bye Week Boys",
         "owner_team_id": 2,
         "fantasy_status": "ROSTERED",
@@ -2699,7 +2659,7 @@
         "avg_3_game_exact": 8.933333333333334,
         "avg_3_game": 8.933333,
         "avg_3_game_display": "8.93",
-        "rank": 38,
+        "rank": 37,
         "owner_label": "Connor\u2019s Team",
         "owner_team_id": 7,
         "fantasy_status": "ROSTERED",
@@ -2737,7 +2697,7 @@
         "avg_3_game_exact": 8.9,
         "avg_3_game": 8.9,
         "avg_3_game_display": "8.90",
-        "rank": 39,
+        "rank": 38,
         "owner_label": "FREE AGENT",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -2774,7 +2734,7 @@
         "avg_3_game_exact": 8.633333333333333,
         "avg_3_game": 8.633333,
         "avg_3_game_display": "8.63",
-        "rank": 40,
+        "rank": 39,
         "owner_label": "FREE AGENT",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -2802,7 +2762,7 @@
         "avg_3_game_exact": 8.633333333333333,
         "avg_3_game": 8.633333,
         "avg_3_game_display": "8.63",
-        "rank": 41,
+        "rank": 40,
         "owner_label": "Connor\u2019s Team",
         "owner_team_id": 7,
         "fantasy_status": "ROSTERED",
@@ -2830,7 +2790,7 @@
         "avg_3_game_exact": 8.566666666666666,
         "avg_3_game": 8.566667,
         "avg_3_game_display": "8.57",
-        "rank": 42,
+        "rank": 41,
         "owner_label": "FREE AGENT",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -2858,7 +2818,7 @@
         "avg_3_game_exact": 8.466666666666667,
         "avg_3_game": 8.466667,
         "avg_3_game_display": "8.47",
-        "rank": 43,
+        "rank": 42,
         "owner_label": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
         "owner_team_id": 11,
         "fantasy_status": "ROSTERED",
@@ -2886,7 +2846,7 @@
         "avg_3_game_exact": 8.233333333333334,
         "avg_3_game": 8.233333,
         "avg_3_game_display": "8.23",
-        "rank": 44,
+        "rank": 43,
         "owner_label": "From Puka with Love",
         "owner_team_id": 6,
         "fantasy_status": "ROSTERED",
@@ -2914,7 +2874,7 @@
         "avg_3_game_exact": 8.200000000000001,
         "avg_3_game": 8.2,
         "avg_3_game_display": "8.20",
-        "rank": 45,
+        "rank": 44,
         "owner_label": "FREE AGENT",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -2942,7 +2902,7 @@
         "avg_3_game_exact": 8.066666666666666,
         "avg_3_game": 8.066667,
         "avg_3_game_display": "8.07",
-        "rank": 46,
+        "rank": 45,
         "owner_label": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
         "owner_team_id": 11,
         "fantasy_status": "ROSTERED",
@@ -2970,7 +2930,7 @@
         "avg_3_game_exact": 8.033333333333333,
         "avg_3_game": 8.033333,
         "avg_3_game_display": "8.03",
-        "rank": 47,
+        "rank": 46,
         "owner_label": "Burrow's Bunch",
         "owner_team_id": 5,
         "fantasy_status": "ROSTERED",
@@ -2998,7 +2958,7 @@
         "avg_3_game_exact": 7.933333333333334,
         "avg_3_game": 7.933333,
         "avg_3_game_display": "7.93",
-        "rank": 48,
+        "rank": 47,
         "owner_label": "Kelli's Top-Notch Team",
         "owner_team_id": 10,
         "fantasy_status": "ROSTERED",
@@ -3026,7 +2986,7 @@
         "avg_3_game_exact": 7.8,
         "avg_3_game": 7.8,
         "avg_3_game_display": "7.80",
-        "rank": 49,
+        "rank": 48,
         "owner_label": "Broken Hand Club",
         "owner_team_id": 4,
         "fantasy_status": "ROSTERED",
@@ -3054,7 +3014,7 @@
         "avg_3_game_exact": 7.466666666666666,
         "avg_3_game": 7.466667,
         "avg_3_game_display": "7.47",
-        "rank": 50,
+        "rank": 49,
         "owner_label": "Kelli's Top-Notch Team",
         "owner_team_id": 10,
         "fantasy_status": "ROSTERED",
@@ -3082,7 +3042,7 @@
         "avg_3_game_exact": 7.2,
         "avg_3_game": 7.2,
         "avg_3_game_display": "7.20",
-        "rank": 51,
+        "rank": 50,
         "owner_label": "Auto Draft Champion",
         "owner_team_id": 3,
         "fantasy_status": "ROSTERED",
@@ -3110,7 +3070,7 @@
         "avg_3_game_exact": 7.166666666666667,
         "avg_3_game": 7.166667,
         "avg_3_game_display": "7.17",
-        "rank": 52,
+        "rank": 51,
         "owner_label": "Broken Hand Club",
         "owner_team_id": 4,
         "fantasy_status": "ROSTERED",
@@ -3138,7 +3098,7 @@
         "avg_3_game_exact": 7.066666666666667,
         "avg_3_game": 7.066667,
         "avg_3_game_display": "7.07",
-        "rank": 53,
+        "rank": 52,
         "owner_label": "FREE AGENT",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -3166,7 +3126,7 @@
         "avg_3_game_exact": 6.766666666666667,
         "avg_3_game": 6.766667,
         "avg_3_game_display": "6.77",
-        "rank": 54,
+        "rank": 53,
         "owner_label": "Giant Packer Fan",
         "owner_team_id": 8,
         "fantasy_status": "ROSTERED",
@@ -3194,7 +3154,7 @@
         "avg_3_game_exact": 6.566666666666666,
         "avg_3_game": 6.566667,
         "avg_3_game_display": "6.57",
-        "rank": 55,
+        "rank": 54,
         "owner_label": "FREE AGENT",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -3222,7 +3182,7 @@
         "avg_3_game_exact": 6.533333333333334,
         "avg_3_game": 6.533333,
         "avg_3_game_display": "6.53",
-        "rank": 56,
+        "rank": 55,
         "owner_label": "Giant Packer Fan",
         "owner_team_id": 8,
         "fantasy_status": "ROSTERED",
@@ -3250,7 +3210,7 @@
         "avg_3_game_exact": 6.400000000000001,
         "avg_3_game": 6.4,
         "avg_3_game_display": "6.40",
-        "rank": 57,
+        "rank": 56,
         "owner_label": "Jason X",
         "owner_team_id": 1,
         "fantasy_status": "ROSTERED",
@@ -3278,7 +3238,7 @@
         "avg_3_game_exact": 6.3,
         "avg_3_game": 6.3,
         "avg_3_game_display": "6.30",
-        "rank": 58,
+        "rank": 57,
         "owner_label": "FREE AGENT",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -3306,7 +3266,7 @@
         "avg_3_game_exact": 5.8999999999999995,
         "avg_3_game": 5.9,
         "avg_3_game_display": "5.90",
-        "rank": 59,
+        "rank": 58,
         "owner_label": "FREE AGENT",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -3343,10 +3303,38 @@
         "avg_3_game_exact": 5.8999999999999995,
         "avg_3_game": 5.9,
         "avg_3_game_display": "5.90",
-        "rank": 60,
+        "rank": 59,
         "owner_label": "Burrow's Bunch",
         "owner_team_id": 5,
         "fantasy_status": "ROSTERED",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 3915411,
+        "name": "Ty Johnson",
+        "position": "RB",
+        "pro_team": "BUF",
+        "games": [
+          {
+            "scoring_period_id": 10,
+            "points": 1.4
+          },
+          {
+            "scoring_period_id": 11,
+            "points": 12.7
+          },
+          {
+            "scoring_period_id": 12,
+            "points": 3.2
+          }
+        ],
+        "avg_3_game_exact": 5.766666666666667,
+        "avg_3_game": 5.766667,
+        "avg_3_game_display": "5.77",
+        "rank": 60,
+        "owner_label": "FREE AGENT",
+        "owner_team_id": null,
+        "fantasy_status": "AVAILABLE",
         "is_jason_x": false
       }
     ],
@@ -4392,14 +4380,14 @@
         "fantasy_status": "ROSTERED",
         "is_jason_x": false,
         "injury": {
-          "designation": "IR-R",
-          "nfl_status": "Injured Reserve",
-          "on_nfl_ir": true,
+          "designation": "QUESTIONABLE",
+          "nfl_status": "Questionable",
+          "on_nfl_ir": false,
           "expected_return": "2026-12-06",
           "expected_return_label": "Dec 6",
           "injury_type": "Shoulder"
         },
-        "on_nfl_ir": true,
+        "on_nfl_ir": false,
         "in_fantasy_ir_slot": true
       },
       {
@@ -4773,16 +4761,7 @@
         "owner_label": "FREE AGENT",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
-        "is_jason_x": false,
-        "injury": {
-          "designation": "QUESTIONABLE",
-          "nfl_status": "Questionable",
-          "on_nfl_ir": false,
-          "expected_return": "2026-12-07",
-          "expected_return_label": "Dec 7",
-          "injury_type": "Hip"
-        },
-        "on_nfl_ir": false
+        "is_jason_x": false
       },
       {
         "player_id": 5220680,
@@ -5352,16 +5331,7 @@
         "owner_label": "Commanders of Chaos",
         "owner_team_id": 12,
         "fantasy_status": "ROSTERED",
-        "is_jason_x": false,
-        "injury": {
-          "designation": "QUESTIONABLE",
-          "nfl_status": "Questionable",
-          "on_nfl_ir": false,
-          "expected_return": "2026-12-06",
-          "expected_return_label": "Dec 6",
-          "injury_type": "Concussion"
-        },
-        "on_nfl_ir": false
+        "is_jason_x": false
       },
       {
         "player_id": 4036133,
@@ -7135,5 +7105,5 @@
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 13,
-  "fetched_at": "2026-12-05T18:13:14.658718+00:00"
+  "fetched_at": "2026-12-06T00:32:37.076008+00:00"
 }
