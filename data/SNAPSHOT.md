@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-07T12:17:31.536381+00:00` |
-| Fetched at (CT) | **Mon Dec 7, 6:17 AM CST** |
+| Fetched at (UTC) | `2026-12-07T18:14:31.158225+00:00` |
+| Fetched at (CT) | **Mon Dec 7, 12:14 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **13** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 199 |
 | Available players (FA + waivers) | 868 |
 | Players in lookup index | 1067 |
-| Fetch duration | 10.94s |
+| Fetch duration | 11.73s |
 | ESPN calls | 44 |
-| Workflow run | `47818496642` |
+| Workflow run | `47888190915` |
 
 ## Freshness and completeness gates
 
@@ -79,7 +79,7 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (28)
+## Injury designations (29)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
@@ -107,6 +107,7 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Giant Packer Fan | Jahmyr Gibbs | RB | QUESTIONABLE | RB | yes |
 | Nicole's Gnarly Team | Caleb Williams | QB | QUESTIONABLE | QB | yes |
 | Kelli's Top-Notch Team | Colston Loveland | TE | OUT | BENCH | NO |
+| 🔥Certified Dumpster Fire 🔥 | Kyren Williams | RB | QUESTIONABLE | RB | yes |
 | 🔥Certified Dumpster Fire 🔥 | Tee Higgins | WR | OUT | BENCH | NO |
 | Commanders of Chaos | Matthew Stafford | QB | QUESTIONABLE | QB | yes |
 | Commanders of Chaos | Jadarian Price | RB | OUT | BENCH | NO |
@@ -122,7 +123,24 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Mon Dec 7, 12:28 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Mon Dec 7, 6:17 AM CST`: 52 injury change(s) (2 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+
+**Injury changes**
+
+| Name | From | To | Expected Return | Fantasy Team |
+| --- | --- | --- | --- | --- |
+| **Bhayshul Tuten** | INACTIVE | QUESTIONABLE | Dec 14 | Jason X |
+| **Cam Skattebo** | INACTIVE | QUESTIONABLE | Dec 13 | Jason X |
+| Antonio Williams | INACTIVE | OUT | Dec 20 | From Puka with Love |
+| Athan Kaliakmanis | INACTIVE | - | - | - |
+| Bam Knight | INACTIVE | QUESTIONABLE | Dec 20 | - |
+| Brenton Strange | INACTIVE | QUESTIONABLE | Dec 14 | Burrow's Bunch |
+| Carson Beck | INACTIVE | QUESTIONABLE | Dec 20 | - |
+| Carson Wentz | INACTIVE | - | - | - |
+| Case Keenum | INACTIVE | - | - | - |
+| Cole Payton | INACTIVE | - | - | - |
+| Colston Loveland | INACTIVE | OUT | Dec 19 | Kelli's Top-Notch Team |
+| Dallas Goedert | INACTIVE | QUESTIONABLE | Dec 13 | Commanders of Chaos |
 
 ## Jason X
 
@@ -162,7 +180,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-94 players in this league's pool carry an NFL designation; 24 are on injured reserve (8 of them rostered). 6 affect Jason X.
+67 players in this league's pool carry an NFL designation; 24 are on injured reserve (8 of them rostered). 6 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -179,9 +197,9 @@ Jason X players with a designation:
 
 | Player | Slot | Designation | Expected return | Injury |
 | --- | --- | --- | --- | --- |
-| Bhayshul Tuten | BENCH | INACTIVE | Dec 14 | Ankle |
+| Bhayshul Tuten | BENCH | QUESTIONABLE | Dec 14 | Ankle |
 | Brock Bowers | BENCH | QUESTIONABLE | Dec 13 | Ankle |
-| Cam Skattebo | BENCH | INACTIVE | Dec 13 | Calf |
+| Cam Skattebo | BENCH | QUESTIONABLE | Dec 13 | Calf |
 | Rico Dowdle | BENCH | QUESTIONABLE | Dec 14 | Concussion |
 | Omar Cooper Jr. | IR | QUESTIONABLE | Dec 13 | Ankle |
 | Jayden Daniels | QB | QUESTIONABLE | Dec 13 | Ankle |
