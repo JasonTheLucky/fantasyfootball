@@ -1,70 +1,33 @@
 {
   "usage": "What changed since the previous snapshot, which is the delta the daily report's 'last ~24 hours' framing needs. Compared against the player_index.json present when this run started, so the window is one snapshot interval (roughly six hours), not exactly 24 hours: previous_snapshot_at says when. injury_changes is the highest-value list and is sorted with Jason X players first; direction is new, changed or cleared. became_available are players dropped by a rival and now addable. became_rostered are players claimed, which is how a target you were considering disappears. changed_team is a trade or a waiver move between teams. comparable is false on a first run or when no previous snapshot was present, in which case every list is empty and absence of change must not be reported as stability.",
   "comparable": true,
-  "previous_snapshot_at": "2026-12-07T00:32:35.668036+00:00",
-  "previous_snapshot_at_ct": "Sun Dec 6, 6:32 PM CST",
+  "previous_snapshot_at": "2026-12-07T06:28:53.785629+00:00",
+  "previous_snapshot_at_ct": "Mon Dec 7, 12:28 AM CST",
   "previous_scoring_period_id": 13,
   "counts": {
-    "injury_changes": 2,
-    "jason_x_injury_changes": 1,
+    "injury_changes": 0,
+    "jason_x_injury_changes": 0,
     "became_available": 0,
     "became_rostered": 0,
     "changed_team": 0,
-    "new_to_pool": 0
+    "new_to_pool": 1
   },
-  "injury_changes": [
-    {
-      "player_id": 4038815,
-      "name": "Rico Dowdle",
-      "position": "RB",
-      "pro_team": "PIT",
-      "from": null,
-      "to": "QUESTIONABLE",
-      "expected_return": "Dec 14",
-      "on_nfl_ir": false,
-      "fantasy_status": "ROSTERED",
-      "fantasy_team": "Jason X",
-      "is_jason_x": true,
-      "direction": "new"
-    },
-    {
-      "player_id": 4569603,
-      "name": "Malik Washington",
-      "position": "WR",
-      "pro_team": "MIA",
-      "from": "IR",
-      "to": null,
-      "expected_return": null,
-      "on_nfl_ir": false,
-      "fantasy_status": "AVAILABLE",
-      "fantasy_team": null,
-      "is_jason_x": false,
-      "direction": "cleared"
-    }
-  ],
-  "jason_x_injury_changes": [
-    {
-      "player_id": 4038815,
-      "name": "Rico Dowdle",
-      "position": "RB",
-      "pro_team": "PIT",
-      "from": null,
-      "to": "QUESTIONABLE",
-      "expected_return": "Dec 14",
-      "on_nfl_ir": false,
-      "fantasy_status": "ROSTERED",
-      "fantasy_team": "Jason X",
-      "is_jason_x": true,
-      "direction": "new"
-    }
-  ],
+  "injury_changes": [],
+  "jason_x_injury_changes": [],
   "became_available": [],
   "became_rostered": [],
   "changed_team": [],
-  "new_to_pool": [],
+  "new_to_pool": [
+    {
+      "player_id": 4575558,
+      "name": "Josh Kelly",
+      "position": "WR",
+      "pro_team": "HOU"
+    }
+  ],
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 13,
-  "fetched_at": "2026-12-07T06:28:41.660160+00:00",
-  "fetched_at_ct_label": "Mon Dec 7, 12:28 AM CST"
+  "fetched_at": "2026-12-07T12:17:20.593253+00:00",
+  "fetched_at_ct_label": "Mon Dec 7, 6:17 AM CST"
 }

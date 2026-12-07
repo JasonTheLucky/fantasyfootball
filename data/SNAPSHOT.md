@@ -4,18 +4,18 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-07T06:28:53.785629+00:00` |
-| Fetched at (CT) | **Mon Dec 7, 12:28 AM CST** |
+| Fetched at (UTC) | `2026-12-07T12:17:31.536381+00:00` |
+| Fetched at (CT) | **Mon Dec 7, 6:17 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **13** |
 | League id | `1787259003` |
 | Teams retrieved | 12 / 12 |
 | Rostered players | 199 |
-| Available players (FA + waivers) | 867 |
-| Players in lookup index | 1066 |
-| Fetch duration | 12.13s |
+| Available players (FA + waivers) | 868 |
+| Players in lookup index | 1067 |
+| Fetch duration | 10.94s |
 | ESPN calls | 44 |
-| Workflow run | `47764040157` |
+| Workflow run | `47818496642` |
 
 ## Freshness and completeness gates
 
@@ -116,20 +116,13 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 
 | D/ST | K | QB | RB | TE | WR | Total |
 | --- | --- | --- | --- | --- | --- | --- |
-| 14 | 43 | 109 | 191 | 187 | 323 | 867 |
+| 14 | 43 | 109 | 191 | 187 | 324 | 868 |
 
 This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Availability is never inferred from a player's absence from the rosters above.
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Sun Dec 6, 6:32 PM CST`: 2 injury change(s) (1 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
-
-**Injury changes**
-
-| Name | From | To | Expected Return | Fantasy Team |
-| --- | --- | --- | --- | --- |
-| **Rico Dowdle** | - | QUESTIONABLE | Dec 14 | Jason X |
-| Malik Washington | IR | - | - | - |
+Compared with the snapshot taken `Mon Dec 7, 12:28 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 ## Jason X
 
