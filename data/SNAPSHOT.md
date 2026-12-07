@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-07T00:32:35.668036+00:00` |
-| Fetched at (CT) | **Sun Dec 6, 6:32 PM CST** |
+| Fetched at (UTC) | `2026-12-07T06:28:53.785629+00:00` |
+| Fetched at (CT) | **Mon Dec 7, 12:28 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **13** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 199 |
 | Available players (FA + waivers) | 867 |
 | Players in lookup index | 1066 |
-| Fetch duration | 14.71s |
+| Fetch duration | 12.13s |
 | ESPN calls | 44 |
-| Workflow run | `47723055064` |
+| Workflow run | `47764040157` |
 
 ## Freshness and completeness gates
 
@@ -36,12 +36,12 @@
 
 | Away | Pts | Home | Pts | Final |
 | --- | --- | --- | --- | --- |
-| Kelli's Top-Notch Team | 107.02 | Jason X | 75.5 | NO |
+| Kelli's Top-Notch Team | 120.82 | Jason X | 75.5 | NO |
 | Burrow's Bunch | 116.34 | The Bye Week Boys | 52.26 | NO |
-| Giant Packer Fan | 135.28 | 🔥Certified Dumpster Fire 🔥 | 68.5 | NO |
-| Broken Hand Club | 80.02 | Connor’s Team | 144.18 | NO |
+| Giant Packer Fan | 146.98 | 🔥Certified Dumpster Fire 🔥 | 90.22 | NO |
+| Broken Hand Club | 84.52 | Connor’s Team | 144.18 | NO |
 | Nicole's Gnarly Team | 85.26 | Commanders of Chaos | 76.44 | NO |
-| Auto Draft Champion | 89.5 | From Puka with Love | 80.3 | NO |
+| Auto Draft Champion | 93.5 | From Puka with Love | 80.3 | NO |
 
 ## Rosters
 
@@ -79,7 +79,7 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (27)
+## Injury designations (28)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
@@ -87,6 +87,7 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Jason X | Brock Bowers | TE | OUT | BENCH | NO |
 | Jason X | Cam Skattebo | RB | OUT | BENCH | NO |
 | Jason X | Bhayshul Tuten | RB | OUT | BENCH | NO |
+| Jason X | Rico Dowdle | RB | QUESTIONABLE | BENCH | NO |
 | Jason X | Omar Cooper Jr. | WR | OUT | IR | NO |
 | The Bye Week Boys | Tank Bigsby | RB | INJURY_RESERVE | BENCH | NO |
 | The Bye Week Boys | Jeremiyah Love | RB | INJURY_RESERVE | IR | NO |
@@ -121,30 +122,20 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Sun Dec 6, 12:13 PM CST`: 39 injury change(s) (1 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Sun Dec 6, 6:32 PM CST`: 2 injury change(s) (1 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| **Jayden Daniels** | - | QUESTIONABLE | Dec 13 | Jason X |
-| Austin Hooper | - | QUESTIONABLE | Dec 13 | - |
-| Bam Knight | OUT | INACTIVE | Dec 20 | - |
-| Barion Brown | - | QUESTIONABLE | Dec 13 | - |
-| Beaux Collins | - | QUESTIONABLE | Dec 13 | - |
-| CJ Donaldson | - | QUESTIONABLE | Dec 13 | - |
-| Caleb Williams | - | QUESTIONABLE | Dec 13 | Nicole's Gnarly Team |
-| Carson Beck | OUT | INACTIVE | Dec 20 | - |
-| Carson Wentz | - | INACTIVE | Dec 10 | - |
-| Cole Payton | - | INACTIVE | Dec 13 | - |
-| Dallas Goedert | OUT | INACTIVE | Dec 13 | Commanders of Chaos |
-| Dallen Bentley | - | INACTIVE | Dec 13 | - |
+| **Rico Dowdle** | - | QUESTIONABLE | Dec 14 | Jason X |
+| Malik Washington | IR | - | - | - |
 
 ## Jason X
 
 Record 7-5 · FAAB **$40** of $200 · waiver rank 7 · bench open **0** · IR open 0
 
-**This week:** vs Kelli's Top-Notch Team — projected 101.36 to 122.02 (margin -20.66), win probability 0.04. Posture: **heavy underdog**. Chase ceiling: prefer upside over floor, since a safe lineup still loses.
+**This week:** vs Kelli's Top-Notch Team — projected 101.36 to 120.82 (margin -19.46), win probability 0.01. Posture: **heavy underdog**. Chase ceiling: prefer upside over floor, since a safe lineup still loses.
 
 **FAAB plan** — $40 remaining, $8 reserve, **$32 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -178,7 +169,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-94 players in this league's pool carry an NFL designation; 25 are on injured reserve (8 of them rostered). 5 affect Jason X.
+94 players in this league's pool carry an NFL designation; 24 are on injured reserve (8 of them rostered). 6 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -198,6 +189,7 @@ Jason X players with a designation:
 | Bhayshul Tuten | BENCH | INACTIVE | Dec 14 | Ankle |
 | Brock Bowers | BENCH | QUESTIONABLE | Dec 13 | Ankle |
 | Cam Skattebo | BENCH | INACTIVE | Dec 13 | Calf |
+| Rico Dowdle | BENCH | QUESTIONABLE | Dec 14 | Concussion |
 | Omar Cooper Jr. | IR | QUESTIONABLE | Dec 13 | Ankle |
 | Jayden Daniels | QB | QUESTIONABLE | Dec 13 | Ankle |
 
@@ -209,14 +201,14 @@ Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]. Ranked 212 of 212
 | --- | --- | --- | --- | --- |
 | QB | 24 | 59 | 24 | yes |
 | RB | 60 | 143 | 60 | yes |
-| WR | 60 | 214 | 60 | yes |
+| WR | 60 | 216 | 60 | yes |
 | TE | 24 | 133 | 24 | yes |
 | K | 24 | 37 | 24 | yes |
 | D/ST | 20 | 32 | 20 | yes |
 
 ESPN `appliedTotal` vs recomputed league scoring: max absolute delta **0.0** across 636 values (tolerance 0.01). `appliedTotal` is the authoritative value; this is drift detection only.
 
-11 ranked player(s) are on `Jason X` (team id 1) and carry `is_jason_x`, which drives the pale-yellow row highlight in the daily PDF. 0 owner(s) unresolved.
+10 ranked player(s) are on `Jason X` (team id 1) and carry `is_jason_x`, which drives the pale-yellow row highlight in the daily PDF. 0 owner(s) unresolved.
 
 Top 5 overall by three-game average:
 
