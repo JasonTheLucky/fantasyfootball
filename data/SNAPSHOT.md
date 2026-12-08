@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-08T00:30:01.645966+00:00` |
-| Fetched at (CT) | **Mon Dec 7, 6:30 PM CST** |
+| Fetched at (UTC) | `2026-12-08T06:19:55.605384+00:00` |
+| Fetched at (CT) | **Tue Dec 8, 12:19 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **13** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 199 |
 | Available players (FA + waivers) | 868 |
 | Players in lookup index | 1067 |
-| Fetch duration | 10.63s |
+| Fetch duration | 12.35s |
 | ESPN calls | 44 |
-| Workflow run | `47954213570` |
+| Workflow run | `48001297503` |
 
 ## Freshness and completeness gates
 
@@ -36,12 +36,12 @@
 
 | Away | Pts | Home | Pts | Final |
 | --- | --- | --- | --- | --- |
-| Kelli's Top-Notch Team | 120.82 | Jason X | 75.5 | NO |
-| Burrow's Bunch | 116.34 | The Bye Week Boys | 52.26 | NO |
+| Kelli's Top-Notch Team | 120.82 | Jason X | 80.7 | NO |
+| Burrow's Bunch | 121.64 | The Bye Week Boys | 89.46 | NO |
 | Giant Packer Fan | 146.98 | 🔥Certified Dumpster Fire 🔥 | 90.22 | NO |
 | Broken Hand Club | 85.52 | Connor’s Team | 144.18 | NO |
-| Nicole's Gnarly Team | 85.26 | Commanders of Chaos | 76.44 | NO |
-| Auto Draft Champion | 93.5 | From Puka with Love | 80.3 | NO |
+| Nicole's Gnarly Team | 106.16 | Commanders of Chaos | 108.94 | NO |
+| Auto Draft Champion | 99.78 | From Puka with Love | 90.12 | NO |
 
 ## Rosters
 
@@ -126,30 +126,19 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Mon Dec 7, 12:14 PM CST`: 12 injury change(s) (1 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Mon Dec 7, 6:30 PM CST`: 1 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| **Ollie Gordon II** | - | QUESTIONABLE | Dec 13 | Jason X |
-| Barion Brown | QUESTIONABLE | DOUBTFUL | Dec 13 | - |
-| DeMario Douglas | - | QUESTIONABLE | Dec 10 | From Puka with Love |
-| Jadarian Price | OUT | INACTIVE | out for the season | Commanders of Chaos |
-| Jake Ferguson | OUT | INACTIVE | Dec 20 | - |
-| Jonathan Mingo | OUT | INACTIVE | Dec 20 | - |
-| Jordan Addison | - | QUESTIONABLE | Dec 10 | Broken Hand Club |
-| KaVontae Turpin | OUT | INACTIVE | Dec 20 | - |
-| Nick Mullens | - | INACTIVE | Dec 13 | - |
-| Reggie Gilliam | - | QUESTIONABLE | Dec 10 | - |
-| Seydou Traore | QUESTIONABLE | OUT | Dec 20 | - |
-| Tyquan Thornton | - | IR | Jan 17 | - |
+| TreVeyon Henderson | IR | - | - | - |
 
 ## Jason X
 
 Record 7-5 · FAAB **$40** of $200 · waiver rank 7 · bench open **0** · IR open 0
 
-**This week:** vs Kelli's Top-Notch Team — projected 101.36 to 120.82 (margin -19.46), win probability 0.01. Posture: **heavy underdog**. Chase ceiling: prefer upside over floor, since a safe lineup still loses.
+**This week:** vs Kelli's Top-Notch Team — projected 80.7 to 120.82 (margin -40.12), win probability 0.0. Posture: **heavy underdog**. Chase ceiling: prefer upside over floor, since a safe lineup still loses.
 
 **FAAB plan** — $40 remaining, $8 reserve, **$32 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -183,7 +172,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-73 players in this league's pool carry an NFL designation; 25 are on injured reserve (8 of them rostered). 7 affect Jason X.
+72 players in this league's pool carry an NFL designation; 24 are on injured reserve (8 of them rostered). 7 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -230,10 +219,10 @@ Top 5 overall by three-game average:
 | # | Player | Pos | Team | Weeks | Avg | Owner |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Jahmyr Gibbs | RB | DET | 11, 12, 13 | 35.17 | Giant Packer Fan |
-| 2 | Dak Prescott | QB | DAL | 10, 11, 12 | 33.29 | From Puka with Love |
-| 3 | Brock Purdy | QB | SF | 10, 11, 13 | 30.39 | Kelli's Top-Notch Team |
-| 4 | Chuba Hubbard | RB | CAR | 11, 12, 13 | 29.07 | Kelli's Top-Notch Team |
-| 5 | Puka Nacua | WR | LAR | 7, 8, 9 | 27.93 | WAIVERS |
+| 2 | Brock Purdy | QB | SF | 10, 11, 13 | 30.39 | Kelli's Top-Notch Team |
+| 3 | Chuba Hubbard | RB | CAR | 11, 12, 13 | 29.07 | Kelli's Top-Notch Team |
+| 4 | Puka Nacua | WR | LAR | 7, 8, 9 | 27.93 | WAIVERS |
+| 5 | CeeDee Lamb | WR | DAL | 11, 12, 13 | 25.83 | Nicole's Gnarly Team |
 
 Owner in **bold** means `is_jason_x` is true.
 
