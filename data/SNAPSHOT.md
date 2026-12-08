@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-07T18:14:31.158225+00:00` |
-| Fetched at (CT) | **Mon Dec 7, 12:14 PM CST** |
+| Fetched at (UTC) | `2026-12-08T00:30:01.645966+00:00` |
+| Fetched at (CT) | **Mon Dec 7, 6:30 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **13** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 199 |
 | Available players (FA + waivers) | 868 |
 | Players in lookup index | 1067 |
-| Fetch duration | 11.73s |
+| Fetch duration | 10.63s |
 | ESPN calls | 44 |
-| Workflow run | `47888190915` |
+| Workflow run | `47954213570` |
 
 ## Freshness and completeness gates
 
@@ -39,7 +39,7 @@
 | Kelli's Top-Notch Team | 120.82 | Jason X | 75.5 | NO |
 | Burrow's Bunch | 116.34 | The Bye Week Boys | 52.26 | NO |
 | Giant Packer Fan | 146.98 | 🔥Certified Dumpster Fire 🔥 | 90.22 | NO |
-| Broken Hand Club | 84.52 | Connor’s Team | 144.18 | NO |
+| Broken Hand Club | 85.52 | Connor’s Team | 144.18 | NO |
 | Nicole's Gnarly Team | 85.26 | Commanders of Chaos | 76.44 | NO |
 | Auto Draft Champion | 93.5 | From Puka with Love | 80.3 | NO |
 
@@ -79,10 +79,11 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (29)
+## Injury designations (32)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
+| Jason X | Ollie Gordon II | RB | QUESTIONABLE | RB | yes |
 | Jason X | Jayden Daniels | QB | QUESTIONABLE | QB | yes |
 | Jason X | Brock Bowers | TE | OUT | BENCH | NO |
 | Jason X | Cam Skattebo | RB | OUT | BENCH | NO |
@@ -94,9 +95,11 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Auto Draft Champion | Michael Wilson | WR | INJURY_RESERVE | BENCH | NO |
 | Auto Draft Champion | Tyler Shough | QB | OUT | BENCH | NO |
 | Auto Draft Champion | Isiah Pacheco | RB | INJURY_RESERVE | IR | NO |
+| Broken Hand Club | Jordan Addison | WR | QUESTIONABLE | BENCH | NO |
 | Broken Hand Club | Lamar Jackson | QB | INJURY_RESERVE | IR | NO |
 | Burrow's Bunch | Parker Washington | WR | OUT | BENCH | NO |
 | Burrow's Bunch | Brenton Strange | TE | OUT | BENCH | NO |
+| From Puka with Love | DeMario Douglas | WR | QUESTIONABLE | BENCH | NO |
 | From Puka with Love | Antonio Williams | WR | OUT | BENCH | NO |
 | From Puka with Love | Deebo Samuel Sr. | WR | OUT | BENCH | NO |
 | Connor’s Team | A.J. Brown | WR | INJURY_RESERVE | BENCH | NO |
@@ -123,24 +126,24 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Mon Dec 7, 6:17 AM CST`: 52 injury change(s) (2 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Mon Dec 7, 12:14 PM CST`: 12 injury change(s) (1 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| **Bhayshul Tuten** | INACTIVE | QUESTIONABLE | Dec 14 | Jason X |
-| **Cam Skattebo** | INACTIVE | QUESTIONABLE | Dec 13 | Jason X |
-| Antonio Williams | INACTIVE | OUT | Dec 20 | From Puka with Love |
-| Athan Kaliakmanis | INACTIVE | - | - | - |
-| Bam Knight | INACTIVE | QUESTIONABLE | Dec 20 | - |
-| Brenton Strange | INACTIVE | QUESTIONABLE | Dec 14 | Burrow's Bunch |
-| Carson Beck | INACTIVE | QUESTIONABLE | Dec 20 | - |
-| Carson Wentz | INACTIVE | - | - | - |
-| Case Keenum | INACTIVE | - | - | - |
-| Cole Payton | INACTIVE | - | - | - |
-| Colston Loveland | INACTIVE | OUT | Dec 19 | Kelli's Top-Notch Team |
-| Dallas Goedert | INACTIVE | QUESTIONABLE | Dec 13 | Commanders of Chaos |
+| **Ollie Gordon II** | - | QUESTIONABLE | Dec 13 | Jason X |
+| Barion Brown | QUESTIONABLE | DOUBTFUL | Dec 13 | - |
+| DeMario Douglas | - | QUESTIONABLE | Dec 10 | From Puka with Love |
+| Jadarian Price | OUT | INACTIVE | out for the season | Commanders of Chaos |
+| Jake Ferguson | OUT | INACTIVE | Dec 20 | - |
+| Jonathan Mingo | OUT | INACTIVE | Dec 20 | - |
+| Jordan Addison | - | QUESTIONABLE | Dec 10 | Broken Hand Club |
+| KaVontae Turpin | OUT | INACTIVE | Dec 20 | - |
+| Nick Mullens | - | INACTIVE | Dec 13 | - |
+| Reggie Gilliam | - | QUESTIONABLE | Dec 10 | - |
+| Seydou Traore | QUESTIONABLE | OUT | Dec 20 | - |
+| Tyquan Thornton | - | IR | Jan 17 | - |
 
 ## Jason X
 
@@ -162,7 +165,7 @@ No open bench spot: any add needs a drop.
 | Slot | Player | Pos | Bye | Next | Proj | Status |
 | --- | --- | --- | --- | --- | --- | --- |
 | QB | Jayden Daniels | QB | W7 | @ TEN | 22.59 | QUESTIONABLE (back Dec 13) |
-| RB | Ollie Gordon II | RB | W6 | @ DEN | 14.11 | - |
+| RB | Ollie Gordon II | RB | W6 | @ DEN | 14.11 | QUESTIONABLE (back Dec 13) |
 | RB | Ameer Abdullah | RB | W7 | @ CHI | 8.67 | - |
 | WR | Christian Watson | WR | W11 | @ NO | 15.21 | - |
 | WR | Amon-Ra St. Brown | WR | W6 | @ ATL | 19.43 | - |
@@ -180,14 +183,14 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-67 players in this league's pool carry an NFL designation; 24 are on injured reserve (8 of them rostered). 6 affect Jason X.
+73 players in this league's pool carry an NFL designation; 25 are on injured reserve (8 of them rostered). 7 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
 | Player | Fantasy team | Expected return |
 | --- | --- | --- |
 | A.J. Brown | Connor’s Team | 2026-12-27 |
-| Alec Pierce | Connor’s Team | 2027-01-10 |
+| Alec Pierce | Connor’s Team | 2027-01-03 |
 | Davante Adams | Connor’s Team | 2026-12-20 |
 | Tank Bigsby | The Bye Week Boys | 2026-12-13 |
 
@@ -203,6 +206,7 @@ Jason X players with a designation:
 | Rico Dowdle | BENCH | QUESTIONABLE | Dec 14 | Concussion |
 | Omar Cooper Jr. | IR | QUESTIONABLE | Dec 13 | Ankle |
 | Jayden Daniels | QB | QUESTIONABLE | Dec 13 | Ankle |
+| Ollie Gordon II | RB | QUESTIONABLE | Dec 13 | Ankle |
 
 ## Recent form (last 3 completed games)
 
