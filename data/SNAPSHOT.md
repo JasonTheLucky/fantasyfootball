@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-09T02:01:43.149548+00:00` |
-| Fetched at (CT) | **Tue Dec 8, 8:01 PM CST** |
+| Fetched at (UTC) | `2026-12-09T06:23:59.761422+00:00` |
+| Fetched at (CT) | **Wed Dec 9, 12:23 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **14** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 196 |
 | Available players (FA + waivers) | 871 |
 | Players in lookup index | 1067 |
-| Fetch duration | 11.9s |
+| Fetch duration | 15.29s |
 | ESPN calls | 47 |
-| Workflow run | `48209646385` |
+| Workflow run | `48243388410` |
 
 ## Freshness and completeness gates
 
@@ -125,14 +125,14 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Tue Dec 8, 6:30 PM CST`: 2 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Tue Dec 8, 8:01 PM CST`: 2 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| De'Zhaun Stribling | IR | - | - | - |
-| Jordan Addison | QUESTIONABLE | - | - | Broken Hand Club |
+| A.J. Brown | IR | - | - | Connor’s Team |
+| Malik Davis | IR | - | - | - |
 
 ## Jason X
 
@@ -171,13 +171,12 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-71 players in this league's pool carry an NFL designation; 24 are on injured reserve (8 of them rostered). 7 affect Jason X.
+69 players in this league's pool carry an NFL designation; 22 are on injured reserve (7 of them rostered). 7 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
 | Player | Fantasy team | Expected return |
 | --- | --- | --- |
-| A.J. Brown | Connor’s Team | 2026-12-27 |
 | Alec Pierce | Connor’s Team | 2027-01-03 |
 | Davante Adams | Connor’s Team | 2026-12-20 |
 | Tank Bigsby | The Bye Week Boys | 2026-12-13 |
@@ -227,7 +226,7 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1304 total | 345 executed ownership changes | 684 lineup-only moves | 192 draft picks | 0 pending
+1305 total | 345 executed ownership changes | 684 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 

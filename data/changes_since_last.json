@@ -1,8 +1,8 @@
 {
   "usage": "What changed since the previous snapshot, which is the delta the daily report's 'last ~24 hours' framing needs. Compared against the player_index.json present when this run started, so the window is one snapshot interval (roughly six hours), not exactly 24 hours: previous_snapshot_at says when. injury_changes is the highest-value list and is sorted with Jason X players first; direction is new, changed or cleared. became_available are players dropped by a rival and now addable. became_rostered are players claimed, which is how a target you were considering disappears. changed_team is a trade or a waiver move between teams. comparable is false on a first run or when no previous snapshot was present, in which case every list is empty and absence of change must not be reported as stability.",
   "comparable": true,
-  "previous_snapshot_at": "2026-12-09T00:30:40.072587+00:00",
-  "previous_snapshot_at_ct": "Tue Dec 8, 6:30 PM CST",
+  "previous_snapshot_at": "2026-12-09T02:01:43.149548+00:00",
+  "previous_snapshot_at_ct": "Tue Dec 8, 8:01 PM CST",
   "previous_scoring_period_id": 14,
   "counts": {
     "injury_changes": 2,
@@ -14,30 +14,30 @@
   },
   "injury_changes": [
     {
-      "player_id": 4710714,
-      "name": "De'Zhaun Stribling",
+      "player_id": 4047646,
+      "name": "A.J. Brown",
       "position": "WR",
-      "pro_team": "SF",
+      "pro_team": "NE",
+      "from": "IR",
+      "to": null,
+      "expected_return": null,
+      "on_nfl_ir": false,
+      "fantasy_status": "ROSTERED",
+      "fantasy_team": "Connor\u2019s Team",
+      "is_jason_x": false,
+      "direction": "cleared"
+    },
+    {
+      "player_id": 4240603,
+      "name": "Malik Davis",
+      "position": "RB",
+      "pro_team": "DAL",
       "from": "IR",
       "to": null,
       "expected_return": null,
       "on_nfl_ir": false,
       "fantasy_status": "AVAILABLE",
       "fantasy_team": null,
-      "is_jason_x": false,
-      "direction": "cleared"
-    },
-    {
-      "player_id": 4429205,
-      "name": "Jordan Addison",
-      "position": "WR",
-      "pro_team": "MIN",
-      "from": "QUESTIONABLE",
-      "to": null,
-      "expected_return": null,
-      "on_nfl_ir": false,
-      "fantasy_status": "ROSTERED",
-      "fantasy_team": "Broken Hand Club",
       "is_jason_x": false,
       "direction": "cleared"
     }
@@ -50,6 +50,6 @@
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 14,
-  "fetched_at": "2026-12-09T02:01:31.247442+00:00",
-  "fetched_at_ct_label": "Tue Dec 8, 8:01 PM CST"
+  "fetched_at": "2026-12-09T06:23:44.468957+00:00",
+  "fetched_at_ct_label": "Wed Dec 9, 12:23 AM CST"
 }
