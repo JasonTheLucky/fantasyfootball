@@ -3,7 +3,7 @@
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 14,
-  "fetched_at": "2026-12-09T12:20:43.944958+00:00",
+  "fetched_at": "2026-12-09T18:15:05.073562+00:00",
   "complete": true,
   "team_count": 12,
   "positions": [
@@ -106,7 +106,7 @@
         "WR": 12,
         "TE": 7,
         "K": 8,
-        "D/ST": 5
+        "D/ST": 6
       },
       "strongest": [],
       "weakest": [
@@ -128,15 +128,13 @@
         "WR": 1,
         "TE": 1,
         "K": 9,
-        "D/ST": 10
+        "D/ST": 4
       },
       "strongest": [
         "WR",
         "TE"
       ],
-      "weakest": [
-        "D/ST"
-      ]
+      "weakest": []
     },
     {
       "team_id": 2,
@@ -152,7 +150,7 @@
         "WR": 5,
         "TE": 9,
         "K": 3,
-        "D/ST": 4
+        "D/ST": 5
       },
       "strongest": [
         "K"
@@ -199,7 +197,7 @@
         "WR": 10,
         "TE": 12,
         "K": 5,
-        "D/ST": 9
+        "D/ST": 10
       },
       "strongest": [
         "QB",
@@ -207,7 +205,8 @@
       ],
       "weakest": [
         "WR",
-        "TE"
+        "TE",
+        "D/ST"
       ]
     },
     {
@@ -220,7 +219,7 @@
       "waiver_rank": 11,
       "ranks": {
         "QB": 7,
-        "RB": 8,
+        "RB": 7,
         "WR": 11,
         "TE": 5,
         "K": 11,
@@ -269,7 +268,7 @@
         "WR": 3,
         "TE": 8,
         "K": 4,
-        "D/ST": 8
+        "D/ST": 9
       },
       "strongest": [
         "QB",
@@ -291,7 +290,7 @@
         "WR": 4,
         "TE": 11,
         "K": 1,
-        "D/ST": 7
+        "D/ST": 8
       },
       "strongest": [
         "K"
@@ -312,11 +311,11 @@
       "waiver_rank": 1,
       "ranks": {
         "QB": 10,
-        "RB": 7,
+        "RB": 8,
         "WR": 8,
         "TE": 2,
         "K": 10,
-        "D/ST": 6
+        "D/ST": 7
       },
       "strongest": [
         "TE"
@@ -350,7 +349,7 @@
         "team_id": 10,
         "team_name": "Kelli's Top-Notch Team",
         "is_jason_x": false,
-        "score": 135.7,
+        "score": 135.6,
         "depth_score": 17.0,
         "players": [
           {
@@ -474,7 +473,7 @@
         "team_id": 11,
         "team_name": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
         "is_jason_x": false,
-        "score": 102.5,
+        "score": 103.0,
         "depth_score": 0.0,
         "players": [
           {
@@ -482,7 +481,7 @@
             "name": "C.J. Stroud",
             "position": "QB",
             "pro_team": "HOU",
-            "ros_projected_points": 102.5,
+            "ros_projected_points": 103.0,
             "weight": 1.0
           }
         ]
@@ -590,7 +589,7 @@
         "team_id": 7,
         "team_name": "Connor\u2019s Team",
         "is_jason_x": false,
-        "score": 81.9,
+        "score": 81.8,
         "depth_score": 0.0,
         "players": [
           {
@@ -598,7 +597,7 @@
             "name": "Kirk Cousins",
             "position": "QB",
             "pro_team": "MIN",
-            "ros_projected_points": 81.9,
+            "ros_projected_points": 81.8,
             "weight": 1.0
           },
           {
@@ -712,7 +711,7 @@
             "name": "Aaron Jones Sr.",
             "position": "RB",
             "pro_team": "MIN",
-            "ros_projected_points": 53.5,
+            "ros_projected_points": 53.4,
             "weight": 0.5
           },
           {
@@ -797,6 +796,7 @@
             "position": "RB",
             "pro_team": "CLE",
             "ros_projected_points": 67.7,
+            "designation": "QUESTIONABLE",
             "weight": 0.5
           },
           {
@@ -895,6 +895,40 @@
       },
       {
         "rank": 7,
+        "team_id": 6,
+        "team_name": "From Puka with Love",
+        "is_jason_x": false,
+        "score": 205.3,
+        "depth_score": 28.2,
+        "players": [
+          {
+            "player_id": 4430807,
+            "name": "Bijan Robinson",
+            "position": "RB",
+            "pro_team": "ATL",
+            "ros_projected_points": 103.4,
+            "weight": 1.0
+          },
+          {
+            "player_id": 4259545,
+            "name": "D'Andre Swift",
+            "position": "RB",
+            "pro_team": "CHI",
+            "ros_projected_points": 73.7,
+            "weight": 1.0
+          },
+          {
+            "player_id": 4429059,
+            "name": "Woody Marks",
+            "position": "RB",
+            "pro_team": "HOU",
+            "ros_projected_points": 56.5,
+            "weight": 0.5
+          }
+        ]
+      },
+      {
+        "rank": 8,
         "team_id": 4,
         "team_name": "Broken Hand Club",
         "is_jason_x": false,
@@ -936,46 +970,12 @@
         ]
       },
       {
-        "rank": 8,
-        "team_id": 6,
-        "team_name": "From Puka with Love",
-        "is_jason_x": false,
-        "score": 198.2,
-        "depth_score": 22.5,
-        "players": [
-          {
-            "player_id": 4430807,
-            "name": "Bijan Robinson",
-            "position": "RB",
-            "pro_team": "ATL",
-            "ros_projected_points": 102.0,
-            "weight": 1.0
-          },
-          {
-            "player_id": 4259545,
-            "name": "D'Andre Swift",
-            "position": "RB",
-            "pro_team": "CHI",
-            "ros_projected_points": 73.7,
-            "weight": 1.0
-          },
-          {
-            "player_id": 4429059,
-            "name": "Woody Marks",
-            "position": "RB",
-            "pro_team": "HOU",
-            "ros_projected_points": 45.0,
-            "weight": 0.5
-          }
-        ]
-      },
-      {
         "rank": 9,
         "team_id": 1,
         "team_name": "Jason X",
         "is_jason_x": true,
-        "score": 190.0,
-        "depth_score": 38.5,
+        "score": 189.0,
+        "depth_score": 37.4,
         "players": [
           {
             "player_id": 4882093,
@@ -1005,12 +1005,11 @@
             "weight": 0.5
           },
           {
-            "player_id": 4038815,
-            "name": "Rico Dowdle",
+            "player_id": 4887558,
+            "name": "Emanuel Wilson",
             "position": "RB",
-            "pro_team": "PIT",
-            "ros_projected_points": 41.7,
-            "designation": "QUESTIONABLE",
+            "pro_team": "SEA",
+            "ros_projected_points": 37.5,
             "weight": 0.25
           }
         ]
@@ -1020,8 +1019,8 @@
         "team_id": 11,
         "team_name": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
         "is_jason_x": false,
-        "score": 187.2,
-        "depth_score": 42.5,
+        "score": 173.2,
+        "depth_score": 28.6,
         "players": [
           {
             "player_id": 4242335,
@@ -1053,7 +1052,8 @@
             "name": "David Montgomery",
             "position": "RB",
             "pro_team": "HOU",
-            "ros_projected_points": 55.6,
+            "ros_projected_points": 0.0,
+            "designation": "IR",
             "weight": 0.25
           }
         ]
@@ -1106,8 +1106,8 @@
         "team_id": 2,
         "team_name": "The Bye Week Boys",
         "is_jason_x": false,
-        "score": 146.0,
-        "depth_score": 25.6,
+        "score": 146.5,
+        "depth_score": 26.0,
         "players": [
           {
             "player_id": 4361579,
@@ -1128,19 +1128,19 @@
             "weight": 1.0
           },
           {
+            "player_id": 4686658,
+            "name": "Mike Washington Jr.",
+            "position": "RB",
+            "pro_team": "LV",
+            "ros_projected_points": 35.0,
+            "weight": 0.5
+          },
+          {
             "player_id": 4569682,
             "name": "Audric Estime",
             "position": "RB",
             "pro_team": "NO",
             "ros_projected_points": 34.2,
-            "weight": 0.5
-          },
-          {
-            "player_id": 4832955,
-            "name": "Emmett Johnson",
-            "position": "RB",
-            "pro_team": "KC",
-            "ros_projected_points": 34.0,
             "weight": 0.25
           }
         ]
@@ -1152,8 +1152,8 @@
         "team_id": 1,
         "team_name": "Jason X",
         "is_jason_x": true,
-        "score": 250.9,
-        "depth_score": 52.7,
+        "score": 247.2,
+        "depth_score": 48.9,
         "players": [
           {
             "player_id": 4430878,
@@ -1180,11 +1180,12 @@
             "weight": 0.5
           },
           {
-            "player_id": 4869645,
-            "name": "Caleb Douglas",
+            "player_id": 4723820,
+            "name": "Omar Cooper Jr.",
             "position": "WR",
-            "pro_team": "MIA",
-            "ros_projected_points": 56.8,
+            "pro_team": "NYJ",
+            "ros_projected_points": 41.8,
+            "designation": "QUESTIONABLE",
             "weight": 0.25
           }
         ]
@@ -1194,7 +1195,7 @@
         "team_id": 5,
         "team_name": "Burrow's Bunch",
         "is_jason_x": false,
-        "score": 240.4,
+        "score": 240.5,
         "depth_score": 46.1,
         "players": [
           {
@@ -1289,6 +1290,7 @@
             "position": "WR",
             "pro_team": "GB",
             "ros_projected_points": 89.7,
+            "designation": "QUESTIONABLE",
             "weight": 1.0
           },
           {
@@ -1347,7 +1349,7 @@
             "name": "Jalen Coker",
             "position": "WR",
             "pro_team": "CAR",
-            "ros_projected_points": 55.0,
+            "ros_projected_points": 54.9,
             "weight": 0.5
           },
           {
@@ -1365,7 +1367,7 @@
         "team_id": 11,
         "team_name": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
         "is_jason_x": false,
-        "score": 192.1,
+        "score": 191.1,
         "depth_score": 42.5,
         "players": [
           {
@@ -1373,7 +1375,7 @@
             "name": "Drake London",
             "position": "WR",
             "pro_team": "ATL",
-            "ros_projected_points": 76.8,
+            "ros_projected_points": 75.8,
             "weight": 1.0
           },
           {
@@ -1425,6 +1427,7 @@
             "position": "WR",
             "pro_team": "CLE",
             "ros_projected_points": 54.5,
+            "designation": "QUESTIONABLE",
             "weight": 1.0
           },
           {
@@ -1450,7 +1453,7 @@
         "team_id": 4,
         "team_name": "Broken Hand Club",
         "is_jason_x": false,
-        "score": 186.9,
+        "score": 187.2,
         "depth_score": 36.0,
         "players": [
           {
@@ -1466,7 +1469,7 @@
             "name": "Nico Collins",
             "position": "WR",
             "pro_team": "HOU",
-            "ros_projected_points": 72.4,
+            "ros_projected_points": 72.8,
             "weight": 1.0
           },
           {
@@ -1534,8 +1537,8 @@
         "team_id": 10,
         "team_name": "Kelli's Top-Notch Team",
         "is_jason_x": false,
-        "score": 165.9,
-        "depth_score": 33.2,
+        "score": 166.0,
+        "depth_score": 33.3,
         "players": [
           {
             "player_id": 4569618,
@@ -1558,7 +1561,7 @@
             "name": "Marvin Harrison Jr.",
             "position": "WR",
             "pro_team": "HOU",
-            "ros_projected_points": 44.7,
+            "ros_projected_points": 44.9,
             "weight": 0.5
           },
           {
@@ -1566,7 +1569,7 @@
             "name": "Xavier Hutchinson",
             "position": "WR",
             "pro_team": "HOU",
-            "ros_projected_points": 43.3,
+            "ros_projected_points": 43.5,
             "weight": 0.25
           }
         ]
@@ -1627,7 +1630,7 @@
             "name": "Chris Olave",
             "position": "WR",
             "pro_team": "NO",
-            "ros_projected_points": 70.8,
+            "ros_projected_points": 70.7,
             "weight": 1.0
           },
           {
@@ -1796,6 +1799,7 @@
             "position": "TE",
             "pro_team": "CLE",
             "ros_projected_points": 53.9,
+            "designation": "QUESTIONABLE",
             "weight": 1.0
           },
           {
@@ -1840,7 +1844,7 @@
         "team_id": 9,
         "team_name": "Nicole's Gnarly Team",
         "is_jason_x": false,
-        "score": 48.6,
+        "score": 48.7,
         "depth_score": 7.8,
         "players": [
           {
@@ -1856,7 +1860,7 @@
             "name": "Kyle Pitts Sr.",
             "position": "TE",
             "pro_team": "ATL",
-            "ros_projected_points": 38.8,
+            "ros_projected_points": 38.9,
             "weight": 0.2
           }
         ]
@@ -1929,7 +1933,7 @@
         "team_name": "Kelli's Top-Notch Team",
         "is_jason_x": false,
         "score": 34.8,
-        "depth_score": 5.3,
+        "depth_score": 5.4,
         "players": [
           {
             "player_id": 4723086,
@@ -1945,7 +1949,7 @@
             "name": "Dalton Schultz",
             "position": "TE",
             "pro_team": "HOU",
-            "ros_projected_points": 26.7,
+            "ros_projected_points": 26.9,
             "weight": 0.2
           }
         ]
@@ -2217,7 +2221,7 @@
             "name": "Jets D/ST",
             "position": "D/ST",
             "pro_team": "NYJ",
-            "ros_projected_points": 26.9,
+            "ros_projected_points": 26.8,
             "weight": 0.2
           }
         ]
@@ -2250,6 +2254,32 @@
       },
       {
         "rank": 4,
+        "team_id": 1,
+        "team_name": "Jason X",
+        "is_jason_x": true,
+        "score": 39.6,
+        "depth_score": 6.2,
+        "players": [
+          {
+            "player_id": -16005,
+            "name": "Browns D/ST",
+            "position": "D/ST",
+            "pro_team": "CLE",
+            "ros_projected_points": 33.4,
+            "weight": 1.0
+          },
+          {
+            "player_id": -16027,
+            "name": "Buccaneers D/ST",
+            "position": "D/ST",
+            "pro_team": "TB",
+            "ros_projected_points": 30.8,
+            "weight": 0.2
+          }
+        ]
+      },
+      {
+        "rank": 5,
         "team_id": 2,
         "team_name": "The Bye Week Boys",
         "is_jason_x": false,
@@ -2267,7 +2297,7 @@
         ]
       },
       {
-        "rank": 5,
+        "rank": 6,
         "team_id": 3,
         "team_name": "Auto Draft Champion",
         "is_jason_x": false,
@@ -2287,13 +2317,13 @@
             "name": "Commanders D/ST",
             "position": "D/ST",
             "pro_team": "WSH",
-            "ros_projected_points": 23.8,
+            "ros_projected_points": 23.9,
             "weight": 0.2
           }
         ]
       },
       {
-        "rank": 6,
+        "rank": 7,
         "team_id": 4,
         "team_name": "Broken Hand Club",
         "is_jason_x": false,
@@ -2311,7 +2341,7 @@
         ]
       },
       {
-        "rank": 7,
+        "rank": 8,
         "team_id": 7,
         "team_name": "Connor\u2019s Team",
         "is_jason_x": false,
@@ -2329,7 +2359,7 @@
         ]
       },
       {
-        "rank": 8,
+        "rank": 9,
         "team_id": 9,
         "team_name": "Nicole's Gnarly Team",
         "is_jason_x": false,
@@ -2355,11 +2385,11 @@
         ]
       },
       {
-        "rank": 9,
+        "rank": 10,
         "team_id": 10,
         "team_name": "Kelli's Top-Notch Team",
         "is_jason_x": false,
-        "score": 29.9,
+        "score": 29.5,
         "depth_score": 0.0,
         "players": [
           {
@@ -2367,25 +2397,7 @@
             "name": "Lions D/ST",
             "position": "D/ST",
             "pro_team": "DET",
-            "ros_projected_points": 29.9,
-            "weight": 1.0
-          }
-        ]
-      },
-      {
-        "rank": 10,
-        "team_id": 1,
-        "team_name": "Jason X",
-        "is_jason_x": true,
-        "score": 29.8,
-        "depth_score": 0.0,
-        "players": [
-          {
-            "player_id": -16027,
-            "name": "Buccaneers D/ST",
-            "position": "D/ST",
-            "pro_team": "TB",
-            "ros_projected_points": 29.8,
+            "ros_projected_points": 29.5,
             "weight": 1.0
           }
         ]
@@ -2395,7 +2407,7 @@
         "team_id": 6,
         "team_name": "From Puka with Love",
         "is_jason_x": false,
-        "score": 29.0,
+        "score": 28.2,
         "depth_score": 0.0,
         "players": [
           {
@@ -2403,7 +2415,7 @@
             "name": "Bears D/ST",
             "position": "D/ST",
             "pro_team": "CHI",
-            "ros_projected_points": 29.0,
+            "ros_projected_points": 28.2,
             "weight": 1.0
           }
         ]
@@ -2413,7 +2425,7 @@
         "team_id": 12,
         "team_name": "Commanders of Chaos",
         "is_jason_x": false,
-        "score": 27.7,
+        "score": 27.3,
         "depth_score": 0.0,
         "players": [
           {
@@ -2421,7 +2433,7 @@
             "name": "Bengals D/ST",
             "position": "D/ST",
             "pro_team": "CIN",
-            "ros_projected_points": 27.7,
+            "ros_projected_points": 27.3,
             "weight": 1.0
           }
         ]
@@ -2502,13 +2514,6 @@
         "ros_projected_points": 88.5
       },
       {
-        "player_id": 4869645,
-        "name": "Caleb Douglas",
-        "position": "WR",
-        "pro_team": "MIA",
-        "ros_projected_points": 56.8
-      },
-      {
         "player_id": 4696981,
         "name": "Cam Skattebo",
         "position": "RB",
@@ -2532,12 +2537,18 @@
         "designation": "QUESTIONABLE"
       },
       {
-        "player_id": 4038815,
-        "name": "Rico Dowdle",
+        "player_id": 4887558,
+        "name": "Emanuel Wilson",
         "position": "RB",
-        "pro_team": "PIT",
-        "ros_projected_points": 41.7,
-        "designation": "QUESTIONABLE"
+        "pro_team": "SEA",
+        "ros_projected_points": 37.5
+      },
+      {
+        "player_id": 4682745,
+        "name": "Jaylen Wright",
+        "position": "RB",
+        "pro_team": "MIA",
+        "ros_projected_points": 22.9
       },
       {
         "player_id": 4912274,
@@ -2545,13 +2556,6 @@
         "position": "RB",
         "pro_team": "DET",
         "ros_projected_points": 11.7
-      },
-      {
-        "player_id": 2576336,
-        "name": "Ameer Abdullah",
-        "position": "RB",
-        "pro_team": "JAX",
-        "ros_projected_points": 3.2
       }
     ],
     "partners": [
@@ -2689,7 +2693,7 @@
             "pro_team": "CAR",
             "ros_projected_points": 108.7
           },
-          "jason_gain": 6.1,
+          "jason_gain": 6.0,
           "their_gain": 8.5,
           "frees_jason_roster_spots": 1,
           "their_roster_spots_needed": 1,
