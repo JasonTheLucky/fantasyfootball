@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-09T00:30:40.072587+00:00` |
-| Fetched at (CT) | **Tue Dec 8, 6:30 PM CST** |
+| Fetched at (UTC) | `2026-12-09T02:01:43.149548+00:00` |
+| Fetched at (CT) | **Tue Dec 8, 8:01 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **14** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 196 |
 | Available players (FA + waivers) | 871 |
 | Players in lookup index | 1067 |
-| Fetch duration | 11.71s |
+| Fetch duration | 11.9s |
 | ESPN calls | 47 |
-| Workflow run | `48196601802` |
+| Workflow run | `48209646385` |
 
 ## Freshness and completeness gates
 
@@ -79,7 +79,7 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (32)
+## Injury designations (31)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
@@ -96,7 +96,6 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Auto Draft Champion | Michael Wilson | WR | INJURY_RESERVE | BENCH | NO |
 | Auto Draft Champion | Tyler Shough | QB | OUT | BENCH | NO |
 | Auto Draft Champion | Isiah Pacheco | RB | INJURY_RESERVE | IR | NO |
-| Broken Hand Club | Jordan Addison | WR | QUESTIONABLE | FLEX | yes |
 | Broken Hand Club | Lamar Jackson | QB | INJURY_RESERVE | IR | NO |
 | Burrow's Bunch | Parker Washington | WR | QUESTIONABLE | BENCH | NO |
 | Burrow's Bunch | Brenton Strange | TE | QUESTIONABLE | BENCH | NO |
@@ -126,15 +125,14 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Tue Dec 8, 12:14 PM CST`: 3 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Tue Dec 8, 6:30 PM CST`: 2 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| CeeDee Lamb | - | QUESTIONABLE | Dec 20 | Nicole's Gnarly Team |
-| Javonte Williams | - | QUESTIONABLE | Dec 20 | The Bye Week Boys |
-| Seydou Traore | OUT | IR | Jan 10 | - |
+| De'Zhaun Stribling | IR | - | - | - |
+| Jordan Addison | QUESTIONABLE | - | - | Broken Hand Club |
 
 ## Jason X
 
@@ -173,7 +171,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-73 players in this league's pool carry an NFL designation; 25 are on injured reserve (8 of them rostered). 7 affect Jason X.
+71 players in this league's pool carry an NFL designation; 24 are on injured reserve (8 of them rostered). 7 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
