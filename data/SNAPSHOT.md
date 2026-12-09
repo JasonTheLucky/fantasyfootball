@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-08T18:14:55.453824+00:00` |
-| Fetched at (CT) | **Tue Dec 8, 12:14 PM CST** |
+| Fetched at (UTC) | `2026-12-09T00:30:40.072587+00:00` |
+| Fetched at (CT) | **Tue Dec 8, 6:30 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **14** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 196 |
 | Available players (FA + waivers) | 871 |
 | Players in lookup index | 1067 |
-| Fetch duration | 13.46s |
+| Fetch duration | 11.71s |
 | ESPN calls | 47 |
-| Workflow run | `48127831566` |
+| Workflow run | `48196601802` |
 
 ## Freshness and completeness gates
 
@@ -79,7 +79,7 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (30)
+## Injury designations (32)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
@@ -90,6 +90,7 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Jason X | Rico Dowdle | RB | QUESTIONABLE | BENCH | NO |
 | Jason X | Jayden Daniels | QB | QUESTIONABLE | BENCH | NO |
 | Jason X | Omar Cooper Jr. | WR | QUESTIONABLE | IR | NO |
+| The Bye Week Boys | Javonte Williams | RB | QUESTIONABLE | BENCH | NO |
 | The Bye Week Boys | Tank Bigsby | RB | INJURY_RESERVE | BENCH | NO |
 | The Bye Week Boys | Jeremiyah Love | RB | INJURY_RESERVE | IR | NO |
 | Auto Draft Champion | Michael Wilson | WR | INJURY_RESERVE | BENCH | NO |
@@ -106,10 +107,11 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Connor’s Team | Alec Pierce | WR | INJURY_RESERVE | BENCH | NO |
 | Connor’s Team | Kenny Gainwell | RB | INJURY_RESERVE | IR | NO |
 | Giant Packer Fan | Jahmyr Gibbs | RB | QUESTIONABLE | RB | yes |
+| Nicole's Gnarly Team | CeeDee Lamb | WR | QUESTIONABLE | WR | yes |
 | Nicole's Gnarly Team | Caleb Williams | QB | QUESTIONABLE | QB | yes |
 | Kelli's Top-Notch Team | Colston Loveland | TE | OUT | BENCH | NO |
-| 🔥Certified Dumpster Fire 🔥 | Kyren Williams | RB | QUESTIONABLE | RB | yes |
-| 🔥Certified Dumpster Fire 🔥 | Tee Higgins | WR | QUESTIONABLE | BENCH | NO |
+| 🔥Certified Dumpster Fire 🔥 | Tee Higgins | WR | QUESTIONABLE | WR | yes |
+| 🔥Certified Dumpster Fire 🔥 | Kyren Williams | RB | QUESTIONABLE | BENCH | NO |
 | Commanders of Chaos | Matthew Stafford | QB | QUESTIONABLE | QB | yes |
 | Commanders of Chaos | Jadarian Price | RB | OUT | BENCH | NO |
 | Commanders of Chaos | Dallas Goedert | TE | QUESTIONABLE | BENCH | NO |
@@ -124,25 +126,15 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Tue Dec 8, 6:17 AM CST`: 5 injury change(s) (0 affecting Jason X), 3 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Tue Dec 8, 12:14 PM CST`: 3 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| Jadarian Price | INACTIVE | OUT | out for the season | Commanders of Chaos |
-| Jake Ferguson | INACTIVE | QUESTIONABLE | Dec 20 | - |
-| Jonathan Mingo | INACTIVE | QUESTIONABLE | Dec 20 | - |
-| KaVontae Turpin | INACTIVE | QUESTIONABLE | Dec 20 | - |
-| Nick Mullens | INACTIVE | - | - | - |
-
-**Newly available**
-
-| Name | Position | Pro Team | Dropped By |
-| --- | --- | --- | --- |
-| Antonio Williams | WR | WSH | From Puka with Love |
-| DeMario Douglas | WR | NE | From Puka with Love |
-| Packers D/ST | D/ST | GB | From Puka with Love |
+| CeeDee Lamb | - | QUESTIONABLE | Dec 20 | Nicole's Gnarly Team |
+| Javonte Williams | - | QUESTIONABLE | Dec 20 | The Bye Week Boys |
+| Seydou Traore | OUT | IR | Jan 10 | - |
 
 ## Jason X
 
@@ -181,7 +173,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-71 players in this league's pool carry an NFL designation; 24 are on injured reserve (8 of them rostered). 7 affect Jason X.
+73 players in this league's pool carry an NFL designation; 25 are on injured reserve (8 of them rostered). 7 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -237,7 +229,7 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1298 total | 345 executed ownership changes | 680 lineup-only moves | 192 draft picks | 0 pending
+1304 total | 345 executed ownership changes | 684 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
