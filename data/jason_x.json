@@ -169,47 +169,47 @@
   },
   "faab": {
     "budget": 200,
-    "spent": 160,
-    "remaining": 40,
-    "percent_remaining": 20.0
+    "spent": 200,
+    "remaining": 0,
+    "percent_remaining": 0.0
   },
   "faab_plan": {
-    "remaining": 40,
-    "reserve_floor": 8,
+    "remaining": 0,
+    "reserve_floor": 0,
     "reserve_share_of_remaining": 0.2,
-    "discretionary": 32,
+    "discretionary": 0,
     "tiers": [
       {
         "tier": "league_winner",
         "describes": "clear every-week starter or league-altering role",
-        "suggested_bid": 10,
-        "max_bid": 16,
-        "affordable": true,
-        "within_reserve": true
+        "suggested_bid": 1,
+        "max_bid": 1,
+        "affordable": false,
+        "within_reserve": false
       },
       {
         "tier": "starter_at_need",
         "describes": "reliable weekly starter at a position of need",
-        "suggested_bid": 5,
-        "max_bid": 9,
-        "affordable": true,
-        "within_reserve": true
+        "suggested_bid": 1,
+        "max_bid": 1,
+        "affordable": false,
+        "within_reserve": false
       },
       {
         "tier": "flex_upside",
         "describes": "flex or high-upside speculative with a real path",
-        "suggested_bid": 2,
-        "max_bid": 4,
-        "affordable": true,
-        "within_reserve": true
+        "suggested_bid": 1,
+        "max_bid": 1,
+        "affordable": false,
+        "within_reserve": false
       },
       {
         "tier": "stash",
         "describes": "stash, injury insurance or bye cover",
         "suggested_bid": 1,
-        "max_bid": 2,
-        "affordable": true,
-        "within_reserve": true
+        "max_bid": 1,
+        "affordable": false,
+        "within_reserve": false
       }
     ],
     "note": "Tiers are shares of REMAINING budget, not the original, and are already costed in dollars. discretionary is remaining minus the reserve held back for injury replacement; a bid above it is allowed but must be flagged as breaching the reserve. A tier with affordable false must never be recommended."
@@ -335,7 +335,7 @@
       }
     ]
   },
-  "waiver_rank": 9,
+  "waiver_rank": 10,
   "counts": {
     "total": 17,
     "starters": 9,
@@ -385,7 +385,7 @@
       "bye_week": 9,
       "projected_points": 17.05,
       "ros_projected_points": 88.5,
-      "percent_owned": 41.14,
+      "percent_owned": 47.64,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
       "upcoming": [
@@ -420,7 +420,7 @@
       "bye_week": 7,
       "projected_points": 13.81,
       "ros_projected_points": 81.23,
-      "percent_owned": 94.47,
+      "percent_owned": 94.41,
       "injury": {
         "designation": "QUESTIONABLE",
         "nfl_status": "Questionable",
@@ -463,7 +463,7 @@
       "bye_week": 6,
       "projected_points": 14.46,
       "ros_projected_points": 70.36,
-      "percent_owned": 88.7,
+      "percent_owned": 88.08,
       "injury": {
         "designation": "QUESTIONABLE",
         "nfl_status": "Questionable",
@@ -506,7 +506,7 @@
       "bye_week": 11,
       "projected_points": 20.71,
       "ros_projected_points": 102.68,
-      "percent_owned": 99.62,
+      "percent_owned": 99.89,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
       "upcoming": [
@@ -541,7 +541,7 @@
       "bye_week": 6,
       "projected_points": 21.05,
       "ros_projected_points": 95.56,
-      "percent_owned": 99.71,
+      "percent_owned": 99.89,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
       "upcoming": [
@@ -576,7 +576,7 @@
       "bye_week": 13,
       "projected_points": 16.16,
       "ros_projected_points": 77.11,
-      "percent_owned": 99.55,
+      "percent_owned": 99.72,
       "injury": {
         "designation": "QUESTIONABLE",
         "nfl_status": "Questionable",
@@ -619,7 +619,7 @@
       "bye_week": 11,
       "projected_points": 14.84,
       "ros_projected_points": 76.99,
-      "percent_owned": 97.28,
+      "percent_owned": 97.39,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
       "upcoming": [
@@ -654,7 +654,7 @@
       "bye_week": 10,
       "projected_points": 8.41,
       "ros_projected_points": 41.79,
-      "percent_owned": 35.33,
+      "percent_owned": 34.56,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
       "upcoming": [
@@ -689,7 +689,7 @@
       "bye_week": 10,
       "projected_points": 6.18,
       "ros_projected_points": 29.79,
-      "percent_owned": 69.01,
+      "percent_owned": 64.95,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
       "upcoming": [
@@ -726,7 +726,7 @@
       "bye_week": 8,
       "projected_points": 8.64,
       "ros_projected_points": 56.04,
-      "percent_owned": 93.15,
+      "percent_owned": 92.76,
       "injury": {
         "designation": "QUESTIONABLE",
         "nfl_status": "Questionable",
@@ -769,7 +769,7 @@
       "bye_week": 9,
       "projected_points": 7.23,
       "ros_projected_points": 41.73,
-      "percent_owned": 63.58,
+      "percent_owned": 62.03,
       "injury": {
         "designation": "QUESTIONABLE",
         "nfl_status": "Questionable",
@@ -812,7 +812,7 @@
       "bye_week": 7,
       "projected_points": 18.61,
       "ros_projected_points": 96.2,
-      "percent_owned": 96.37,
+      "percent_owned": 94.96,
       "injury": {
         "designation": "QUESTIONABLE",
         "nfl_status": "Questionable",
@@ -855,7 +855,7 @@
       "bye_week": 6,
       "projected_points": 10.71,
       "ros_projected_points": 56.81,
-      "percent_owned": 37.03,
+      "percent_owned": 38.17,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
       "upcoming": [
@@ -890,7 +890,7 @@
       "bye_week": 7,
       "projected_points": 8.56,
       "ros_projected_points": 43.98,
-      "percent_owned": 69.83,
+      "percent_owned": 67.12,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
       "upcoming": [
@@ -917,15 +917,15 @@
       ]
     },
     {
-      "player_id": 4879194,
-      "name": "Josh Cameron",
-      "position": "WR",
+      "player_id": 2576336,
+      "name": "Ameer Abdullah",
+      "position": "RB",
       "pro_team": "JAX",
       "lineup_slot": "BENCH",
       "bye_week": 7,
-      "projected_points": 5.43,
-      "ros_projected_points": 29.72,
-      "percent_owned": 45.19,
+      "projected_points": 0.61,
+      "ros_projected_points": 3.2,
+      "percent_owned": 10.26,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
       "upcoming": [
@@ -952,36 +952,36 @@
       ]
     },
     {
-      "player_id": 2576336,
-      "name": "Ameer Abdullah",
+      "player_id": 4912274,
+      "name": "Sione Vaki",
       "position": "RB",
-      "pro_team": "JAX",
+      "pro_team": "DET",
       "lineup_slot": "BENCH",
-      "bye_week": 7,
-      "projected_points": 0.61,
-      "ros_projected_points": 3.2,
-      "percent_owned": 11.16,
+      "bye_week": 6,
+      "projected_points": 2.63,
+      "ros_projected_points": 11.67,
+      "percent_owned": 10.45,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
       "upcoming": [
         {
           "scoring_period_id": 14,
           "bye": false,
-          "opponent_pro_team_id": 23,
-          "opponent": "PIT",
+          "opponent_pro_team_id": 10,
+          "opponent": "TEN",
           "at_home": true,
-          "kickoff_utc": "2026-12-15T01:15:00+00:00",
-          "kickoff_ct": "Mon Dec 14, 7:15 PM CST",
+          "kickoff_utc": "2026-12-13T18:00:00+00:00",
+          "kickoff_ct": "Sun Dec 13, 12:00 PM CST",
           "start_time_tbd": false
         },
         {
           "scoring_period_id": 15,
           "bye": false,
-          "opponent_pro_team_id": 34,
-          "opponent": "HOU",
+          "opponent_pro_team_id": 16,
+          "opponent": "MIN",
           "at_home": false,
-          "kickoff_utc": "2026-12-20T18:00:00+00:00",
-          "kickoff_ct": "Sun Dec 20, 12:00 PM CST",
+          "kickoff_utc": "2026-12-21T01:20:00+00:00",
+          "kickoff_ct": "Sun Dec 20, 7:20 PM CST",
           "start_time_tbd": false
         }
       ]
@@ -997,7 +997,7 @@
       "bye_week": 13,
       "projected_points": 8.14,
       "ros_projected_points": 41.79,
-      "percent_owned": 27.36,
+      "percent_owned": 26.76,
       "injury": {
         "designation": "QUESTIONABLE",
         "nfl_status": "Questionable",
@@ -1091,6 +1091,6 @@
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 14,
-  "fetched_at": "2026-12-09T06:23:44.468957+00:00",
-  "fetched_at_ct_label": "Wed Dec 9, 12:23 AM CST"
+  "fetched_at": "2026-12-09T12:20:43.944958+00:00",
+  "fetched_at_ct_label": "Wed Dec 9, 6:20 AM CST"
 }

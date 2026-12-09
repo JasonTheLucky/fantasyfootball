@@ -4,18 +4,18 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-09T06:23:59.761422+00:00` |
-| Fetched at (CT) | **Wed Dec 9, 12:23 AM CST** |
+| Fetched at (UTC) | `2026-12-09T12:20:57.904773+00:00` |
+| Fetched at (CT) | **Wed Dec 9, 6:20 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **14** |
 | League id | `1787259003` |
 | Teams retrieved | 12 / 12 |
-| Rostered players | 196 |
-| Available players (FA + waivers) | 871 |
+| Rostered players | 198 |
+| Available players (FA + waivers) | 869 |
 | Players in lookup index | 1067 |
-| Fetch duration | 15.29s |
+| Fetch duration | 13.96s |
 | ESPN calls | 47 |
-| Workflow run | `48243388410` |
+| Workflow run | `48300588644` |
 
 ## Freshness and completeness gates
 
@@ -52,7 +52,7 @@
 | 3 | Auto Draft Champion | Amanda Spence | 17 | 9 | 7 | 1 | 0 |
 | 4 | Broken Hand Club | Jeffrey Clark | 17 | 9 | 7 | 1 | 0 |
 | 5 | Burrow's Bunch | Norberto Vargas | 16 | 9 | 7 | 0 | 0 |
-| 6 | From Puka with Love | Brandon Daab | 14 | 9 | 5 | 0 | 2 |
+| 6 | From Puka with Love | Brandon Daab | 16 | 9 | 7 | 0 | 0 |
 | 7 | Connor’s Team | Connor Hartland | 17 | 9 | 7 | 1 | 0 |
 | 8 | Giant Packer Fan | Brian Seehafer | 16 | 9 | 7 | 0 | 0 |
 | 9 | Nicole's Gnarly Team | Nicole Brandau | 16 | 9 | 7 | 0 | 0 |
@@ -66,16 +66,16 @@
 | --- | --- | --- | --- | --- |
 | Nicole's Gnarly Team | **$200** | $0 | 100.0% | 3 |
 | Commanders of Chaos | **$200** | $0 | 100.0% | 4 |
-| Auto Draft Champion | **$198** | $2 | 99.0% | 10 |
-| Kelli's Top-Notch Team | **$198** | $2 | 99.0% | 6 |
-| Giant Packer Fan | **$195** | $5 | 97.5% | 11 |
-| 🔥Certified Dumpster Fire 🔥 | **$171** | $29 | 85.5% | 7 |
+| Auto Draft Champion | **$198** | $2 | 99.0% | 7 |
+| Kelli's Top-Notch Team | **$198** | $2 | 99.0% | 5 |
+| Giant Packer Fan | **$195** | $5 | 97.5% | 8 |
+| 🔥Certified Dumpster Fire 🔥 | **$171** | $29 | 85.5% | 6 |
 | Connor’s Team | **$158** | $42 | 79.0% | 2 |
-| Burrow's Bunch | **$144** | $56 | 72.0% | 12 |
-| The Bye Week Boys | **$51** | $149 | 25.5% | 8 |
-| From Puka with Love | **$45** | $155 | 22.5% | 5 |
-| Jason X | **$40** | $160 | 20.0% | 9 |
+| Burrow's Bunch | **$144** | $56 | 72.0% | 9 |
+| The Bye Week Boys | **$34** | $166 | 17.0% | 12 |
 | Broken Hand Club | **$25** | $175 | 12.5% | 1 |
+| Jason X | **$0** | $200 | 0.0% | 10 |
+| From Puka with Love | **$0** | $200 | 0.0% | 11 |
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
@@ -119,35 +119,46 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 
 | D/ST | K | QB | RB | TE | WR | Total |
 | --- | --- | --- | --- | --- | --- | --- |
-| 15 | 43 | 109 | 191 | 187 | 326 | 871 |
+| 15 | 43 | 109 | 190 | 186 | 326 | 869 |
 
 This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Availability is never inferred from a player's absence from the rosters above.
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Tue Dec 8, 8:01 PM CST`: 2 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Wed Dec 9, 12:23 AM CST`: 0 injury change(s) (0 affecting Jason X), 3 newly available, 5 claimed, 0 moved between teams.
 
-**Injury changes**
+**Newly available**
 
-| Name | From | To | Expected Return | Fantasy Team |
-| --- | --- | --- | --- | --- |
-| A.J. Brown | IR | - | - | Connor’s Team |
-| Malik Davis | IR | - | - | - |
+| Name | Position | Pro Team | Dropped By |
+| --- | --- | --- | --- |
+| Joe Milton III | QB | PHI | The Bye Week Boys |
+| Josh Cameron | WR | JAX | Jason X |
+| Sean Tucker | RB | TB | The Bye Week Boys |
+
+**Claimed**
+
+| Name | Position | Pro Team | Added By |
+| --- | --- | --- | --- |
+| **Sione Vaki** | RB | DET | Jason X |
+| Audric Estime | RB | NO | The Bye Week Boys |
+| Cade Otton | TE | TB | From Puka with Love |
+| Fernando Mendoza | QB | LV | From Puka with Love |
+| Pat Bryant | WR | DEN | The Bye Week Boys |
 
 ## Jason X
 
-Record 7-6 · FAAB **$40** of $200 · waiver rank 9 · bench open **0** · IR open 0
+Record 7-6 · FAAB **$0** of $200 · waiver rank 10 · bench open **0** · IR open 0
 
 **This week:** vs Giant Packer Fan — projected 132.67 to 143.35 (margin -10.68), win probability 0.45. Posture: **underdog**. Chase ceiling: prefer upside over floor, since a safe lineup still loses.
 
-**FAAB plan** — $40 remaining, $8 reserve, **$32 discretionary**. Tiers are shares of remaining, already costed:
+**FAAB plan** — $0 remaining, $0 reserve, **$0 discretionary**. Tiers are shares of remaining, already costed:
 
 | Tier | Bid | Affordable | Within reserve |
 | --- | --- | --- | --- |
-| league winner | $10-16 | yes | yes |
-| starter at need | $5-9 | yes | yes |
-| flex upside | $2-4 | yes | yes |
-| stash | $1-2 | yes | yes |
+| league winner | $1-1 | NO | NO |
+| starter at need | $1-1 | NO | NO |
+| flex upside | $1-1 | NO | NO |
+| stash | $1-1 | NO | NO |
 
 No open bench spot: any add needs a drop.
 
@@ -219,19 +230,24 @@ Top 5 overall by three-game average:
 | 1 | Jahmyr Gibbs | RB | DET | 11, 12, 13 | 35.17 | Giant Packer Fan |
 | 2 | Brock Purdy | QB | SF | 10, 11, 13 | 30.39 | Kelli's Top-Notch Team |
 | 3 | Chuba Hubbard | RB | CAR | 11, 12, 13 | 29.07 | Kelli's Top-Notch Team |
-| 4 | Puka Nacua | WR | LAR | 7, 8, 9 | 27.93 | WAIVERS |
+| 4 | Puka Nacua | WR | LAR | 7, 8, 9 | 27.93 | FREE AGENT |
 | 5 | CeeDee Lamb | WR | DAL | 11, 12, 13 | 25.83 | Nicole's Gnarly Team |
 
 Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1305 total | 345 executed ownership changes | 684 lineup-only moves | 192 draft picks | 0 pending
+1315 total | 350 executed ownership changes | 685 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
 | When | Team | Type | Moves |
 | --- | --- | --- | --- |
+| 2026-12-09T08:37 | The Bye Week Boys | WAIVER | ADD Pat Bryant, DROP Joe Milton III |
+| 2026-12-09T08:37 | The Bye Week Boys | WAIVER | ADD Audric Estime, DROP Sean Tucker |
+| 2026-12-09T08:37 | From Puka with Love | WAIVER | ADD Cade Otton |
+| 2026-12-09T08:37 | From Puka with Love | WAIVER | ADD Fernando Mendoza |
+| 2026-12-09T08:37 | Jason X | WAIVER | ADD Sione Vaki, DROP Josh Cameron |
 | 2026-12-08T17:50 | From Puka with Love | ROSTER | DROP DeMario Douglas |
 | 2026-12-08T17:50 | From Puka with Love | ROSTER | DROP Packers D/ST |
 | 2026-12-08T17:50 | From Puka with Love | ROSTER | DROP Antonio Williams |
@@ -239,11 +255,6 @@ Most recent ownership changes:
 | 2026-12-06T14:54 | The Bye Week Boys | FREEAGENT | ADD Will Reichard, DROP Cairo Santos |
 | 2026-12-05T15:06 | The Bye Week Boys | FREEAGENT | ADD Sean Tucker, DROP Will Shipley |
 | 2026-12-05T08:24 | The Bye Week Boys | WAIVER | ADD Joe Milton III, DROP Greg Desrosiers Jr. |
-| 2026-12-04T21:49 | The Bye Week Boys | FREEAGENT | ADD Greg Desrosiers Jr., DROP Tyrone Tracy Jr. |
-| 2026-12-04T21:15 | Broken Hand Club | FREEAGENT | ADD Elic Ayomanor, DROP Chimere Dike |
-| 2026-12-04T08:05 | Connor’s Team | WAIVER | ADD Kirk Cousins, DROP Joe Milton III |
-| 2026-12-04T02:55 | Connor’s Team | FREEAGENT | ADD Joe Milton III |
-| 2026-12-04T02:55 | Connor’s Team | ROSTER | DROP TreVeyon Henderson |
 
 ## League format
 

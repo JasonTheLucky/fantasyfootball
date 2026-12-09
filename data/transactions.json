@@ -1,16 +1,124 @@
 {
   "counts": {
-    "total": 1305,
-    "ownership_changes": 429,
-    "executed_ownership_changes": 345,
-    "lineup_only_moves": 684,
+    "total": 1315,
+    "ownership_changes": 438,
+    "executed_ownership_changes": 350,
+    "lineup_only_moves": 685,
     "draft_picks": 192,
     "pending": 0,
-    "failed": 46,
-    "waiver_bids": 109,
-    "waiver_bids_won": 71
+    "failed": 50,
+    "waiver_bids": 118,
+    "waiver_bids_won": 76
   },
   "waiver_bids": [
+    {
+      "team_id": 2,
+      "team": "The Bye Week Boys",
+      "bid_amount": 5,
+      "status": "FAILED_PLAYERALREADYDROPPED",
+      "succeeded": false,
+      "scoring_period_id": 14,
+      "date": "2026-12-09T08:37:35.374000+00:00",
+      "players_added": [
+        4686658
+      ]
+    },
+    {
+      "team_id": 2,
+      "team": "The Bye Week Boys",
+      "bid_amount": 11,
+      "status": "EXECUTED",
+      "succeeded": true,
+      "scoring_period_id": 14,
+      "date": "2026-12-09T08:37:35.371000+00:00",
+      "players_added": [
+        4600981
+      ]
+    },
+    {
+      "team_id": 2,
+      "team": "The Bye Week Boys",
+      "bid_amount": 11,
+      "status": "FAILED_INVALIDPLAYERSOURCE",
+      "succeeded": false,
+      "scoring_period_id": 14,
+      "date": "2026-12-09T08:37:35.371000+00:00",
+      "players_added": [
+        4912274
+      ]
+    },
+    {
+      "team_id": 2,
+      "team": "The Bye Week Boys",
+      "bid_amount": 6,
+      "status": "EXECUTED",
+      "succeeded": true,
+      "scoring_period_id": 14,
+      "date": "2026-12-09T08:37:35.371000+00:00",
+      "players_added": [
+        4569682
+      ]
+    },
+    {
+      "team_id": 6,
+      "team": "From Puka with Love",
+      "bid_amount": 20,
+      "status": "EXECUTED",
+      "succeeded": true,
+      "scoring_period_id": 14,
+      "date": "2026-12-09T08:37:35.370000+00:00",
+      "players_added": [
+        4243331
+      ]
+    },
+    {
+      "team_id": 1,
+      "team": "Jason X",
+      "bid_amount": 20,
+      "status": "FAILED_AUCTIONBUDGETEXCEEDED",
+      "succeeded": false,
+      "scoring_period_id": 14,
+      "date": "2026-12-09T08:37:35.368000+00:00",
+      "players_added": [
+        4682745
+      ]
+    },
+    {
+      "team_id": 1,
+      "team": "Jason X",
+      "bid_amount": 40,
+      "status": "FAILED_AUCTIONBUDGETEXCEEDED",
+      "succeeded": false,
+      "scoring_period_id": 14,
+      "date": "2026-12-09T08:37:35.368000+00:00",
+      "players_added": [
+        4600981
+      ]
+    },
+    {
+      "team_id": 6,
+      "team": "From Puka with Love",
+      "bid_amount": 25,
+      "status": "EXECUTED",
+      "succeeded": true,
+      "scoring_period_id": 14,
+      "date": "2026-12-09T08:37:35.368000+00:00",
+      "players_added": [
+        4837248
+      ]
+    },
+    {
+      "team_id": 1,
+      "team": "Jason X",
+      "bid_amount": 40,
+      "status": "EXECUTED",
+      "succeeded": true,
+      "scoring_period_id": 14,
+      "date": "2026-12-09T08:37:35.355000+00:00",
+      "players_added": [
+        4912274
+      ]
+    },
     {
       "team_id": 7,
       "team": "Connor\u2019s Team",
@@ -1321,6 +1429,182 @@
     }
   ],
   "executed_ownership_changes": [
+    {
+      "id": "39065c64-7bd3-40a6-98f9-b0b96557d747",
+      "type": "WAIVER",
+      "status": "EXECUTED",
+      "execution_type": "PROCESS",
+      "is_pending": false,
+      "scoring_period_id": 14,
+      "team_id": 2,
+      "team": "The Bye Week Boys",
+      "bid_amount": 11,
+      "proposed_date": "2026-12-09T08:37:34.715000+00:00",
+      "processed_date": "2026-12-09T08:37:35.371000+00:00",
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "ADD",
+          "player_id": 4600981,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 2,
+          "to_team": "The Bye Week Boys",
+          "from_slot": null,
+          "to_slot": "BENCH",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        },
+        {
+          "item_type": "DROP",
+          "player_id": 4360698,
+          "from_team_id": 2,
+          "from_team": "The Bye Week Boys",
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "BENCH",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
+      "id": "08809baa-c6b4-48d8-9301-63edc870c826",
+      "type": "WAIVER",
+      "status": "EXECUTED",
+      "execution_type": "PROCESS",
+      "is_pending": false,
+      "scoring_period_id": 14,
+      "team_id": 2,
+      "team": "The Bye Week Boys",
+      "bid_amount": 6,
+      "proposed_date": "2026-12-09T08:37:34.715000+00:00",
+      "processed_date": "2026-12-09T08:37:35.371000+00:00",
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "ADD",
+          "player_id": 4569682,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 2,
+          "to_team": "The Bye Week Boys",
+          "from_slot": null,
+          "to_slot": "BENCH",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        },
+        {
+          "item_type": "DROP",
+          "player_id": 4430871,
+          "from_team_id": 2,
+          "from_team": "The Bye Week Boys",
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "BENCH",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
+      "id": "ddd0b45c-6a00-4139-af32-d1ed33e75428",
+      "type": "WAIVER",
+      "status": "EXECUTED",
+      "execution_type": "PROCESS",
+      "is_pending": false,
+      "scoring_period_id": 14,
+      "team_id": 6,
+      "team": "From Puka with Love",
+      "bid_amount": 20,
+      "proposed_date": "2026-12-09T08:37:34.715000+00:00",
+      "processed_date": "2026-12-09T08:37:35.370000+00:00",
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "ADD",
+          "player_id": 4243331,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 6,
+          "to_team": "From Puka with Love",
+          "from_slot": null,
+          "to_slot": "BENCH",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
+      "id": "611c814f-bc1c-470c-a1f0-7e720dd77ea5",
+      "type": "WAIVER",
+      "status": "EXECUTED",
+      "execution_type": "PROCESS",
+      "is_pending": false,
+      "scoring_period_id": 14,
+      "team_id": 6,
+      "team": "From Puka with Love",
+      "bid_amount": 25,
+      "proposed_date": "2026-12-09T08:37:34.715000+00:00",
+      "processed_date": "2026-12-09T08:37:35.368000+00:00",
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "ADD",
+          "player_id": 4837248,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 6,
+          "to_team": "From Puka with Love",
+          "from_slot": null,
+          "to_slot": "BENCH",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
+      "id": "07db3c8c-a901-4dc3-bf2f-54f1ca05a604",
+      "type": "WAIVER",
+      "status": "EXECUTED",
+      "execution_type": "PROCESS",
+      "is_pending": false,
+      "scoring_period_id": 14,
+      "team_id": 1,
+      "team": "Jason X",
+      "bid_amount": 40,
+      "proposed_date": "2026-12-09T08:37:34.715000+00:00",
+      "processed_date": "2026-12-09T08:37:35.355000+00:00",
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "ADD",
+          "player_id": 4912274,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 1,
+          "to_team": "Jason X",
+          "from_slot": null,
+          "to_slot": "BENCH",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        },
+        {
+          "item_type": "DROP",
+          "player_id": 4879194,
+          "from_team_id": 1,
+          "from_team": "Jason X",
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "BENCH",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
     {
       "id": "6dbf9a55-e728-487b-bfd0-5b17338a9e7d",
       "type": "ROSTER",
@@ -13467,6 +13751,166 @@
   "pending_transactions": [],
   "failed_transactions": [
     {
+      "id": "6d0e4b9c-b1cd-402d-a704-ab0f82945a61",
+      "type": "WAIVER",
+      "status": "FAILED_PLAYERALREADYDROPPED",
+      "execution_type": "PROCESS",
+      "is_pending": false,
+      "scoring_period_id": 14,
+      "team_id": 2,
+      "team": "The Bye Week Boys",
+      "bid_amount": 5,
+      "proposed_date": "2026-12-09T08:37:34.715000+00:00",
+      "processed_date": "2026-12-09T08:37:35.374000+00:00",
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "ADD",
+          "player_id": 4686658,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 2,
+          "to_team": "The Bye Week Boys",
+          "from_slot": null,
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        },
+        {
+          "item_type": "DROP",
+          "player_id": 4360698,
+          "from_team_id": 2,
+          "from_team": "The Bye Week Boys",
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "BENCH",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
+      "id": "4a62db32-34ea-4af6-94fa-09bdbd2f51f0",
+      "type": "WAIVER",
+      "status": "FAILED_INVALIDPLAYERSOURCE",
+      "execution_type": "PROCESS",
+      "is_pending": false,
+      "scoring_period_id": 14,
+      "team_id": 2,
+      "team": "The Bye Week Boys",
+      "bid_amount": 11,
+      "proposed_date": "2026-12-09T08:37:34.715000+00:00",
+      "processed_date": "2026-12-09T08:37:35.371000+00:00",
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "ADD",
+          "player_id": 4912274,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 2,
+          "to_team": "The Bye Week Boys",
+          "from_slot": "BENCH",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        },
+        {
+          "item_type": "DROP",
+          "player_id": 4430871,
+          "from_team_id": 2,
+          "from_team": "The Bye Week Boys",
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "BENCH",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
+      "id": "6a17de2b-0298-4c45-b434-d258a21370f5",
+      "type": "WAIVER",
+      "status": "FAILED_AUCTIONBUDGETEXCEEDED",
+      "execution_type": "PROCESS",
+      "is_pending": false,
+      "scoring_period_id": 14,
+      "team_id": 1,
+      "team": "Jason X",
+      "bid_amount": 20,
+      "proposed_date": "2026-12-09T08:37:34.715000+00:00",
+      "processed_date": "2026-12-09T08:37:35.368000+00:00",
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "ADD",
+          "player_id": 4682745,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 1,
+          "to_team": "Jason X",
+          "from_slot": null,
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        },
+        {
+          "item_type": "DROP",
+          "player_id": 4879194,
+          "from_team_id": 1,
+          "from_team": "Jason X",
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "BENCH",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
+      "id": "8109d860-1bae-4ebd-b678-31caa91517fd",
+      "type": "WAIVER",
+      "status": "FAILED_AUCTIONBUDGETEXCEEDED",
+      "execution_type": "PROCESS",
+      "is_pending": false,
+      "scoring_period_id": 14,
+      "team_id": 1,
+      "team": "Jason X",
+      "bid_amount": 40,
+      "proposed_date": "2026-12-09T08:37:34.715000+00:00",
+      "processed_date": "2026-12-09T08:37:35.368000+00:00",
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "ADD",
+          "player_id": 4600981,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 1,
+          "to_team": "Jason X",
+          "from_slot": null,
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        },
+        {
+          "item_type": "DROP",
+          "player_id": 4879194,
+          "from_team_id": 1,
+          "from_team": "Jason X",
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "BENCH",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
       "id": "db0e2148-f563-45ce-a012-d9e13c03ea4b",
       "type": "WAIVER",
       "status": "FAILED_PLAYERALREADYDROPPED",
@@ -15224,6 +15668,46 @@
     }
   ],
   "lineup_only_moves": [
+    {
+      "id": "9daf7108-b557-4e9b-a38c-c6ab38d6e8a3",
+      "type": "ROSTER",
+      "status": "EXECUTED",
+      "execution_type": "EXECUTE",
+      "is_pending": false,
+      "scoring_period_id": 14,
+      "team_id": 2,
+      "team": "The Bye Week Boys",
+      "bid_amount": 0,
+      "proposed_date": "2026-12-09T09:33:41.178000+00:00",
+      "processed_date": null,
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "LINEUP",
+          "player_id": 4569682,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "BENCH",
+          "to_slot": "RB",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        },
+        {
+          "item_type": "LINEUP",
+          "player_id": 4362619,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "RB",
+          "to_slot": "BENCH",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
     {
       "id": "825cbddc-c297-4036-b682-16a85b9c1dff",
       "type": "ROSTER",
@@ -43271,6 +43755,342 @@
   ],
   "all_ownership_changes": [
     {
+      "id": "6d0e4b9c-b1cd-402d-a704-ab0f82945a61",
+      "type": "WAIVER",
+      "status": "FAILED_PLAYERALREADYDROPPED",
+      "execution_type": "PROCESS",
+      "is_pending": false,
+      "scoring_period_id": 14,
+      "team_id": 2,
+      "team": "The Bye Week Boys",
+      "bid_amount": 5,
+      "proposed_date": "2026-12-09T08:37:34.715000+00:00",
+      "processed_date": "2026-12-09T08:37:35.374000+00:00",
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "ADD",
+          "player_id": 4686658,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 2,
+          "to_team": "The Bye Week Boys",
+          "from_slot": null,
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        },
+        {
+          "item_type": "DROP",
+          "player_id": 4360698,
+          "from_team_id": 2,
+          "from_team": "The Bye Week Boys",
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "BENCH",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
+      "id": "39065c64-7bd3-40a6-98f9-b0b96557d747",
+      "type": "WAIVER",
+      "status": "EXECUTED",
+      "execution_type": "PROCESS",
+      "is_pending": false,
+      "scoring_period_id": 14,
+      "team_id": 2,
+      "team": "The Bye Week Boys",
+      "bid_amount": 11,
+      "proposed_date": "2026-12-09T08:37:34.715000+00:00",
+      "processed_date": "2026-12-09T08:37:35.371000+00:00",
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "ADD",
+          "player_id": 4600981,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 2,
+          "to_team": "The Bye Week Boys",
+          "from_slot": null,
+          "to_slot": "BENCH",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        },
+        {
+          "item_type": "DROP",
+          "player_id": 4360698,
+          "from_team_id": 2,
+          "from_team": "The Bye Week Boys",
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "BENCH",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
+      "id": "4a62db32-34ea-4af6-94fa-09bdbd2f51f0",
+      "type": "WAIVER",
+      "status": "FAILED_INVALIDPLAYERSOURCE",
+      "execution_type": "PROCESS",
+      "is_pending": false,
+      "scoring_period_id": 14,
+      "team_id": 2,
+      "team": "The Bye Week Boys",
+      "bid_amount": 11,
+      "proposed_date": "2026-12-09T08:37:34.715000+00:00",
+      "processed_date": "2026-12-09T08:37:35.371000+00:00",
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "ADD",
+          "player_id": 4912274,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 2,
+          "to_team": "The Bye Week Boys",
+          "from_slot": "BENCH",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        },
+        {
+          "item_type": "DROP",
+          "player_id": 4430871,
+          "from_team_id": 2,
+          "from_team": "The Bye Week Boys",
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "BENCH",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
+      "id": "08809baa-c6b4-48d8-9301-63edc870c826",
+      "type": "WAIVER",
+      "status": "EXECUTED",
+      "execution_type": "PROCESS",
+      "is_pending": false,
+      "scoring_period_id": 14,
+      "team_id": 2,
+      "team": "The Bye Week Boys",
+      "bid_amount": 6,
+      "proposed_date": "2026-12-09T08:37:34.715000+00:00",
+      "processed_date": "2026-12-09T08:37:35.371000+00:00",
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "ADD",
+          "player_id": 4569682,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 2,
+          "to_team": "The Bye Week Boys",
+          "from_slot": null,
+          "to_slot": "BENCH",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        },
+        {
+          "item_type": "DROP",
+          "player_id": 4430871,
+          "from_team_id": 2,
+          "from_team": "The Bye Week Boys",
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "BENCH",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
+      "id": "ddd0b45c-6a00-4139-af32-d1ed33e75428",
+      "type": "WAIVER",
+      "status": "EXECUTED",
+      "execution_type": "PROCESS",
+      "is_pending": false,
+      "scoring_period_id": 14,
+      "team_id": 6,
+      "team": "From Puka with Love",
+      "bid_amount": 20,
+      "proposed_date": "2026-12-09T08:37:34.715000+00:00",
+      "processed_date": "2026-12-09T08:37:35.370000+00:00",
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "ADD",
+          "player_id": 4243331,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 6,
+          "to_team": "From Puka with Love",
+          "from_slot": null,
+          "to_slot": "BENCH",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
+      "id": "6a17de2b-0298-4c45-b434-d258a21370f5",
+      "type": "WAIVER",
+      "status": "FAILED_AUCTIONBUDGETEXCEEDED",
+      "execution_type": "PROCESS",
+      "is_pending": false,
+      "scoring_period_id": 14,
+      "team_id": 1,
+      "team": "Jason X",
+      "bid_amount": 20,
+      "proposed_date": "2026-12-09T08:37:34.715000+00:00",
+      "processed_date": "2026-12-09T08:37:35.368000+00:00",
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "ADD",
+          "player_id": 4682745,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 1,
+          "to_team": "Jason X",
+          "from_slot": null,
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        },
+        {
+          "item_type": "DROP",
+          "player_id": 4879194,
+          "from_team_id": 1,
+          "from_team": "Jason X",
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "BENCH",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
+      "id": "8109d860-1bae-4ebd-b678-31caa91517fd",
+      "type": "WAIVER",
+      "status": "FAILED_AUCTIONBUDGETEXCEEDED",
+      "execution_type": "PROCESS",
+      "is_pending": false,
+      "scoring_period_id": 14,
+      "team_id": 1,
+      "team": "Jason X",
+      "bid_amount": 40,
+      "proposed_date": "2026-12-09T08:37:34.715000+00:00",
+      "processed_date": "2026-12-09T08:37:35.368000+00:00",
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "ADD",
+          "player_id": 4600981,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 1,
+          "to_team": "Jason X",
+          "from_slot": null,
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        },
+        {
+          "item_type": "DROP",
+          "player_id": 4879194,
+          "from_team_id": 1,
+          "from_team": "Jason X",
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "BENCH",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
+      "id": "611c814f-bc1c-470c-a1f0-7e720dd77ea5",
+      "type": "WAIVER",
+      "status": "EXECUTED",
+      "execution_type": "PROCESS",
+      "is_pending": false,
+      "scoring_period_id": 14,
+      "team_id": 6,
+      "team": "From Puka with Love",
+      "bid_amount": 25,
+      "proposed_date": "2026-12-09T08:37:34.715000+00:00",
+      "processed_date": "2026-12-09T08:37:35.368000+00:00",
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "ADD",
+          "player_id": 4837248,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 6,
+          "to_team": "From Puka with Love",
+          "from_slot": null,
+          "to_slot": "BENCH",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
+      "id": "07db3c8c-a901-4dc3-bf2f-54f1ca05a604",
+      "type": "WAIVER",
+      "status": "EXECUTED",
+      "execution_type": "PROCESS",
+      "is_pending": false,
+      "scoring_period_id": 14,
+      "team_id": 1,
+      "team": "Jason X",
+      "bid_amount": 40,
+      "proposed_date": "2026-12-09T08:37:34.715000+00:00",
+      "processed_date": "2026-12-09T08:37:35.355000+00:00",
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "ADD",
+          "player_id": 4912274,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 1,
+          "to_team": "Jason X",
+          "from_slot": null,
+          "to_slot": "BENCH",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        },
+        {
+          "item_type": "DROP",
+          "player_id": 4879194,
+          "from_team_id": 1,
+          "from_team": "Jason X",
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "BENCH",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
       "id": "4f030c8f-4fc2-404b-a8ef-1b119ef43e18",
       "type": "WAIVER",
       "status": "CANCELED",
@@ -64064,7 +64884,7 @@
     }
   ],
   "rows_per_scoring_period": {
-    "0": 18,
+    "0": 28,
     "1": 238,
     "2": 56,
     "3": 68,
@@ -64078,10 +64898,10 @@
     "11": 86,
     "12": 57,
     "13": 91,
-    "14": 18
+    "14": 28
   },
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 14,
-  "fetched_at": "2026-12-09T06:23:44.468957+00:00"
+  "fetched_at": "2026-12-09T12:20:43.944958+00:00"
 }
