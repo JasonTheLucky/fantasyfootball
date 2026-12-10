@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-10T00:34:20.956642+00:00` |
-| Fetched at (CT) | **Wed Dec 9, 6:34 PM CST** |
+| Fetched at (UTC) | `2026-12-10T06:24:15.694918+00:00` |
+| Fetched at (CT) | **Thu Dec 10, 12:24 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **14** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 198 |
 | Available players (FA + waivers) | 869 |
 | Players in lookup index | 1067 |
-| Fetch duration | 13.85s |
+| Fetch duration | 11.72s |
 | ESPN calls | 47 |
-| Workflow run | `48440861086` |
+| Workflow run | `48487023381` |
 
 ## Freshness and completeness gates
 
@@ -79,7 +79,7 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (44)
+## Injury designations (45)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
@@ -89,6 +89,7 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Jason X | Ollie Gordon II | RB | QUESTIONABLE | RB | yes |
 | Jason X | Cam Skattebo | RB | QUESTIONABLE | BENCH | NO |
 | Jason X | Jayden Daniels | QB | QUESTIONABLE | BENCH | NO |
+| Jason X | Emanuel Wilson | RB | QUESTIONABLE | BENCH | NO |
 | The Bye Week Boys | DeVonta Smith | WR | QUESTIONABLE | WR | yes |
 | The Bye Week Boys | Javonte Williams | RB | QUESTIONABLE | BENCH | NO |
 | The Bye Week Boys | Tank Bigsby | RB | INJURY_RESERVE | BENCH | NO |
@@ -138,24 +139,14 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Wed Dec 9, 12:15 PM CST`: 37 injury change(s) (2 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Wed Dec 9, 6:34 PM CST`: 2 injury change(s) (1 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| **Christian Watson** | - | QUESTIONABLE | Dec 13 | Jason X |
-| **Omar Cooper Jr.** | QUESTIONABLE | - | - | Jason X |
-| Austin Hooper | QUESTIONABLE | - | - | - |
-| Brian Robinson Jr. | - | IR | Dec 20 | - |
-| Caleb Lohner | IR-R | IR | out for the season | - |
-| Caleb Williams | QUESTIONABLE | - | - | Nicole's Gnarly Team |
-| Charlie Smyth | - | QUESTIONABLE | Dec 13 | - |
-| D'Andre Swift | - | QUESTIONABLE | Dec 13 | From Puka with Love |
-| Darren Waller | - | QUESTIONABLE | Dec 13 | - |
-| David Njoku | - | QUESTIONABLE | Dec 13 | - |
-| DeMario Douglas | QUESTIONABLE | - | - | - |
-| DeVonta Smith | - | QUESTIONABLE | Dec 13 | The Bye Week Boys |
+| **Emanuel Wilson** | - | QUESTIONABLE | Dec 13 | Jason X |
+| Irv Charles | - | QUESTIONABLE | Dec 13 | - |
 
 ## Jason X
 
@@ -194,7 +185,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-88 players in this league's pool carry an NFL designation; 23 are on injured reserve (9 of them rostered). 6 affect Jason X.
+90 players in this league's pool carry an NFL designation; 23 are on injured reserve (9 of them rostered). 7 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -213,6 +204,7 @@ Jason X players with a designation:
 | Player | Slot | Designation | Expected return | Injury |
 | --- | --- | --- | --- | --- |
 | Cam Skattebo | BENCH | QUESTIONABLE | Dec 13 | Calf |
+| Emanuel Wilson | BENCH | QUESTIONABLE | Dec 13 | Shoulder |
 | Jayden Daniels | BENCH | QUESTIONABLE | Dec 13 | Ankle |
 | Christian Watson | FLEX | QUESTIONABLE | Dec 13 | Ribs |
 | Bhayshul Tuten | RB | QUESTIONABLE | Dec 14 | Ankle |
