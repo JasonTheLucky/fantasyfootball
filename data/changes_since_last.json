@@ -1,26 +1,83 @@
 {
   "usage": "What changed since the previous snapshot, which is the delta the daily report's 'last ~24 hours' framing needs. Compared against the player_index.json present when this run started, so the window is one snapshot interval (roughly six hours), not exactly 24 hours: previous_snapshot_at says when. injury_changes is the highest-value list and is sorted with Jason X players first; direction is new, changed or cleared. became_available are players dropped by a rival and now addable. became_rostered are players claimed, which is how a target you were considering disappears. changed_team is a trade or a waiver move between teams. comparable is false on a first run or when no previous snapshot was present, in which case every list is empty and absence of change must not be reported as stability.",
   "comparable": true,
-  "previous_snapshot_at": "2026-12-10T06:24:15.694918+00:00",
-  "previous_snapshot_at_ct": "Thu Dec 10, 12:24 AM CST",
+  "previous_snapshot_at": "2026-12-10T12:21:42.243530+00:00",
+  "previous_snapshot_at_ct": "Thu Dec 10, 6:21 AM CST",
   "previous_scoring_period_id": 14,
   "counts": {
-    "injury_changes": 0,
+    "injury_changes": 1,
     "jason_x_injury_changes": 0,
-    "became_available": 0,
-    "became_rostered": 0,
+    "became_available": 3,
+    "became_rostered": 2,
     "changed_team": 0,
     "new_to_pool": 0
   },
-  "injury_changes": [],
+  "injury_changes": [
+    {
+      "player_id": 4710714,
+      "name": "De'Zhaun Stribling",
+      "position": "WR",
+      "pro_team": "SF",
+      "from": null,
+      "to": "IR",
+      "expected_return": "Dec 27",
+      "on_nfl_ir": true,
+      "fantasy_status": "AVAILABLE",
+      "fantasy_team": null,
+      "is_jason_x": false,
+      "direction": "new"
+    }
+  ],
   "jason_x_injury_changes": [],
-  "became_available": [],
-  "became_rostered": [],
+  "became_available": [
+    {
+      "player_id": 4035538,
+      "name": "David Montgomery",
+      "position": "RB",
+      "pro_team": "HOU",
+      "dropped_by": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
+      "now": "WAIVERS"
+    },
+    {
+      "player_id": -16020,
+      "name": "Jets D/ST",
+      "position": "D/ST",
+      "pro_team": "NYJ",
+      "dropped_by": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
+      "now": "WAIVERS"
+    },
+    {
+      "player_id": 4678008,
+      "name": "Jonathon Brooks",
+      "position": "RB",
+      "pro_team": "CAR",
+      "dropped_by": "The Bye Week Boys",
+      "now": "WAIVERS"
+    }
+  ],
+  "became_rostered": [
+    {
+      "player_id": -16013,
+      "name": "Raiders D/ST",
+      "position": "D/ST",
+      "pro_team": "LV",
+      "added_by": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
+      "is_jason_x": false
+    },
+    {
+      "player_id": 4360516,
+      "name": "Tyrone Tracy Jr.",
+      "position": "RB",
+      "pro_team": "NYG",
+      "added_by": "The Bye Week Boys",
+      "is_jason_x": false
+    }
+  ],
   "changed_team": [],
   "new_to_pool": [],
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 14,
-  "fetched_at": "2026-12-10T12:21:26.577604+00:00",
-  "fetched_at_ct_label": "Thu Dec 10, 6:21 AM CST"
+  "fetched_at": "2026-12-10T18:16:14.156402+00:00",
+  "fetched_at_ct_label": "Thu Dec 10, 12:16 PM CST"
 }

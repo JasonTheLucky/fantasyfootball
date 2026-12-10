@@ -4,18 +4,18 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-10T12:21:42.243530+00:00` |
-| Fetched at (CT) | **Thu Dec 10, 6:21 AM CST** |
+| Fetched at (UTC) | `2026-12-10T18:16:28.185168+00:00` |
+| Fetched at (CT) | **Thu Dec 10, 12:16 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **14** |
 | League id | `1787259003` |
 | Teams retrieved | 12 / 12 |
-| Rostered players | 198 |
-| Available players (FA + waivers) | 869 |
+| Rostered players | 197 |
+| Available players (FA + waivers) | 870 |
 | Players in lookup index | 1067 |
-| Fetch duration | 15.67s |
+| Fetch duration | 14.03s |
 | ESPN calls | 47 |
-| Workflow run | `48544697080` |
+| Workflow run | `48614163538` |
 
 ## Freshness and completeness gates
 
@@ -57,7 +57,7 @@
 | 8 | Giant Packer Fan | Brian Seehafer | 16 | 9 | 7 | 0 | 0 |
 | 9 | Nicole's Gnarly Team | Nicole Brandau | 16 | 9 | 7 | 0 | 0 |
 | 10 | Kelli's Top-Notch Team | Kelli Medvesky | 16 | 9 | 7 | 0 | 0 |
-| 11 | 🔥Certified Dumpster Fire 🔥 | Mike LeMay | 17 | 9 | 7 | 1 | 0 |
+| 11 | 🔥Certified Dumpster Fire 🔥 | Mike LeMay | 16 | 9 | 7 | 0 | 0 |
 | 12 | Commanders of Chaos | Morgan Nadke | 16 | 9 | 7 | 0 | 0 |
 
 ## FAAB remaining (budget $200 per team)
@@ -93,6 +93,7 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | The Bye Week Boys | DeVonta Smith | WR | QUESTIONABLE | WR | yes |
 | The Bye Week Boys | Javonte Williams | RB | QUESTIONABLE | BENCH | NO |
 | The Bye Week Boys | Tank Bigsby | RB | INJURY_RESERVE | BENCH | NO |
+| The Bye Week Boys | Tyrone Tracy Jr. | RB | INJURY_RESERVE | BENCH | NO |
 | The Bye Week Boys | Jeremiyah Love | RB | INJURY_RESERVE | IR | NO |
 | Auto Draft Champion | Quinshon Judkins | RB | QUESTIONABLE | FLEX | yes |
 | Auto Draft Champion | Michael Wilson | WR | INJURY_RESERVE | BENCH | NO |
@@ -124,7 +125,6 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Kelli's Top-Notch Team | Colston Loveland | TE | OUT | BENCH | NO |
 | 🔥Certified Dumpster Fire 🔥 | Tee Higgins | WR | QUESTIONABLE | WR | yes |
 | 🔥Certified Dumpster Fire 🔥 | Kyren Williams | RB | QUESTIONABLE | BENCH | NO |
-| 🔥Certified Dumpster Fire 🔥 | David Montgomery | RB | INJURY_RESERVE | BENCH | NO |
 | Commanders of Chaos | Harold Fannin Jr. | TE | QUESTIONABLE | TE | yes |
 | Commanders of Chaos | Jadarian Price | RB | INJURY_RESERVE | BENCH | NO |
 | Commanders of Chaos | Dallas Goedert | TE | QUESTIONABLE | BENCH | NO |
@@ -133,13 +133,34 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 
 | D/ST | K | QB | RB | TE | WR | Total |
 | --- | --- | --- | --- | --- | --- | --- |
-| 14 | 43 | 109 | 190 | 186 | 327 | 869 |
+| 14 | 43 | 109 | 191 | 186 | 327 | 870 |
 
 This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Availability is never inferred from a player's absence from the rosters above.
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Thu Dec 10, 12:24 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Thu Dec 10, 6:21 AM CST`: 1 injury change(s) (0 affecting Jason X), 3 newly available, 2 claimed, 0 moved between teams.
+
+**Injury changes**
+
+| Name | From | To | Expected Return | Fantasy Team |
+| --- | --- | --- | --- | --- |
+| De'Zhaun Stribling | - | IR | Dec 27 | - |
+
+**Newly available**
+
+| Name | Position | Pro Team | Dropped By |
+| --- | --- | --- | --- |
+| David Montgomery | RB | HOU | 🔥Certified Dumpster Fire 🔥 |
+| Jets D/ST | D/ST | NYJ | 🔥Certified Dumpster Fire 🔥 |
+| Jonathon Brooks | RB | CAR | The Bye Week Boys |
+
+**Claimed**
+
+| Name | Position | Pro Team | Added By |
+| --- | --- | --- | --- |
+| Raiders D/ST | D/ST | LV | 🔥Certified Dumpster Fire 🔥 |
+| Tyrone Tracy Jr. | RB | NYG | The Bye Week Boys |
 
 ## Jason X
 
@@ -178,7 +199,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-90 players in this league's pool carry an NFL designation; 23 are on injured reserve (9 of them rostered). 7 affect Jason X.
+91 players in this league's pool carry an NFL designation; 24 are on injured reserve (9 of them rostered). 7 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -186,11 +207,11 @@ No open bench spot: any add needs a drop.
 | --- | --- | --- |
 | Alec Pierce | Connor’s Team | 2027-01-03 |
 | Davante Adams | Connor’s Team | 2026-12-20 |
-| David Montgomery | 🔥Certified Dumpster Fire 🔥 | 2027-02-15 |
 | Jadarian Price | Commanders of Chaos | 2027-02-15 |
 | Tank Bigsby | The Bye Week Boys | 2026-12-13 |
+| Tyrone Tracy Jr. | The Bye Week Boys | 2026-12-13 |
 
-**In a fantasy IR slot without an NFL IR designation:** Jalen McMillan (🔥Certified Dumpster Fire 🔥), Omar Cooper Jr. (Jason X).
+**In a fantasy IR slot without an NFL IR designation:** Omar Cooper Jr. (Jason X).
 
 Jason X players with a designation:
 
@@ -235,12 +256,15 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1325 total | 354 executed ownership changes | 691 lineup-only moves | 192 draft picks | 0 pending
+1333 total | 357 executed ownership changes | 696 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
 | When | Team | Type | Moves |
 | --- | --- | --- | --- |
+| 2026-12-10T16:41 | The Bye Week Boys | FREEAGENT | ADD Tyrone Tracy Jr., DROP Jonathon Brooks |
+| 2026-12-10T13:37 | 🔥Certified Dumpster Fire 🔥 | FREEAGENT | ADD Raiders D/ST, DROP Jets D/ST |
+| 2026-12-10T13:36 | 🔥Certified Dumpster Fire 🔥 | ROSTER | DROP David Montgomery |
 | 2026-12-09T13:51 | Jason X | FREEAGENT | ADD Browns D/ST, DROP Caleb Douglas |
 | 2026-12-09T13:50 | Jason X | FREEAGENT | ADD Emanuel Wilson, DROP Ameer Abdullah |
 | 2026-12-09T13:40 | The Bye Week Boys | FREEAGENT | ADD Mike Washington Jr., DROP Chris Rodriguez Jr. |
@@ -250,9 +274,6 @@ Most recent ownership changes:
 | 2026-12-09T08:37 | From Puka with Love | WAIVER | ADD Cade Otton |
 | 2026-12-09T08:37 | From Puka with Love | WAIVER | ADD Fernando Mendoza |
 | 2026-12-09T08:37 | Jason X | WAIVER | ADD Sione Vaki, DROP Josh Cameron |
-| 2026-12-08T17:50 | From Puka with Love | ROSTER | DROP DeMario Douglas |
-| 2026-12-08T17:50 | From Puka with Love | ROSTER | DROP Packers D/ST |
-| 2026-12-08T17:50 | From Puka with Love | ROSTER | DROP Antonio Williams |
 
 ## League format
 
