@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-11T06:24:38.039794+00:00` |
-| Fetched at (CT) | **Fri Dec 11, 12:24 AM CST** |
+| Fetched at (UTC) | `2026-12-11T12:19:37.677630+00:00` |
+| Fetched at (CT) | **Fri Dec 11, 6:19 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **14** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 197 |
 | Available players (FA + waivers) | 870 |
 | Players in lookup index | 1067 |
-| Fetch duration | 12.54s |
+| Fetch duration | 13.09s |
 | ESPN calls | 47 |
-| Workflow run | `48728012050` |
+| Workflow run | `48781247499` |
 
 ## Freshness and completeness gates
 
@@ -135,13 +135,7 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Thu Dec 10, 6:34 PM CST`: 1 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
-
-**Injury changes**
-
-| Name | From | To | Expected Return | Fantasy Team |
-| --- | --- | --- | --- | --- |
-| Gavin Bartholomew | - | QUESTIONABLE | Dec 20 | - |
+Compared with the snapshot taken `Fri Dec 11, 12:24 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 ## Jason X
 
