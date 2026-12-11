@@ -1,26 +1,140 @@
 {
   "usage": "What changed since the previous snapshot, which is the delta the daily report's 'last ~24 hours' framing needs. Compared against the player_index.json present when this run started, so the window is one snapshot interval (roughly six hours), not exactly 24 hours: previous_snapshot_at says when. injury_changes is the highest-value list and is sorted with Jason X players first; direction is new, changed or cleared. became_available are players dropped by a rival and now addable. became_rostered are players claimed, which is how a target you were considering disappears. changed_team is a trade or a waiver move between teams. comparable is false on a first run or when no previous snapshot was present, in which case every list is empty and absence of change must not be reported as stability.",
   "comparable": true,
-  "previous_snapshot_at": "2026-12-11T06:24:38.039794+00:00",
-  "previous_snapshot_at_ct": "Fri Dec 11, 12:24 AM CST",
+  "previous_snapshot_at": "2026-12-11T12:19:37.677630+00:00",
+  "previous_snapshot_at_ct": "Fri Dec 11, 6:19 AM CST",
   "previous_scoring_period_id": 14,
   "counts": {
-    "injury_changes": 0,
-    "jason_x_injury_changes": 0,
-    "became_available": 0,
-    "became_rostered": 0,
+    "injury_changes": 4,
+    "jason_x_injury_changes": 1,
+    "became_available": 3,
+    "became_rostered": 2,
     "changed_team": 0,
     "new_to_pool": 0
   },
-  "injury_changes": [],
-  "jason_x_injury_changes": [],
-  "became_available": [],
-  "became_rostered": [],
+  "injury_changes": [
+    {
+      "player_id": 4711533,
+      "name": "Ollie Gordon II",
+      "position": "RB",
+      "pro_team": "MIA",
+      "from": "QUESTIONABLE",
+      "to": "DOUBTFUL",
+      "expected_return": "Dec 13",
+      "on_nfl_ir": false,
+      "fantasy_status": "ROSTERED",
+      "fantasy_team": "Jason X",
+      "is_jason_x": true,
+      "direction": "changed"
+    },
+    {
+      "player_id": 3121023,
+      "name": "Dallas Goedert",
+      "position": "TE",
+      "pro_team": "PHI",
+      "from": "QUESTIONABLE",
+      "to": "DOUBTFUL",
+      "expected_return": "Dec 13",
+      "on_nfl_ir": false,
+      "fantasy_status": "ROSTERED",
+      "fantasy_team": "Commanders of Chaos",
+      "is_jason_x": false,
+      "direction": "changed"
+    },
+    {
+      "player_id": 4426948,
+      "name": "Luke McCaffrey",
+      "position": "WR",
+      "pro_team": "WSH",
+      "from": "QUESTIONABLE",
+      "to": "OUT",
+      "expected_return": "Dec 20",
+      "on_nfl_ir": false,
+      "fantasy_status": "AVAILABLE",
+      "fantasy_team": null,
+      "is_jason_x": false,
+      "direction": "changed"
+    },
+    {
+      "player_id": 4372780,
+      "name": "Tommy Tremble",
+      "position": "TE",
+      "pro_team": "CAR",
+      "from": "QUESTIONABLE",
+      "to": null,
+      "expected_return": null,
+      "on_nfl_ir": false,
+      "fantasy_status": "AVAILABLE",
+      "fantasy_team": null,
+      "is_jason_x": false,
+      "direction": "cleared"
+    }
+  ],
+  "jason_x_injury_changes": [
+    {
+      "player_id": 4711533,
+      "name": "Ollie Gordon II",
+      "position": "RB",
+      "pro_team": "MIA",
+      "from": "QUESTIONABLE",
+      "to": "DOUBTFUL",
+      "expected_return": "Dec 13",
+      "on_nfl_ir": false,
+      "fantasy_status": "ROSTERED",
+      "fantasy_team": "Jason X",
+      "is_jason_x": true,
+      "direction": "changed"
+    }
+  ],
+  "became_available": [
+    {
+      "player_id": -16002,
+      "name": "Bills D/ST",
+      "position": "D/ST",
+      "pro_team": "BUF",
+      "dropped_by": "Broken Hand Club",
+      "now": "WAIVERS"
+    },
+    {
+      "player_id": 4360635,
+      "name": "Chig Okonkwo",
+      "position": "TE",
+      "pro_team": "WSH",
+      "dropped_by": "Jason X",
+      "now": "WAIVERS"
+    },
+    {
+      "player_id": 4429013,
+      "name": "Tank Bigsby",
+      "position": "RB",
+      "pro_team": "PHI",
+      "dropped_by": "The Bye Week Boys",
+      "now": "WAIVERS"
+    }
+  ],
+  "became_rostered": [
+    {
+      "player_id": 4429939,
+      "name": "Jawhar Jordan",
+      "position": "RB",
+      "pro_team": "HOU",
+      "added_by": "The Bye Week Boys",
+      "is_jason_x": false
+    },
+    {
+      "player_id": -16029,
+      "name": "Panthers D/ST",
+      "position": "D/ST",
+      "pro_team": "CAR",
+      "added_by": "Broken Hand Club",
+      "is_jason_x": false
+    }
+  ],
   "changed_team": [],
   "new_to_pool": [],
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 14,
-  "fetched_at": "2026-12-11T12:19:24.588159+00:00",
-  "fetched_at_ct_label": "Fri Dec 11, 6:19 AM CST"
+  "fetched_at": "2026-12-11T18:16:16.122377+00:00",
+  "fetched_at_ct_label": "Fri Dec 11, 12:16 PM CST"
 }

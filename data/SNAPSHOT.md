@@ -4,18 +4,18 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-11T12:19:37.677630+00:00` |
-| Fetched at (CT) | **Fri Dec 11, 6:19 AM CST** |
+| Fetched at (UTC) | `2026-12-11T18:16:28.340257+00:00` |
+| Fetched at (CT) | **Fri Dec 11, 12:16 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **14** |
 | League id | `1787259003` |
 | Teams retrieved | 12 / 12 |
-| Rostered players | 197 |
-| Available players (FA + waivers) | 870 |
+| Rostered players | 196 |
+| Available players (FA + waivers) | 871 |
 | Players in lookup index | 1067 |
-| Fetch duration | 13.09s |
+| Fetch duration | 12.22s |
 | ESPN calls | 47 |
-| Workflow run | `48781247499` |
+| Workflow run | `48845408095` |
 
 ## Freshness and completeness gates
 
@@ -47,7 +47,7 @@
 
 | # | Team | Owner | Roster | Start | Bench | IR | Bench open |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Jason X | Jason Prinsen | 17 | 9 | 7 | 1 | 0 |
+| 1 | Jason X | Jason Prinsen | 16 | 9 | 7 | 0 | 0 |
 | 2 | The Bye Week Boys | Ravinder Battu | 17 | 9 | 7 | 1 | 0 |
 | 3 | Auto Draft Champion | Amanda Spence | 17 | 9 | 7 | 1 | 0 |
 | 4 | Broken Hand Club | Jeffrey Clark | 17 | 9 | 7 | 1 | 0 |
@@ -79,7 +79,7 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (41)
+## Injury designations (40)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
@@ -87,11 +87,10 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Jason X | Bhayshul Tuten | RB | QUESTIONABLE | RB | yes |
 | Jason X | Christian Watson | WR | QUESTIONABLE | FLEX | yes |
 | Jason X | Cam Skattebo | RB | QUESTIONABLE | BENCH | NO |
-| Jason X | Ollie Gordon II | RB | QUESTIONABLE | BENCH | NO |
+| Jason X | Ollie Gordon II | RB | DOUBTFUL | BENCH | NO |
 | Jason X | Emanuel Wilson | RB | QUESTIONABLE | BENCH | NO |
 | The Bye Week Boys | DeVonta Smith | WR | QUESTIONABLE | WR | yes |
 | The Bye Week Boys | Javonte Williams | RB | QUESTIONABLE | BENCH | NO |
-| The Bye Week Boys | Tank Bigsby | RB | INJURY_RESERVE | BENCH | NO |
 | The Bye Week Boys | Tyrone Tracy Jr. | RB | INJURY_RESERVE | BENCH | NO |
 | The Bye Week Boys | Jeremiyah Love | RB | INJURY_RESERVE | IR | NO |
 | Auto Draft Champion | Quinshon Judkins | RB | QUESTIONABLE | FLEX | yes |
@@ -123,23 +122,47 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | 🔥Certified Dumpster Fire 🔥 | Kyren Williams | RB | QUESTIONABLE | BENCH | NO |
 | Commanders of Chaos | Harold Fannin Jr. | TE | QUESTIONABLE | TE | yes |
 | Commanders of Chaos | Jakobi Meyers | WR | QUESTIONABLE | BENCH | NO |
-| Commanders of Chaos | Dallas Goedert | TE | QUESTIONABLE | BENCH | NO |
+| Commanders of Chaos | Dallas Goedert | TE | DOUBTFUL | BENCH | NO |
 
 ## Available player pool by position
 
 | D/ST | K | QB | RB | TE | WR | Total |
 | --- | --- | --- | --- | --- | --- | --- |
-| 14 | 42 | 109 | 192 | 186 | 327 | 870 |
+| 14 | 42 | 109 | 192 | 187 | 327 | 871 |
 
 This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Availability is never inferred from a player's absence from the rosters above.
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Fri Dec 11, 12:24 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Fri Dec 11, 6:19 AM CST`: 4 injury change(s) (1 affecting Jason X), 3 newly available, 2 claimed, 0 moved between teams.
+
+**Injury changes**
+
+| Name | From | To | Expected Return | Fantasy Team |
+| --- | --- | --- | --- | --- |
+| **Ollie Gordon II** | QUESTIONABLE | DOUBTFUL | Dec 13 | Jason X |
+| Dallas Goedert | QUESTIONABLE | DOUBTFUL | Dec 13 | Commanders of Chaos |
+| Luke McCaffrey | QUESTIONABLE | OUT | Dec 20 | - |
+| Tommy Tremble | QUESTIONABLE | - | - | - |
+
+**Newly available**
+
+| Name | Position | Pro Team | Dropped By |
+| --- | --- | --- | --- |
+| Bills D/ST | D/ST | BUF | Broken Hand Club |
+| Chig Okonkwo | TE | WSH | Jason X |
+| Tank Bigsby | RB | PHI | The Bye Week Boys |
+
+**Claimed**
+
+| Name | Position | Pro Team | Added By |
+| --- | --- | --- | --- |
+| Jawhar Jordan | RB | HOU | The Bye Week Boys |
+| Panthers D/ST | D/ST | CAR | Broken Hand Club |
 
 ## Jason X
 
-Record 7-6 · FAAB **$0** of $200 · waiver rank 10 · bench open **0** · IR open 0
+Record 7-6 · FAAB **$0** of $200 · waiver rank 10 · bench open **0** · IR open 1
 
 **This week:** vs Giant Packer Fan — projected 117.72 to 135.34 (margin -17.62), win probability 0.41. Posture: **heavy underdog**. Chase ceiling: prefer upside over floor, since a safe lineup still loses.
 
@@ -174,7 +197,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-96 players in this league's pool carry an NFL designation; 24 are on injured reserve (8 of them rostered). 6 affect Jason X.
+95 players in this league's pool carry an NFL designation; 24 are on injured reserve (7 of them rostered). 6 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -182,16 +205,13 @@ No open bench spot: any add needs a drop.
 | --- | --- | --- |
 | Alec Pierce | Connor’s Team | 2027-01-03 |
 | Davante Adams | Connor’s Team | 2026-12-20 |
-| Tank Bigsby | The Bye Week Boys | 2026-12-13 |
 | Tyrone Tracy Jr. | The Bye Week Boys | 2026-12-13 |
-
-**In a fantasy IR slot without an NFL IR designation:** Omar Cooper Jr. (Jason X).
 
 Jason X players with a designation:
 
 | Player | Slot | Designation | Expected return | Injury |
 | --- | --- | --- | --- | --- |
-| Ollie Gordon II | BENCH | QUESTIONABLE | Dec 13 | Ankle |
+| Ollie Gordon II | BENCH | DOUBTFUL | Dec 13 | Ankle |
 | Cam Skattebo | BENCH | QUESTIONABLE | Dec 13 | Calf |
 | Emanuel Wilson | BENCH | QUESTIONABLE | Dec 13 | Shoulder |
 | Christian Watson | FLEX | QUESTIONABLE | Dec 13 | Ribs |
@@ -213,7 +233,7 @@ Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]. Ranked 212 of
 
 ESPN `appliedTotal` vs recomputed league scoring: max absolute delta **0.0** across 636 values (tolerance 0.01). `appliedTotal` is the authoritative value; this is drift detection only.
 
-11 ranked player(s) are on `Jason X` (team id 1) and carry `is_jason_x`, which drives the pale-yellow row highlight in the daily PDF. 0 owner(s) unresolved.
+10 ranked player(s) are on `Jason X` (team id 1) and carry `is_jason_x`, which drives the pale-yellow row highlight in the daily PDF. 0 owner(s) unresolved.
 
 Top 5 overall by three-game average:
 
@@ -229,12 +249,15 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1345 total | 360 executed ownership changes | 705 lineup-only moves | 192 draft picks | 0 pending
+1349 total | 363 executed ownership changes | 706 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
 | When | Team | Type | Moves |
 | --- | --- | --- | --- |
+| 2026-12-11T17:11 | The Bye Week Boys | FREEAGENT | ADD Jawhar Jordan, DROP Tank Bigsby |
+| 2026-12-11T15:53 | Broken Hand Club | FREEAGENT | ADD Panthers D/ST, DROP Bills D/ST |
+| 2026-12-11T15:27 | Jason X | ROSTER | DROP Chig Okonkwo |
 | 2026-12-10T22:22 | Commanders of Chaos | FREEAGENT | ADD Jaguars D/ST, DROP Bengals D/ST |
 | 2026-12-10T22:22 | Commanders of Chaos | FREEAGENT | ADD Cairo Santos |
 | 2026-12-10T22:21 | Commanders of Chaos | ROSTER | DROP Jadarian Price |
@@ -244,9 +267,6 @@ Most recent ownership changes:
 | 2026-12-09T13:51 | Jason X | FREEAGENT | ADD Browns D/ST, DROP Caleb Douglas |
 | 2026-12-09T13:50 | Jason X | FREEAGENT | ADD Emanuel Wilson, DROP Ameer Abdullah |
 | 2026-12-09T13:40 | The Bye Week Boys | FREEAGENT | ADD Mike Washington Jr., DROP Chris Rodriguez Jr. |
-| 2026-12-09T12:31 | Jason X | FREEAGENT | ADD Jaylen Wright, DROP Rico Dowdle |
-| 2026-12-09T08:37 | The Bye Week Boys | WAIVER | ADD Pat Bryant, DROP Joe Milton III |
-| 2026-12-09T08:37 | The Bye Week Boys | WAIVER | ADD Audric Estime, DROP Sean Tucker |
 
 ## League format
 
