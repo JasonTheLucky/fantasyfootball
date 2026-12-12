@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-12T00:35:07.020395+00:00` |
-| Fetched at (CT) | **Fri Dec 11, 6:35 PM CST** |
+| Fetched at (UTC) | `2026-12-12T06:22:14.878719+00:00` |
+| Fetched at (CT) | **Sat Dec 12, 12:22 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **14** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 196 |
 | Available players (FA + waivers) | 871 |
 | Players in lookup index | 1067 |
-| Fetch duration | 12.0s |
+| Fetch duration | 11.87s |
 | ESPN calls | 47 |
-| Workflow run | `48906788627` |
+| Workflow run | `48941145133` |
 
 ## Freshness and completeness gates
 
@@ -122,44 +122,19 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Fri Dec 11, 12:16 PM CST`: 33 injury change(s) (3 affecting Jason X), 2 newly available, 2 claimed, 0 moved between teams.
+Compared with the snapshot taken `Fri Dec 11, 6:35 PM CST`: 1 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| **Cam Skattebo** | QUESTIONABLE | - | - | Jason X |
-| **Christian Watson** | QUESTIONABLE | - | - | Jason X |
-| **Emanuel Wilson** | QUESTIONABLE | - | - | Jason X |
-| Beaux Collins | QUESTIONABLE | OUT | Dec 20 | - |
-| CJ Donaldson | QUESTIONABLE | IR | Jan 10 | - |
-| Dallas Goedert | DOUBTFUL | OUT | Dec 19 | Commanders of Chaos |
-| Darnell Washington | QUESTIONABLE | - | - | - |
-| David Njoku | QUESTIONABLE | - | - | - |
-| DeVonta Smith | QUESTIONABLE | - | - | The Bye Week Boys |
-| Denzel Boston | QUESTIONABLE | - | - | Giant Packer Fan |
-| Derius Davis | QUESTIONABLE | - | - | - |
-| Drew Lock | IR | - | - | - |
-
-**Newly available**
-
-| Name | Position | Pro Team | Dropped By |
-| --- | --- | --- | --- |
-| Makai Lemon | WR | PHI | From Puka with Love |
-| Tyrone Tracy Jr. | RB | NYG | The Bye Week Boys |
-
-**Claimed**
-
-| Name | Position | Pro Team | Added By |
-| --- | --- | --- | --- |
-| Anthony Richardson Sr. | QB | IND | From Puka with Love |
-| Shedeur Sanders | QB | CLE | The Bye Week Boys |
+| Jared Wayne | QUESTIONABLE | OUT | Dec 20 | - |
 
 ## Jason X
 
 Record 7-6 · FAAB **$0** of $200 · waiver rank 10 · bench open **0** · IR open 1
 
-**This week:** vs Giant Packer Fan — projected 126.39 to 135.57 (margin -9.18), win probability 0.46. Posture: **underdog**. Chase ceiling: prefer upside over floor, since a safe lineup still loses.
+**This week:** vs Giant Packer Fan — projected 126.38 to 135.57 (margin -9.19), win probability 0.45. Posture: **underdog**. Chase ceiling: prefer upside over floor, since a safe lineup still loses.
 
 **FAAB plan** — $0 remaining, $0 reserve, **$0 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -180,7 +155,7 @@ No open bench spot: any add needs a drop.
 | WR | Jaxon Smith-Njigba | WR | W11 | vs NYG | 20.71 | - |
 | WR | Amon-Ra St. Brown | WR | W6 | vs TEN | 21.11 | - |
 | TE | Brock Bowers | TE | W13 | vs LAC | 16.16 | QUESTIONABLE (back Dec 13) |
-| FLEX | Christian Watson | WR | W11 | vs BUF | 14.86 | - |
+| FLEX | Christian Watson | WR | W11 | vs BUF | 14.85 | - |
 | K | Chase McLaughlin | K | W10 | @ BAL | 8.41 | - |
 | D/ST | Browns D/ST | D/ST | W11 | vs ATL | 7.14 | - |
 
