@@ -188,7 +188,7 @@
   "diagnostics": {
     "players_seen": 1067,
     "weekly_values_collected": 5944,
-    "excluded_out_for_season": 5,
+    "excluded_out_for_season": 6,
     "espn_requests": 28,
     "page_size": 1000,
     "invalid_values": 0,
@@ -199,6 +199,13 @@
     {
       "player_id": 4040715,
       "name": "Jalen Hurts",
+      "position": "QB",
+      "designation": "IR",
+      "expected_return": "2027-02-15"
+    },
+    {
+      "player_id": 4689114,
+      "name": "Jaxson Dart",
       "position": "QB",
       "designation": "IR",
       "expected_return": "2027-02-15"
@@ -2772,11 +2779,11 @@
         "fantasy_status": "AVAILABLE",
         "is_jason_x": false,
         "injury": {
-          "designation": "QUESTIONABLE",
-          "nfl_status": "Questionable",
+          "designation": "OUT",
+          "nfl_status": "Out",
           "on_nfl_ir": false,
-          "expected_return": "2026-12-13",
-          "expected_return_label": "Dec 13",
+          "expected_return": "2026-12-20",
+          "expected_return_label": "Dec 20",
           "injury_type": "Hamstring"
         },
         "on_nfl_ir": false
@@ -7073,5 +7080,5 @@
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 14,
-  "fetched_at": "2026-12-12T12:17:55.096305+00:00"
+  "fetched_at": "2026-12-12T18:15:16.186775+00:00"
 }

@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-12T12:18:07.740350+00:00` |
-| Fetched at (CT) | **Sat Dec 12, 6:18 AM CST** |
+| Fetched at (UTC) | `2026-12-12T18:15:28.010446+00:00` |
+| Fetched at (CT) | **Sat Dec 12, 12:15 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **14** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 196 |
 | Available players (FA + waivers) | 871 |
 | Players in lookup index | 1067 |
-| Fetch duration | 12.64s |
+| Fetch duration | 11.82s |
 | ESPN calls | 47 |
-| Workflow run | `48973250812` |
+| Workflow run | `49008749237` |
 
 ## Freshness and completeness gates
 
@@ -122,7 +122,14 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Sat Dec 12, 12:22 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Sat Dec 12, 6:18 AM CST`: 2 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+
+**Injury changes**
+
+| Name | From | To | Expected Return | Fantasy Team |
+| --- | --- | --- | --- | --- |
+| DeAndre Carter | - | QUESTIONABLE | Dec 13 | - |
+| Seth McGowan | QUESTIONABLE | OUT | Dec 20 | - |
 
 ## Jason X
 
@@ -161,7 +168,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-76 players in this league's pool carry an NFL designation; 26 are on injured reserve (6 of them rostered). 3 affect Jason X.
+77 players in this league's pool carry an NFL designation; 26 are on injured reserve (6 of them rostered). 3 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
