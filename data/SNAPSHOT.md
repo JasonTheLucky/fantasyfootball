@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-12T06:22:14.878719+00:00` |
-| Fetched at (CT) | **Sat Dec 12, 12:22 AM CST** |
+| Fetched at (UTC) | `2026-12-12T12:18:07.740350+00:00` |
+| Fetched at (CT) | **Sat Dec 12, 6:18 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **14** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 196 |
 | Available players (FA + waivers) | 871 |
 | Players in lookup index | 1067 |
-| Fetch duration | 11.87s |
+| Fetch duration | 12.64s |
 | ESPN calls | 47 |
-| Workflow run | `48941145133` |
+| Workflow run | `48973250812` |
 
 ## Freshness and completeness gates
 
@@ -122,13 +122,7 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Fri Dec 11, 6:35 PM CST`: 1 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
-
-**Injury changes**
-
-| Name | From | To | Expected Return | Fantasy Team |
-| --- | --- | --- | --- | --- |
-| Jared Wayne | QUESTIONABLE | OUT | Dec 20 | - |
+Compared with the snapshot taken `Sat Dec 12, 12:22 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 ## Jason X
 
