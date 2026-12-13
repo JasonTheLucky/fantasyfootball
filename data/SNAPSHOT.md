@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-13T12:18:55.383007+00:00` |
-| Fetched at (CT) | **Sun Dec 13, 6:18 AM CST** |
+| Fetched at (UTC) | `2026-12-13T18:15:39.855241+00:00` |
+| Fetched at (CT) | **Sun Dec 13, 12:15 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **14** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 196 |
 | Available players (FA + waivers) | 871 |
 | Players in lookup index | 1067 |
-| Fetch duration | 11.48s |
+| Fetch duration | 12.18s |
 | ESPN calls | 47 |
-| Workflow run | `49108603191` |
+| Workflow run | `49145619520` |
 
 ## Freshness and completeness gates
 
@@ -36,12 +36,12 @@
 
 | Away | Pts | Home | Pts | Final |
 | --- | --- | --- | --- | --- |
-| Burrow's Bunch | 0.0 | Kelli's Top-Notch Team | 0.0 | NO |
-| Jason X | 0.0 | Giant Packer Fan | 15.3 | NO |
-| The Bye Week Boys | 6.0 | Broken Hand Club | 10.0 | NO |
-| 🔥Certified Dumpster Fire 🔥 | 7.3 | Nicole's Gnarly Team | 0.0 | NO |
-| Connor’s Team | 17.54 | Auto Draft Champion | 0.0 | NO |
-| Commanders of Chaos | 7.5 | From Puka with Love | 0.0 | NO |
+| Burrow's Bunch | 18.16 | Kelli's Top-Notch Team | 21.7 | NO |
+| Jason X | 16.4 | Giant Packer Fan | 17.7 | NO |
+| The Bye Week Boys | 10.5 | Broken Hand Club | 31.06 | NO |
+| 🔥Certified Dumpster Fire 🔥 | 18.04 | Nicole's Gnarly Team | 17.16 | NO |
+| Connor’s Team | 17.54 | Auto Draft Champion | 14.2 | NO |
+| Commanders of Chaos | 23.74 | From Puka with Love | 17.48 | NO |
 
 ## Rosters
 
@@ -79,35 +79,32 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (27)
+## Injury designations (24)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
 | Jason X | Brock Bowers | TE | QUESTIONABLE | TE | yes |
 | Jason X | Bhayshul Tuten | RB | QUESTIONABLE | BENCH | NO |
-| Jason X | Ollie Gordon II | RB | DOUBTFUL | BENCH | NO |
+| Jason X | Ollie Gordon II | RB | OUT | BENCH | NO |
 | The Bye Week Boys | Javonte Williams | RB | QUESTIONABLE | BENCH | NO |
 | The Bye Week Boys | Jeremiyah Love | RB | INJURY_RESERVE | IR | NO |
 | Auto Draft Champion | Quinshon Judkins | RB | OUT | BENCH | NO |
 | Auto Draft Champion | Michael Wilson | WR | INJURY_RESERVE | BENCH | NO |
 | Auto Draft Champion | Tyler Shough | QB | OUT | BENCH | NO |
-| Auto Draft Champion | Isiah Pacheco | RB | QUESTIONABLE | IR | NO |
 | Broken Hand Club | Josh Jacobs | RB | QUESTIONABLE | RB | yes |
 | Broken Hand Club | Lamar Jackson | QB | INJURY_RESERVE | IR | NO |
-| Burrow's Bunch | Parker Washington | WR | OUT | FLEX | yes |
-| From Puka with Love | D'Andre Swift | RB | QUESTIONABLE | RB | yes |
+| Burrow's Bunch | Parker Washington | WR | OUT | BENCH | NO |
 | From Puka with Love | Deebo Samuel Sr. | WR | QUESTIONABLE | WR | yes |
-| From Puka with Love | Tank Dell | WR | QUESTIONABLE | BENCH | NO |
+| From Puka with Love | D'Andre Swift | RB | OUT | BENCH | NO |
 | Connor’s Team | A.J. Brown | WR | INJURY_RESERVE | BENCH | NO |
 | Connor’s Team | Davante Adams | WR | INJURY_RESERVE | BENCH | NO |
 | Connor’s Team | Drake Maye | QB | OUT | BENCH | NO |
 | Connor’s Team | Alec Pierce | WR | INJURY_RESERVE | BENCH | NO |
-| Connor’s Team | Chris Godwin Jr. | WR | QUESTIONABLE | BENCH | NO |
+| Connor’s Team | Chris Godwin Jr. | WR | OUT | BENCH | NO |
 | Connor’s Team | Kenny Gainwell | RB | INJURY_RESERVE | IR | NO |
-| Giant Packer Fan | Jahmyr Gibbs | RB | QUESTIONABLE | RB | yes |
+| Giant Packer Fan | Jahmyr Gibbs | RB | OUT | BENCH | NO |
 | Nicole's Gnarly Team | Mike Evans | WR | QUESTIONABLE | FLEX | yes |
 | Nicole's Gnarly Team | CeeDee Lamb | WR | QUESTIONABLE | BENCH | NO |
-| Nicole's Gnarly Team | Kyle Pitts Sr. | TE | QUESTIONABLE | BENCH | NO |
 | Kelli's Top-Notch Team | Colston Loveland | TE | OUT | BENCH | NO |
 | Commanders of Chaos | Dallas Goedert | TE | OUT | BENCH | NO |
 
@@ -121,13 +118,42 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Sun Dec 13, 12:22 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Sun Dec 13, 6:18 AM CST`: 49 injury change(s) (1 affecting Jason X), 1 newly available, 1 claimed, 0 moved between teams.
+
+**Injury changes**
+
+| Name | From | To | Expected Return | Fantasy Team |
+| --- | --- | --- | --- | --- |
+| **Ollie Gordon II** | DOUBTFUL | INACTIVE | Dec 20 | Jason X |
+| Adam Randall | - | INACTIVE | Dec 20 | - |
+| Antonio Williams | OUT | INACTIVE | Dec 20 | - |
+| Athan Kaliakmanis | - | INACTIVE | Dec 20 | - |
+| Barion Brown | OUT | INACTIVE | Dec 20 | - |
+| Beaux Collins | OUT | INACTIVE | Dec 20 | - |
+| Brevin Jordan | - | INACTIVE | Dec 20 | - |
+| Bryce Lance | - | INACTIVE | Dec 20 | - |
+| Case Keenum | - | INACTIVE | Dec 19 | - |
+| Charlie Smyth | QUESTIONABLE | - | - | - |
+| Chimere Dike | IR | - | - | - |
+| Chris Godwin Jr. | QUESTIONABLE | INACTIVE | Dec 20 | Connor’s Team |
+
+**Newly available**
+
+| Name | Position | Pro Team | Dropped By |
+| --- | --- | --- | --- |
+| Jawhar Jordan | RB | HOU | The Bye Week Boys |
+
+**Claimed**
+
+| Name | Position | Pro Team | Added By |
+| --- | --- | --- | --- |
+| Kaytron Allen | RB | MIA | The Bye Week Boys |
 
 ## Jason X
 
 Record 7-6 · FAAB **$0** of $200 · waiver rank 10 · bench open **0** · IR open 1
 
-**This week:** vs Giant Packer Fan — projected 126.38 to 135.57 (margin -9.19), win probability 0.45. Posture: **underdog**. Chase ceiling: prefer upside over floor, since a safe lineup still loses.
+**This week:** vs Giant Packer Fan — projected 139.32 to 116.09 (margin 23.23), win probability 0.62. Posture: **heavy favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
 
 **FAAB plan** — $0 remaining, $0 reserve, **$0 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -143,10 +169,10 @@ No open bench spot: any add needs a drop.
 | Slot | Player | Pos | Bye | Next | Proj | Status |
 | --- | --- | --- | --- | --- | --- | --- |
 | QB | Cam Ward | QB | W9 | @ DET | 17.05 | - |
-| RB | Cam Skattebo | RB | W8 | @ SEA | 8.64 | - |
+| RB | Sione Vaki | RB | W6 | vs TEN | 17.27 | - |
 | RB | Jaylen Wright | RB | W6 | vs CHI | 12.3 | - |
 | WR | Jaxon Smith-Njigba | WR | W11 | vs NYG | 20.71 | - |
-| WR | Amon-Ra St. Brown | WR | W6 | vs TEN | 21.11 | - |
+| WR | Amon-Ra St. Brown | WR | W6 | vs TEN | 23.11 | - |
 | TE | Brock Bowers | TE | W13 | vs LAC | 16.16 | QUESTIONABLE (back Dec 13) |
 | FLEX | Christian Watson | WR | W11 | vs BUF | 14.85 | - |
 | K | Chase McLaughlin | K | W10 | @ BAL | 8.41 | - |
@@ -160,7 +186,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-73 players in this league's pool carry an NFL designation; 24 are on injured reserve (5 of them rostered). 3 affect Jason X.
+86 players in this league's pool carry an NFL designation; 22 are on injured reserve (5 of them rostered). 3 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -176,7 +202,7 @@ Jason X players with a designation:
 | Player | Slot | Designation | Expected return | Injury |
 | --- | --- | --- | --- | --- |
 | Bhayshul Tuten | BENCH | QUESTIONABLE | Dec 14 | Ankle |
-| Ollie Gordon II | BENCH | DOUBTFUL | Dec 13 | Ankle |
+| Ollie Gordon II | BENCH | INACTIVE | Dec 20 | Ankle |
 | Brock Bowers | TE | QUESTIONABLE | Dec 13 | Ankle |
 
 ## Recent form (last 3 completed games)
@@ -185,16 +211,16 @@ Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]. Ranked 212 of
 
 | Pos | Limit | Qualifying | Ranked | At limit |
 | --- | --- | --- | --- | --- |
-| QB | 24 | 61 | 24 | yes |
+| QB | 24 | 62 | 24 | yes |
 | RB | 60 | 142 | 60 | yes |
-| WR | 60 | 216 | 60 | yes |
+| WR | 60 | 220 | 60 | yes |
 | TE | 24 | 133 | 24 | yes |
 | K | 24 | 37 | 24 | yes |
 | D/ST | 20 | 32 | 20 | yes |
 
 ESPN `appliedTotal` vs recomputed league scoring: max absolute delta **0.0** across 636 values (tolerance 0.01). `appliedTotal` is the authoritative value; this is drift detection only.
 
-10 ranked player(s) are on `Jason X` (team id 1) and carry `is_jason_x`, which drives the pale-yellow row highlight in the daily PDF. 0 owner(s) unresolved.
+11 ranked player(s) are on `Jason X` (team id 1) and carry `is_jason_x`, which drives the pale-yellow row highlight in the daily PDF. 0 owner(s) unresolved.
 
 Top 5 overall by three-game average:
 
@@ -202,20 +228,21 @@ Top 5 overall by three-game average:
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Jahmyr Gibbs | RB | DET | 11, 12, 13 | 35.17 | Giant Packer Fan |
 | 2 | Brock Purdy | QB | SF | 10, 11, 13 | 30.39 | Kelli's Top-Notch Team |
-| 3 | Chuba Hubbard | RB | CAR | 11, 12, 13 | 29.07 | Kelli's Top-Notch Team |
-| 4 | Puka Nacua | WR | LAR | 7, 8, 9 | 27.93 | FREE AGENT |
-| 5 | Justin Jefferson | WR | MIN | 12, 13, 14 | 25.87 | Giant Packer Fan |
+| 3 | Puka Nacua | WR | LAR | 7, 8, 9 | 27.93 | FREE AGENT |
+| 4 | Justin Jefferson | WR | MIN | 12, 13, 14 | 25.87 | Giant Packer Fan |
+| 5 | CeeDee Lamb | WR | DAL | 11, 12, 13 | 25.83 | Nicole's Gnarly Team |
 
 Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1358 total | 366 executed ownership changes | 712 lineup-only moves | 192 draft picks | 0 pending
+1369 total | 367 executed ownership changes | 722 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
 | When | Team | Type | Moves |
 | --- | --- | --- | --- |
+| 2026-12-13T15:19 | The Bye Week Boys | FREEAGENT | ADD Kaytron Allen, DROP Jawhar Jordan |
 | 2026-12-12T22:37 | Jason X | FREEAGENT | ADD Ameer Abdullah, DROP Emanuel Wilson |
 | 2026-12-11T21:01 | From Puka with Love | FREEAGENT | ADD Anthony Richardson Sr., DROP Makai Lemon |
 | 2026-12-11T18:35 | The Bye Week Boys | FREEAGENT | ADD Shedeur Sanders, DROP Tyrone Tracy Jr. |
@@ -227,7 +254,6 @@ Most recent ownership changes:
 | 2026-12-10T22:21 | Commanders of Chaos | ROSTER | DROP Jadarian Price |
 | 2026-12-10T16:41 | The Bye Week Boys | FREEAGENT | ADD Tyrone Tracy Jr., DROP Jonathon Brooks |
 | 2026-12-10T13:37 | 🔥Certified Dumpster Fire 🔥 | FREEAGENT | ADD Raiders D/ST, DROP Jets D/ST |
-| 2026-12-10T13:36 | 🔥Certified Dumpster Fire 🔥 | ROSTER | DROP David Montgomery |
 
 ## League format
 

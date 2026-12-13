@@ -52,10 +52,12 @@
   "counts": {
     "QB": {
       "limit": 24,
-      "qualifying": 61,
+      "qualifying": 62,
       "ranked": 24,
       "sufficient": true,
       "weeks_used": [
+        3,
+        4,
         5,
         7,
         8,
@@ -63,7 +65,8 @@
         10,
         11,
         12,
-        13
+        13,
+        14
       ]
     },
     "RB": {
@@ -90,7 +93,7 @@
     },
     "WR": {
       "limit": 60,
-      "qualifying": 216,
+      "qualifying": 220,
       "ranked": 60,
       "sufficient": true,
       "weeks_used": [
@@ -133,6 +136,8 @@
         3,
         4,
         5,
+        8,
+        9,
         10,
         11,
         12,
@@ -183,26 +188,19 @@
     "entries": 212,
     "resolved": 212,
     "unknown": 0,
-    "is_jason_x_count": 10
+    "is_jason_x_count": 11
   },
   "diagnostics": {
     "players_seen": 1067,
-    "weekly_values_collected": 5944,
-    "excluded_out_for_season": 6,
+    "weekly_values_collected": 6060,
+    "excluded_out_for_season": 4,
     "espn_requests": 28,
     "page_size": 1000,
     "invalid_values": 0,
-    "not_played_excluded": 2690,
-    "zero_point_games_kept": 1678
+    "not_played_excluded": 2992,
+    "zero_point_games_kept": 1715
   },
   "excluded_out_for_season": [
-    {
-      "player_id": 4040715,
-      "name": "Jalen Hurts",
-      "position": "QB",
-      "designation": "IR",
-      "expected_return": "2027-02-15"
-    },
     {
       "player_id": 4689114,
       "name": "Jaxson Dart",
@@ -230,13 +228,6 @@
       "position": "TE",
       "designation": "IR",
       "expected_return": "2027-02-15"
-    },
-    {
-      "player_id": 4431268,
-      "name": "Chimere Dike",
-      "position": "WR",
-      "designation": "IR",
-      "expected_return": "2027-02-15"
     }
   ],
   "qualifying_player_ids": {
@@ -244,44 +235,44 @@
       4361741,
       4688380,
       2577417,
-      4431611,
-      4432577,
-      4685720,
-      3046779,
-      3052587,
       3122840,
-      3915511,
       3917315,
-      4360698,
       4837248,
-      3139477,
-      4432762,
+      4431611,
+      4685720,
       4036378,
       4242512,
-      2578570,
+      4432577,
+      4360698,
       4431452,
       4038941,
       4360310,
       3918298,
-      15864,
+      4040715,
       4433970,
       3912547,
       14880,
       3916387,
       4240391,
       4360689,
+      3052587,
       8439,
-      4426338,
+      15864,
+      3046779,
       12483,
+      3915511,
+      2578570,
       3924327,
       4685201,
       4038524,
       4035671,
+      4432762,
       15168,
       4596472,
-      4426348,
       2576980,
+      4426338,
       3116407,
+      3139477,
       4433971,
       3917792,
       4360423,
@@ -289,9 +280,10 @@
       4429084,
       4241464,
       4426339,
+      14012,
       4434153,
       11394,
-      14012,
+      4426348,
       4240703,
       11252,
       4889929,
@@ -305,111 +297,109 @@
     ],
     "RB": [
       4429795,
-      4241416,
-      4596448,
-      4567048,
       4429096,
-      4702555,
       4569173,
       4361579,
-      4430807,
+      4241416,
+      4567048,
       3117251,
+      4596448,
       4890973,
-      4242335,
       4379399,
-      4832955,
-      4568490,
       4426385,
       3043078,
       4259545,
-      4575131,
+      4430807,
       4373626,
+      4242335,
       4038441,
       3916148,
       3042519,
       4696981,
-      3929630,
       4882093,
       4685382,
-      4427366,
       4360569,
+      4568490,
       4685702,
-      4239996,
       4047365,
+      4702555,
       4711533,
       4360516,
       4887558,
       4241474,
       4362619,
       4360238,
+      4575131,
+      4239996,
+      3929630,
       4371733,
       4686468,
-      3116389,
+      4832955,
       4608686,
       4429160,
-      4429059,
       4430737,
-      5081397,
       4685247,
-      4362238,
       4569987,
+      4427366,
+      5081397,
       4241555,
       3915411,
       4430968,
       3068267,
       2576336,
+      4429059,
       4429013,
       4429676,
-      4569682,
       4599739,
       4040761,
       4428557,
+      4362238,
+      4569682,
       4038815,
       4427728,
       3149687,
+      3116389,
       4429023,
       4432710,
       4678008,
       4243315,
-      4912274,
       3054850,
       4870808,
+      4912274,
+      4601080,
       4686658,
       4819231,
       4722893,
-      4431545,
       4243003,
+      4431545,
       4696044,
       4239934,
-      3125107,
       3917668,
+      3125107,
       4241457,
       4249836,
       4431431,
       4685116,
+      4682745,
       4362478,
       4241961,
       4240657,
       4241985,
-      4682745,
       4240631,
-      4362748,
       4911851,
       4596334,
       2983509,
       5081999,
-      4601080,
+      4362748,
       16002,
       4685246,
       2975417,
       4391845,
       4832846,
       4874509,
-      4035886,
       4035693,
       4697815,
       4429501,
-      4685350,
       4431562,
       4430871,
       4429299,
@@ -427,6 +417,7 @@
       4428119,
       2515270,
       4035537,
+      4035886,
       4037457,
       4039505,
       4243176,
@@ -445,7 +436,8 @@
       4709392,
       4878695,
       5082269,
-      4685279
+      4685279,
+      4685350
     ],
     "WR": [
       4426515,
@@ -454,46 +446,43 @@
       4871023,
       4241478,
       4430878,
-      4431299,
       4432620,
-      4426502,
-      4685472,
-      4429615,
+      4431299,
       3126486,
       4360761,
-      4374302,
       4600981,
       4248528,
       4362921,
       4612826,
       4373678,
-      4361370,
       4429022,
       4701936,
-      4239993,
       4426354,
       5081432,
-      4870653,
+      4429615,
       3916433,
-      4362628,
-      4695883,
+      4426502,
       16737,
+      4374302,
       4586312,
+      4685472,
       4699354,
-      4426388,
       4569559,
-      4258173,
       4241463,
       16800,
       4569618,
       5220680,
       3121422,
-      4567750,
+      4362628,
       4595348,
       4682648,
+      4695883,
       3915416,
       15818,
+      4870653,
       4597500,
+      4258173,
+      4567750,
       4372016,
       4869132,
       4432708,
@@ -501,27 +490,28 @@
       4710855,
       2976212,
       4603186,
+      4239993,
       4883647,
       4430656,
       2977187,
+      4431268,
       4694237,
       2991662,
       4427095,
       4361432,
       4361409,
-      4428331,
       4569587,
       3676833,
       4360939,
-      4869645,
+      4361370,
       4569603,
       4047650,
-      4715355,
       4366031,
       4869748,
-      4870795,
+      4686422,
       4879194,
-      4832800,
+      4870795,
+      4869645,
       4429205,
       4427278,
       4428850,
@@ -530,26 +520,28 @@
       3925357,
       4686612,
       4685278,
-      4429684,
       3116165,
       4360739,
       4047646,
       4685261,
+      4869961,
       5092508,
-      4686422,
       3045523,
+      4426388,
       4567156,
       4696882,
-      4869961,
       4040655,
       4431466,
       4368003,
       4431492,
+      4429684,
       4431353,
       4386544,
-      4880281,
+      4428331,
       4723820,
       3051889,
+      4880281,
+      4715355,
       4692835,
       4259305,
       4912218,
@@ -568,19 +560,18 @@
       5083754,
       16731,
       4429025,
-      4870847,
       4061956,
       4372414,
       4569371,
       4685415,
       4240577,
+      4832800,
       4369886,
       2576581,
       4567096,
       4870612,
       4360797,
       4361577,
-      4608810,
       4032473,
       4242433,
       4384852,
@@ -591,8 +582,10 @@
       4613104,
       3059722,
       3051738,
+      4608810,
       3917914,
       3930066,
+      4050373,
       4039050,
       4039057,
       4382466,
@@ -604,6 +597,7 @@
       4808759,
       4430191,
       4683151,
+      4870847,
       5085024,
       4241476,
       4035198,
@@ -628,6 +622,7 @@
       3919510,
       3929636,
       3929785,
+      4241802,
       4241983,
       4245144,
       4360637,
@@ -636,6 +631,7 @@
       4401805,
       4426535,
       4426948,
+      4426990,
       4430034,
       4430681,
       4430834,
@@ -671,7 +667,6 @@
       3040151,
       15847,
       4036133,
-      5083076,
       4683243,
       4430027,
       3046439,
@@ -681,6 +676,7 @@
       4385690,
       4367209,
       4430539,
+      5083076,
       4831959,
       3116365,
       4429086,
@@ -689,23 +685,22 @@
       2576925,
       4723086,
       4360635,
+      4372780,
       3051876,
-      4360248,
       4570037,
       4808766,
       2573401,
       4431459,
-      3116164,
       4036131,
       3121023,
       5085189,
-      4360967,
       3117256,
+      4360967,
       3050481,
       4240472,
       4040612,
       3123076,
-      4372780,
+      4360248,
       4426553,
       4242557,
       4430802,
@@ -737,6 +732,7 @@
       4431574,
       4372096,
       4383440,
+      3116164,
       4429148,
       4686248,
       4035020,
@@ -748,20 +744,20 @@
       4241263,
       4880236,
       2531358,
+      3052096,
       3843945,
       4602788,
       4702559,
       2975674,
       4722908,
+      15835,
       4426844,
       4708049,
       4241410,
-      15835,
       2576399,
       2971281,
       2975863,
       2998565,
-      3052096,
       3052897,
       3054212,
       3138744,
@@ -801,7 +797,6 @@
       4431346
     ],
     "K": [
-      5081335,
       3050478,
       3124679,
       3917232,
@@ -810,68 +805,69 @@
       16339,
       4686361,
       17372,
-      3124084,
       5082424,
       4249087,
       4362081,
-      2971573,
-      4258620,
-      17427,
       2985659,
       4243371,
       4689936,
-      3051909,
       4574716,
       3953687,
-      4360234,
       4567104,
-      4571557,
       3043234,
       4363538,
+      5081335,
+      17427,
       2473037,
+      2971573,
       4034949,
       5208518,
       3055899,
-      4568263,
+      4258620,
+      4360234,
+      3124084,
+      4571557,
       10621,
       4372066,
-      3150744,
       4697745,
+      4568263,
+      3051909,
+      3150744,
       4566192
     ],
     "D/ST": [
       -16023,
       -16025,
       -16016,
+      -16020,
       -16014,
+      -16005,
       -16007,
+      -16028,
       -16026,
       -16012,
-      -16003,
-      -16020,
-      -16005,
-      -16028,
+      -16033,
       -16021,
       -16017,
+      -16003,
       -16002,
-      -16034,
-      -16033,
+      -16008,
+      -16004,
+      -16027,
       -16011,
       -16009,
-      -16008,
+      -16001,
+      -16034,
+      -16029,
       -16013,
+      -16010,
+      -16018,
       -16019,
       -16022,
-      -16018,
-      -16004,
-      -16029,
+      -16015,
       -16030,
       -16006,
-      -16027,
-      -16024,
-      -16015,
-      -16001,
-      -16010
+      -16024
     ]
   },
   "rankings": {
@@ -961,146 +957,6 @@
         "is_jason_x": false
       },
       {
-        "player_id": 4431611,
-        "name": "Caleb Williams",
-        "position": "QB",
-        "pro_team": "CHI",
-        "games": [
-          {
-            "scoring_period_id": 11,
-            "points": 14.34
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 27.3
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 21.16
-          }
-        ],
-        "avg_3_game_exact": 20.933333333333334,
-        "avg_3_game": 20.933333,
-        "avg_3_game_display": "20.93",
-        "rank": 4,
-        "owner_label": "Nicole's Gnarly Team",
-        "owner_team_id": 9,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false
-      },
-      {
-        "player_id": 4432577,
-        "name": "C.J. Stroud",
-        "position": "QB",
-        "pro_team": "HOU",
-        "games": [
-          {
-            "scoring_period_id": 11,
-            "points": 20.46
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 26.54
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 11.82
-          }
-        ],
-        "avg_3_game_exact": 19.606666666666666,
-        "avg_3_game": 19.606667,
-        "avg_3_game_display": "19.61",
-        "rank": 5,
-        "owner_label": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
-        "owner_team_id": 11,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false
-      },
-      {
-        "player_id": 4685720,
-        "name": "Bryce Young",
-        "position": "QB",
-        "pro_team": "CAR",
-        "games": [
-          {
-            "scoring_period_id": 11,
-            "points": 15.96
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 22.16
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 20.2
-          }
-        ],
-        "avg_3_game_exact": 19.44,
-        "avg_3_game": 19.44,
-        "avg_3_game_display": "19.44",
-        "rank": 6,
-        "owner_label": "Commanders of Chaos",
-        "owner_team_id": 12,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false
-      },
-      {
-        "player_id": 3046779,
-        "name": "Jared Goff",
-        "position": "QB",
-        "pro_team": "DET",
-        "games": [
-          {
-            "scoring_period_id": 11,
-            "points": 22.36
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 17.82
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 15.32
-          }
-        ],
-        "avg_3_game_exact": 18.5,
-        "avg_3_game": 18.5,
-        "avg_3_game_display": "18.50",
-        "rank": 7,
-        "owner_label": "Broken Hand Club",
-        "owner_team_id": 4,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false
-      },
-      {
-        "player_id": 3052587,
-        "name": "Baker Mayfield",
-        "position": "QB",
-        "pro_team": "TB",
-        "games": [
-          {
-            "scoring_period_id": 11,
-            "points": 19.08
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 16.92
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 19.36
-          }
-        ],
-        "avg_3_game_exact": 18.453333333333333,
-        "avg_3_game": 18.453333,
-        "avg_3_game_display": "18.45",
-        "rank": 8,
-        "owner_label": "FREE AGENT",
-        "owner_team_id": null,
-        "fantasy_status": "AVAILABLE",
-        "is_jason_x": false
-      },
-      {
         "player_id": 3122840,
         "name": "Deshaun Watson",
         "position": "QB",
@@ -1122,38 +978,10 @@
         "avg_3_game_exact": 17.98,
         "avg_3_game": 17.98,
         "avg_3_game_display": "17.98",
-        "rank": 9,
-        "owner_label": "FREE AGENT",
+        "rank": 4,
+        "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
-        "is_jason_x": false
-      },
-      {
-        "player_id": 3915511,
-        "name": "Joe Burrow",
-        "position": "QB",
-        "pro_team": "CIN",
-        "games": [
-          {
-            "scoring_period_id": 11,
-            "points": 21.9
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 19.14
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 12.24
-          }
-        ],
-        "avg_3_game_exact": 17.76,
-        "avg_3_game": 17.76,
-        "avg_3_game_display": "17.76",
-        "rank": 10,
-        "owner_label": "Burrow's Bunch",
-        "owner_team_id": 5,
-        "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
       {
@@ -1178,38 +1006,10 @@
         "avg_3_game_exact": 17.353333333333335,
         "avg_3_game": 17.353333,
         "avg_3_game_display": "17.35",
-        "rank": 11,
+        "rank": 5,
         "owner_label": "Auto Draft Champion",
         "owner_team_id": 3,
         "fantasy_status": "ROSTERED",
-        "is_jason_x": false
-      },
-      {
-        "player_id": 4360698,
-        "name": "Joe Milton III",
-        "position": "QB",
-        "pro_team": "PHI",
-        "games": [
-          {
-            "scoring_period_id": 11,
-            "points": 6.34
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 34.74
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 9.8
-          }
-        ],
-        "avg_3_game_exact": 16.96,
-        "avg_3_game": 16.96,
-        "avg_3_game_display": "16.96",
-        "rank": 12,
-        "owner_label": "FREE AGENT",
-        "owner_team_id": null,
-        "fantasy_status": "AVAILABLE",
         "is_jason_x": false
       },
       {
@@ -1234,65 +1034,65 @@
         "avg_3_game_exact": 16.919999999999998,
         "avg_3_game": 16.92,
         "avg_3_game_display": "16.92",
-        "rank": 13,
+        "rank": 6,
         "owner_label": "From Puka with Love",
         "owner_team_id": 6,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
       {
-        "player_id": 3139477,
-        "name": "Patrick Mahomes",
+        "player_id": 4431611,
+        "name": "Caleb Williams",
         "position": "QB",
-        "pro_team": "KC",
+        "pro_team": "CHI",
         "games": [
           {
-            "scoring_period_id": 11,
-            "points": 26.96
-          },
-          {
             "scoring_period_id": 12,
-            "points": 7.16
+            "points": 27.3
           },
           {
             "scoring_period_id": 13,
-            "points": 15.2
+            "points": 21.16
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 0.96
           }
         ],
-        "avg_3_game_exact": 16.44,
-        "avg_3_game": 16.44,
-        "avg_3_game_display": "16.44",
-        "rank": 14,
+        "avg_3_game_exact": 16.473333333333333,
+        "avg_3_game": 16.473333,
+        "avg_3_game_display": "16.47",
+        "rank": 7,
         "owner_label": "Nicole's Gnarly Team",
         "owner_team_id": 9,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
       {
-        "player_id": 4432762,
-        "name": "Shedeur Sanders",
+        "player_id": 4685720,
+        "name": "Bryce Young",
         "position": "QB",
-        "pro_team": "CLE",
+        "pro_team": "CAR",
         "games": [
           {
-            "scoring_period_id": 9,
-            "points": 24.68
-          },
-          {
             "scoring_period_id": 12,
-            "points": 0.0
+            "points": 22.16
           },
           {
             "scoring_period_id": 13,
-            "points": 23.86
+            "points": 20.2
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 6.64
           }
         ],
-        "avg_3_game_exact": 16.18,
-        "avg_3_game": 16.18,
-        "avg_3_game_display": "16.18",
-        "rank": 15,
-        "owner_label": "The Bye Week Boys",
-        "owner_team_id": 2,
+        "avg_3_game_exact": 16.333333333333332,
+        "avg_3_game": 16.333333,
+        "avg_3_game_display": "16.33",
+        "rank": 8,
+        "owner_label": "Commanders of Chaos",
+        "owner_team_id": 12,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
@@ -1318,7 +1118,7 @@
         "avg_3_game_exact": 15.726666666666667,
         "avg_3_game": 15.726667,
         "avg_3_game_display": "15.73",
-        "rank": 16,
+        "rank": 9,
         "owner_label": "Giant Packer Fan",
         "owner_team_id": 8,
         "fantasy_status": "ROSTERED",
@@ -1346,8 +1146,8 @@
         "avg_3_game_exact": 15.493333333333332,
         "avg_3_game": 15.493333,
         "avg_3_game_display": "15.49",
-        "rank": 17,
-        "owner_label": "FREE AGENT",
+        "rank": 10,
+        "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
         "is_jason_x": false,
@@ -1362,29 +1162,57 @@
         "on_nfl_ir": true
       },
       {
-        "player_id": 2578570,
-        "name": "Jacoby Brissett",
+        "player_id": 4432577,
+        "name": "C.J. Stroud",
         "position": "QB",
-        "pro_team": "BAL",
+        "pro_team": "HOU",
         "games": [
           {
-            "scoring_period_id": 10,
-            "points": 13.8
-          },
-          {
-            "scoring_period_id": 11,
-            "points": 15.74
-          },
-          {
             "scoring_period_id": 12,
-            "points": 16.44
+            "points": 26.54
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 11.82
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 7.04
           }
         ],
-        "avg_3_game_exact": 15.326666666666668,
-        "avg_3_game": 15.326667,
-        "avg_3_game_display": "15.33",
-        "rank": 18,
-        "owner_label": "FREE AGENT",
+        "avg_3_game_exact": 15.133333333333333,
+        "avg_3_game": 15.133333,
+        "avg_3_game_display": "15.13",
+        "rank": 11,
+        "owner_label": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
+        "owner_team_id": 11,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 4360698,
+        "name": "Joe Milton III",
+        "position": "QB",
+        "pro_team": "PHI",
+        "games": [
+          {
+            "scoring_period_id": 12,
+            "points": 34.74
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 9.8
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 0.78
+          }
+        ],
+        "avg_3_game_exact": 15.106666666666667,
+        "avg_3_game": 15.106667,
+        "avg_3_game_display": "15.11",
+        "rank": 12,
+        "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
         "is_jason_x": false
@@ -1411,7 +1239,7 @@
         "avg_3_game_exact": 14.58,
         "avg_3_game": 14.58,
         "avg_3_game_display": "14.58",
-        "rank": 19,
+        "rank": 13,
         "owner_label": "Connor\u2019s Team",
         "owner_team_id": 7,
         "fantasy_status": "ROSTERED",
@@ -1448,7 +1276,7 @@
         "avg_3_game_exact": 14.553333333333335,
         "avg_3_game": 14.553333,
         "avg_3_game_display": "14.55",
-        "rank": 20,
+        "rank": 14,
         "owner_label": "FREE AGENT",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -1476,7 +1304,7 @@
         "avg_3_game_exact": 13.906666666666666,
         "avg_3_game": 13.906667,
         "avg_3_game_display": "13.91",
-        "rank": 21,
+        "rank": 15,
         "owner_label": "The Bye Week Boys",
         "owner_team_id": 2,
         "fantasy_status": "ROSTERED",
@@ -1504,36 +1332,36 @@
         "avg_3_game_exact": 13.793333333333335,
         "avg_3_game": 13.793333,
         "avg_3_game_display": "13.79",
-        "rank": 22,
+        "rank": 16,
         "owner_label": "Giant Packer Fan",
         "owner_team_id": 8,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
       {
-        "player_id": 15864,
-        "name": "Geno Smith",
+        "player_id": 4040715,
+        "name": "Jalen Hurts",
         "position": "QB",
-        "pro_team": "NYJ",
+        "pro_team": "PHI",
         "games": [
           {
-            "scoring_period_id": 10,
-            "points": 5.92
+            "scoring_period_id": 3,
+            "points": 12.62
           },
           {
-            "scoring_period_id": 11,
-            "points": 19.44
+            "scoring_period_id": 4,
+            "points": 13.52
           },
           {
-            "scoring_period_id": 12,
-            "points": 15.52
+            "scoring_period_id": 5,
+            "points": 15.0
           }
         ],
-        "avg_3_game_exact": 13.626666666666667,
-        "avg_3_game": 13.626667,
-        "avg_3_game_display": "13.63",
-        "rank": 23,
-        "owner_label": "FREE AGENT",
+        "avg_3_game_exact": 13.713333333333333,
+        "avg_3_game": 13.713333,
+        "avg_3_game_display": "13.71",
+        "rank": 17,
+        "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
         "is_jason_x": false
@@ -1560,10 +1388,206 @@
         "avg_3_game_exact": 13.62,
         "avg_3_game": 13.62,
         "avg_3_game_display": "13.62",
-        "rank": 24,
+        "rank": 18,
         "owner_label": "Kelli's Top-Notch Team",
         "owner_team_id": 10,
         "fantasy_status": "ROSTERED",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 3912547,
+        "name": "Sam Darnold",
+        "position": "QB",
+        "pro_team": "SEA",
+        "games": [
+          {
+            "scoring_period_id": 8,
+            "points": 17.52
+          },
+          {
+            "scoring_period_id": 12,
+            "points": 17.04
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 6.28
+          }
+        ],
+        "avg_3_game_exact": 13.613333333333332,
+        "avg_3_game": 13.613333,
+        "avg_3_game_display": "13.61",
+        "rank": 19,
+        "owner_label": "Auto Draft Champion",
+        "owner_team_id": 3,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 14880,
+        "name": "Kirk Cousins",
+        "position": "QB",
+        "pro_team": "MIN",
+        "games": [
+          {
+            "scoring_period_id": 12,
+            "points": 9.24
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 25.68
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 4.54
+          }
+        ],
+        "avg_3_game_exact": 13.153333333333334,
+        "avg_3_game": 13.153333,
+        "avg_3_game_display": "13.15",
+        "rank": 20,
+        "owner_label": "Connor\u2019s Team",
+        "owner_team_id": 7,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 3916387,
+        "name": "Lamar Jackson",
+        "position": "QB",
+        "pro_team": "BAL",
+        "games": [
+          {
+            "scoring_period_id": 3,
+            "points": 20.44
+          },
+          {
+            "scoring_period_id": 4,
+            "points": 18.88
+          },
+          {
+            "scoring_period_id": 8,
+            "points": 0.0
+          }
+        ],
+        "avg_3_game_exact": 13.106666666666667,
+        "avg_3_game": 13.106667,
+        "avg_3_game_display": "13.11",
+        "rank": 21,
+        "owner_label": "Broken Hand Club",
+        "owner_team_id": 4,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": false,
+        "injury": {
+          "designation": "IR",
+          "nfl_status": "Injured Reserve",
+          "on_nfl_ir": true,
+          "expected_return": "2026-12-27",
+          "expected_return_label": "Dec 27",
+          "injury_type": "Thumb"
+        },
+        "on_nfl_ir": true,
+        "in_fantasy_ir_slot": true
+      },
+      {
+        "player_id": 4240391,
+        "name": "Tommy DeVito",
+        "position": "QB",
+        "pro_team": "NE",
+        "games": [
+          {
+            "scoring_period_id": 12,
+            "points": 14.72
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 21.7
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 2.82
+          }
+        ],
+        "avg_3_game_exact": 13.08,
+        "avg_3_game": 13.08,
+        "avg_3_game_display": "13.08",
+        "rank": 22,
+        "owner_label": "WAIVERS",
+        "owner_team_id": null,
+        "fantasy_status": "AVAILABLE",
+        "is_jason_x": false,
+        "injury": {
+          "designation": "QUESTIONABLE",
+          "nfl_status": "Questionable",
+          "on_nfl_ir": false,
+          "expected_return": "2026-12-21",
+          "expected_return_label": "Dec 21",
+          "injury_type": "Ribs"
+        },
+        "on_nfl_ir": false
+      },
+      {
+        "player_id": 4360689,
+        "name": "Tyler Shough",
+        "position": "QB",
+        "pro_team": "NO",
+        "games": [
+          {
+            "scoring_period_id": 10,
+            "points": 9.98
+          },
+          {
+            "scoring_period_id": 11,
+            "points": 14.28
+          },
+          {
+            "scoring_period_id": 12,
+            "points": 13.22
+          }
+        ],
+        "avg_3_game_exact": 12.493333333333334,
+        "avg_3_game": 12.493333,
+        "avg_3_game_display": "12.49",
+        "rank": 23,
+        "owner_label": "Auto Draft Champion",
+        "owner_team_id": 3,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": false,
+        "injury": {
+          "designation": "INACTIVE",
+          "nfl_status": "Out",
+          "on_nfl_ir": false,
+          "expected_return": "2026-12-27",
+          "expected_return_label": "Dec 27",
+          "injury_type": "Shoulder - AC Joint"
+        },
+        "on_nfl_ir": false
+      },
+      {
+        "player_id": 3052587,
+        "name": "Baker Mayfield",
+        "position": "QB",
+        "pro_team": "TB",
+        "games": [
+          {
+            "scoring_period_id": 12,
+            "points": 16.92
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 19.36
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 0.56
+          }
+        ],
+        "avg_3_game_exact": 12.280000000000001,
+        "avg_3_game": 12.28,
+        "avg_3_game_display": "12.28",
+        "rank": 24,
+        "owner_label": "WAIVERS",
+        "owner_team_id": null,
+        "fantasy_status": "AVAILABLE",
         "is_jason_x": false
       }
     ],
@@ -1596,98 +1620,14 @@
         "fantasy_status": "ROSTERED",
         "is_jason_x": false,
         "injury": {
-          "designation": "QUESTIONABLE",
-          "nfl_status": "Questionable",
+          "designation": "INACTIVE",
+          "nfl_status": "Out",
           "on_nfl_ir": false,
-          "expected_return": "2026-12-13",
-          "expected_return_label": "Dec 13",
+          "expected_return": "2026-12-20",
+          "expected_return_label": "Dec 20",
           "injury_type": "Ankle"
         },
         "on_nfl_ir": false
-      },
-      {
-        "player_id": 4241416,
-        "name": "Chuba Hubbard",
-        "position": "RB",
-        "pro_team": "CAR",
-        "games": [
-          {
-            "scoring_period_id": 11,
-            "points": 28.0
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 46.0
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 13.2
-          }
-        ],
-        "avg_3_game_exact": 29.066666666666666,
-        "avg_3_game": 29.066667,
-        "avg_3_game_display": "29.07",
-        "rank": 2,
-        "owner_label": "Kelli's Top-Notch Team",
-        "owner_team_id": 10,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false
-      },
-      {
-        "player_id": 4596448,
-        "name": "Bucky Irving",
-        "position": "RB",
-        "pro_team": "TB",
-        "games": [
-          {
-            "scoring_period_id": 11,
-            "points": 19.0
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 33.7
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 20.8
-          }
-        ],
-        "avg_3_game_exact": 24.5,
-        "avg_3_game": 24.5,
-        "avg_3_game_display": "24.50",
-        "rank": 3,
-        "owner_label": "Giant Packer Fan",
-        "owner_team_id": 8,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false
-      },
-      {
-        "player_id": 4567048,
-        "name": "Kenneth Walker III",
-        "position": "RB",
-        "pro_team": "KC",
-        "games": [
-          {
-            "scoring_period_id": 8,
-            "points": 12.4
-          },
-          {
-            "scoring_period_id": 9,
-            "points": 38.3
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 19.0
-          }
-        ],
-        "avg_3_game_exact": 23.233333333333334,
-        "avg_3_game": 23.233333,
-        "avg_3_game_display": "23.23",
-        "rank": 4,
-        "owner_label": "Burrow's Bunch",
-        "owner_team_id": 5,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false
       },
       {
         "player_id": 4429096,
@@ -1711,37 +1651,9 @@
         "avg_3_game_exact": 22.8,
         "avg_3_game": 22.8,
         "avg_3_game_display": "22.80",
-        "rank": 5,
+        "rank": 2,
         "owner_label": "Nicole's Gnarly Team",
         "owner_team_id": 9,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false
-      },
-      {
-        "player_id": 4702555,
-        "name": "Jonah Coleman",
-        "position": "RB",
-        "pro_team": "DEN",
-        "games": [
-          {
-            "scoring_period_id": 11,
-            "points": 36.9
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 15.2
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 16.3
-          }
-        ],
-        "avg_3_game_exact": 22.8,
-        "avg_3_game": 22.8,
-        "avg_3_game_display": "22.80",
-        "rank": 6,
-        "owner_label": "Broken Hand Club",
-        "owner_team_id": 4,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
@@ -1767,7 +1679,7 @@
         "avg_3_game_exact": 22.366666666666664,
         "avg_3_game": 22.366667,
         "avg_3_game_display": "22.37",
-        "rank": 7,
+        "rank": 3,
         "owner_label": "Commanders of Chaos",
         "owner_team_id": 12,
         "fantasy_status": "ROSTERED",
@@ -1795,7 +1707,7 @@
         "avg_3_game_exact": 22.333333333333332,
         "avg_3_game": 22.333333,
         "avg_3_game_display": "22.33",
-        "rank": 8,
+        "rank": 4,
         "owner_label": "The Bye Week Boys",
         "owner_team_id": 2,
         "fantasy_status": "ROSTERED",
@@ -1811,30 +1723,58 @@
         "on_nfl_ir": false
       },
       {
-        "player_id": 4430807,
-        "name": "Bijan Robinson",
+        "player_id": 4241416,
+        "name": "Chuba Hubbard",
         "position": "RB",
-        "pro_team": "ATL",
+        "pro_team": "CAR",
         "games": [
           {
-            "scoring_period_id": 10,
-            "points": 17.7
-          },
-          {
             "scoring_period_id": 12,
-            "points": 28.3
+            "points": 46.0
           },
           {
             "scoring_period_id": 13,
-            "points": 15.2
+            "points": 13.2
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 1.1
           }
         ],
-        "avg_3_game_exact": 20.400000000000002,
-        "avg_3_game": 20.4,
-        "avg_3_game_display": "20.40",
-        "rank": 9,
-        "owner_label": "From Puka with Love",
-        "owner_team_id": 6,
+        "avg_3_game_exact": 20.099999999999998,
+        "avg_3_game": 20.1,
+        "avg_3_game_display": "20.10",
+        "rank": 5,
+        "owner_label": "Kelli's Top-Notch Team",
+        "owner_team_id": 10,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 4567048,
+        "name": "Kenneth Walker III",
+        "position": "RB",
+        "pro_team": "KC",
+        "games": [
+          {
+            "scoring_period_id": 9,
+            "points": 38.3
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 19.0
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 2.8
+          }
+        ],
+        "avg_3_game_exact": 20.03333333333333,
+        "avg_3_game": 20.033333,
+        "avg_3_game_display": "20.03",
+        "rank": 6,
+        "owner_label": "Burrow's Bunch",
+        "owner_team_id": 5,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
@@ -1860,9 +1800,37 @@
         "avg_3_game_exact": 19.366666666666667,
         "avg_3_game": 19.366667,
         "avg_3_game_display": "19.37",
-        "rank": 10,
+        "rank": 7,
         "owner_label": "Auto Draft Champion",
         "owner_team_id": 3,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 4596448,
+        "name": "Bucky Irving",
+        "position": "RB",
+        "pro_team": "TB",
+        "games": [
+          {
+            "scoring_period_id": 12,
+            "points": 33.7
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 20.8
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 0.2
+          }
+        ],
+        "avg_3_game_exact": 18.233333333333334,
+        "avg_3_game": 18.233333,
+        "avg_3_game_display": "18.23",
+        "rank": 8,
+        "owner_label": "Giant Packer Fan",
+        "owner_team_id": 8,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
@@ -1888,37 +1856,9 @@
         "avg_3_game_exact": 18.033333333333335,
         "avg_3_game": 18.033333,
         "avg_3_game_display": "18.03",
-        "rank": 11,
+        "rank": 9,
         "owner_label": "Auto Draft Champion",
         "owner_team_id": 3,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false
-      },
-      {
-        "player_id": 4242335,
-        "name": "Jonathan Taylor",
-        "position": "RB",
-        "pro_team": "IND",
-        "games": [
-          {
-            "scoring_period_id": 10,
-            "points": 12.3
-          },
-          {
-            "scoring_period_id": 11,
-            "points": 6.7
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 34.9
-          }
-        ],
-        "avg_3_game_exact": 17.966666666666665,
-        "avg_3_game": 17.966667,
-        "avg_3_game_display": "17.97",
-        "rank": 12,
-        "owner_label": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
-        "owner_team_id": 11,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
@@ -1944,65 +1884,9 @@
         "avg_3_game_exact": 17.666666666666668,
         "avg_3_game": 17.666667,
         "avg_3_game_display": "17.67",
-        "rank": 13,
+        "rank": 10,
         "owner_label": "Kelli's Top-Notch Team",
         "owner_team_id": 10,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false
-      },
-      {
-        "player_id": 4832955,
-        "name": "Emmett Johnson",
-        "position": "RB",
-        "pro_team": "KC",
-        "games": [
-          {
-            "scoring_period_id": 11,
-            "points": 26.3
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 19.6
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 6.0
-          }
-        ],
-        "avg_3_game_exact": 17.3,
-        "avg_3_game": 17.3,
-        "avg_3_game_display": "17.30",
-        "rank": 14,
-        "owner_label": "The Bye Week Boys",
-        "owner_team_id": 2,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false
-      },
-      {
-        "player_id": 4568490,
-        "name": "RJ Harvey",
-        "position": "RB",
-        "pro_team": "DEN",
-        "games": [
-          {
-            "scoring_period_id": 6,
-            "points": 14.6
-          },
-          {
-            "scoring_period_id": 7,
-            "points": 16.0
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 17.6
-          }
-        ],
-        "avg_3_game_exact": 16.066666666666666,
-        "avg_3_game": 16.066667,
-        "avg_3_game_display": "16.07",
-        "rank": 15,
-        "owner_label": "Nicole's Gnarly Team",
-        "owner_team_id": 9,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
@@ -2028,7 +1912,7 @@
         "avg_3_game_exact": 15.966666666666667,
         "avg_3_game": 15.966667,
         "avg_3_game_display": "15.97",
-        "rank": 16,
+        "rank": 11,
         "owner_label": "Commanders of Chaos",
         "owner_team_id": 12,
         "fantasy_status": "ROSTERED",
@@ -2056,7 +1940,7 @@
         "avg_3_game_exact": 15.9,
         "avg_3_game": 15.9,
         "avg_3_game_display": "15.90",
-        "rank": 17,
+        "rank": 12,
         "owner_label": "Connor\u2019s Team",
         "owner_team_id": 7,
         "fantasy_status": "ROSTERED",
@@ -2084,46 +1968,46 @@
         "avg_3_game_exact": 14.866666666666667,
         "avg_3_game": 14.866667,
         "avg_3_game_display": "14.87",
-        "rank": 18,
+        "rank": 13,
         "owner_label": "From Puka with Love",
         "owner_team_id": 6,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false,
         "injury": {
-          "designation": "QUESTIONABLE",
-          "nfl_status": "Questionable",
+          "designation": "INACTIVE",
+          "nfl_status": "Out",
           "on_nfl_ir": false,
-          "expected_return": "2026-12-13",
-          "expected_return_label": "Dec 13",
+          "expected_return": "2026-12-19",
+          "expected_return_label": "Dec 19",
           "injury_type": "Knee"
         },
         "on_nfl_ir": false
       },
       {
-        "player_id": 4575131,
-        "name": "Jacory Croskey-Merritt",
+        "player_id": 4430807,
+        "name": "Bijan Robinson",
         "position": "RB",
-        "pro_team": "WSH",
+        "pro_team": "ATL",
         "games": [
           {
-            "scoring_period_id": 11,
-            "points": 15.7
-          },
-          {
             "scoring_period_id": 12,
-            "points": 15.7
+            "points": 28.3
           },
           {
             "scoring_period_id": 13,
-            "points": 11.9
+            "points": 15.2
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 0.1
           }
         ],
-        "avg_3_game_exact": 14.433333333333332,
-        "avg_3_game": 14.433333,
-        "avg_3_game_display": "14.43",
-        "rank": 19,
-        "owner_label": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
-        "owner_team_id": 11,
+        "avg_3_game_exact": 14.533333333333333,
+        "avg_3_game": 14.533333,
+        "avg_3_game_display": "14.53",
+        "rank": 14,
+        "owner_label": "From Puka with Love",
+        "owner_team_id": 6,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
@@ -2149,9 +2033,37 @@
         "avg_3_game_exact": 14.233333333333334,
         "avg_3_game": 14.233333,
         "avg_3_game_display": "14.23",
-        "rank": 20,
+        "rank": 15,
         "owner_label": "Giant Packer Fan",
         "owner_team_id": 8,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 4242335,
+        "name": "Jonathan Taylor",
+        "position": "RB",
+        "pro_team": "IND",
+        "games": [
+          {
+            "scoring_period_id": 11,
+            "points": 6.7
+          },
+          {
+            "scoring_period_id": 12,
+            "points": 34.9
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 0.4
+          }
+        ],
+        "avg_3_game_exact": 14.0,
+        "avg_3_game": 14.0,
+        "avg_3_game_display": "14.00",
+        "rank": 16,
+        "owner_label": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
+        "owner_team_id": 11,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
@@ -2177,7 +2089,7 @@
         "avg_3_game_exact": 13.633333333333335,
         "avg_3_game": 13.633333,
         "avg_3_game_display": "13.63",
-        "rank": 21,
+        "rank": 17,
         "owner_label": "Kelli's Top-Notch Team",
         "owner_team_id": 10,
         "fantasy_status": "ROSTERED",
@@ -2205,7 +2117,7 @@
         "avg_3_game_exact": 13.633333333333333,
         "avg_3_game": 13.633333,
         "avg_3_game_display": "13.63",
-        "rank": 22,
+        "rank": 18,
         "owner_label": "Burrow's Bunch",
         "owner_team_id": 5,
         "fantasy_status": "ROSTERED",
@@ -2233,7 +2145,7 @@
         "avg_3_game_exact": 13.5,
         "avg_3_game": 13.5,
         "avg_3_game_display": "13.50",
-        "rank": 23,
+        "rank": 19,
         "owner_label": "Burrow's Bunch",
         "owner_team_id": 5,
         "fantasy_status": "ROSTERED",
@@ -2261,39 +2173,11 @@
         "avg_3_game_exact": 13.433333333333332,
         "avg_3_game": 13.433333,
         "avg_3_game_display": "13.43",
-        "rank": 24,
+        "rank": 20,
         "owner_label": "Jason X",
         "owner_team_id": 1,
         "fantasy_status": "ROSTERED",
         "is_jason_x": true
-      },
-      {
-        "player_id": 3929630,
-        "name": "Saquon Barkley",
-        "position": "RB",
-        "pro_team": "PHI",
-        "games": [
-          {
-            "scoring_period_id": 11,
-            "points": 13.5
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 0.7
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 25.8
-          }
-        ],
-        "avg_3_game_exact": 13.333333333333334,
-        "avg_3_game": 13.333333,
-        "avg_3_game_display": "13.33",
-        "rank": 25,
-        "owner_label": "Kelli's Top-Notch Team",
-        "owner_team_id": 10,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false
       },
       {
         "player_id": 4882093,
@@ -2317,7 +2201,7 @@
         "avg_3_game_exact": 12.5,
         "avg_3_game": 12.5,
         "avg_3_game_display": "12.50",
-        "rank": 26,
+        "rank": 21,
         "owner_label": "Jason X",
         "owner_team_id": 1,
         "fantasy_status": "ROSTERED",
@@ -2354,37 +2238,9 @@
         "avg_3_game_exact": 12.366666666666667,
         "avg_3_game": 12.366667,
         "avg_3_game_display": "12.37",
-        "rank": 27,
+        "rank": 22,
         "owner_label": "Commanders of Chaos",
         "owner_team_id": 12,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false
-      },
-      {
-        "player_id": 4427366,
-        "name": "Breece Hall",
-        "position": "RB",
-        "pro_team": "NYJ",
-        "games": [
-          {
-            "scoring_period_id": 10,
-            "points": 14.8
-          },
-          {
-            "scoring_period_id": 11,
-            "points": 19.0
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 2.3
-          }
-        ],
-        "avg_3_game_exact": 12.033333333333333,
-        "avg_3_game": 12.033333,
-        "avg_3_game_display": "12.03",
-        "rank": 28,
-        "owner_label": "Nicole's Gnarly Team",
-        "owner_team_id": 9,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
@@ -2410,9 +2266,37 @@
         "avg_3_game_exact": 12.0,
         "avg_3_game": 12.0,
         "avg_3_game_display": "12.00",
-        "rank": 29,
+        "rank": 23,
         "owner_label": "Burrow's Bunch",
         "owner_team_id": 5,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 4568490,
+        "name": "RJ Harvey",
+        "position": "RB",
+        "pro_team": "DEN",
+        "games": [
+          {
+            "scoring_period_id": 7,
+            "points": 16.0
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 17.6
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 2.1
+          }
+        ],
+        "avg_3_game_exact": 11.9,
+        "avg_3_game": 11.9,
+        "avg_3_game_display": "11.90",
+        "rank": 24,
+        "owner_label": "Nicole's Gnarly Team",
+        "owner_team_id": 9,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
@@ -2438,13 +2322,13 @@
         "avg_3_game_exact": 11.700000000000001,
         "avg_3_game": 11.7,
         "avg_3_game_display": "11.70",
-        "rank": 30,
+        "rank": 25,
         "owner_label": "Auto Draft Champion",
         "owner_team_id": 3,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false,
         "injury": {
-          "designation": "OUT",
+          "designation": "INACTIVE",
           "nfl_status": "Out",
           "on_nfl_ir": false,
           "expected_return": "2026-12-20",
@@ -2452,34 +2336,6 @@
           "injury_type": "Concussion"
         },
         "on_nfl_ir": false
-      },
-      {
-        "player_id": 4239996,
-        "name": "Travis Etienne Jr.",
-        "position": "RB",
-        "pro_team": "NO",
-        "games": [
-          {
-            "scoring_period_id": 11,
-            "points": 7.6
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 11.9
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 15.4
-          }
-        ],
-        "avg_3_game_exact": 11.633333333333333,
-        "avg_3_game": 11.633333,
-        "avg_3_game_display": "11.63",
-        "rank": 31,
-        "owner_label": "Connor\u2019s Team",
-        "owner_team_id": 7,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false
       },
       {
         "player_id": 4047365,
@@ -2503,7 +2359,7 @@
         "avg_3_game_exact": 11.466666666666667,
         "avg_3_game": 11.466667,
         "avg_3_game_display": "11.47",
-        "rank": 32,
+        "rank": 26,
         "owner_label": "Broken Hand Club",
         "owner_team_id": 4,
         "fantasy_status": "ROSTERED",
@@ -2517,6 +2373,34 @@
           "injury_type": "Finger"
         },
         "on_nfl_ir": false
+      },
+      {
+        "player_id": 4702555,
+        "name": "Jonah Coleman",
+        "position": "RB",
+        "pro_team": "DEN",
+        "games": [
+          {
+            "scoring_period_id": 12,
+            "points": 15.2
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 16.3
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 1.8
+          }
+        ],
+        "avg_3_game_exact": 11.1,
+        "avg_3_game": 11.1,
+        "avg_3_game_display": "11.10",
+        "rank": 27,
+        "owner_label": "Broken Hand Club",
+        "owner_team_id": 4,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": false
       },
       {
         "player_id": 4711533,
@@ -2540,17 +2424,17 @@
         "avg_3_game_exact": 10.866666666666667,
         "avg_3_game": 10.866667,
         "avg_3_game_display": "10.87",
-        "rank": 33,
+        "rank": 28,
         "owner_label": "Jason X",
         "owner_team_id": 1,
         "fantasy_status": "ROSTERED",
         "is_jason_x": true,
         "injury": {
-          "designation": "DOUBTFUL",
-          "nfl_status": "Doubtful",
+          "designation": "INACTIVE",
+          "nfl_status": "Out",
           "on_nfl_ir": false,
-          "expected_return": "2026-12-13",
-          "expected_return_label": "Dec 13",
+          "expected_return": "2026-12-20",
+          "expected_return_label": "Dec 20",
           "injury_type": "Ankle"
         },
         "on_nfl_ir": false
@@ -2577,7 +2461,7 @@
         "avg_3_game_exact": 10.766666666666666,
         "avg_3_game": 10.766667,
         "avg_3_game_display": "10.77",
-        "rank": 34,
+        "rank": 29,
         "owner_label": "FREE AGENT",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -2614,7 +2498,7 @@
         "avg_3_game_exact": 10.566666666666666,
         "avg_3_game": 10.566667,
         "avg_3_game_display": "10.57",
-        "rank": 35,
+        "rank": 30,
         "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -2642,8 +2526,8 @@
         "avg_3_game_exact": 10.1,
         "avg_3_game": 10.1,
         "avg_3_game_display": "10.10",
-        "rank": 36,
-        "owner_label": "FREE AGENT",
+        "rank": 31,
+        "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
         "is_jason_x": false,
@@ -2679,7 +2563,7 @@
         "avg_3_game_exact": 10.033333333333333,
         "avg_3_game": 10.033333,
         "avg_3_game_display": "10.03",
-        "rank": 37,
+        "rank": 32,
         "owner_label": "FREE AGENT",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -2707,10 +2591,94 @@
         "avg_3_game_exact": 10.0,
         "avg_3_game": 10.0,
         "avg_3_game_display": "10.00",
-        "rank": 38,
-        "owner_label": "FREE AGENT",
+        "rank": 33,
+        "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 4575131,
+        "name": "Jacory Croskey-Merritt",
+        "position": "RB",
+        "pro_team": "WSH",
+        "games": [
+          {
+            "scoring_period_id": 12,
+            "points": 15.7
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 11.9
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 0.3
+          }
+        ],
+        "avg_3_game_exact": 9.299999999999999,
+        "avg_3_game": 9.3,
+        "avg_3_game_display": "9.30",
+        "rank": 34,
+        "owner_label": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
+        "owner_team_id": 11,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 4239996,
+        "name": "Travis Etienne Jr.",
+        "position": "RB",
+        "pro_team": "NO",
+        "games": [
+          {
+            "scoring_period_id": 12,
+            "points": 11.9
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 15.4
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 0.0
+          }
+        ],
+        "avg_3_game_exact": 9.1,
+        "avg_3_game": 9.1,
+        "avg_3_game_display": "9.10",
+        "rank": 35,
+        "owner_label": "Connor\u2019s Team",
+        "owner_team_id": 7,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 3929630,
+        "name": "Saquon Barkley",
+        "position": "RB",
+        "pro_team": "PHI",
+        "games": [
+          {
+            "scoring_period_id": 12,
+            "points": 0.7
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 25.8
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 0.5
+          }
+        ],
+        "avg_3_game_exact": 9.0,
+        "avg_3_game": 9.0,
+        "avg_3_game_display": "9.00",
+        "rank": 36,
+        "owner_label": "Kelli's Top-Notch Team",
+        "owner_team_id": 10,
+        "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
       {
@@ -2735,7 +2703,7 @@
         "avg_3_game_exact": 8.933333333333334,
         "avg_3_game": 8.933333,
         "avg_3_game_display": "8.93",
-        "rank": 39,
+        "rank": 37,
         "owner_label": "Connor\u2019s Team",
         "owner_team_id": 7,
         "fantasy_status": "ROSTERED",
@@ -2773,13 +2741,13 @@
         "avg_3_game_exact": 8.9,
         "avg_3_game": 8.9,
         "avg_3_game_display": "8.90",
-        "rank": 40,
-        "owner_label": "FREE AGENT",
+        "rank": 38,
+        "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
         "is_jason_x": false,
         "injury": {
-          "designation": "OUT",
+          "designation": "INACTIVE",
           "nfl_status": "Out",
           "on_nfl_ir": false,
           "expected_return": "2026-12-20",
@@ -2789,30 +2757,30 @@
         "on_nfl_ir": false
       },
       {
-        "player_id": 3116389,
-        "name": "Samaje Perine",
+        "player_id": 4832955,
+        "name": "Emmett Johnson",
         "position": "RB",
-        "pro_team": "CIN",
+        "pro_team": "KC",
         "games": [
           {
-            "scoring_period_id": 11,
-            "points": 13.7
-          },
-          {
             "scoring_period_id": 12,
-            "points": 6.4
+            "points": 19.6
           },
           {
             "scoring_period_id": 13,
-            "points": 5.7
+            "points": 6.0
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 0.0
           }
         ],
-        "avg_3_game_exact": 8.6,
-        "avg_3_game": 8.6,
-        "avg_3_game_display": "8.60",
-        "rank": 41,
-        "owner_label": "Connor\u2019s Team",
-        "owner_team_id": 7,
+        "avg_3_game_exact": 8.533333333333333,
+        "avg_3_game": 8.533333,
+        "avg_3_game_display": "8.53",
+        "rank": 39,
+        "owner_label": "The Bye Week Boys",
+        "owner_team_id": 2,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
@@ -2823,22 +2791,22 @@
         "pro_team": "CHI",
         "games": [
           {
-            "scoring_period_id": 11,
-            "points": 1.8
-          },
-          {
             "scoring_period_id": 12,
             "points": 15.9
           },
           {
             "scoring_period_id": 13,
             "points": 7.8
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 1.3
           }
         ],
-        "avg_3_game_exact": 8.5,
-        "avg_3_game": 8.5,
-        "avg_3_game_display": "8.50",
-        "rank": 42,
+        "avg_3_game_exact": 8.333333333333334,
+        "avg_3_game": 8.333333,
+        "avg_3_game_display": "8.33",
+        "rank": 40,
         "owner_label": "Commanders of Chaos",
         "owner_team_id": 12,
         "fantasy_status": "ROSTERED",
@@ -2866,38 +2834,10 @@
         "avg_3_game_exact": 8.200000000000001,
         "avg_3_game": 8.2,
         "avg_3_game_display": "8.20",
-        "rank": 43,
-        "owner_label": "FREE AGENT",
+        "rank": 41,
+        "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
-        "is_jason_x": false
-      },
-      {
-        "player_id": 4429059,
-        "name": "Woody Marks",
-        "position": "RB",
-        "pro_team": "HOU",
-        "games": [
-          {
-            "scoring_period_id": 10,
-            "points": 7.5
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 8.8
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 7.9
-          }
-        ],
-        "avg_3_game_exact": 8.066666666666668,
-        "avg_3_game": 8.066667,
-        "avg_3_game_display": "8.07",
-        "rank": 44,
-        "owner_label": "From Puka with Love",
-        "owner_team_id": 6,
-        "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
       {
@@ -2922,37 +2862,9 @@
         "avg_3_game_exact": 8.066666666666666,
         "avg_3_game": 8.066667,
         "avg_3_game_display": "8.07",
-        "rank": 45,
+        "rank": 42,
         "owner_label": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
         "owner_team_id": 11,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false
-      },
-      {
-        "player_id": 5081397,
-        "name": "Dylan Sampson",
-        "position": "RB",
-        "pro_team": "CLE",
-        "games": [
-          {
-            "scoring_period_id": 10,
-            "points": 7.7
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 6.1
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 10.1
-          }
-        ],
-        "avg_3_game_exact": 7.966666666666666,
-        "avg_3_game": 7.966667,
-        "avg_3_game_display": "7.97",
-        "rank": 46,
-        "owner_label": "Auto Draft Champion",
-        "owner_team_id": 3,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
@@ -2978,37 +2890,9 @@
         "avg_3_game_exact": 7.8,
         "avg_3_game": 7.8,
         "avg_3_game_display": "7.80",
-        "rank": 47,
+        "rank": 43,
         "owner_label": "Broken Hand Club",
         "owner_team_id": 4,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false
-      },
-      {
-        "player_id": 4362238,
-        "name": "Chase Brown",
-        "position": "RB",
-        "pro_team": "CIN",
-        "games": [
-          {
-            "scoring_period_id": 11,
-            "points": 8.6
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 4.0
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 10.3
-          }
-        ],
-        "avg_3_game_exact": 7.633333333333333,
-        "avg_3_game": 7.633333,
-        "avg_3_game_display": "7.63",
-        "rank": 48,
-        "owner_label": "Nicole's Gnarly Team",
-        "owner_team_id": 9,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
@@ -3034,9 +2918,65 @@
         "avg_3_game_exact": 7.3999999999999995,
         "avg_3_game": 7.4,
         "avg_3_game_display": "7.40",
-        "rank": 49,
+        "rank": 44,
         "owner_label": "Giant Packer Fan",
         "owner_team_id": 8,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 4427366,
+        "name": "Breece Hall",
+        "position": "RB",
+        "pro_team": "NYJ",
+        "games": [
+          {
+            "scoring_period_id": 11,
+            "points": 19.0
+          },
+          {
+            "scoring_period_id": 12,
+            "points": 2.3
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 0.1
+          }
+        ],
+        "avg_3_game_exact": 7.133333333333333,
+        "avg_3_game": 7.133333,
+        "avg_3_game_display": "7.13",
+        "rank": 45,
+        "owner_label": "Nicole's Gnarly Team",
+        "owner_team_id": 9,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 5081397,
+        "name": "Dylan Sampson",
+        "position": "RB",
+        "pro_team": "CLE",
+        "games": [
+          {
+            "scoring_period_id": 12,
+            "points": 6.1
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 10.1
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 4.2
+          }
+        ],
+        "avg_3_game_exact": 6.8,
+        "avg_3_game": 6.8,
+        "avg_3_game_display": "6.80",
+        "rank": 46,
+        "owner_label": "Auto Draft Champion",
+        "owner_team_id": 3,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
@@ -3062,7 +3002,7 @@
         "avg_3_game_exact": 6.566666666666666,
         "avg_3_game": 6.566667,
         "avg_3_game_display": "6.57",
-        "rank": 50,
+        "rank": 47,
         "owner_label": "FREE AGENT",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -3090,7 +3030,7 @@
         "avg_3_game_exact": 6.2,
         "avg_3_game": 6.2,
         "avg_3_game_display": "6.20",
-        "rank": 51,
+        "rank": 48,
         "owner_label": "FREE AGENT",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -3118,7 +3058,7 @@
         "avg_3_game_exact": 5.8999999999999995,
         "avg_3_game": 5.9,
         "avg_3_game_display": "5.90",
-        "rank": 52,
+        "rank": 49,
         "owner_label": "FREE AGENT",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -3155,7 +3095,7 @@
         "avg_3_game_exact": 5.833333333333333,
         "avg_3_game": 5.833333,
         "avg_3_game_display": "5.83",
-        "rank": 53,
+        "rank": 50,
         "owner_label": "Broken Hand Club",
         "owner_team_id": 4,
         "fantasy_status": "ROSTERED",
@@ -3183,11 +3123,39 @@
         "avg_3_game_exact": 5.8,
         "avg_3_game": 5.8,
         "avg_3_game_display": "5.80",
-        "rank": 54,
+        "rank": 51,
         "owner_label": "Jason X",
         "owner_team_id": 1,
         "fantasy_status": "ROSTERED",
         "is_jason_x": true
+      },
+      {
+        "player_id": 4429059,
+        "name": "Woody Marks",
+        "position": "RB",
+        "pro_team": "HOU",
+        "games": [
+          {
+            "scoring_period_id": 12,
+            "points": 8.8
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 7.9
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 0.5
+          }
+        ],
+        "avg_3_game_exact": 5.733333333333334,
+        "avg_3_game": 5.733333,
+        "avg_3_game_display": "5.73",
+        "rank": 52,
+        "owner_label": "From Puka with Love",
+        "owner_team_id": 6,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": false
       },
       {
         "player_id": 4429013,
@@ -3211,20 +3179,11 @@
         "avg_3_game_exact": 5.6000000000000005,
         "avg_3_game": 5.6,
         "avg_3_game_display": "5.60",
-        "rank": 55,
-        "owner_label": "FREE AGENT",
+        "rank": 53,
+        "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
-        "is_jason_x": false,
-        "injury": {
-          "designation": "QUESTIONABLE",
-          "nfl_status": "Questionable",
-          "on_nfl_ir": false,
-          "expected_return": "2026-12-13",
-          "expected_return_label": "Dec 13",
-          "injury_type": "Abdomen"
-        },
-        "on_nfl_ir": false
+        "is_jason_x": false
       },
       {
         "player_id": 4429676,
@@ -3248,38 +3207,10 @@
         "avg_3_game_exact": 5.6000000000000005,
         "avg_3_game": 5.6,
         "avg_3_game_display": "5.60",
-        "rank": 56,
+        "rank": 54,
         "owner_label": "FREE AGENT",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
-        "is_jason_x": false
-      },
-      {
-        "player_id": 4569682,
-        "name": "Audric Estime",
-        "position": "RB",
-        "pro_team": "NO",
-        "games": [
-          {
-            "scoring_period_id": 10,
-            "points": 2.1
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 2.1
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 12.6
-          }
-        ],
-        "avg_3_game_exact": 5.6000000000000005,
-        "avg_3_game": 5.6,
-        "avg_3_game_display": "5.60",
-        "rank": 57,
-        "owner_label": "The Bye Week Boys",
-        "owner_team_id": 2,
-        "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
       {
@@ -3304,7 +3235,7 @@
         "avg_3_game_exact": 5.533333333333334,
         "avg_3_game": 5.533333,
         "avg_3_game_display": "5.53",
-        "rank": 58,
+        "rank": 55,
         "owner_label": "Kelli's Top-Notch Team",
         "owner_team_id": 10,
         "fantasy_status": "ROSTERED",
@@ -3332,7 +3263,7 @@
         "avg_3_game_exact": 5.366666666666666,
         "avg_3_game": 5.366667,
         "avg_3_game_display": "5.37",
-        "rank": 59,
+        "rank": 56,
         "owner_label": "Broken Hand Club",
         "owner_team_id": 4,
         "fantasy_status": "ROSTERED",
@@ -3360,11 +3291,104 @@
         "avg_3_game_exact": 5.133333333333334,
         "avg_3_game": 5.133333,
         "avg_3_game_display": "5.13",
+        "rank": 57,
+        "owner_label": "WAIVERS",
+        "owner_team_id": null,
+        "fantasy_status": "AVAILABLE",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 4362238,
+        "name": "Chase Brown",
+        "position": "RB",
+        "pro_team": "CIN",
+        "games": [
+          {
+            "scoring_period_id": 12,
+            "points": 4.0
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 10.3
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 0.8
+          }
+        ],
+        "avg_3_game_exact": 5.033333333333334,
+        "avg_3_game": 5.033333,
+        "avg_3_game_display": "5.03",
+        "rank": 58,
+        "owner_label": "Nicole's Gnarly Team",
+        "owner_team_id": 9,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 4569682,
+        "name": "Audric Estime",
+        "position": "RB",
+        "pro_team": "NO",
+        "games": [
+          {
+            "scoring_period_id": 12,
+            "points": 2.1
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 12.6
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 0.1
+          }
+        ],
+        "avg_3_game_exact": 4.933333333333333,
+        "avg_3_game": 4.933333,
+        "avg_3_game_display": "4.93",
+        "rank": 59,
+        "owner_label": "The Bye Week Boys",
+        "owner_team_id": 2,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 4038815,
+        "name": "Rico Dowdle",
+        "position": "RB",
+        "pro_team": "PIT",
+        "games": [
+          {
+            "scoring_period_id": 11,
+            "points": 7.4
+          },
+          {
+            "scoring_period_id": 12,
+            "points": 6.4
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 0.3
+          }
+        ],
+        "avg_3_game_exact": 4.7,
+        "avg_3_game": 4.7,
+        "avg_3_game_display": "4.70",
         "rank": 60,
         "owner_label": "FREE AGENT",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
-        "is_jason_x": false
+        "is_jason_x": false,
+        "injury": {
+          "designation": "QUESTIONABLE",
+          "nfl_status": "Questionable",
+          "on_nfl_ir": false,
+          "expected_return": "2026-12-14",
+          "expected_return_label": "Dec 14",
+          "injury_type": "Illness"
+        },
+        "on_nfl_ir": false
       }
     ],
     "WR": [
@@ -3546,34 +3570,6 @@
         "is_jason_x": true
       },
       {
-        "player_id": 4431299,
-        "name": "Rome Odunze",
-        "position": "WR",
-        "pro_team": "CHI",
-        "games": [
-          {
-            "scoring_period_id": 11,
-            "points": 8.5
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 26.7
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 31.9
-          }
-        ],
-        "avg_3_game_exact": 22.366666666666664,
-        "avg_3_game": 22.366667,
-        "avg_3_game_display": "22.37",
-        "rank": 7,
-        "owner_label": "Nicole's Gnarly Team",
-        "owner_team_id": 9,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false
-      },
-      {
         "player_id": 4432620,
         "name": "Parker Washington",
         "position": "WR",
@@ -3595,7 +3591,7 @@
         "avg_3_game_exact": 22.2,
         "avg_3_game": 22.2,
         "avg_3_game_display": "22.20",
-        "rank": 8,
+        "rank": 7,
         "owner_label": "Burrow's Bunch",
         "owner_team_id": 5,
         "fantasy_status": "ROSTERED",
@@ -3611,86 +3607,30 @@
         "on_nfl_ir": false
       },
       {
-        "player_id": 4426502,
-        "name": "Drake London",
+        "player_id": 4431299,
+        "name": "Rome Odunze",
         "position": "WR",
-        "pro_team": "ATL",
+        "pro_team": "CHI",
         "games": [
           {
-            "scoring_period_id": 10,
-            "points": 18.9
-          },
-          {
             "scoring_period_id": 12,
-            "points": 18.8
+            "points": 26.7
           },
           {
             "scoring_period_id": 13,
-            "points": 22.8
+            "points": 31.9
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 4.4
           }
         ],
-        "avg_3_game_exact": 20.166666666666668,
-        "avg_3_game": 20.166667,
-        "avg_3_game_display": "20.17",
-        "rank": 9,
-        "owner_label": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
-        "owner_team_id": 11,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false
-      },
-      {
-        "player_id": 4685472,
-        "name": "Tetairoa McMillan",
-        "position": "WR",
-        "pro_team": "CAR",
-        "games": [
-          {
-            "scoring_period_id": 11,
-            "points": 19.1
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 13.7
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 22.4
-          }
-        ],
-        "avg_3_game_exact": 18.400000000000002,
-        "avg_3_game": 18.4,
-        "avg_3_game_display": "18.40",
-        "rank": 10,
-        "owner_label": "Commanders of Chaos",
-        "owner_team_id": 12,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false
-      },
-      {
-        "player_id": 4429615,
-        "name": "Zay Flowers",
-        "position": "WR",
-        "pro_team": "BAL",
-        "games": [
-          {
-            "scoring_period_id": 10,
-            "points": 11.4
-          },
-          {
-            "scoring_period_id": 11,
-            "points": 16.4
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 26.0
-          }
-        ],
-        "avg_3_game_exact": 17.933333333333334,
-        "avg_3_game": 17.933333,
-        "avg_3_game_display": "17.93",
-        "rank": 11,
-        "owner_label": "Commanders of Chaos",
-        "owner_team_id": 12,
+        "avg_3_game_exact": 21.0,
+        "avg_3_game": 21.0,
+        "avg_3_game_display": "21.00",
+        "rank": 8,
+        "owner_label": "Nicole's Gnarly Team",
+        "owner_team_id": 9,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
@@ -3716,7 +3656,7 @@
         "avg_3_game_exact": 17.5,
         "avg_3_game": 17.5,
         "avg_3_game_display": "17.50",
-        "rank": 12,
+        "rank": 9,
         "owner_label": "From Puka with Love",
         "owner_team_id": 6,
         "fantasy_status": "ROSTERED",
@@ -3753,39 +3693,11 @@
         "avg_3_game_exact": 17.133333333333333,
         "avg_3_game": 17.133333,
         "avg_3_game_display": "17.13",
-        "rank": 13,
+        "rank": 10,
         "owner_label": "Auto Draft Champion",
         "owner_team_id": 3,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
-      },
-      {
-        "player_id": 4374302,
-        "name": "Amon-Ra St. Brown",
-        "position": "WR",
-        "pro_team": "DET",
-        "games": [
-          {
-            "scoring_period_id": 11,
-            "points": 14.7
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 23.6
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 12.1
-          }
-        ],
-        "avg_3_game_exact": 16.8,
-        "avg_3_game": 16.8,
-        "avg_3_game_display": "16.80",
-        "rank": 14,
-        "owner_label": "Jason X",
-        "owner_team_id": 1,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": true
       },
       {
         "player_id": 4600981,
@@ -3809,7 +3721,7 @@
         "avg_3_game_exact": 15.966666666666667,
         "avg_3_game": 15.966667,
         "avg_3_game_display": "15.97",
-        "rank": 15,
+        "rank": 11,
         "owner_label": "The Bye Week Boys",
         "owner_team_id": 2,
         "fantasy_status": "ROSTERED",
@@ -3837,7 +3749,7 @@
         "avg_3_game_exact": 15.833333333333334,
         "avg_3_game": 15.833333,
         "avg_3_game_display": "15.83",
-        "rank": 16,
+        "rank": 12,
         "owner_label": "Jason X",
         "owner_team_id": 1,
         "fantasy_status": "ROSTERED",
@@ -3865,8 +3777,8 @@
         "avg_3_game_exact": 15.633333333333333,
         "avg_3_game": 15.633333,
         "avg_3_game_display": "15.63",
-        "rank": 17,
-        "owner_label": "FREE AGENT",
+        "rank": 13,
+        "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
         "is_jason_x": false,
@@ -3902,7 +3814,7 @@
         "avg_3_game_exact": 15.233333333333333,
         "avg_3_game": 15.233333,
         "avg_3_game_display": "15.23",
-        "rank": 18,
+        "rank": 14,
         "owner_label": "From Puka with Love",
         "owner_team_id": 6,
         "fantasy_status": "ROSTERED",
@@ -3930,35 +3842,7 @@
         "avg_3_game_exact": 15.200000000000001,
         "avg_3_game": 15.2,
         "avg_3_game_display": "15.20",
-        "rank": 19,
-        "owner_label": "Auto Draft Champion",
-        "owner_team_id": 3,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false
-      },
-      {
-        "player_id": 4361370,
-        "name": "Chris Olave",
-        "position": "WR",
-        "pro_team": "NO",
-        "games": [
-          {
-            "scoring_period_id": 11,
-            "points": 21.2
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 21.9
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 1.9
-          }
-        ],
-        "avg_3_game_exact": 15.0,
-        "avg_3_game": 15.0,
-        "avg_3_game_display": "15.00",
-        "rank": 20,
+        "rank": 15,
         "owner_label": "Auto Draft Champion",
         "owner_team_id": 3,
         "fantasy_status": "ROSTERED",
@@ -3986,13 +3870,13 @@
         "avg_3_game_exact": 14.833333333333334,
         "avg_3_game": 14.833333,
         "avg_3_game_display": "14.83",
-        "rank": 21,
-        "owner_label": "FREE AGENT",
+        "rank": 16,
+        "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
         "is_jason_x": false,
         "injury": {
-          "designation": "OUT",
+          "designation": "INACTIVE",
           "nfl_status": "Out",
           "on_nfl_ir": false,
           "expected_return": "2026-12-20",
@@ -4023,37 +3907,9 @@
         "avg_3_game_exact": 14.833333333333334,
         "avg_3_game": 14.833333,
         "avg_3_game_display": "14.83",
-        "rank": 22,
+        "rank": 17,
         "owner_label": "Connor\u2019s Team",
         "owner_team_id": 7,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false
-      },
-      {
-        "player_id": 4239993,
-        "name": "Tee Higgins",
-        "position": "WR",
-        "pro_team": "CIN",
-        "games": [
-          {
-            "scoring_period_id": 9,
-            "points": 20.2
-          },
-          {
-            "scoring_period_id": 10,
-            "points": 11.6
-          },
-          {
-            "scoring_period_id": 11,
-            "points": 12.3
-          }
-        ],
-        "avg_3_game_exact": 14.700000000000001,
-        "avg_3_game": 14.7,
-        "avg_3_game_display": "14.70",
-        "rank": 23,
-        "owner_label": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
-        "owner_team_id": 11,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
@@ -4079,7 +3935,7 @@
         "avg_3_game_exact": 14.266666666666666,
         "avg_3_game": 14.266667,
         "avg_3_game_display": "14.27",
-        "rank": 24,
+        "rank": 18,
         "owner_label": "Burrow's Bunch",
         "owner_team_id": 5,
         "fantasy_status": "ROSTERED",
@@ -4107,13 +3963,13 @@
         "avg_3_game_exact": 14.200000000000001,
         "avg_3_game": 14.2,
         "avg_3_game_display": "14.20",
-        "rank": 25,
-        "owner_label": "FREE AGENT",
+        "rank": 19,
+        "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
         "is_jason_x": false,
         "injury": {
-          "designation": "OUT",
+          "designation": "INACTIVE",
           "nfl_status": "Out",
           "on_nfl_ir": false,
           "expected_return": "2026-12-20",
@@ -4123,30 +3979,30 @@
         "on_nfl_ir": false
       },
       {
-        "player_id": 4870653,
-        "name": "KC Concepcion",
+        "player_id": 4429615,
+        "name": "Zay Flowers",
         "position": "WR",
-        "pro_team": "CLE",
+        "pro_team": "BAL",
         "games": [
           {
-            "scoring_period_id": 10,
-            "points": 11.7
+            "scoring_period_id": 11,
+            "points": 16.4
           },
           {
             "scoring_period_id": 12,
-            "points": 11.3
+            "points": 26.0
           },
           {
-            "scoring_period_id": 13,
-            "points": 19.4
+            "scoring_period_id": 14,
+            "points": 0.0
           }
         ],
         "avg_3_game_exact": 14.133333333333333,
         "avg_3_game": 14.133333,
         "avg_3_game_display": "14.13",
-        "rank": 26,
-        "owner_label": "Burrow's Bunch",
-        "owner_team_id": 5,
+        "rank": 20,
+        "owner_label": "Commanders of Chaos",
+        "owner_team_id": 12,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
@@ -4172,65 +4028,37 @@
         "avg_3_game_exact": 13.933333333333332,
         "avg_3_game": 13.933333,
         "avg_3_game_display": "13.93",
-        "rank": 27,
+        "rank": 21,
         "owner_label": "Commanders of Chaos",
         "owner_team_id": 12,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
       {
-        "player_id": 4362628,
-        "name": "Ja'Marr Chase",
+        "player_id": 4426502,
+        "name": "Drake London",
         "position": "WR",
-        "pro_team": "CIN",
+        "pro_team": "ATL",
         "games": [
           {
-            "scoring_period_id": 11,
-            "points": 8.1
-          },
-          {
             "scoring_period_id": 12,
-            "points": 2.5
+            "points": 18.8
           },
           {
             "scoring_period_id": 13,
-            "points": 31.2
-          }
-        ],
-        "avg_3_game_exact": 13.933333333333332,
-        "avg_3_game": 13.933333,
-        "avg_3_game_display": "13.93",
-        "rank": 28,
-        "owner_label": "Burrow's Bunch",
-        "owner_team_id": 5,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false
-      },
-      {
-        "player_id": 4695883,
-        "name": "Jalen Coker",
-        "position": "WR",
-        "pro_team": "CAR",
-        "games": [
-          {
-            "scoring_period_id": 11,
-            "points": 8.7
+            "points": 22.8
           },
           {
-            "scoring_period_id": 12,
-            "points": 30.2
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 2.0
+            "scoring_period_id": 14,
+            "points": 0.0
           }
         ],
-        "avg_3_game_exact": 13.633333333333333,
-        "avg_3_game": 13.633333,
-        "avg_3_game_display": "13.63",
-        "rank": 29,
-        "owner_label": "The Bye Week Boys",
-        "owner_team_id": 2,
+        "avg_3_game_exact": 13.866666666666667,
+        "avg_3_game": 13.866667,
+        "avg_3_game_display": "13.87",
+        "rank": 22,
+        "owner_label": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
+        "owner_team_id": 11,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
@@ -4256,7 +4084,7 @@
         "avg_3_game_exact": 13.4,
         "avg_3_game": 13.4,
         "avg_3_game_display": "13.40",
-        "rank": 30,
+        "rank": 23,
         "owner_label": "Nicole's Gnarly Team",
         "owner_team_id": 9,
         "fantasy_status": "ROSTERED",
@@ -4270,6 +4098,34 @@
           "injury_type": "Achilles"
         },
         "on_nfl_ir": false
+      },
+      {
+        "player_id": 4374302,
+        "name": "Amon-Ra St. Brown",
+        "position": "WR",
+        "pro_team": "DET",
+        "games": [
+          {
+            "scoring_period_id": 12,
+            "points": 23.6
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 12.1
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 3.9
+          }
+        ],
+        "avg_3_game_exact": 13.200000000000001,
+        "avg_3_game": 13.2,
+        "avg_3_game_display": "13.20",
+        "rank": 24,
+        "owner_label": "Jason X",
+        "owner_team_id": 1,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": true
       },
       {
         "player_id": 4586312,
@@ -4293,10 +4149,38 @@
         "avg_3_game_exact": 13.200000000000001,
         "avg_3_game": 13.2,
         "avg_3_game_display": "13.20",
-        "rank": 31,
-        "owner_label": "FREE AGENT",
+        "rank": 25,
+        "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 4685472,
+        "name": "Tetairoa McMillan",
+        "position": "WR",
+        "pro_team": "CAR",
+        "games": [
+          {
+            "scoring_period_id": 12,
+            "points": 13.7
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 22.4
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 3.5
+          }
+        ],
+        "avg_3_game_exact": 13.199999999999998,
+        "avg_3_game": 13.2,
+        "avg_3_game_display": "13.20",
+        "rank": 26,
+        "owner_label": "Commanders of Chaos",
+        "owner_team_id": 12,
+        "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
       {
@@ -4321,38 +4205,10 @@
         "avg_3_game_exact": 13.0,
         "avg_3_game": 13.0,
         "avg_3_game_display": "13.00",
-        "rank": 32,
+        "rank": 27,
         "owner_label": "FREE AGENT",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
-        "is_jason_x": false
-      },
-      {
-        "player_id": 4426388,
-        "name": "Jameson Williams",
-        "position": "WR",
-        "pro_team": "DET",
-        "games": [
-          {
-            "scoring_period_id": 11,
-            "points": 21.3
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 14.0
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 3.4
-          }
-        ],
-        "avg_3_game_exact": 12.9,
-        "avg_3_game": 12.9,
-        "avg_3_game_display": "12.90",
-        "rank": 33,
-        "owner_label": "Kelli's Top-Notch Team",
-        "owner_team_id": 10,
-        "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
       {
@@ -4377,37 +4233,9 @@
         "avg_3_game_exact": 12.766666666666666,
         "avg_3_game": 12.766667,
         "avg_3_game_display": "12.77",
-        "rank": 34,
+        "rank": 28,
         "owner_label": "Connor\u2019s Team",
         "owner_team_id": 7,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false
-      },
-      {
-        "player_id": 4258173,
-        "name": "Nico Collins",
-        "position": "WR",
-        "pro_team": "HOU",
-        "games": [
-          {
-            "scoring_period_id": 11,
-            "points": 14.8
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 18.2
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 4.5
-          }
-        ],
-        "avg_3_game_exact": 12.5,
-        "avg_3_game": 12.5,
-        "avg_3_game_display": "12.50",
-        "rank": 35,
-        "owner_label": "Broken Hand Club",
-        "owner_team_id": 4,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
@@ -4433,7 +4261,7 @@
         "avg_3_game_exact": 12.200000000000001,
         "avg_3_game": 12.2,
         "avg_3_game_display": "12.20",
-        "rank": 36,
+        "rank": 29,
         "owner_label": "Nicole's Gnarly Team",
         "owner_team_id": 9,
         "fantasy_status": "ROSTERED",
@@ -4461,7 +4289,7 @@
         "avg_3_game_exact": 12.066666666666668,
         "avg_3_game": 12.066667,
         "avg_3_game_display": "12.07",
-        "rank": 37,
+        "rank": 30,
         "owner_label": "Connor\u2019s Team",
         "owner_team_id": 7,
         "fantasy_status": "ROSTERED",
@@ -4498,7 +4326,7 @@
         "avg_3_game_exact": 11.966666666666669,
         "avg_3_game": 11.966667,
         "avg_3_game_display": "11.97",
-        "rank": 38,
+        "rank": 31,
         "owner_label": "Kelli's Top-Notch Team",
         "owner_team_id": 10,
         "fantasy_status": "ROSTERED",
@@ -4526,8 +4354,8 @@
         "avg_3_game_exact": 11.966666666666667,
         "avg_3_game": 11.966667,
         "avg_3_game_display": "11.97",
-        "rank": 39,
-        "owner_label": "FREE AGENT",
+        "rank": 32,
+        "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
         "is_jason_x": false
@@ -4554,37 +4382,37 @@
         "avg_3_game_exact": 11.866666666666667,
         "avg_3_game": 11.866667,
         "avg_3_game_display": "11.87",
-        "rank": 40,
-        "owner_label": "FREE AGENT",
+        "rank": 33,
+        "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
         "is_jason_x": false
       },
       {
-        "player_id": 4567750,
-        "name": "Emeka Egbuka",
+        "player_id": 4362628,
+        "name": "Ja'Marr Chase",
         "position": "WR",
-        "pro_team": "TB",
+        "pro_team": "CIN",
         "games": [
           {
-            "scoring_period_id": 11,
-            "points": 3.8
-          },
-          {
             "scoring_period_id": 12,
-            "points": 20.4
+            "points": 2.5
           },
           {
             "scoring_period_id": 13,
-            "points": 10.7
+            "points": 31.2
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 1.4
           }
         ],
-        "avg_3_game_exact": 11.633333333333333,
-        "avg_3_game": 11.633333,
-        "avg_3_game_display": "11.63",
-        "rank": 41,
-        "owner_label": "Nicole's Gnarly Team",
-        "owner_team_id": 9,
+        "avg_3_game_exact": 11.700000000000001,
+        "avg_3_game": 11.7,
+        "avg_3_game_display": "11.70",
+        "rank": 34,
+        "owner_label": "Burrow's Bunch",
+        "owner_team_id": 5,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
@@ -4610,7 +4438,7 @@
         "avg_3_game_exact": 11.633333333333333,
         "avg_3_game": 11.633333,
         "avg_3_game_display": "11.63",
-        "rank": 42,
+        "rank": 35,
         "owner_label": "Broken Hand Club",
         "owner_team_id": 4,
         "fantasy_status": "ROSTERED",
@@ -4638,9 +4466,37 @@
         "avg_3_game_exact": 11.633333333333333,
         "avg_3_game": 11.633333,
         "avg_3_game_display": "11.63",
-        "rank": 43,
+        "rank": 36,
         "owner_label": "From Puka with Love",
         "owner_team_id": 6,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 4695883,
+        "name": "Jalen Coker",
+        "position": "WR",
+        "pro_team": "CAR",
+        "games": [
+          {
+            "scoring_period_id": 12,
+            "points": 30.2
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 2.0
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 2.6
+          }
+        ],
+        "avg_3_game_exact": 11.6,
+        "avg_3_game": 11.6,
+        "avg_3_game_display": "11.60",
+        "rank": 37,
+        "owner_label": "The Bye Week Boys",
+        "owner_team_id": 2,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
@@ -4666,7 +4522,7 @@
         "avg_3_game_exact": 11.366666666666667,
         "avg_3_game": 11.366667,
         "avg_3_game_display": "11.37",
-        "rank": 44,
+        "rank": 38,
         "owner_label": "The Bye Week Boys",
         "owner_team_id": 2,
         "fantasy_status": "ROSTERED",
@@ -4694,9 +4550,37 @@
         "avg_3_game_exact": 11.0,
         "avg_3_game": 11.0,
         "avg_3_game_display": "11.00",
-        "rank": 45,
+        "rank": 39,
         "owner_label": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
         "owner_team_id": 11,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 4870653,
+        "name": "KC Concepcion",
+        "position": "WR",
+        "pro_team": "CLE",
+        "games": [
+          {
+            "scoring_period_id": 12,
+            "points": 11.3
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 19.4
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 1.5
+          }
+        ],
+        "avg_3_game_exact": 10.733333333333334,
+        "avg_3_game": 10.733333,
+        "avg_3_game_display": "10.73",
+        "rank": 40,
+        "owner_label": "Burrow's Bunch",
+        "owner_team_id": 5,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
@@ -4722,9 +4606,65 @@
         "avg_3_game_exact": 10.466666666666667,
         "avg_3_game": 10.466667,
         "avg_3_game_display": "10.47",
-        "rank": 46,
+        "rank": 41,
         "owner_label": "Giant Packer Fan",
         "owner_team_id": 8,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 4258173,
+        "name": "Nico Collins",
+        "position": "WR",
+        "pro_team": "HOU",
+        "games": [
+          {
+            "scoring_period_id": 12,
+            "points": 18.2
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 4.5
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 8.5
+          }
+        ],
+        "avg_3_game_exact": 10.4,
+        "avg_3_game": 10.4,
+        "avg_3_game_display": "10.40",
+        "rank": 42,
+        "owner_label": "Broken Hand Club",
+        "owner_team_id": 4,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 4567750,
+        "name": "Emeka Egbuka",
+        "position": "WR",
+        "pro_team": "TB",
+        "games": [
+          {
+            "scoring_period_id": 12,
+            "points": 20.4
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 10.7
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 0.0
+          }
+        ],
+        "avg_3_game_exact": 10.366666666666665,
+        "avg_3_game": 10.366667,
+        "avg_3_game_display": "10.37",
+        "rank": 43,
+        "owner_label": "Nicole's Gnarly Team",
+        "owner_team_id": 9,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
@@ -4750,7 +4690,7 @@
         "avg_3_game_exact": 10.0,
         "avg_3_game": 10.0,
         "avg_3_game_display": "10.00",
-        "rank": 47,
+        "rank": 44,
         "owner_label": "From Puka with Love",
         "owner_team_id": 6,
         "fantasy_status": "ROSTERED",
@@ -4778,7 +4718,7 @@
         "avg_3_game_exact": 9.799999999999999,
         "avg_3_game": 9.8,
         "avg_3_game_display": "9.80",
-        "rank": 48,
+        "rank": 45,
         "owner_label": "FREE AGENT",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -4806,7 +4746,7 @@
         "avg_3_game_exact": 9.700000000000001,
         "avg_3_game": 9.7,
         "avg_3_game_display": "9.70",
-        "rank": 49,
+        "rank": 46,
         "owner_label": "Kelli's Top-Notch Team",
         "owner_team_id": 10,
         "fantasy_status": "ROSTERED",
@@ -4834,7 +4774,7 @@
         "avg_3_game_exact": 9.6,
         "avg_3_game": 9.6,
         "avg_3_game_display": "9.60",
-        "rank": 50,
+        "rank": 47,
         "owner_label": "Connor\u2019s Team",
         "owner_team_id": 7,
         "fantasy_status": "ROSTERED",
@@ -4862,7 +4802,7 @@
         "avg_3_game_exact": 9.433333333333334,
         "avg_3_game": 9.433333,
         "avg_3_game_display": "9.43",
-        "rank": 51,
+        "rank": 48,
         "owner_label": "FREE AGENT",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -4890,7 +4830,7 @@
         "avg_3_game_exact": 9.366666666666667,
         "avg_3_game": 9.366667,
         "avg_3_game_display": "9.37",
-        "rank": 52,
+        "rank": 49,
         "owner_label": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
         "owner_team_id": 11,
         "fantasy_status": "ROSTERED",
@@ -4918,10 +4858,38 @@
         "avg_3_game_exact": 9.033333333333333,
         "avg_3_game": 9.033333,
         "avg_3_game_display": "9.03",
-        "rank": 53,
+        "rank": 50,
         "owner_label": "FREE AGENT",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 4239993,
+        "name": "Tee Higgins",
+        "position": "WR",
+        "pro_team": "CIN",
+        "games": [
+          {
+            "scoring_period_id": 10,
+            "points": 11.6
+          },
+          {
+            "scoring_period_id": 11,
+            "points": 12.3
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 3.0
+          }
+        ],
+        "avg_3_game_exact": 8.966666666666667,
+        "avg_3_game": 8.966667,
+        "avg_3_game_display": "8.97",
+        "rank": 51,
+        "owner_label": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
+        "owner_team_id": 11,
+        "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
       {
@@ -4946,7 +4914,7 @@
         "avg_3_game_exact": 8.966666666666667,
         "avg_3_game": 8.966667,
         "avg_3_game_display": "8.97",
-        "rank": 54,
+        "rank": 52,
         "owner_label": "Broken Hand Club",
         "owner_team_id": 4,
         "fantasy_status": "ROSTERED",
@@ -4974,7 +4942,7 @@
         "avg_3_game_exact": 8.9,
         "avg_3_game": 8.9,
         "avg_3_game_display": "8.90",
-        "rank": 55,
+        "rank": 53,
         "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -5011,8 +4979,36 @@
         "avg_3_game_exact": 8.8,
         "avg_3_game": 8.8,
         "avg_3_game_display": "8.80",
-        "rank": 56,
+        "rank": 54,
         "owner_label": "FREE AGENT",
+        "owner_team_id": null,
+        "fantasy_status": "AVAILABLE",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 4431268,
+        "name": "Chimere Dike",
+        "position": "WR",
+        "pro_team": "TEN",
+        "games": [
+          {
+            "scoring_period_id": 10,
+            "points": 4.1
+          },
+          {
+            "scoring_period_id": 11,
+            "points": 13.3
+          },
+          {
+            "scoring_period_id": 12,
+            "points": 8.9
+          }
+        ],
+        "avg_3_game_exact": 8.766666666666667,
+        "avg_3_game": 8.766667,
+        "avg_3_game_display": "8.77",
+        "rank": 55,
+        "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
         "is_jason_x": false
@@ -5039,7 +5035,7 @@
         "avg_3_game_exact": 8.566666666666668,
         "avg_3_game": 8.566667,
         "avg_3_game_display": "8.57",
-        "rank": 57,
+        "rank": 56,
         "owner_label": "FREE AGENT",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -5067,7 +5063,7 @@
         "avg_3_game_exact": 8.266666666666666,
         "avg_3_game": 8.266667,
         "avg_3_game_display": "8.27",
-        "rank": 58,
+        "rank": 57,
         "owner_label": "Broken Hand Club",
         "owner_team_id": 4,
         "fantasy_status": "ROSTERED",
@@ -5095,7 +5091,7 @@
         "avg_3_game_exact": 8.233333333333333,
         "avg_3_game": 8.233333,
         "avg_3_game_display": "8.23",
-        "rank": 59,
+        "rank": 58,
         "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -5123,10 +5119,38 @@
         "avg_3_game_exact": 8.166666666666666,
         "avg_3_game": 8.166667,
         "avg_3_game_display": "8.17",
-        "rank": 60,
+        "rank": 59,
         "owner_label": "From Puka with Love",
         "owner_team_id": 6,
         "fantasy_status": "ROSTERED",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 4361409,
+        "name": "Jahan Dotson",
+        "position": "WR",
+        "pro_team": "ATL",
+        "games": [
+          {
+            "scoring_period_id": 8,
+            "points": 11.5
+          },
+          {
+            "scoring_period_id": 9,
+            "points": 3.6
+          },
+          {
+            "scoring_period_id": 10,
+            "points": 9.3
+          }
+        ],
+        "avg_3_game_exact": 8.133333333333335,
+        "avg_3_game": 8.133333,
+        "avg_3_game_display": "8.13",
+        "rank": 60,
+        "owner_label": "WAIVERS",
+        "owner_team_id": null,
+        "fantasy_status": "AVAILABLE",
         "is_jason_x": false
       }
     ],
@@ -5281,34 +5305,6 @@
         "is_jason_x": false
       },
       {
-        "player_id": 5083076,
-        "name": "Harold Fannin Jr.",
-        "position": "TE",
-        "pro_team": "CLE",
-        "games": [
-          {
-            "scoring_period_id": 10,
-            "points": 16.1
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 10.9
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 11.1
-          }
-        ],
-        "avg_3_game_exact": 12.700000000000001,
-        "avg_3_game": 12.7,
-        "avg_3_game_display": "12.70",
-        "rank": 6,
-        "owner_label": "Commanders of Chaos",
-        "owner_team_id": 12,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false
-      },
-      {
         "player_id": 4683243,
         "name": "Mitchell Evans",
         "position": "TE",
@@ -5330,8 +5326,8 @@
         "avg_3_game_exact": 10.333333333333334,
         "avg_3_game": 10.333333,
         "avg_3_game_display": "10.33",
-        "rank": 7,
-        "owner_label": "FREE AGENT",
+        "rank": 6,
+        "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
         "is_jason_x": false
@@ -5358,7 +5354,7 @@
         "avg_3_game_exact": 9.633333333333333,
         "avg_3_game": 9.633333,
         "avg_3_game_display": "9.63",
-        "rank": 8,
+        "rank": 7,
         "owner_label": "Auto Draft Champion",
         "owner_team_id": 3,
         "fantasy_status": "ROSTERED",
@@ -5386,7 +5382,7 @@
         "avg_3_game_exact": 9.133333333333335,
         "avg_3_game": 9.133333,
         "avg_3_game_display": "9.13",
-        "rank": 9,
+        "rank": 8,
         "owner_label": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
         "owner_team_id": 11,
         "fantasy_status": "ROSTERED",
@@ -5414,7 +5410,7 @@
         "avg_3_game_exact": 9.066666666666666,
         "avg_3_game": 9.066667,
         "avg_3_game_display": "9.07",
-        "rank": 10,
+        "rank": 9,
         "owner_label": "Burrow's Bunch",
         "owner_team_id": 5,
         "fantasy_status": "ROSTERED",
@@ -5442,7 +5438,7 @@
         "avg_3_game_exact": 9.033333333333333,
         "avg_3_game": 9.033333,
         "avg_3_game_display": "9.03",
-        "rank": 11,
+        "rank": 10,
         "owner_label": "The Bye Week Boys",
         "owner_team_id": 2,
         "fantasy_status": "ROSTERED",
@@ -5470,8 +5466,8 @@
         "avg_3_game_exact": 8.5,
         "avg_3_game": 8.5,
         "avg_3_game_display": "8.50",
-        "rank": 12,
-        "owner_label": "FREE AGENT",
+        "rank": 11,
+        "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
         "is_jason_x": false
@@ -5498,7 +5494,7 @@
         "avg_3_game_exact": 8.4,
         "avg_3_game": 8.4,
         "avg_3_game_display": "8.40",
-        "rank": 13,
+        "rank": 12,
         "owner_label": "Connor\u2019s Team",
         "owner_team_id": 7,
         "fantasy_status": "ROSTERED",
@@ -5526,8 +5522,8 @@
         "avg_3_game_exact": 8.333333333333334,
         "avg_3_game": 8.333333,
         "avg_3_game_display": "8.33",
-        "rank": 14,
-        "owner_label": "FREE AGENT",
+        "rank": 13,
+        "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
         "is_jason_x": false
@@ -5554,9 +5550,37 @@
         "avg_3_game_exact": 8.1,
         "avg_3_game": 8.1,
         "avg_3_game_display": "8.10",
-        "rank": 15,
+        "rank": 14,
         "owner_label": "Burrow's Bunch",
         "owner_team_id": 5,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 5083076,
+        "name": "Harold Fannin Jr.",
+        "position": "TE",
+        "pro_team": "CLE",
+        "games": [
+          {
+            "scoring_period_id": 12,
+            "points": 10.9
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 11.1
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 2.1
+          }
+        ],
+        "avg_3_game_exact": 8.033333333333333,
+        "avg_3_game": 8.033333,
+        "avg_3_game_display": "8.03",
+        "rank": 15,
+        "owner_label": "Commanders of Chaos",
+        "owner_team_id": 12,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
@@ -5679,21 +5703,21 @@
         "pro_team": "TB",
         "games": [
           {
-            "scoring_period_id": 11,
-            "points": 1.8
-          },
-          {
             "scoring_period_id": 12,
             "points": 11.0
           },
           {
             "scoring_period_id": 13,
             "points": 9.8
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 1.6
           }
         ],
-        "avg_3_game_exact": 7.533333333333334,
-        "avg_3_game": 7.533333,
-        "avg_3_game_display": "7.53",
+        "avg_3_game_exact": 7.466666666666668,
+        "avg_3_game": 7.466667,
+        "avg_3_game_display": "7.47",
         "rank": 20,
         "owner_label": "From Puka with Love",
         "owner_team_id": 6,
@@ -5723,16 +5747,16 @@
         "avg_3_game": 7.233333,
         "avg_3_game_display": "7.23",
         "rank": 21,
-        "owner_label": "FREE AGENT",
+        "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
         "is_jason_x": false,
         "injury": {
-          "designation": "QUESTIONABLE",
-          "nfl_status": "Questionable",
+          "designation": "INACTIVE",
+          "nfl_status": "Out",
           "on_nfl_ir": false,
-          "expected_return": "2026-12-13",
-          "expected_return_label": "Dec 13",
+          "expected_return": "2026-12-20",
+          "expected_return_label": "Dec 20",
           "injury_type": "Knee"
         },
         "on_nfl_ir": false
@@ -5765,7 +5789,7 @@
         "fantasy_status": "ROSTERED",
         "is_jason_x": false,
         "injury": {
-          "designation": "OUT",
+          "designation": "INACTIVE",
           "nfl_status": "Out",
           "on_nfl_ir": false,
           "expected_return": "2026-12-19",
@@ -5797,69 +5821,41 @@
         "avg_3_game": 6.866667,
         "avg_3_game_display": "6.87",
         "rank": 23,
-        "owner_label": "FREE AGENT",
+        "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
         "is_jason_x": false
       },
       {
-        "player_id": 3051876,
-        "name": "Evan Engram",
+        "player_id": 4372780,
+        "name": "Tommy Tremble",
         "position": "TE",
-        "pro_team": "DEN",
+        "pro_team": "CAR",
         "games": [
           {
-            "scoring_period_id": 11,
-            "points": 13.4
-          },
-          {
             "scoring_period_id": 12,
-            "points": 0.0
+            "points": 1.5
           },
           {
             "scoring_period_id": 13,
-            "points": 6.1
+            "points": 8.0
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 10.5
           }
         ],
-        "avg_3_game_exact": 6.5,
-        "avg_3_game": 6.5,
-        "avg_3_game_display": "6.50",
+        "avg_3_game_exact": 6.666666666666667,
+        "avg_3_game": 6.666667,
+        "avg_3_game_display": "6.67",
         "rank": 24,
-        "owner_label": "FREE AGENT",
+        "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
         "is_jason_x": false
       }
     ],
     "K": [
-      {
-        "player_id": 5081335,
-        "name": "Drew Stevens",
-        "position": "K",
-        "pro_team": "WSH",
-        "games": [
-          {
-            "scoring_period_id": 11,
-            "points": 18.0
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 12.0
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 10.0
-          }
-        ],
-        "avg_3_game_exact": 13.333333333333334,
-        "avg_3_game": 13.333333,
-        "avg_3_game_display": "13.33",
-        "rank": 1,
-        "owner_label": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
-        "owner_team_id": 11,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false
-      },
       {
         "player_id": 3050478,
         "name": "Jake Elliott",
@@ -5882,8 +5878,8 @@
         "avg_3_game_exact": 12.666666666666666,
         "avg_3_game": 12.666667,
         "avg_3_game_display": "12.67",
-        "rank": 2,
-        "owner_label": "FREE AGENT",
+        "rank": 1,
+        "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
         "is_jason_x": false
@@ -5910,8 +5906,8 @@
         "avg_3_game_exact": 12.0,
         "avg_3_game": 12.0,
         "avg_3_game_display": "12.00",
-        "rank": 3,
-        "owner_label": "FREE AGENT",
+        "rank": 2,
+        "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
         "is_jason_x": false
@@ -5938,7 +5934,7 @@
         "avg_3_game_exact": 11.666666666666666,
         "avg_3_game": 11.666667,
         "avg_3_game_display": "11.67",
-        "rank": 4,
+        "rank": 3,
         "owner_label": "Giant Packer Fan",
         "owner_team_id": 8,
         "fantasy_status": "ROSTERED",
@@ -5966,7 +5962,7 @@
         "avg_3_game_exact": 11.666666666666666,
         "avg_3_game": 11.666667,
         "avg_3_game_display": "11.67",
-        "rank": 5,
+        "rank": 4,
         "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -5994,7 +5990,7 @@
         "avg_3_game_exact": 10.666666666666666,
         "avg_3_game": 10.666667,
         "avg_3_game_display": "10.67",
-        "rank": 6,
+        "rank": 5,
         "owner_label": "FREE AGENT",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -6022,7 +6018,7 @@
         "avg_3_game_exact": 10.333333333333334,
         "avg_3_game": 10.333333,
         "avg_3_game_display": "10.33",
-        "rank": 7,
+        "rank": 6,
         "owner_label": "Broken Hand Club",
         "owner_team_id": 4,
         "fantasy_status": "ROSTERED",
@@ -6050,7 +6046,7 @@
         "avg_3_game_exact": 10.333333333333334,
         "avg_3_game": 10.333333,
         "avg_3_game_display": "10.33",
-        "rank": 8,
+        "rank": 7,
         "owner_label": "Connor\u2019s Team",
         "owner_team_id": 7,
         "fantasy_status": "ROSTERED",
@@ -6078,38 +6074,10 @@
         "avg_3_game_exact": 10.0,
         "avg_3_game": 10.0,
         "avg_3_game_display": "10.00",
-        "rank": 9,
+        "rank": 8,
         "owner_label": "Kelli's Top-Notch Team",
         "owner_team_id": 10,
         "fantasy_status": "ROSTERED",
-        "is_jason_x": false
-      },
-      {
-        "player_id": 3124084,
-        "name": "Joey Slye",
-        "position": "K",
-        "pro_team": "TEN",
-        "games": [
-          {
-            "scoring_period_id": 11,
-            "points": 13.0
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 8.0
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 9.0
-          }
-        ],
-        "avg_3_game_exact": 10.0,
-        "avg_3_game": 10.0,
-        "avg_3_game_display": "10.00",
-        "rank": 10,
-        "owner_label": "FREE AGENT",
-        "owner_team_id": null,
-        "fantasy_status": "AVAILABLE",
         "is_jason_x": false
       },
       {
@@ -6134,7 +6102,7 @@
         "avg_3_game_exact": 10.0,
         "avg_3_game": 10.0,
         "avg_3_game_display": "10.00",
-        "rank": 11,
+        "rank": 9,
         "owner_label": "Burrow's Bunch",
         "owner_team_id": 5,
         "fantasy_status": "ROSTERED",
@@ -6162,7 +6130,7 @@
         "avg_3_game_exact": 9.0,
         "avg_3_game": 9.0,
         "avg_3_game_display": "9.00",
-        "rank": 12,
+        "rank": 10,
         "owner_label": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
         "owner_team_id": 11,
         "fantasy_status": "ROSTERED",
@@ -6190,93 +6158,9 @@
         "avg_3_game_exact": 9.0,
         "avg_3_game": 9.0,
         "avg_3_game_display": "9.00",
-        "rank": 13,
+        "rank": 11,
         "owner_label": "Auto Draft Champion",
         "owner_team_id": 3,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false
-      },
-      {
-        "player_id": 2971573,
-        "name": "Ka'imi Fairbairn",
-        "position": "K",
-        "pro_team": "HOU",
-        "games": [
-          {
-            "scoring_period_id": 11,
-            "points": 6.0
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 17.0
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 3.0
-          }
-        ],
-        "avg_3_game_exact": 8.666666666666666,
-        "avg_3_game": 8.666667,
-        "avg_3_game_display": "8.67",
-        "rank": 14,
-        "owner_label": "Giant Packer Fan",
-        "owner_team_id": 8,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false
-      },
-      {
-        "player_id": 4258620,
-        "name": "Andre Szmyt",
-        "position": "K",
-        "pro_team": "CLE",
-        "games": [
-          {
-            "scoring_period_id": 10,
-            "points": 9.0
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 8.0
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 9.0
-          }
-        ],
-        "avg_3_game_exact": 8.666666666666666,
-        "avg_3_game": 8.666667,
-        "avg_3_game_display": "8.67",
-        "rank": 15,
-        "owner_label": "FREE AGENT",
-        "owner_team_id": null,
-        "fantasy_status": "AVAILABLE",
-        "is_jason_x": false
-      },
-      {
-        "player_id": 17427,
-        "name": "Cairo Santos",
-        "position": "K",
-        "pro_team": "CHI",
-        "games": [
-          {
-            "scoring_period_id": 11,
-            "points": 8.0
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 8.0
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 9.0
-          }
-        ],
-        "avg_3_game_exact": 8.333333333333334,
-        "avg_3_game": 8.333333,
-        "avg_3_game_display": "8.33",
-        "rank": 16,
-        "owner_label": "Commanders of Chaos",
-        "owner_team_id": 12,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
@@ -6302,8 +6186,8 @@
         "avg_3_game_exact": 8.333333333333334,
         "avg_3_game": 8.333333,
         "avg_3_game_display": "8.33",
-        "rank": 17,
-        "owner_label": "FREE AGENT",
+        "rank": 12,
+        "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
         "is_jason_x": false
@@ -6330,8 +6214,8 @@
         "avg_3_game_exact": 8.333333333333334,
         "avg_3_game": 8.333333,
         "avg_3_game_display": "8.33",
-        "rank": 18,
-        "owner_label": "FREE AGENT",
+        "rank": 13,
+        "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
         "is_jason_x": false
@@ -6358,38 +6242,10 @@
         "avg_3_game_exact": 8.333333333333334,
         "avg_3_game": 8.333333,
         "avg_3_game_display": "8.33",
-        "rank": 19,
+        "rank": 14,
         "owner_label": "Nicole's Gnarly Team",
         "owner_team_id": 9,
         "fantasy_status": "ROSTERED",
-        "is_jason_x": false
-      },
-      {
-        "player_id": 3051909,
-        "name": "Daniel Carlson",
-        "position": "K",
-        "pro_team": "MIA",
-        "games": [
-          {
-            "scoring_period_id": 11,
-            "points": 13.0
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 6.0
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 5.0
-          }
-        ],
-        "avg_3_game_exact": 8.0,
-        "avg_3_game": 8.0,
-        "avg_3_game_display": "8.00",
-        "rank": 20,
-        "owner_label": "FREE AGENT",
-        "owner_team_id": null,
-        "fantasy_status": "AVAILABLE",
         "is_jason_x": false
       },
       {
@@ -6414,7 +6270,7 @@
         "avg_3_game_exact": 8.0,
         "avg_3_game": 8.0,
         "avg_3_game_display": "8.00",
-        "rank": 21,
+        "rank": 15,
         "owner_label": "FREE AGENT",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -6442,37 +6298,9 @@
         "avg_3_game_exact": 7.666666666666667,
         "avg_3_game": 7.666667,
         "avg_3_game_display": "7.67",
-        "rank": 22,
+        "rank": 16,
         "owner_label": "Commanders of Chaos",
         "owner_team_id": 12,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false
-      },
-      {
-        "player_id": 4360234,
-        "name": "Evan McPherson",
-        "position": "K",
-        "pro_team": "CIN",
-        "games": [
-          {
-            "scoring_period_id": 11,
-            "points": 10.0
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 9.0
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 4.0
-          }
-        ],
-        "avg_3_game_exact": 7.666666666666667,
-        "avg_3_game": 7.666667,
-        "avg_3_game_display": "7.67",
-        "rank": 23,
-        "owner_label": "From Puka with Love",
-        "owner_team_id": 6,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
@@ -6498,10 +6326,206 @@
         "avg_3_game_exact": 7.666666666666667,
         "avg_3_game": 7.666667,
         "avg_3_game_display": "7.67",
-        "rank": 24,
+        "rank": 17,
         "owner_label": "The Bye Week Boys",
         "owner_team_id": 2,
         "fantasy_status": "ROSTERED",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 3043234,
+        "name": "Zane Gonzalez",
+        "position": "K",
+        "pro_team": "FA",
+        "games": [
+          {
+            "scoring_period_id": 8,
+            "points": 8.0
+          },
+          {
+            "scoring_period_id": 9,
+            "points": 10.0
+          },
+          {
+            "scoring_period_id": 10,
+            "points": 4.0
+          }
+        ],
+        "avg_3_game_exact": 7.333333333333333,
+        "avg_3_game": 7.333333,
+        "avg_3_game_display": "7.33",
+        "rank": 18,
+        "owner_label": "FREE AGENT",
+        "owner_team_id": null,
+        "fantasy_status": "AVAILABLE",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 4363538,
+        "name": "Chad Ryland",
+        "position": "K",
+        "pro_team": "ARI",
+        "games": [
+          {
+            "scoring_period_id": 11,
+            "points": 1.0
+          },
+          {
+            "scoring_period_id": 12,
+            "points": 5.0
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 16.0
+          }
+        ],
+        "avg_3_game_exact": 7.333333333333333,
+        "avg_3_game": 7.333333,
+        "avg_3_game_display": "7.33",
+        "rank": 19,
+        "owner_label": "FREE AGENT",
+        "owner_team_id": null,
+        "fantasy_status": "AVAILABLE",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 5081335,
+        "name": "Drew Stevens",
+        "position": "K",
+        "pro_team": "WSH",
+        "games": [
+          {
+            "scoring_period_id": 12,
+            "points": 12.0
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 10.0
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 0.0
+          }
+        ],
+        "avg_3_game_exact": 7.333333333333333,
+        "avg_3_game": 7.333333,
+        "avg_3_game_display": "7.33",
+        "rank": 20,
+        "owner_label": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
+        "owner_team_id": 11,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 17427,
+        "name": "Cairo Santos",
+        "position": "K",
+        "pro_team": "CHI",
+        "games": [
+          {
+            "scoring_period_id": 12,
+            "points": 8.0
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 9.0
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 4.0
+          }
+        ],
+        "avg_3_game_exact": 7.0,
+        "avg_3_game": 7.0,
+        "avg_3_game_display": "7.00",
+        "rank": 21,
+        "owner_label": "Commanders of Chaos",
+        "owner_team_id": 12,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 2473037,
+        "name": "Jason Myers",
+        "position": "K",
+        "pro_team": "SEA",
+        "games": [
+          {
+            "scoring_period_id": 10,
+            "points": 2.0
+          },
+          {
+            "scoring_period_id": 12,
+            "points": 6.0
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 13.0
+          }
+        ],
+        "avg_3_game_exact": 7.0,
+        "avg_3_game": 7.0,
+        "avg_3_game_display": "7.00",
+        "rank": 22,
+        "owner_label": "FREE AGENT",
+        "owner_team_id": null,
+        "fantasy_status": "AVAILABLE",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 2971573,
+        "name": "Ka'imi Fairbairn",
+        "position": "K",
+        "pro_team": "HOU",
+        "games": [
+          {
+            "scoring_period_id": 12,
+            "points": 17.0
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 3.0
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 1.0
+          }
+        ],
+        "avg_3_game_exact": 7.0,
+        "avg_3_game": 7.0,
+        "avg_3_game_display": "7.00",
+        "rank": 23,
+        "owner_label": "Giant Packer Fan",
+        "owner_team_id": 8,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 4034949,
+        "name": "Eddy Pineiro",
+        "position": "K",
+        "pro_team": "SF",
+        "games": [
+          {
+            "scoring_period_id": 11,
+            "points": 5.0
+          },
+          {
+            "scoring_period_id": 12,
+            "points": 7.0
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 9.0
+          }
+        ],
+        "avg_3_game_exact": 7.0,
+        "avg_3_game": 7.0,
+        "avg_3_game_display": "7.00",
+        "rank": 24,
+        "owner_label": "FREE AGENT",
+        "owner_team_id": null,
+        "fantasy_status": "AVAILABLE",
         "is_jason_x": false
       }
     ],
@@ -6591,6 +6615,34 @@
         "is_jason_x": false
       },
       {
+        "player_id": -16020,
+        "name": "Jets D/ST",
+        "position": "D/ST",
+        "pro_team": "NYJ",
+        "games": [
+          {
+            "scoring_period_id": 11,
+            "points": 8.0
+          },
+          {
+            "scoring_period_id": 12,
+            "points": 14.0
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 10.0
+          }
+        ],
+        "avg_3_game_exact": 10.666666666666666,
+        "avg_3_game": 10.666667,
+        "avg_3_game_display": "10.67",
+        "rank": 4,
+        "owner_label": "WAIVERS",
+        "owner_team_id": null,
+        "fantasy_status": "AVAILABLE",
+        "is_jason_x": false
+      },
+      {
         "player_id": -16014,
         "name": "Rams D/ST",
         "position": "D/ST",
@@ -6612,11 +6664,39 @@
         "avg_3_game_exact": 10.666666666666666,
         "avg_3_game": 10.666667,
         "avg_3_game_display": "10.67",
-        "rank": 4,
+        "rank": 5,
         "owner_label": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
         "owner_team_id": 11,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
+      },
+      {
+        "player_id": -16005,
+        "name": "Browns D/ST",
+        "position": "D/ST",
+        "pro_team": "CLE",
+        "games": [
+          {
+            "scoring_period_id": 12,
+            "points": 9.0
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 11.0
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 10.0
+          }
+        ],
+        "avg_3_game_exact": 10.0,
+        "avg_3_game": 10.0,
+        "avg_3_game_display": "10.00",
+        "rank": 6,
+        "owner_label": "Jason X",
+        "owner_team_id": 1,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": true
       },
       {
         "player_id": -16007,
@@ -6625,24 +6705,52 @@
         "pro_team": "DEN",
         "games": [
           {
-            "scoring_period_id": 11,
-            "points": 12.0
-          },
-          {
             "scoring_period_id": 12,
             "points": 8.0
           },
           {
             "scoring_period_id": 13,
             "points": 10.0
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 11.0
           }
         ],
-        "avg_3_game_exact": 10.0,
-        "avg_3_game": 10.0,
-        "avg_3_game_display": "10.00",
-        "rank": 5,
+        "avg_3_game_exact": 9.666666666666666,
+        "avg_3_game": 9.666667,
+        "avg_3_game_display": "9.67",
+        "rank": 7,
         "owner_label": "Giant Packer Fan",
         "owner_team_id": 8,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": false
+      },
+      {
+        "player_id": -16028,
+        "name": "Commanders D/ST",
+        "position": "D/ST",
+        "pro_team": "WSH",
+        "games": [
+          {
+            "scoring_period_id": 12,
+            "points": 20.0
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 0.0
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 8.0
+          }
+        ],
+        "avg_3_game_exact": 9.333333333333334,
+        "avg_3_game": 9.333333,
+        "avg_3_game_display": "9.33",
+        "rank": 8,
+        "owner_label": "Auto Draft Champion",
+        "owner_team_id": 3,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
@@ -6668,7 +6776,7 @@
         "avg_3_game_exact": 9.333333333333334,
         "avg_3_game": 9.333333,
         "avg_3_game_display": "9.33",
-        "rank": 6,
+        "rank": 9,
         "owner_label": "The Bye Week Boys",
         "owner_team_id": 2,
         "fantasy_status": "ROSTERED",
@@ -6681,136 +6789,52 @@
         "pro_team": "KC",
         "games": [
           {
-            "scoring_period_id": 11,
-            "points": 8.0
-          },
-          {
             "scoring_period_id": 12,
             "points": 11.0
           },
           {
             "scoring_period_id": 13,
             "points": 8.0
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 9.0
+          }
+        ],
+        "avg_3_game_exact": 9.333333333333334,
+        "avg_3_game": 9.333333,
+        "avg_3_game_display": "9.33",
+        "rank": 10,
+        "owner_label": "WAIVERS",
+        "owner_team_id": null,
+        "fantasy_status": "AVAILABLE",
+        "is_jason_x": false
+      },
+      {
+        "player_id": -16033,
+        "name": "Ravens D/ST",
+        "position": "D/ST",
+        "pro_team": "BAL",
+        "games": [
+          {
+            "scoring_period_id": 11,
+            "points": 9.0
+          },
+          {
+            "scoring_period_id": 12,
+            "points": 7.0
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 11.0
           }
         ],
         "avg_3_game_exact": 9.0,
         "avg_3_game": 9.0,
         "avg_3_game_display": "9.00",
-        "rank": 7,
-        "owner_label": "FREE AGENT",
-        "owner_team_id": null,
-        "fantasy_status": "AVAILABLE",
-        "is_jason_x": false
-      },
-      {
-        "player_id": -16003,
-        "name": "Bears D/ST",
-        "position": "D/ST",
-        "pro_team": "CHI",
-        "games": [
-          {
-            "scoring_period_id": 11,
-            "points": 15.0
-          },
-          {
-            "scoring_period_id": 12,
-            "points": -4.0
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 15.0
-          }
-        ],
-        "avg_3_game_exact": 8.666666666666666,
-        "avg_3_game": 8.666667,
-        "avg_3_game_display": "8.67",
-        "rank": 8,
-        "owner_label": "From Puka with Love",
-        "owner_team_id": 6,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false
-      },
-      {
-        "player_id": -16020,
-        "name": "Jets D/ST",
-        "position": "D/ST",
-        "pro_team": "NYJ",
-        "games": [
-          {
-            "scoring_period_id": 10,
-            "points": 3.0
-          },
-          {
-            "scoring_period_id": 11,
-            "points": 8.0
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 14.0
-          }
-        ],
-        "avg_3_game_exact": 8.333333333333334,
-        "avg_3_game": 8.333333,
-        "avg_3_game_display": "8.33",
-        "rank": 9,
-        "owner_label": "FREE AGENT",
-        "owner_team_id": null,
-        "fantasy_status": "AVAILABLE",
-        "is_jason_x": false
-      },
-      {
-        "player_id": -16005,
-        "name": "Browns D/ST",
-        "position": "D/ST",
-        "pro_team": "CLE",
-        "games": [
-          {
-            "scoring_period_id": 10,
-            "points": 5.0
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 9.0
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 11.0
-          }
-        ],
-        "avg_3_game_exact": 8.333333333333334,
-        "avg_3_game": 8.333333,
-        "avg_3_game_display": "8.33",
-        "rank": 10,
-        "owner_label": "Jason X",
-        "owner_team_id": 1,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": true
-      },
-      {
-        "player_id": -16028,
-        "name": "Commanders D/ST",
-        "position": "D/ST",
-        "pro_team": "WSH",
-        "games": [
-          {
-            "scoring_period_id": 11,
-            "points": 3.0
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 20.0
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 0.0
-          }
-        ],
-        "avg_3_game_exact": 7.666666666666667,
-        "avg_3_game": 7.666667,
-        "avg_3_game_display": "7.67",
         "rank": 11,
-        "owner_label": "Auto Draft Champion",
-        "owner_team_id": 3,
+        "owner_label": "Nicole's Gnarly Team",
+        "owner_team_id": 9,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
       },
@@ -6821,21 +6845,21 @@
         "pro_team": "PHI",
         "games": [
           {
-            "scoring_period_id": 11,
-            "points": 8.0
-          },
-          {
             "scoring_period_id": 12,
             "points": 7.0
           },
           {
             "scoring_period_id": 13,
             "points": 8.0
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 11.0
           }
         ],
-        "avg_3_game_exact": 7.666666666666667,
-        "avg_3_game": 7.666667,
-        "avg_3_game_display": "7.67",
+        "avg_3_game_exact": 8.666666666666666,
+        "avg_3_game": 8.666667,
+        "avg_3_game_display": "8.67",
         "rank": 12,
         "owner_label": "Burrow's Bunch",
         "owner_team_id": 5,
@@ -6871,6 +6895,34 @@
         "is_jason_x": false
       },
       {
+        "player_id": -16003,
+        "name": "Bears D/ST",
+        "position": "D/ST",
+        "pro_team": "CHI",
+        "games": [
+          {
+            "scoring_period_id": 12,
+            "points": -4.0
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 15.0
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 10.0
+          }
+        ],
+        "avg_3_game_exact": 7.0,
+        "avg_3_game": 7.0,
+        "avg_3_game_display": "7.00",
+        "rank": 14,
+        "owner_label": "From Puka with Love",
+        "owner_team_id": 6,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": false
+      },
+      {
         "player_id": -16002,
         "name": "Bills D/ST",
         "position": "D/ST",
@@ -6892,67 +6944,95 @@
         "avg_3_game_exact": 7.0,
         "avg_3_game": 7.0,
         "avg_3_game_display": "7.00",
-        "rank": 14,
+        "rank": 15,
         "owner_label": "FREE AGENT",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
         "is_jason_x": false
       },
       {
-        "player_id": -16034,
-        "name": "Texans D/ST",
+        "player_id": -16008,
+        "name": "Lions D/ST",
         "position": "D/ST",
-        "pro_team": "HOU",
+        "pro_team": "DET",
         "games": [
           {
-            "scoring_period_id": 11,
-            "points": 15.0
-          },
-          {
             "scoring_period_id": 12,
-            "points": 1.0
+            "points": 0.0
           },
           {
             "scoring_period_id": 13,
-            "points": 4.0
-          }
-        ],
-        "avg_3_game_exact": 6.666666666666667,
-        "avg_3_game": 6.666667,
-        "avg_3_game_display": "6.67",
-        "rank": 15,
-        "owner_label": "Auto Draft Champion",
-        "owner_team_id": 3,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false
-      },
-      {
-        "player_id": -16033,
-        "name": "Ravens D/ST",
-        "position": "D/ST",
-        "pro_team": "BAL",
-        "games": [
-          {
-            "scoring_period_id": 10,
-            "points": 4.0
+            "points": 10.0
           },
           {
-            "scoring_period_id": 11,
-            "points": 9.0
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 7.0
+            "scoring_period_id": 14,
+            "points": 10.0
           }
         ],
         "avg_3_game_exact": 6.666666666666667,
         "avg_3_game": 6.666667,
         "avg_3_game_display": "6.67",
         "rank": 16,
-        "owner_label": "Nicole's Gnarly Team",
-        "owner_team_id": 9,
+        "owner_label": "Kelli's Top-Notch Team",
+        "owner_team_id": 10,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false
+      },
+      {
+        "player_id": -16004,
+        "name": "Bengals D/ST",
+        "position": "D/ST",
+        "pro_team": "CIN",
+        "games": [
+          {
+            "scoring_period_id": 12,
+            "points": 7.0
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 3.0
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 10.0
+          }
+        ],
+        "avg_3_game_exact": 6.666666666666667,
+        "avg_3_game": 6.666667,
+        "avg_3_game_display": "6.67",
+        "rank": 17,
+        "owner_label": "WAIVERS",
+        "owner_team_id": null,
+        "fantasy_status": "AVAILABLE",
+        "is_jason_x": false
+      },
+      {
+        "player_id": -16027,
+        "name": "Buccaneers D/ST",
+        "position": "D/ST",
+        "pro_team": "TB",
+        "games": [
+          {
+            "scoring_period_id": 12,
+            "points": -4.0
+          },
+          {
+            "scoring_period_id": 13,
+            "points": 11.0
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 10.0
+          }
+        ],
+        "avg_3_game_exact": 5.666666666666667,
+        "avg_3_game": 5.666667,
+        "avg_3_game_display": "5.67",
+        "rank": 18,
+        "owner_label": "Jason X",
+        "owner_team_id": 1,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": true
       },
       {
         "player_id": -16011,
@@ -6961,23 +7041,23 @@
         "pro_team": "IND",
         "games": [
           {
-            "scoring_period_id": 10,
-            "points": 14.0
-          },
-          {
             "scoring_period_id": 11,
             "points": 2.0
           },
           {
             "scoring_period_id": 12,
             "points": 4.0
+          },
+          {
+            "scoring_period_id": 14,
+            "points": 10.0
           }
         ],
-        "avg_3_game_exact": 6.666666666666667,
-        "avg_3_game": 6.666667,
-        "avg_3_game_display": "6.67",
-        "rank": 17,
-        "owner_label": "FREE AGENT",
+        "avg_3_game_exact": 5.333333333333333,
+        "avg_3_game": 5.333333,
+        "avg_3_game_display": "5.33",
+        "rank": 19,
+        "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
         "is_jason_x": false
@@ -7004,66 +7084,10 @@
         "avg_3_game_exact": 5.333333333333333,
         "avg_3_game": 5.333333,
         "avg_3_game_display": "5.33",
-        "rank": 18,
+        "rank": 20,
         "owner_label": "FREE AGENT",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
-        "is_jason_x": false
-      },
-      {
-        "player_id": -16008,
-        "name": "Lions D/ST",
-        "position": "D/ST",
-        "pro_team": "DET",
-        "games": [
-          {
-            "scoring_period_id": 11,
-            "points": 6.0
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 0.0
-          },
-          {
-            "scoring_period_id": 13,
-            "points": 10.0
-          }
-        ],
-        "avg_3_game_exact": 5.333333333333333,
-        "avg_3_game": 5.333333,
-        "avg_3_game_display": "5.33",
-        "rank": 19,
-        "owner_label": "Kelli's Top-Notch Team",
-        "owner_team_id": 10,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": false
-      },
-      {
-        "player_id": -16013,
-        "name": "Raiders D/ST",
-        "position": "D/ST",
-        "pro_team": "LV",
-        "games": [
-          {
-            "scoring_period_id": 10,
-            "points": 6.0
-          },
-          {
-            "scoring_period_id": 11,
-            "points": 1.0
-          },
-          {
-            "scoring_period_id": 12,
-            "points": 8.0
-          }
-        ],
-        "avg_3_game_exact": 5.0,
-        "avg_3_game": 5.0,
-        "avg_3_game_display": "5.00",
-        "rank": 20,
-        "owner_label": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
-        "owner_team_id": 11,
-        "fantasy_status": "ROSTERED",
         "is_jason_x": false
       }
     ]
@@ -7071,5 +7095,5 @@
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 14,
-  "fetched_at": "2026-12-13T12:18:43.904148+00:00"
+  "fetched_at": "2026-12-13T18:15:27.677082+00:00"
 }
