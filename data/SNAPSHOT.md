@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-13T00:38:44.823765+00:00` |
-| Fetched at (CT) | **Sat Dec 12, 6:38 PM CST** |
+| Fetched at (UTC) | `2026-12-13T06:22:04.099965+00:00` |
+| Fetched at (CT) | **Sun Dec 13, 12:22 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **14** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 196 |
 | Available players (FA + waivers) | 871 |
 | Players in lookup index | 1067 |
-| Fetch duration | 12.36s |
+| Fetch duration | 16.02s |
 | ESPN calls | 47 |
-| Workflow run | `49046727883` |
+| Workflow run | `49076235100` |
 
 ## Freshness and completeness gates
 
@@ -121,33 +121,7 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Sat Dec 12, 12:15 PM CST`: 9 injury change(s) (0 affecting Jason X), 1 newly available, 1 claimed, 0 moved between teams.
-
-**Injury changes**
-
-| Name | From | To | Expected Return | Fantasy Team |
-| --- | --- | --- | --- | --- |
-| Isiah Pacheco | IR-R | QUESTIONABLE | Dec 13 | Auto Draft Champion |
-| Jakobi Meyers | QUESTIONABLE | - | - | Commanders of Chaos |
-| Luke McCaffrey | OUT | IR | Jan 10 | - |
-| Parker Washington | QUESTIONABLE | OUT | Dec 20 | Burrow's Bunch |
-| Quintin Morris | QUESTIONABLE | - | - | - |
-| Robert Tonyan | QUESTIONABLE | - | - | - |
-| Tank Bigsby | IR-R | QUESTIONABLE | Dec 13 | - |
-| Theo Wease Jr. | QUESTIONABLE | - | - | - |
-| Tyrone Tracy Jr. | IR-R | QUESTIONABLE | Dec 13 | - |
-
-**Newly available**
-
-| Name | Position | Pro Team | Dropped By |
-| --- | --- | --- | --- |
-| Emanuel Wilson | RB | SEA | Jason X |
-
-**Claimed**
-
-| Name | Position | Pro Team | Added By |
-| --- | --- | --- | --- |
-| **Ameer Abdullah** | RB | JAX | Jason X |
+Compared with the snapshot taken `Sat Dec 12, 6:38 PM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 ## Jason X
 
