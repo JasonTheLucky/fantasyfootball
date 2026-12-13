@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-12T18:15:28.010446+00:00` |
-| Fetched at (CT) | **Sat Dec 12, 12:15 PM CST** |
+| Fetched at (UTC) | `2026-12-13T00:38:44.823765+00:00` |
+| Fetched at (CT) | **Sat Dec 12, 6:38 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **14** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 196 |
 | Available players (FA + waivers) | 871 |
 | Players in lookup index | 1067 |
-| Fetch duration | 11.82s |
+| Fetch duration | 12.36s |
 | ESPN calls | 47 |
-| Workflow run | `49008749237` |
+| Workflow run | `49046727883` |
 
 ## Freshness and completeness gates
 
@@ -79,7 +79,7 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (28)
+## Injury designations (27)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
@@ -88,13 +88,13 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Jason X | Ollie Gordon II | RB | DOUBTFUL | BENCH | NO |
 | The Bye Week Boys | Javonte Williams | RB | QUESTIONABLE | BENCH | NO |
 | The Bye Week Boys | Jeremiyah Love | RB | INJURY_RESERVE | IR | NO |
-| Auto Draft Champion | Quinshon Judkins | RB | OUT | FLEX | yes |
+| Auto Draft Champion | Quinshon Judkins | RB | OUT | BENCH | NO |
 | Auto Draft Champion | Michael Wilson | WR | INJURY_RESERVE | BENCH | NO |
 | Auto Draft Champion | Tyler Shough | QB | OUT | BENCH | NO |
-| Auto Draft Champion | Isiah Pacheco | RB | INJURY_RESERVE | IR | NO |
+| Auto Draft Champion | Isiah Pacheco | RB | QUESTIONABLE | IR | NO |
 | Broken Hand Club | Josh Jacobs | RB | QUESTIONABLE | RB | yes |
 | Broken Hand Club | Lamar Jackson | QB | INJURY_RESERVE | IR | NO |
-| Burrow's Bunch | Parker Washington | WR | QUESTIONABLE | FLEX | yes |
+| Burrow's Bunch | Parker Washington | WR | OUT | FLEX | yes |
 | From Puka with Love | D'Andre Swift | RB | QUESTIONABLE | RB | yes |
 | From Puka with Love | Deebo Samuel Sr. | WR | QUESTIONABLE | WR | yes |
 | From Puka with Love | Tank Dell | WR | QUESTIONABLE | BENCH | NO |
@@ -109,7 +109,6 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Nicole's Gnarly Team | CeeDee Lamb | WR | QUESTIONABLE | BENCH | NO |
 | Nicole's Gnarly Team | Kyle Pitts Sr. | TE | QUESTIONABLE | BENCH | NO |
 | Kelli's Top-Notch Team | Colston Loveland | TE | OUT | BENCH | NO |
-| Commanders of Chaos | Jakobi Meyers | WR | QUESTIONABLE | BENCH | NO |
 | Commanders of Chaos | Dallas Goedert | TE | OUT | BENCH | NO |
 
 ## Available player pool by position
@@ -122,14 +121,33 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Sat Dec 12, 6:18 AM CST`: 2 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Sat Dec 12, 12:15 PM CST`: 9 injury change(s) (0 affecting Jason X), 1 newly available, 1 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| DeAndre Carter | - | QUESTIONABLE | Dec 13 | - |
-| Seth McGowan | QUESTIONABLE | OUT | Dec 20 | - |
+| Isiah Pacheco | IR-R | QUESTIONABLE | Dec 13 | Auto Draft Champion |
+| Jakobi Meyers | QUESTIONABLE | - | - | Commanders of Chaos |
+| Luke McCaffrey | OUT | IR | Jan 10 | - |
+| Parker Washington | QUESTIONABLE | OUT | Dec 20 | Burrow's Bunch |
+| Quintin Morris | QUESTIONABLE | - | - | - |
+| Robert Tonyan | QUESTIONABLE | - | - | - |
+| Tank Bigsby | IR-R | QUESTIONABLE | Dec 13 | - |
+| Theo Wease Jr. | QUESTIONABLE | - | - | - |
+| Tyrone Tracy Jr. | IR-R | QUESTIONABLE | Dec 13 | - |
+
+**Newly available**
+
+| Name | Position | Pro Team | Dropped By |
+| --- | --- | --- | --- |
+| Emanuel Wilson | RB | SEA | Jason X |
+
+**Claimed**
+
+| Name | Position | Pro Team | Added By |
+| --- | --- | --- | --- |
+| **Ameer Abdullah** | RB | JAX | Jason X |
 
 ## Jason X
 
@@ -168,7 +186,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-77 players in this league's pool carry an NFL designation; 26 are on injured reserve (6 of them rostered). 3 affect Jason X.
+73 players in this league's pool carry an NFL designation; 24 are on injured reserve (5 of them rostered). 3 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -176,6 +194,8 @@ No open bench spot: any add needs a drop.
 | --- | --- | --- |
 | Alec Pierce | Connor’s Team | 2027-01-03 |
 | Davante Adams | Connor’s Team | 2026-12-20 |
+
+**In a fantasy IR slot without an NFL IR designation:** Isiah Pacheco (Auto Draft Champion).
 
 Jason X players with a designation:
 
@@ -216,12 +236,13 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1356 total | 365 executed ownership changes | 711 lineup-only moves | 192 draft picks | 0 pending
+1358 total | 366 executed ownership changes | 712 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
 | When | Team | Type | Moves |
 | --- | --- | --- | --- |
+| 2026-12-12T22:37 | Jason X | FREEAGENT | ADD Ameer Abdullah, DROP Emanuel Wilson |
 | 2026-12-11T21:01 | From Puka with Love | FREEAGENT | ADD Anthony Richardson Sr., DROP Makai Lemon |
 | 2026-12-11T18:35 | The Bye Week Boys | FREEAGENT | ADD Shedeur Sanders, DROP Tyrone Tracy Jr. |
 | 2026-12-11T17:11 | The Bye Week Boys | FREEAGENT | ADD Jawhar Jordan, DROP Tank Bigsby |
@@ -233,7 +254,6 @@ Most recent ownership changes:
 | 2026-12-10T16:41 | The Bye Week Boys | FREEAGENT | ADD Tyrone Tracy Jr., DROP Jonathon Brooks |
 | 2026-12-10T13:37 | 🔥Certified Dumpster Fire 🔥 | FREEAGENT | ADD Raiders D/ST, DROP Jets D/ST |
 | 2026-12-10T13:36 | 🔥Certified Dumpster Fire 🔥 | ROSTER | DROP David Montgomery |
-| 2026-12-09T13:51 | Jason X | FREEAGENT | ADD Browns D/ST, DROP Caleb Douglas |
 
 ## League format
 
