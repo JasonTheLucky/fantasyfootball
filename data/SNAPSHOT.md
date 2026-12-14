@@ -4,18 +4,18 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-14T12:21:30.193973+00:00` |
-| Fetched at (CT) | **Mon Dec 14, 6:21 AM CST** |
+| Fetched at (UTC) | `2026-12-14T18:15:43.884754+00:00` |
+| Fetched at (CT) | **Mon Dec 14, 12:15 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **14** |
 | League id | `1787259003` |
 | Teams retrieved | 12 / 12 |
 | Rostered players | 196 |
-| Available players (FA + waivers) | 872 |
-| Players in lookup index | 1068 |
-| Fetch duration | 16.43s |
+| Available players (FA + waivers) | 873 |
+| Players in lookup index | 1069 |
+| Fetch duration | 12.12s |
 | ESPN calls | 47 |
-| Workflow run | `49284954793` |
+| Workflow run | `49357888766` |
 
 ## Freshness and completeness gates
 
@@ -102,7 +102,7 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Connor’s Team | Kenny Gainwell | RB | INJURY_RESERVE | IR | NO |
 | Giant Packer Fan | Denzel Boston | WR | QUESTIONABLE | WR | yes |
 | Giant Packer Fan | Jahmyr Gibbs | RB | OUT | BENCH | NO |
-| Nicole's Gnarly Team | Tucker Kraft | TE | QUESTIONABLE | TE | yes |
+| Nicole's Gnarly Team | Tucker Kraft | TE | DOUBTFUL | TE | yes |
 | Nicole's Gnarly Team | CeeDee Lamb | WR | QUESTIONABLE | BENCH | NO |
 | Nicole's Gnarly Team | Patrick Mahomes | QB | QUESTIONABLE | BENCH | NO |
 | Kelli's Top-Notch Team | Colston Loveland | TE | OUT | BENCH | NO |
@@ -112,13 +112,30 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 
 | D/ST | K | QB | RB | TE | WR | Total |
 | --- | --- | --- | --- | --- | --- | --- |
-| 14 | 42 | 107 | 193 | 187 | 329 | 872 |
+| 14 | 42 | 107 | 193 | 188 | 329 | 873 |
 
 This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Availability is never inferred from a player's absence from the rosters above.
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Mon Dec 14, 12:33 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Mon Dec 14, 6:21 AM CST`: 64 injury change(s) (1 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+
+**Injury changes**
+
+| Name | From | To | Expected Return | Fantasy Team |
+| --- | --- | --- | --- | --- |
+| **Ollie Gordon II** | INACTIVE | DOUBTFUL | Dec 20 | Jason X |
+| Adam Randall | INACTIVE | - | - | - |
+| Antonio Williams | INACTIVE | OUT | Dec 27 | - |
+| Athan Kaliakmanis | INACTIVE | - | - | - |
+| Barion Brown | INACTIVE | DOUBTFUL | Dec 20 | - |
+| Beaux Collins | INACTIVE | QUESTIONABLE | Dec 20 | - |
+| Brandin Cooks | INACTIVE | - | - | - |
+| Brennan Presley | INACTIVE | - | - | - |
+| Brevin Jordan | INACTIVE | - | - | - |
+| Bryce Lance | INACTIVE | - | - | - |
+| Carson Wentz | INACTIVE | - | - | - |
+| Carter Runyon | INACTIVE | - | - | - |
 
 ## Jason X
 
@@ -157,7 +174,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-109 players in this league's pool carry an NFL designation; 21 are on injured reserve (5 of them rostered). 3 affect Jason X.
+71 players in this league's pool carry an NFL designation; 21 are on injured reserve (5 of them rostered). 3 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -173,7 +190,7 @@ Jason X players with a designation:
 | Player | Slot | Designation | Expected return | Injury |
 | --- | --- | --- | --- | --- |
 | Bhayshul Tuten | BENCH | QUESTIONABLE | Dec 14 | Ankle |
-| Ollie Gordon II | BENCH | INACTIVE | Dec 20 | Ankle |
+| Ollie Gordon II | BENCH | DOUBTFUL | Dec 20 | Ankle |
 | Sione Vaki | RB | QUESTIONABLE | Dec 20 | Ribs |
 
 ## Recent form (last 3 completed games)
@@ -185,7 +202,7 @@ Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]. Ranked 212 of
 | QB | 24 | 62 | 24 | yes |
 | RB | 60 | 143 | 60 | yes |
 | WR | 60 | 221 | 60 | yes |
-| TE | 24 | 135 | 24 | yes |
+| TE | 24 | 134 | 24 | yes |
 | K | 24 | 37 | 24 | yes |
 | D/ST | 20 | 32 | 20 | yes |
 
@@ -207,7 +224,7 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1372 total | 367 executed ownership changes | 725 lineup-only moves | 192 draft picks | 0 pending
+1375 total | 367 executed ownership changes | 728 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
