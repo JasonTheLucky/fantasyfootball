@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-14T06:33:35.249882+00:00` |
-| Fetched at (CT) | **Mon Dec 14, 12:33 AM CST** |
+| Fetched at (UTC) | `2026-12-14T12:21:30.193973+00:00` |
+| Fetched at (CT) | **Mon Dec 14, 6:21 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **14** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 196 |
 | Available players (FA + waivers) | 872 |
 | Players in lookup index | 1068 |
-| Fetch duration | 12.45s |
+| Fetch duration | 16.43s |
 | ESPN calls | 47 |
-| Workflow run | `49227911780` |
+| Workflow run | `49284954793` |
 
 ## Freshness and completeness gates
 
@@ -118,13 +118,7 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Sun Dec 13, 6:38 PM CST`: 1 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
-
-**Injury changes**
-
-| Name | From | To | Expected Return | Fantasy Team |
-| --- | --- | --- | --- | --- |
-| Tucker Kraft | - | QUESTIONABLE | Dec 20 | Nicole's Gnarly Team |
+Compared with the snapshot taken `Mon Dec 14, 12:33 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 ## Jason X
 
