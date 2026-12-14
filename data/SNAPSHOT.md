@@ -4,18 +4,18 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-14T00:38:51.884352+00:00` |
-| Fetched at (CT) | **Sun Dec 13, 6:38 PM CST** |
+| Fetched at (UTC) | `2026-12-14T06:33:35.249882+00:00` |
+| Fetched at (CT) | **Mon Dec 14, 12:33 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **14** |
 | League id | `1787259003` |
 | Teams retrieved | 12 / 12 |
 | Rostered players | 196 |
-| Available players (FA + waivers) | 871 |
-| Players in lookup index | 1067 |
-| Fetch duration | 12.24s |
+| Available players (FA + waivers) | 872 |
+| Players in lookup index | 1068 |
+| Fetch duration | 12.45s |
 | ESPN calls | 47 |
-| Workflow run | `49186351317` |
+| Workflow run | `49227911780` |
 
 ## Freshness and completeness gates
 
@@ -36,11 +36,11 @@
 
 | Away | Pts | Home | Pts | Final |
 | --- | --- | --- | --- | --- |
-| Burrow's Bunch | 123.58 | Kelli's Top-Notch Team | 136.38 | NO |
-| Jason X | 133.44 | Giant Packer Fan | 71.4 | NO |
-| The Bye Week Boys | 58.9 | Broken Hand Club | 102.64 | NO |
-| 🔥Certified Dumpster Fire 🔥 | 113.16 | Nicole's Gnarly Team | 94.98 | NO |
-| Connor’s Team | 69.94 | Auto Draft Champion | 118.96 | NO |
+| Burrow's Bunch | 123.58 | Kelli's Top-Notch Team | 163.08 | NO |
+| Jason X | 150.24 | Giant Packer Fan | 110.54 | NO |
+| The Bye Week Boys | 78.9 | Broken Hand Club | 120.74 | NO |
+| 🔥Certified Dumpster Fire 🔥 | 113.16 | Nicole's Gnarly Team | 103.68 | NO |
+| Connor’s Team | 103.14 | Auto Draft Champion | 140.26 | NO |
 | Commanders of Chaos | 138.88 | From Puka with Love | 124.1 | NO |
 
 ## Rosters
@@ -79,7 +79,7 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (23)
+## Injury designations (24)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
@@ -102,6 +102,7 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Connor’s Team | Kenny Gainwell | RB | INJURY_RESERVE | IR | NO |
 | Giant Packer Fan | Denzel Boston | WR | QUESTIONABLE | WR | yes |
 | Giant Packer Fan | Jahmyr Gibbs | RB | OUT | BENCH | NO |
+| Nicole's Gnarly Team | Tucker Kraft | TE | QUESTIONABLE | TE | yes |
 | Nicole's Gnarly Team | CeeDee Lamb | WR | QUESTIONABLE | BENCH | NO |
 | Nicole's Gnarly Team | Patrick Mahomes | QB | QUESTIONABLE | BENCH | NO |
 | Kelli's Top-Notch Team | Colston Loveland | TE | OUT | BENCH | NO |
@@ -111,36 +112,25 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 
 | D/ST | K | QB | RB | TE | WR | Total |
 | --- | --- | --- | --- | --- | --- | --- |
-| 14 | 42 | 107 | 193 | 187 | 328 | 871 |
+| 14 | 42 | 107 | 193 | 187 | 329 | 872 |
 
 This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Availability is never inferred from a player's absence from the rosters above.
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Sun Dec 13, 12:15 PM CST`: 37 injury change(s) (2 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Sun Dec 13, 6:38 PM CST`: 1 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| **Brock Bowers** | QUESTIONABLE | - | - | Jason X |
-| **Sione Vaki** | - | QUESTIONABLE | Dec 20 | Jason X |
-| Ashton Dulin | - | QUESTIONABLE | Dec 20 | - |
-| Brandin Cooks | - | INACTIVE | Dec 17 | - |
-| Brennan Presley | - | INACTIVE | Dec 20 | - |
-| Caleb Douglas | - | QUESTIONABLE | Dec 20 | - |
-| Carter Runyon | - | INACTIVE | Dec 20 | - |
-| Darnell Mooney | - | QUESTIONABLE | Dec 13 | - |
-| Deebo Samuel Sr. | QUESTIONABLE | - | - | From Puka with Love |
-| Denzel Boston | - | QUESTIONABLE | Dec 20 | Giant Packer Fan |
-| Devontez Walker | - | QUESTIONABLE | Dec 20 | - |
-| Dont'e Thornton Jr. | - | INACTIVE | Dec 20 | - |
+| Tucker Kraft | - | QUESTIONABLE | Dec 20 | Nicole's Gnarly Team |
 
 ## Jason X
 
 Record 7-6 · FAAB **$0** of $200 · waiver rank 10 · bench open **0** · IR open 1
 
-**This week:** vs Giant Packer Fan — projected 148.29 to 114.89 (margin 33.4), win probability 0.93. Posture: **heavy favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
+**This week:** vs Giant Packer Fan — projected 150.24 to 123.93 (margin 26.31), win probability 0.99. Posture: **heavy favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
 
 **FAAB plan** — $0 remaining, $0 reserve, **$0 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -173,7 +163,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-108 players in this league's pool carry an NFL designation; 21 are on injured reserve (5 of them rostered). 3 affect Jason X.
+109 players in this league's pool carry an NFL designation; 21 are on injured reserve (5 of them rostered). 3 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
