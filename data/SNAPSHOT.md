@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-15T00:35:43.628515+00:00` |
-| Fetched at (CT) | **Mon Dec 14, 6:35 PM CST** |
+| Fetched at (UTC) | `2026-12-15T06:24:29.513123+00:00` |
+| Fetched at (CT) | **Tue Dec 15, 12:24 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **14** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 196 |
 | Available players (FA + waivers) | 873 |
 | Players in lookup index | 1069 |
-| Fetch duration | 12.08s |
+| Fetch duration | 11.89s |
 | ESPN calls | 47 |
-| Workflow run | `49430430541` |
+| Workflow run | `49478940032` |
 
 ## Freshness and completeness gates
 
@@ -37,11 +37,11 @@
 | Away | Pts | Home | Pts | Final |
 | --- | --- | --- | --- | --- |
 | Burrow's Bunch | 123.58 | Kelli's Top-Notch Team | 163.08 | NO |
-| Jason X | 150.24 | Giant Packer Fan | 110.54 | NO |
+| Jason X | 150.24 | Giant Packer Fan | 119.94 | NO |
 | The Bye Week Boys | 78.9 | Broken Hand Club | 120.74 | NO |
 | 🔥Certified Dumpster Fire 🔥 | 113.16 | Nicole's Gnarly Team | 103.68 | NO |
-| Connor’s Team | 103.14 | Auto Draft Champion | 140.26 | NO |
-| Commanders of Chaos | 138.88 | From Puka with Love | 124.1 | NO |
+| Connor’s Team | 112.14 | Auto Draft Champion | 140.26 | NO |
+| Commanders of Chaos | 148.88 | From Puka with Love | 124.1 | NO |
 
 ## Rosters
 
@@ -79,13 +79,14 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (25)
+## Injury designations (26)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
 | Jason X | Sione Vaki | RB | QUESTIONABLE | RB | yes |
 | Jason X | Ollie Gordon II | RB | OUT | BENCH | NO |
 | The Bye Week Boys | Javonte Williams | RB | QUESTIONABLE | BENCH | NO |
+| The Bye Week Boys | Trevor Lawrence | QB | QUESTIONABLE | BENCH | NO |
 | The Bye Week Boys | Jeremiyah Love | RB | INJURY_RESERVE | IR | NO |
 | Auto Draft Champion | Quinshon Judkins | RB | OUT | BENCH | NO |
 | Auto Draft Champion | Michael Wilson | WR | INJURY_RESERVE | BENCH | NO |
@@ -119,30 +120,21 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Mon Dec 14, 12:15 PM CST`: 19 injury change(s) (1 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Mon Dec 14, 6:35 PM CST`: 3 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| **Bhayshul Tuten** | QUESTIONABLE | - | - | Jason X |
-| Antonio Williams | OUT | QUESTIONABLE | Dec 20 | - |
-| Barion Brown | DOUBTFUL | OUT | Dec 27 | - |
-| Brenen Thompson | IR | - | - | - |
-| CJ Williams | - | INACTIVE | Dec 20 | - |
-| Chris Rodriguez Jr. | - | INACTIVE | Dec 20 | - |
-| David Njoku | - | QUESTIONABLE | Dec 17 | - |
-| Deebo Samuel Sr. | - | QUESTIONABLE | Dec 17 | From Puka with Love |
-| Drew Allar | - | INACTIVE | Dec 20 | - |
-| Dyami Brown | QUESTIONABLE | OUT | Dec 26 | - |
-| Eli Heidenreich | - | INACTIVE | Dec 20 | - |
-| Josh Whyle | - | IR | out for the season | - |
+| Brenen Thompson | - | IR | Jan 3 | - |
+| Travis Homer | - | QUESTIONABLE | Dec 20 | - |
+| Trevor Lawrence | - | QUESTIONABLE | Dec 20 | The Bye Week Boys |
 
 ## Jason X
 
 Record 7-6 · FAAB **$0** of $200 · waiver rank 10 · bench open **0** · IR open 1
 
-**This week:** vs Giant Packer Fan — projected 150.24 to 123.93 (margin 26.31), win probability 0.99. Posture: **heavy favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
+**This week:** vs Giant Packer Fan — projected 150.24 to 119.94 (margin 30.3), win probability 1.0. Posture: **heavy favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
 
 **FAAB plan** — $0 remaining, $0 reserve, **$0 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -175,7 +167,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-79 players in this league's pool carry an NFL designation; 22 are on injured reserve (5 of them rostered). 2 affect Jason X.
+82 players in this league's pool carry an NFL designation; 23 are on injured reserve (5 of them rostered). 2 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
