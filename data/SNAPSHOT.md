@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-15T12:20:17.953216+00:00` |
-| Fetched at (CT) | **Tue Dec 15, 6:20 AM CST** |
+| Fetched at (UTC) | `2026-12-15T18:17:25.186608+00:00` |
+| Fetched at (CT) | **Tue Dec 15, 12:17 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **15** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 195 |
 | Available players (FA + waivers) | 874 |
 | Players in lookup index | 1069 |
-| Fetch duration | 11.9s |
+| Fetch duration | 14.37s |
 | ESPN calls | 50 |
-| Workflow run | `49538490152` |
+| Workflow run | `49612932028` |
 
 ## Freshness and completeness gates
 
@@ -121,30 +121,19 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Tue Dec 15, 12:24 AM CST`: 6 injury change(s) (0 affecting Jason X), 1 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Tue Dec 15, 6:20 AM CST`: 1 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| CJ Williams | INACTIVE | - | - | - |
-| Chris Rodriguez Jr. | INACTIVE | - | - | - |
-| Drew Allar | INACTIVE | - | - | - |
-| Eli Heidenreich | INACTIVE | - | - | - |
-| Kaden Wetjen | INACTIVE | - | - | - |
-| Parker Washington | INACTIVE | QUESTIONABLE | Dec 20 | Burrow's Bunch |
-
-**Newly available**
-
-| Name | Position | Pro Team | Dropped By |
-| --- | --- | --- | --- |
-| Cade Otton | TE | TB | From Puka with Love |
+| TreVeyon Henderson | - | IR | Dec 21 | - |
 
 ## Jason X
 
 Record 8-6 · FAAB **$0** of $200 · waiver rank 9 · bench open **0** · IR open 1
 
-**This week:** vs 🔥Certified Dumpster Fire 🔥 — projected 136.36 to 118.08 (margin 18.28), win probability 0.59. Posture: **heavy favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
+**This week:** vs 🔥Certified Dumpster Fire 🔥 — projected 136.34 to 112.95 (margin 23.39), win probability 0.61. Posture: **heavy favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
 
 **FAAB plan** — $0 remaining, $0 reserve, **$0 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -159,19 +148,19 @@ No open bench spot: any add needs a drop.
 
 | Slot | Player | Pos | Bye | Next | Proj | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| QB | Cam Ward | QB | W9 | vs IND | 19.13 | - |
-| RB | Bhayshul Tuten | RB | W7 | @ HOU | 15.7 | - |
-| RB | Ollie Gordon II | RB | W6 | @ GB | 13.7 | DOUBTFUL (back Dec 20) |
-| WR | Jaxon Smith-Njigba | WR | W11 | @ PHI | 22.17 | - |
-| WR | Amon-Ra St. Brown | WR | W6 | @ MIN | 18.44 | - |
-| TE | Brock Bowers | TE | W13 | vs DEN | 13.82 | - |
-| FLEX | Christian Watson | WR | W11 | vs MIA | 17.13 | - |
-| K | Chase McLaughlin | K | W10 | vs NO | 8.38 | - |
+| QB | Cam Ward | QB | W9 | vs IND | 18.85 | - |
+| RB | Bhayshul Tuten | RB | W7 | @ HOU | 15.67 | - |
+| RB | Ollie Gordon II | RB | W6 | @ GB | 14.24 | DOUBTFUL (back Dec 20) |
+| WR | Jaxon Smith-Njigba | WR | W11 | @ PHI | 22.01 | - |
+| WR | Amon-Ra St. Brown | WR | W6 | @ MIN | 18.24 | - |
+| TE | Brock Bowers | TE | W13 | vs DEN | 13.78 | - |
+| FLEX | Christian Watson | WR | W11 | vs MIA | 17.25 | - |
+| K | Chase McLaughlin | K | W10 | vs NO | 8.41 | - |
 | D/ST | Buccaneers D/ST | D/ST | W10 | vs NO | 7.89 | - |
 
 ## Injuries and IR
 
-77 players in this league's pool carry an NFL designation; 23 are on injured reserve (5 of them rostered). 2 affect Jason X.
+78 players in this league's pool carry an NFL designation; 24 are on injured reserve (5 of them rostered). 2 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -220,7 +209,7 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1381 total | 368 executed ownership changes | 733 lineup-only moves | 192 draft picks | 0 pending
+1383 total | 368 executed ownership changes | 735 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
