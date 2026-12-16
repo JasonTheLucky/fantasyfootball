@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-15T18:17:25.186608+00:00` |
-| Fetched at (CT) | **Tue Dec 15, 12:17 PM CST** |
+| Fetched at (UTC) | `2026-12-16T00:30:05.469351+00:00` |
+| Fetched at (CT) | **Tue Dec 15, 6:30 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **15** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 195 |
 | Available players (FA + waivers) | 874 |
 | Players in lookup index | 1069 |
-| Fetch duration | 14.37s |
+| Fetch duration | 13.51s |
 | ESPN calls | 50 |
-| Workflow run | `49612932028` |
+| Workflow run | `49683888839` |
 
 ## Freshness and completeness gates
 
@@ -40,9 +40,12 @@
 | 🔥Certified Dumpster Fire 🔥 | 0.0 | Jason X | 0.0 | NO |
 | Kelli's Top-Notch Team | 0.0 | Auto Draft Champion | 0.0 | NO |
 | None | None | Giant Packer Fan | 0.0 | NO |
-| From Puka with Love | 0.0 | The Bye Week Boys | 0.0 | NO |
-| Broken Hand Club | 0.0 | Commanders of Chaos | 0.0 | NO |
-| Connor’s Team | 0.0 | Nicole's Gnarly Team | 0.0 | NO |
+| None | None | The Bye Week Boys | 0.0 | NO |
+| None | None | From Puka with Love | 0.0 | NO |
+| None | None | Commanders of Chaos | 0.0 | NO |
+| None | None | Broken Hand Club | 0.0 | NO |
+| None | None | Nicole's Gnarly Team | 0.0 | NO |
+| None | None | Connor’s Team | 0.0 | NO |
 
 ## Rosters
 
@@ -121,13 +124,18 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Tue Dec 15, 6:20 AM CST`: 1 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Tue Dec 15, 12:17 PM CST`: 6 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| TreVeyon Henderson | - | IR | Dec 21 | - |
+| A.J. Brown | - | IR | Jan 16 | Connor’s Team |
+| Darius Cooper | - | QUESTIONABLE | Dec 19 | - |
+| Gavin Bartholomew | OUT | IR | Jan 16 | - |
+| Jared Wayne | QUESTIONABLE | - | - | - |
+| Stephen Carlson | OUT | IR | out for the season | - |
+| TreVeyon Henderson | IR | IR-R | Dec 21 | - |
 
 ## Jason X
 
@@ -160,12 +168,13 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-78 players in this league's pool carry an NFL designation; 24 are on injured reserve (5 of them rostered). 2 affect Jason X.
+79 players in this league's pool carry an NFL designation; 27 are on injured reserve (6 of them rostered). 2 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
 | Player | Fantasy team | Expected return |
 | --- | --- | --- |
+| A.J. Brown | Connor’s Team | 2027-01-16 |
 | Alec Pierce | Connor’s Team | 2027-01-03 |
 | Davante Adams | Connor’s Team | 2026-12-20 |
 
@@ -209,7 +218,7 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1383 total | 368 executed ownership changes | 735 lineup-only moves | 192 draft picks | 0 pending
+1385 total | 368 executed ownership changes | 736 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 

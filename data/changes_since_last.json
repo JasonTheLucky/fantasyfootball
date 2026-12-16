@@ -1,11 +1,11 @@
 {
   "usage": "What changed since the previous snapshot, which is the delta the daily report's 'last ~24 hours' framing needs. Compared against the player_index.json present when this run started, so the window is one snapshot interval (roughly six hours), not exactly 24 hours: previous_snapshot_at says when. injury_changes is the highest-value list and is sorted with Jason X players first; direction is new, changed or cleared. became_available are players dropped by a rival and now addable. became_rostered are players claimed, which is how a target you were considering disappears. changed_team is a trade or a waiver move between teams. comparable is false on a first run or when no previous snapshot was present, in which case every list is empty and absence of change must not be reported as stability.",
   "comparable": true,
-  "previous_snapshot_at": "2026-12-15T12:20:17.953216+00:00",
-  "previous_snapshot_at_ct": "Tue Dec 15, 6:20 AM CST",
+  "previous_snapshot_at": "2026-12-15T18:17:25.186608+00:00",
+  "previous_snapshot_at_ct": "Tue Dec 15, 12:17 PM CST",
   "previous_scoring_period_id": 15,
   "counts": {
-    "injury_changes": 1,
+    "injury_changes": 6,
     "jason_x_injury_changes": 0,
     "became_available": 0,
     "became_rostered": 0,
@@ -14,18 +14,88 @@
   },
   "injury_changes": [
     {
+      "player_id": 4047646,
+      "name": "A.J. Brown",
+      "position": "WR",
+      "pro_team": "NE",
+      "from": null,
+      "to": "IR",
+      "expected_return": "Jan 16",
+      "on_nfl_ir": true,
+      "fantasy_status": "ROSTERED",
+      "fantasy_team": "Connor\u2019s Team",
+      "is_jason_x": false,
+      "direction": "new"
+    },
+    {
+      "player_id": 4715355,
+      "name": "Darius Cooper",
+      "position": "WR",
+      "pro_team": "PHI",
+      "from": null,
+      "to": "QUESTIONABLE",
+      "expected_return": "Dec 19",
+      "on_nfl_ir": false,
+      "fantasy_status": "AVAILABLE",
+      "fantasy_team": null,
+      "is_jason_x": false,
+      "direction": "new"
+    },
+    {
+      "player_id": 4708049,
+      "name": "Gavin Bartholomew",
+      "position": "TE",
+      "pro_team": "MIN",
+      "from": "OUT",
+      "to": "IR",
+      "expected_return": "Jan 16",
+      "on_nfl_ir": true,
+      "fantasy_status": "AVAILABLE",
+      "fantasy_team": null,
+      "is_jason_x": false,
+      "direction": "changed"
+    },
+    {
+      "player_id": 4430681,
+      "name": "Jared Wayne",
+      "position": "WR",
+      "pro_team": "FA",
+      "from": "QUESTIONABLE",
+      "to": null,
+      "expected_return": null,
+      "on_nfl_ir": false,
+      "fantasy_status": "AVAILABLE",
+      "fantasy_team": null,
+      "is_jason_x": false,
+      "direction": "cleared"
+    },
+    {
+      "player_id": 3948283,
+      "name": "Stephen Carlson",
+      "position": "TE",
+      "pro_team": "CHI",
+      "from": "OUT",
+      "to": "IR",
+      "expected_return": "out for the season",
+      "on_nfl_ir": true,
+      "fantasy_status": "AVAILABLE",
+      "fantasy_team": null,
+      "is_jason_x": false,
+      "direction": "changed"
+    },
+    {
       "player_id": 4432710,
       "name": "TreVeyon Henderson",
       "position": "RB",
       "pro_team": "NE",
-      "from": null,
-      "to": "IR",
+      "from": "IR",
+      "to": "IR-R",
       "expected_return": "Dec 21",
       "on_nfl_ir": true,
       "fantasy_status": "AVAILABLE",
       "fantasy_team": null,
       "is_jason_x": false,
-      "direction": "new"
+      "direction": "changed"
     }
   ],
   "jason_x_injury_changes": [],
@@ -36,6 +106,6 @@
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 15,
-  "fetched_at": "2026-12-15T18:17:10.817574+00:00",
-  "fetched_at_ct_label": "Tue Dec 15, 12:17 PM CST"
+  "fetched_at": "2026-12-16T00:29:51.964101+00:00",
+  "fetched_at_ct_label": "Tue Dec 15, 6:29 PM CST"
 }
