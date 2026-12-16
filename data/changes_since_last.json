@@ -1,176 +1,188 @@
 {
   "usage": "What changed since the previous snapshot, which is the delta the daily report's 'last ~24 hours' framing needs. Compared against the player_index.json present when this run started, so the window is one snapshot interval (roughly six hours), not exactly 24 hours: previous_snapshot_at says when. injury_changes is the highest-value list and is sorted with Jason X players first; direction is new, changed or cleared. became_available are players dropped by a rival and now addable. became_rostered are players claimed, which is how a target you were considering disappears. changed_team is a trade or a waiver move between teams. comparable is false on a first run or when no previous snapshot was present, in which case every list is empty and absence of change must not be reported as stability.",
   "comparable": true,
-  "previous_snapshot_at": "2026-12-16T00:30:05.469351+00:00",
-  "previous_snapshot_at_ct": "Tue Dec 15, 6:30 PM CST",
+  "previous_snapshot_at": "2026-12-16T06:17:53.206627+00:00",
+  "previous_snapshot_at_ct": "Wed Dec 16, 12:17 AM CST",
   "previous_scoring_period_id": 15,
   "counts": {
-    "injury_changes": 10,
+    "injury_changes": 0,
     "jason_x_injury_changes": 0,
-    "became_available": 1,
-    "became_rostered": 0,
+    "became_available": 10,
+    "became_rostered": 10,
     "changed_team": 0,
     "new_to_pool": 0
   },
-  "injury_changes": [
-    {
-      "player_id": 4685553,
-      "name": "Brenen Thompson",
-      "position": "WR",
-      "pro_team": "LAC",
-      "from": "IR",
-      "to": null,
-      "expected_return": null,
-      "on_nfl_ir": false,
-      "fantasy_status": "AVAILABLE",
-      "fantasy_team": null,
-      "is_jason_x": false,
-      "direction": "cleared"
-    },
-    {
-      "player_id": 4241474,
-      "name": "Brian Robinson Jr.",
-      "position": "RB",
-      "pro_team": "ATL",
-      "from": "IR",
-      "to": null,
-      "expected_return": null,
-      "on_nfl_ir": false,
-      "fantasy_status": "AVAILABLE",
-      "fantasy_team": null,
-      "is_jason_x": false,
-      "direction": "cleared"
-    },
-    {
-      "player_id": 4258595,
-      "name": "Cole Kmet",
-      "position": "TE",
-      "pro_team": "CHI",
-      "from": null,
-      "to": "IR",
-      "expected_return": "out for the season",
-      "on_nfl_ir": true,
-      "fantasy_status": "AVAILABLE",
-      "fantasy_team": null,
-      "is_jason_x": false,
-      "direction": "new"
-    },
-    {
-      "player_id": 4259545,
-      "name": "D'Andre Swift",
-      "position": "RB",
-      "pro_team": "CHI",
-      "from": "QUESTIONABLE",
-      "to": null,
-      "expected_return": null,
-      "on_nfl_ir": false,
-      "fantasy_status": "ROSTERED",
-      "fantasy_team": "From Puka with Love",
-      "is_jason_x": false,
-      "direction": "cleared"
-    },
-    {
-      "player_id": 3121023,
-      "name": "Dallas Goedert",
-      "position": "TE",
-      "pro_team": "PHI",
-      "from": "DOUBTFUL",
-      "to": "QUESTIONABLE",
-      "expected_return": "Dec 19",
-      "on_nfl_ir": false,
-      "fantasy_status": "ROSTERED",
-      "fantasy_team": "Commanders of Chaos",
-      "is_jason_x": false,
-      "direction": "changed"
-    },
-    {
-      "player_id": 4035538,
-      "name": "David Montgomery",
-      "position": "RB",
-      "pro_team": "HOU",
-      "from": "IR",
-      "to": null,
-      "expected_return": null,
-      "on_nfl_ir": false,
-      "fantasy_status": "AVAILABLE",
-      "fantasy_team": null,
-      "is_jason_x": false,
-      "direction": "cleared"
-    },
-    {
-      "player_id": 4688552,
-      "name": "Keleki Latu",
-      "position": "TE",
-      "pro_team": "BUF",
-      "from": null,
-      "to": "QUESTIONABLE",
-      "expected_return": "Dec 19",
-      "on_nfl_ir": false,
-      "fantasy_status": "AVAILABLE",
-      "fantasy_team": null,
-      "is_jason_x": false,
-      "direction": "new"
-    },
-    {
-      "player_id": 4032473,
-      "name": "Rashid Shaheed",
-      "position": "WR",
-      "pro_team": "SEA",
-      "from": null,
-      "to": "QUESTIONABLE",
-      "expected_return": "Dec 19",
-      "on_nfl_ir": false,
-      "fantasy_status": "AVAILABLE",
-      "fantasy_team": null,
-      "is_jason_x": false,
-      "direction": "new"
-    },
-    {
-      "player_id": 4373684,
-      "name": "Scott Matlock",
-      "position": "RB",
-      "pro_team": "LAC",
-      "from": null,
-      "to": "QUESTIONABLE",
-      "expected_return": "Dec 17",
-      "on_nfl_ir": false,
-      "fantasy_status": "AVAILABLE",
-      "fantasy_team": null,
-      "is_jason_x": false,
-      "direction": "new"
-    },
-    {
-      "player_id": 4362921,
-      "name": "Tyquan Thornton",
-      "position": "WR",
-      "pro_team": "KC",
-      "from": "IR",
-      "to": null,
-      "expected_return": null,
-      "on_nfl_ir": false,
-      "fantasy_status": "AVAILABLE",
-      "fantasy_team": null,
-      "is_jason_x": false,
-      "direction": "cleared"
-    }
-  ],
+  "injury_changes": [],
   "jason_x_injury_changes": [],
   "became_available": [
     {
-      "player_id": 4686658,
-      "name": "Mike Washington Jr.",
-      "position": "RB",
-      "pro_team": "LV",
+      "player_id": 4576297,
+      "name": "AJ Barner",
+      "position": "TE",
+      "pro_team": "SEA",
       "dropped_by": "The Bye Week Boys",
+      "now": "WAIVERS"
+    },
+    {
+      "player_id": 2576336,
+      "name": "Ameer Abdullah",
+      "position": "RB",
+      "pro_team": "JAX",
+      "dropped_by": "Jason X",
+      "now": "WAIVERS"
+    },
+    {
+      "player_id": 4569682,
+      "name": "Audric Estime",
+      "position": "RB",
+      "pro_team": "NO",
+      "dropped_by": "The Bye Week Boys",
+      "now": "WAIVERS"
+    },
+    {
+      "player_id": 3150744,
+      "name": "Chase McLaughlin",
+      "position": "K",
+      "pro_team": "TB",
+      "dropped_by": "Jason X",
+      "now": "WAIVERS"
+    },
+    {
+      "player_id": 5082424,
+      "name": "Dominic Zvada",
+      "position": "K",
+      "pro_team": "NYG",
+      "dropped_by": "Burrow's Bunch",
+      "now": "WAIVERS"
+    },
+    {
+      "player_id": -16021,
+      "name": "Eagles D/ST",
+      "position": "D/ST",
+      "pro_team": "PHI",
+      "dropped_by": "Burrow's Bunch",
+      "now": "WAIVERS"
+    },
+    {
+      "player_id": 3116365,
+      "name": "Mark Andrews",
+      "position": "TE",
+      "pro_team": "BAL",
+      "dropped_by": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
+      "now": "WAIVERS"
+    },
+    {
+      "player_id": -16029,
+      "name": "Panthers D/ST",
+      "position": "D/ST",
+      "pro_team": "CAR",
+      "dropped_by": "Broken Hand Club",
+      "now": "WAIVERS"
+    },
+    {
+      "player_id": -16013,
+      "name": "Raiders D/ST",
+      "position": "D/ST",
+      "pro_team": "LV",
+      "dropped_by": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
+      "now": "WAIVERS"
+    },
+    {
+      "player_id": 4912274,
+      "name": "Sione Vaki",
+      "position": "RB",
+      "pro_team": "DET",
+      "dropped_by": "Jason X",
       "now": "WAIVERS"
     }
   ],
-  "became_rostered": [],
+  "became_rostered": [
+    {
+      "player_id": 4887558,
+      "name": "Emanuel Wilson",
+      "position": "RB",
+      "pro_team": "SEA",
+      "added_by": "Jason X",
+      "is_jason_x": true
+    },
+    {
+      "player_id": 4699354,
+      "name": "Harrison Wallace III",
+      "position": "WR",
+      "pro_team": "ARI",
+      "added_by": "Jason X",
+      "is_jason_x": true
+    },
+    {
+      "player_id": 3124679,
+      "name": "Jason Sanders",
+      "position": "K",
+      "pro_team": "NYJ",
+      "added_by": "Jason X",
+      "is_jason_x": true
+    },
+    {
+      "player_id": 4426338,
+      "name": "Bo Nix",
+      "position": "QB",
+      "pro_team": "DEN",
+      "added_by": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
+      "is_jason_x": false
+    },
+    {
+      "player_id": -16012,
+      "name": "Chiefs D/ST",
+      "position": "D/ST",
+      "pro_team": "KC",
+      "added_by": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
+      "is_jason_x": false
+    },
+    {
+      "player_id": -16020,
+      "name": "Jets D/ST",
+      "position": "D/ST",
+      "pro_team": "NYJ",
+      "added_by": "Broken Hand Club",
+      "is_jason_x": false
+    },
+    {
+      "player_id": 4678008,
+      "name": "Jonathon Brooks",
+      "position": "RB",
+      "pro_team": "CAR",
+      "added_by": "The Bye Week Boys",
+      "is_jason_x": false
+    },
+    {
+      "player_id": 3116164,
+      "name": "Mike Gesicki",
+      "position": "TE",
+      "pro_team": "CIN",
+      "added_by": "The Bye Week Boys",
+      "is_jason_x": false
+    },
+    {
+      "player_id": 4430871,
+      "name": "Sean Tucker",
+      "position": "RB",
+      "pro_team": "TB",
+      "added_by": "Burrow's Bunch",
+      "is_jason_x": false
+    },
+    {
+      "player_id": 4571557,
+      "name": "Spencer Shrader",
+      "position": "K",
+      "pro_team": "IND",
+      "added_by": "Burrow's Bunch",
+      "is_jason_x": false
+    }
+  ],
   "changed_team": [],
   "new_to_pool": [],
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 15,
-  "fetched_at": "2026-12-16T06:17:35.766009+00:00",
-  "fetched_at_ct_label": "Wed Dec 16, 12:17 AM CST"
+  "fetched_at": "2026-12-16T12:14:28.949294+00:00",
+  "fetched_at_ct_label": "Wed Dec 16, 6:14 AM CST"
 }
