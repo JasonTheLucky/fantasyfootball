@@ -4,18 +4,18 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-16T00:30:05.469351+00:00` |
-| Fetched at (CT) | **Tue Dec 15, 6:30 PM CST** |
+| Fetched at (UTC) | `2026-12-16T06:17:53.206627+00:00` |
+| Fetched at (CT) | **Wed Dec 16, 12:17 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **15** |
 | League id | `1787259003` |
 | Teams retrieved | 12 / 12 |
-| Rostered players | 195 |
-| Available players (FA + waivers) | 874 |
+| Rostered players | 194 |
+| Available players (FA + waivers) | 875 |
 | Players in lookup index | 1069 |
-| Fetch duration | 13.51s |
+| Fetch duration | 17.44s |
 | ESPN calls | 50 |
-| Workflow run | `49683888839` |
+| Workflow run | `49733552168` |
 
 ## Freshness and completeness gates
 
@@ -52,7 +52,7 @@
 | # | Team | Owner | Roster | Start | Bench | IR | Bench open |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Jason X | Jason Prinsen | 16 | 9 | 7 | 0 | 0 |
-| 2 | The Bye Week Boys | Ravinder Battu | 17 | 9 | 7 | 1 | 0 |
+| 2 | The Bye Week Boys | Ravinder Battu | 16 | 9 | 7 | 0 | 0 |
 | 3 | Auto Draft Champion | Amanda Spence | 17 | 9 | 7 | 1 | 0 |
 | 4 | Broken Hand Club | Jeffrey Clark | 17 | 9 | 7 | 1 | 0 |
 | 5 | Burrow's Bunch | Norberto Vargas | 16 | 9 | 7 | 0 | 0 |
@@ -83,7 +83,7 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (26)
+## Injury designations (25)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
@@ -91,13 +91,12 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Jason X | Sione Vaki | RB | QUESTIONABLE | BENCH | NO |
 | The Bye Week Boys | Javonte Williams | RB | QUESTIONABLE | RB | yes |
 | The Bye Week Boys | Trevor Lawrence | QB | QUESTIONABLE | QB | yes |
-| The Bye Week Boys | Jeremiyah Love | RB | INJURY_RESERVE | IR | NO |
+| The Bye Week Boys | Jeremiyah Love | RB | INJURY_RESERVE | RB | yes |
 | Auto Draft Champion | Quinshon Judkins | RB | QUESTIONABLE | BENCH | NO |
 | Auto Draft Champion | Michael Wilson | WR | INJURY_RESERVE | BENCH | NO |
 | Auto Draft Champion | Tyler Shough | QB | OUT | BENCH | NO |
 | Broken Hand Club | Lamar Jackson | QB | INJURY_RESERVE | IR | NO |
 | Burrow's Bunch | Parker Washington | WR | QUESTIONABLE | BENCH | NO |
-| From Puka with Love | D'Andre Swift | RB | QUESTIONABLE | RB | yes |
 | From Puka with Love | Deebo Samuel Sr. | WR | QUESTIONABLE | WR | yes |
 | Connor’s Team | A.J. Brown | WR | INJURY_RESERVE | BENCH | NO |
 | Connor’s Team | Davante Adams | WR | INJURY_RESERVE | BENCH | NO |
@@ -112,30 +111,40 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Nicole's Gnarly Team | CeeDee Lamb | WR | QUESTIONABLE | BENCH | NO |
 | Nicole's Gnarly Team | Patrick Mahomes | QB | QUESTIONABLE | BENCH | NO |
 | Kelli's Top-Notch Team | Colston Loveland | TE | OUT | BENCH | NO |
-| Commanders of Chaos | Dallas Goedert | TE | DOUBTFUL | BENCH | NO |
+| Commanders of Chaos | Dallas Goedert | TE | QUESTIONABLE | BENCH | NO |
 
 ## Available player pool by position
 
 | D/ST | K | QB | RB | TE | WR | Total |
 | --- | --- | --- | --- | --- | --- | --- |
-| 14 | 42 | 107 | 193 | 189 | 329 | 874 |
+| 14 | 42 | 107 | 194 | 189 | 329 | 875 |
 
 This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Availability is never inferred from a player's absence from the rosters above.
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Tue Dec 15, 12:17 PM CST`: 6 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Tue Dec 15, 6:30 PM CST`: 10 injury change(s) (0 affecting Jason X), 1 newly available, 0 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| A.J. Brown | - | IR | Jan 16 | Connor’s Team |
-| Darius Cooper | - | QUESTIONABLE | Dec 19 | - |
-| Gavin Bartholomew | OUT | IR | Jan 16 | - |
-| Jared Wayne | QUESTIONABLE | - | - | - |
-| Stephen Carlson | OUT | IR | out for the season | - |
-| TreVeyon Henderson | IR | IR-R | Dec 21 | - |
+| Brenen Thompson | IR | - | - | - |
+| Brian Robinson Jr. | IR | - | - | - |
+| Cole Kmet | - | IR | out for the season | - |
+| D'Andre Swift | QUESTIONABLE | - | - | From Puka with Love |
+| Dallas Goedert | DOUBTFUL | QUESTIONABLE | Dec 19 | Commanders of Chaos |
+| David Montgomery | IR | - | - | - |
+| Keleki Latu | - | QUESTIONABLE | Dec 19 | - |
+| Rashid Shaheed | - | QUESTIONABLE | Dec 19 | - |
+| Scott Matlock | - | QUESTIONABLE | Dec 17 | - |
+| Tyquan Thornton | IR | - | - | - |
+
+**Newly available**
+
+| Name | Position | Pro Team | Dropped By |
+| --- | --- | --- | --- |
+| Mike Washington Jr. | RB | LV | The Bye Week Boys |
 
 ## Jason X
 
@@ -168,7 +177,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-79 players in this league's pool carry an NFL designation; 27 are on injured reserve (6 of them rostered). 2 affect Jason X.
+78 players in this league's pool carry an NFL designation; 24 are on injured reserve (6 of them rostered). 2 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -177,6 +186,7 @@ No open bench spot: any add needs a drop.
 | A.J. Brown | Connor’s Team | 2027-01-16 |
 | Alec Pierce | Connor’s Team | 2027-01-03 |
 | Davante Adams | Connor’s Team | 2026-12-20 |
+| Jeremiyah Love | The Bye Week Boys | 2026-12-20 |
 
 **In a fantasy IR slot without an NFL IR designation:** Isiah Pacheco (Auto Draft Champion).
 
@@ -194,9 +204,9 @@ Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]. Ranked 21
 | Pos | Limit | Qualifying | Ranked | At limit |
 | --- | --- | --- | --- | --- |
 | QB | 24 | 62 | 24 | yes |
-| RB | 60 | 143 | 60 | yes |
+| RB | 60 | 144 | 60 | yes |
 | WR | 60 | 220 | 60 | yes |
-| TE | 24 | 132 | 24 | yes |
+| TE | 24 | 131 | 24 | yes |
 | K | 24 | 37 | 24 | yes |
 | D/ST | 20 | 32 | 20 | yes |
 
@@ -218,12 +228,13 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1385 total | 368 executed ownership changes | 736 lineup-only moves | 192 draft picks | 0 pending
+1387 total | 369 executed ownership changes | 737 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
 | When | Team | Type | Moves |
 | --- | --- | --- | --- |
+| 2026-12-16T03:48 | The Bye Week Boys | ROSTER | DROP Mike Washington Jr. |
 | 2026-12-15T10:41 | From Puka with Love | ROSTER | DROP Cade Otton |
 | 2026-12-13T15:19 | The Bye Week Boys | FREEAGENT | ADD Kaytron Allen, DROP Jawhar Jordan |
 | 2026-12-12T22:37 | Jason X | FREEAGENT | ADD Ameer Abdullah, DROP Emanuel Wilson |
@@ -235,7 +246,6 @@ Most recent ownership changes:
 | 2026-12-10T22:22 | Commanders of Chaos | FREEAGENT | ADD Jaguars D/ST, DROP Bengals D/ST |
 | 2026-12-10T22:22 | Commanders of Chaos | FREEAGENT | ADD Cairo Santos |
 | 2026-12-10T22:21 | Commanders of Chaos | ROSTER | DROP Jadarian Price |
-| 2026-12-10T16:41 | The Bye Week Boys | FREEAGENT | ADD Tyrone Tracy Jr., DROP Jonathon Brooks |
 
 ## League format
 
