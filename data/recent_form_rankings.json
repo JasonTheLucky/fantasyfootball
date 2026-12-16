@@ -1804,7 +1804,16 @@
         "owner_label": "Giant Packer Fan",
         "owner_team_id": 8,
         "fantasy_status": "ROSTERED",
-        "is_jason_x": false
+        "is_jason_x": false,
+        "injury": {
+          "designation": "QUESTIONABLE",
+          "nfl_status": "Questionable",
+          "on_nfl_ir": false,
+          "expected_return": "2026-12-20",
+          "expected_return_label": "Dec 20",
+          "injury_type": "Ankle"
+        },
+        "on_nfl_ir": false
       },
       {
         "player_id": 4379399,
@@ -2487,8 +2496,8 @@
         "fantasy_status": "ROSTERED",
         "is_jason_x": true,
         "injury": {
-          "designation": "DOUBTFUL",
-          "nfl_status": "Doubtful",
+          "designation": "QUESTIONABLE",
+          "nfl_status": "Questionable",
           "on_nfl_ir": false,
           "expected_return": "2026-12-20",
           "expected_return_label": "Dec 20",
@@ -2747,15 +2756,6 @@
         "owner_team_id": 7,
         "fantasy_status": "ROSTERED",
         "is_jason_x": false,
-        "injury": {
-          "designation": "IR",
-          "nfl_status": "Injured Reserve",
-          "on_nfl_ir": true,
-          "expected_return": "2027-01-03",
-          "expected_return_label": "Jan 3",
-          "injury_type": "Shoulder"
-        },
-        "on_nfl_ir": true,
         "in_fantasy_ir_slot": true
       },
       {
@@ -2874,10 +2874,10 @@
         "avg_3_game": 8.666667,
         "avg_3_game_display": "8.67",
         "rank": 44,
-        "owner_label": "FREE AGENT",
-        "owner_team_id": null,
-        "fantasy_status": "AVAILABLE",
-        "is_jason_x": false
+        "owner_label": "Jason X",
+        "owner_team_id": 1,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": true
       },
       {
         "player_id": 4832955,
@@ -4218,10 +4218,10 @@
         "avg_3_game": 13.0,
         "avg_3_game_display": "13.00",
         "rank": 30,
-        "owner_label": "Jason X",
-        "owner_team_id": 1,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": true
+        "owner_label": "FREE AGENT",
+        "owner_team_id": null,
+        "fantasy_status": "AVAILABLE",
+        "is_jason_x": false
       },
       {
         "player_id": 3126486,
@@ -7041,5 +7041,5 @@
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 15,
-  "fetched_at": "2026-12-16T12:14:28.949294+00:00"
+  "fetched_at": "2026-12-16T18:12:15.555548+00:00"
 }

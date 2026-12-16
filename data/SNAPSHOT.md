@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-16T12:14:46.371778+00:00` |
-| Fetched at (CT) | **Wed Dec 16, 6:14 AM CST** |
+| Fetched at (UTC) | `2026-12-16T18:12:28.909787+00:00` |
+| Fetched at (CT) | **Wed Dec 16, 12:12 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **15** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 194 |
 | Available players (FA + waivers) | 875 |
 | Players in lookup index | 1069 |
-| Fetch duration | 17.42s |
+| Fetch duration | 13.35s |
 | ESPN calls | 50 |
-| Workflow run | `49794056642` |
+| Workflow run | `49868737574` |
 
 ## Freshness and completeness gates
 
@@ -83,11 +83,11 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (24)
+## Injury designations (25)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
-| Jason X | Ollie Gordon II | RB | DOUBTFUL | RB | yes |
+| Jason X | Ollie Gordon II | RB | QUESTIONABLE | RB | yes |
 | The Bye Week Boys | Javonte Williams | RB | QUESTIONABLE | RB | yes |
 | The Bye Week Boys | Trevor Lawrence | QB | QUESTIONABLE | QB | yes |
 | The Bye Week Boys | Jeremiyah Love | RB | INJURY_RESERVE | RB | yes |
@@ -103,8 +103,9 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Connor’s Team | Alec Pierce | WR | INJURY_RESERVE | BENCH | NO |
 | Connor’s Team | Chris Godwin Jr. | WR | QUESTIONABLE | BENCH | NO |
 | Connor’s Team | Kenny Gainwell | RB | INJURY_RESERVE | IR | NO |
+| Giant Packer Fan | Jahmyr Gibbs | RB | QUESTIONABLE | RB | yes |
 | Giant Packer Fan | Denzel Boston | WR | QUESTIONABLE | WR | yes |
-| Giant Packer Fan | Jahmyr Gibbs | RB | QUESTIONABLE | BENCH | NO |
+| Giant Packer Fan | Bucky Irving | RB | QUESTIONABLE | BENCH | NO |
 | Nicole's Gnarly Team | Mike Evans | WR | QUESTIONABLE | FLEX | yes |
 | Nicole's Gnarly Team | Tucker Kraft | TE | OUT | TE | yes |
 | Nicole's Gnarly Team | CeeDee Lamb | WR | QUESTIONABLE | BENCH | NO |
@@ -116,49 +117,39 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 
 | D/ST | K | QB | RB | TE | WR | Total |
 | --- | --- | --- | --- | --- | --- | --- |
-| 15 | 42 | 106 | 194 | 190 | 328 | 875 |
+| 15 | 42 | 106 | 193 | 190 | 329 | 875 |
 
 This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Availability is never inferred from a player's absence from the rosters above.
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Wed Dec 16, 12:17 AM CST`: 0 injury change(s) (0 affecting Jason X), 10 newly available, 10 claimed, 0 moved between teams.
+Compared with the snapshot taken `Wed Dec 16, 6:14 AM CST`: 3 injury change(s) (1 affecting Jason X), 1 newly available, 1 claimed, 0 moved between teams.
+
+**Injury changes**
+
+| Name | From | To | Expected Return | Fantasy Team |
+| --- | --- | --- | --- | --- |
+| **Ollie Gordon II** | DOUBTFUL | QUESTIONABLE | Dec 20 | Jason X |
+| Bucky Irving | - | QUESTIONABLE | Dec 20 | Giant Packer Fan |
+| Kenny Gainwell | IR | - | - | Connor’s Team |
 
 **Newly available**
 
 | Name | Position | Pro Team | Dropped By |
 | --- | --- | --- | --- |
-| AJ Barner | TE | SEA | The Bye Week Boys |
-| Ameer Abdullah | RB | JAX | Jason X |
-| Audric Estime | RB | NO | The Bye Week Boys |
-| Chase McLaughlin | K | TB | Jason X |
-| Dominic Zvada | K | NYG | Burrow's Bunch |
-| Eagles D/ST | D/ST | PHI | Burrow's Bunch |
-| Mark Andrews | TE | BAL | 🔥Certified Dumpster Fire 🔥 |
-| Panthers D/ST | D/ST | CAR | Broken Hand Club |
-| Raiders D/ST | D/ST | LV | 🔥Certified Dumpster Fire 🔥 |
-| Sione Vaki | RB | DET | Jason X |
+| Harrison Wallace III | WR | ARI | Jason X |
 
 **Claimed**
 
 | Name | Position | Pro Team | Added By |
 | --- | --- | --- | --- |
-| **Emanuel Wilson** | RB | SEA | Jason X |
-| **Harrison Wallace III** | WR | ARI | Jason X |
-| **Jason Sanders** | K | NYJ | Jason X |
-| Bo Nix | QB | DEN | 🔥Certified Dumpster Fire 🔥 |
-| Chiefs D/ST | D/ST | KC | 🔥Certified Dumpster Fire 🔥 |
-| Jets D/ST | D/ST | NYJ | Broken Hand Club |
-| Jonathon Brooks | RB | CAR | The Bye Week Boys |
-| Mike Gesicki | TE | CIN | The Bye Week Boys |
-| Sean Tucker | RB | TB | Burrow's Bunch |
-| Spencer Shrader | K | IND | Burrow's Bunch |
+| **Raheim Sanders** | RB | CLE | Jason X |
 
 ## Jason X
 
 Record 8-6 · FAAB **$0** of $200 · waiver rank 9 · bench open **0** · IR open 1
 
-**This week:** vs 🔥Certified Dumpster Fire 🔥 — projected 141.12 to 117.88 (margin 23.24), win probability 0.61. Posture: **heavy favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
+**This week:** vs 🔥Certified Dumpster Fire 🔥 — projected 141.16 to 117.88 (margin 23.28), win probability 0.61. Posture: **heavy favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
 
 **FAAB plan** — $0 remaining, $0 reserve, **$0 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -175,8 +166,8 @@ No open bench spot: any add needs a drop.
 | --- | --- | --- | --- | --- | --- | --- |
 | QB | Cam Ward | QB | W9 | vs IND | 18.85 | - |
 | RB | Bhayshul Tuten | RB | W7 | @ HOU | 15.67 | - |
-| RB | Ollie Gordon II | RB | W6 | @ GB | 14.24 | DOUBTFUL (back Dec 20) |
-| WR | Jaxon Smith-Njigba | WR | W11 | @ PHI | 22.01 | - |
+| RB | Ollie Gordon II | RB | W6 | @ GB | 14.24 | QUESTIONABLE (back Dec 20) |
+| WR | Jaxon Smith-Njigba | WR | W11 | @ PHI | 22.05 | - |
 | WR | Christian Watson | WR | W11 | vs MIA | 17.25 | - |
 | TE | Brock Bowers | TE | W13 | vs DEN | 13.78 | - |
 | FLEX | Amon-Ra St. Brown | WR | W6 | @ MIN | 18.24 | - |
@@ -185,7 +176,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-78 players in this league's pool carry an NFL designation; 24 are on injured reserve (6 of them rostered). 1 affect Jason X.
+78 players in this league's pool carry an NFL designation; 23 are on injured reserve (5 of them rostered). 1 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -196,13 +187,13 @@ No open bench spot: any add needs a drop.
 | Davante Adams | Connor’s Team | 2026-12-20 |
 | Jeremiyah Love | The Bye Week Boys | 2026-12-20 |
 
-**In a fantasy IR slot without an NFL IR designation:** Isiah Pacheco (Auto Draft Champion).
+**In a fantasy IR slot without an NFL IR designation:** Isiah Pacheco (Auto Draft Champion), Kenny Gainwell (Connor’s Team).
 
 Jason X players with a designation:
 
 | Player | Slot | Designation | Expected return | Injury |
 | --- | --- | --- | --- | --- |
-| Ollie Gordon II | RB | DOUBTFUL | Dec 20 | Ankle |
+| Ollie Gordon II | RB | QUESTIONABLE | Dec 20 | Ankle |
 
 ## Recent form (last 3 completed games)
 
@@ -235,12 +226,13 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1404 total | 379 executed ownership changes | 740 lineup-only moves | 192 draft picks | 0 pending
+1406 total | 380 executed ownership changes | 741 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
 | When | Team | Type | Moves |
 | --- | --- | --- | --- |
+| 2026-12-16T13:39 | Jason X | FREEAGENT | ADD Raheim Sanders, DROP Harrison Wallace III |
 | 2026-12-16T12:04 | Jason X | FREEAGENT | ADD Emanuel Wilson, DROP Sione Vaki |
 | 2026-12-16T11:45 | Jason X | FREEAGENT | ADD Harrison Wallace III, DROP Chase McLaughlin |
 | 2026-12-16T08:06 | The Bye Week Boys | WAIVER | ADD Mike Gesicki, DROP AJ Barner |
@@ -252,7 +244,6 @@ Most recent ownership changes:
 | 2026-12-16T08:06 | 🔥Certified Dumpster Fire 🔥 | WAIVER | ADD Chiefs D/ST, DROP Raiders D/ST |
 | 2026-12-16T08:06 | 🔥Certified Dumpster Fire 🔥 | WAIVER | ADD Bo Nix, DROP Mark Andrews |
 | 2026-12-16T03:48 | The Bye Week Boys | ROSTER | DROP Mike Washington Jr. |
-| 2026-12-15T10:41 | From Puka with Love | ROSTER | DROP Cade Otton |
 
 ## League format
 

@@ -3,7 +3,7 @@
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 15,
-  "fetched_at": "2026-12-16T12:14:28.949294+00:00",
+  "fetched_at": "2026-12-16T18:12:15.555548+00:00",
   "complete": true,
   "team_count": 12,
   "positions": [
@@ -152,7 +152,7 @@
         "QB": 3,
         "RB": 10,
         "WR": 5,
-        "TE": 11,
+        "TE": 10,
         "K": 5,
         "D/ST": 2
       },
@@ -177,7 +177,7 @@
         "QB": 1,
         "RB": 4,
         "WR": 11,
-        "TE": 8,
+        "TE": 11,
         "K": 7,
         "D/ST": 8
       },
@@ -185,7 +185,8 @@
         "QB"
       ],
       "weakest": [
-        "WR"
+        "WR",
+        "TE"
       ]
     },
     {
@@ -288,7 +289,7 @@
         "QB": 5,
         "RB": 8,
         "WR": 3,
-        "TE": 9,
+        "TE": 8,
         "K": 9,
         "D/ST": 11
       },
@@ -311,7 +312,7 @@
         "QB": 12,
         "RB": 12,
         "WR": 4,
-        "TE": 10,
+        "TE": 9,
         "K": 3,
         "D/ST": 10
       },
@@ -321,7 +322,6 @@
       "weakest": [
         "QB",
         "RB",
-        "TE",
         "D/ST"
       ]
     }
@@ -660,8 +660,8 @@
         "team_id": 8,
         "team_name": "Giant Packer Fan",
         "is_jason_x": false,
-        "score": 230.2,
-        "depth_score": 42.4,
+        "score": 210.2,
+        "depth_score": 39.6,
         "players": [
           {
             "player_id": 4429795,
@@ -673,19 +673,20 @@
             "weight": 1.0
           },
           {
-            "player_id": 4596448,
-            "name": "Bucky Irving",
-            "position": "RB",
-            "pro_team": "TB",
-            "ros_projected_points": 85.0,
-            "weight": 1.0
-          },
-          {
             "player_id": 4569987,
             "name": "Jaylen Warren",
             "position": "RB",
             "pro_team": "PIT",
             "ros_projected_points": 67.7,
+            "weight": 1.0
+          },
+          {
+            "player_id": 4596448,
+            "name": "Bucky Irving",
+            "position": "RB",
+            "pro_team": "TB",
+            "ros_projected_points": 62.2,
+            "designation": "QUESTIONABLE",
             "weight": 0.5
           },
           {
@@ -838,7 +839,7 @@
             "name": "Zach Charbonnet",
             "position": "RB",
             "pro_team": "SEA",
-            "ros_projected_points": 75.5,
+            "ros_projected_points": 75.6,
             "weight": 1.0
           },
           {
@@ -1007,7 +1008,7 @@
             "position": "RB",
             "pro_team": "MIA",
             "ros_projected_points": 56.0,
-            "designation": "DOUBTFUL",
+            "designation": "QUESTIONABLE",
             "weight": 1.0
           },
           {
@@ -1144,7 +1145,6 @@
             "position": "RB",
             "pro_team": "TB",
             "ros_projected_points": 0.0,
-            "designation": "IR",
             "weight": 0.25
           }
         ]
@@ -1156,15 +1156,15 @@
         "team_id": 1,
         "team_name": "Jason X",
         "is_jason_x": true,
-        "score": 205.6,
-        "depth_score": 42.3,
+        "score": 205.0,
+        "depth_score": 41.6,
         "players": [
           {
             "player_id": 4430878,
             "name": "Jaxon Smith-Njigba",
             "position": "WR",
             "pro_team": "SEA",
-            "ros_projected_points": 86.5,
+            "ros_projected_points": 86.6,
             "weight": 1.0
           },
           {
@@ -1184,11 +1184,11 @@
             "weight": 0.5
           },
           {
-            "player_id": 4699354,
-            "name": "Harrison Wallace III",
+            "player_id": 4723820,
+            "name": "Omar Cooper Jr.",
             "position": "WR",
-            "pro_team": "ARI",
-            "ros_projected_points": 36.3,
+            "pro_team": "NYJ",
+            "ros_projected_points": 33.7,
             "weight": 0.25
           }
         ]
@@ -1198,8 +1198,8 @@
         "team_id": 5,
         "team_name": "Burrow's Bunch",
         "is_jason_x": false,
-        "score": 193.2,
-        "depth_score": 42.9,
+        "score": 193.3,
+        "depth_score": 43.0,
         "players": [
           {
             "player_id": 4362628,
@@ -1231,7 +1231,7 @@
             "name": "Luther Burden III",
             "position": "WR",
             "pro_team": "CHI",
-            "ros_projected_points": 50.6,
+            "ros_projected_points": 50.7,
             "weight": 0.25
           }
         ]
@@ -1241,8 +1241,8 @@
         "team_id": 9,
         "team_name": "Nicole's Gnarly Team",
         "is_jason_x": false,
-        "score": 184.5,
-        "depth_score": 37.7,
+        "score": 184.6,
+        "depth_score": 37.8,
         "players": [
           {
             "player_id": 4241389,
@@ -1267,7 +1267,7 @@
             "name": "Rome Odunze",
             "position": "WR",
             "pro_team": "CHI",
-            "ros_projected_points": 52.2,
+            "ros_projected_points": 52.4,
             "weight": 0.5
           },
           {
@@ -1539,7 +1539,7 @@
         "team_id": 6,
         "team_name": "From Puka with Love",
         "is_jason_x": false,
-        "score": 139.9,
+        "score": 140.0,
         "depth_score": 30.7,
         "players": [
           {
@@ -1572,7 +1572,7 @@
             "name": "Malachi Fields",
             "position": "WR",
             "pro_team": "NYG",
-            "ros_projected_points": 37.6,
+            "ros_projected_points": 37.7,
             "weight": 0.25
           }
         ]
@@ -1583,7 +1583,7 @@
         "team_name": "Kelli's Top-Notch Team",
         "is_jason_x": false,
         "score": 133.7,
-        "depth_score": 29.2,
+        "depth_score": 29.3,
         "players": [
           {
             "player_id": 4426388,
@@ -1824,33 +1824,6 @@
       },
       {
         "rank": 8,
-        "team_id": 10,
-        "team_name": "Kelli's Top-Notch Team",
-        "is_jason_x": false,
-        "score": 34.2,
-        "depth_score": 5.2,
-        "players": [
-          {
-            "player_id": 4723086,
-            "name": "Colston Loveland",
-            "position": "TE",
-            "pro_team": "CHI",
-            "ros_projected_points": 29.0,
-            "designation": "OUT",
-            "weight": 1.0
-          },
-          {
-            "player_id": 3117256,
-            "name": "Dalton Schultz",
-            "position": "TE",
-            "pro_team": "HOU",
-            "ros_projected_points": 26.1,
-            "weight": 0.2
-          }
-        ]
-      },
-      {
-        "rank": 9,
         "team_id": 9,
         "team_name": "Nicole's Gnarly Team",
         "is_jason_x": false,
@@ -1877,7 +1850,7 @@
         ]
       },
       {
-        "rank": 10,
+        "rank": 9,
         "team_id": 7,
         "team_name": "Connor\u2019s Team",
         "is_jason_x": false,
@@ -1895,7 +1868,7 @@
         ]
       },
       {
-        "rank": 11,
+        "rank": 10,
         "team_id": 11,
         "team_name": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
         "is_jason_x": false,
@@ -1909,6 +1882,33 @@
             "pro_team": "NE",
             "ros_projected_points": 30.6,
             "weight": 1.0
+          }
+        ]
+      },
+      {
+        "rank": 11,
+        "team_id": 10,
+        "team_name": "Kelli's Top-Notch Team",
+        "is_jason_x": false,
+        "score": 29.9,
+        "depth_score": 3.8,
+        "players": [
+          {
+            "player_id": 3117256,
+            "name": "Dalton Schultz",
+            "position": "TE",
+            "pro_team": "HOU",
+            "ros_projected_points": 26.1,
+            "weight": 1.0
+          },
+          {
+            "player_id": 4723086,
+            "name": "Colston Loveland",
+            "position": "TE",
+            "pro_team": "CHI",
+            "ros_projected_points": 19.1,
+            "designation": "OUT",
+            "weight": 0.2
           }
         ]
       },
@@ -2435,7 +2435,7 @@
         "position": "RB",
         "pro_team": "MIA",
         "ros_projected_points": 56.0,
-        "designation": "DOUBTFUL"
+        "designation": "QUESTIONABLE"
       },
       {
         "slot": "WR",
@@ -2443,7 +2443,7 @@
         "name": "Jaxon Smith-Njigba",
         "position": "WR",
         "pro_team": "SEA",
-        "ros_projected_points": 86.5
+        "ros_projected_points": 86.6
       },
       {
         "slot": "WR",
@@ -2486,13 +2486,6 @@
         "ros_projected_points": 44.8
       },
       {
-        "player_id": 4699354,
-        "name": "Harrison Wallace III",
-        "position": "WR",
-        "pro_team": "ARI",
-        "ros_projected_points": 36.3
-      },
-      {
         "player_id": 4723820,
         "name": "Omar Cooper Jr.",
         "position": "WR",
@@ -2512,6 +2505,13 @@
         "position": "RB",
         "pro_team": "MIA",
         "ros_projected_points": 16.8
+      },
+      {
+        "player_id": 4601080,
+        "name": "Raheim Sanders",
+        "position": "RB",
+        "pro_team": "CLE",
+        "ros_projected_points": 4.5
       }
     ],
     "partners": [
@@ -2545,8 +2545,8 @@
             "pro_team": "SF",
             "ros_projected_points": 87.0
           },
-          "jason_gain": 8.2,
-          "their_gain": 5.8,
+          "jason_gain": 8.3,
+          "their_gain": 5.7,
           "frees_jason_roster_spots": 1,
           "their_roster_spots_needed": 1,
           "their_bench_open": 0
@@ -2561,7 +2561,7 @@
                 "position": "RB",
                 "pro_team": "MIA",
                 "ros_projected_points": 56.0,
-                "designation": "DOUBTFUL"
+                "designation": "QUESTIONABLE"
               },
               {
                 "player_id": 4688380,
