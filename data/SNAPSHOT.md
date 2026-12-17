@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-17T00:26:25.071617+00:00` |
-| Fetched at (CT) | **Wed Dec 16, 6:26 PM CST** |
+| Fetched at (UTC) | `2026-12-17T06:18:18.893809+00:00` |
+| Fetched at (CT) | **Thu Dec 17, 12:18 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **15** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 194 |
 | Available players (FA + waivers) | 875 |
 | Players in lookup index | 1069 |
-| Fetch duration | 13.34s |
+| Fetch duration | 14.48s |
 | ESPN calls | 50 |
-| Workflow run | `49941235561` |
+| Workflow run | `49990758378` |
 
 ## Freshness and completeness gates
 
@@ -92,7 +92,7 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Jason X | Ollie Gordon II | RB | QUESTIONABLE | RB | yes |
 | The Bye Week Boys | Jeremiyah Love | RB | INJURY_RESERVE | RB | yes |
 | The Bye Week Boys | Trevor Lawrence | QB | QUESTIONABLE | BENCH | NO |
-| Auto Draft Champion | Quinshon Judkins | RB | QUESTIONABLE | BENCH | NO |
+| Auto Draft Champion | Quinshon Judkins | RB | QUESTIONABLE | FLEX | yes |
 | Auto Draft Champion | Michael Wilson | WR | INJURY_RESERVE | BENCH | NO |
 | Auto Draft Champion | Tyler Shough | QB | OUT | BENCH | NO |
 | Broken Hand Club | Josh Jacobs | RB | QUESTIONABLE | RB | yes |
@@ -115,9 +115,9 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Nicole's Gnarly Team | Tucker Kraft | TE | INJURY_RESERVE | TE | yes |
 | Nicole's Gnarly Team | Patrick Mahomes | QB | QUESTIONABLE | BENCH | NO |
 | Nicole's Gnarly Team | Kyle Pitts Sr. | TE | QUESTIONABLE | BENCH | NO |
-| Kelli's Top-Notch Team | Xavier Hutchinson | WR | QUESTIONABLE | WR | yes |
 | Kelli's Top-Notch Team | Colston Loveland | TE | OUT | BENCH | NO |
 | Kelli's Top-Notch Team | Chris Boswell | K | QUESTIONABLE | BENCH | NO |
+| Kelli's Top-Notch Team | Xavier Hutchinson | WR | QUESTIONABLE | BENCH | NO |
 | 🔥Certified Dumpster Fire 🔥 | Kyren Williams | RB | QUESTIONABLE | BENCH | NO |
 | Commanders of Chaos | Zay Flowers | WR | QUESTIONABLE | WR | yes |
 | Commanders of Chaos | Harold Fannin Jr. | TE | QUESTIONABLE | TE | yes |
@@ -134,36 +134,7 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Wed Dec 16, 12:12 PM CST`: 39 injury change(s) (2 affecting Jason X), 1 newly available, 1 claimed, 0 moved between teams.
-
-**Injury changes**
-
-| Name | From | To | Expected Return | Fantasy Team |
-| --- | --- | --- | --- | --- |
-| **Bhayshul Tuten** | - | QUESTIONABLE | Dec 20 | Jason X |
-| **Brock Bowers** | - | QUESTIONABLE | Dec 20 | Jason X |
-| Adonai Mitchell | - | QUESTIONABLE | Dec 20 | Giant Packer Fan |
-| Brian Robinson Jr. | - | IR-R | Dec 20 | - |
-| CJ Donaldson | IR | - | - | - |
-| CeeDee Lamb | QUESTIONABLE | - | - | Nicole's Gnarly Team |
-| Charlie Smyth | - | QUESTIONABLE | Dec 20 | - |
-| Chris Boswell | - | QUESTIONABLE | Dec 20 | Kelli's Top-Notch Team |
-| Chris Godwin Jr. | QUESTIONABLE | - | - | Connor’s Team |
-| Colson Yankoff | - | QUESTIONABLE | Dec 20 | - |
-| David Njoku | QUESTIONABLE | - | - | - |
-| DeAndre Carter | QUESTIONABLE | - | - | - |
-
-**Newly available**
-
-| Name | Position | Pro Team | Dropped By |
-| --- | --- | --- | --- |
-| Omar Cooper Jr. | WR | NYJ | Jason X |
-
-**Claimed**
-
-| Name | Position | Pro Team | Added By |
-| --- | --- | --- | --- |
-| **Harrison Wallace III** | WR | ARI | Jason X |
+Compared with the snapshot taken `Wed Dec 16, 6:26 PM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 ## Jason X
 
@@ -249,7 +220,7 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1408 total | 381 executed ownership changes | 742 lineup-only moves | 192 draft picks | 0 pending
+1412 total | 381 executed ownership changes | 746 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
