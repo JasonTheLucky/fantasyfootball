@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-18T00:27:07.962207+00:00` |
-| Fetched at (CT) | **Thu Dec 17, 6:27 PM CST** |
+| Fetched at (UTC) | `2026-12-18T06:17:26.720455+00:00` |
+| Fetched at (CT) | **Fri Dec 18, 12:17 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **15** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 194 |
 | Available players (FA + waivers) | 875 |
 | Players in lookup index | 1069 |
-| Fetch duration | 13.69s |
+| Fetch duration | 12.77s |
 | ESPN calls | 50 |
-| Workflow run | `50192344386` |
+| Workflow run | `50238727273` |
 
 ## Freshness and completeness gates
 
@@ -38,13 +38,13 @@
 | --- | --- | --- | --- | --- |
 | None | None | Burrow's Bunch | 0.0 | NO |
 | 🔥Certified Dumpster Fire 🔥 | 0.0 | Jason X | 0.0 | NO |
-| Kelli's Top-Notch Team | 0.0 | Auto Draft Champion | 0.0 | NO |
-| None | None | Giant Packer Fan | 0.0 | NO |
+| Kelli's Top-Notch Team | 26.58 | Auto Draft Champion | 32.2 | NO |
+| None | None | Giant Packer Fan | 8.0 | NO |
 | None | None | The Bye Week Boys | 0.0 | NO |
-| None | None | From Puka with Love | 0.0 | NO |
-| None | None | Commanders of Chaos | 0.0 | NO |
-| None | None | Broken Hand Club | 0.0 | NO |
-| None | None | Nicole's Gnarly Team | 0.0 | NO |
+| None | None | From Puka with Love | 13.8 | NO |
+| None | None | Commanders of Chaos | 8.6 | NO |
+| None | None | Broken Hand Club | 13.8 | NO |
+| None | None | Nicole's Gnarly Team | 17.6 | NO |
 | None | None | Connor’s Team | 0.0 | NO |
 
 ## Rosters
@@ -83,7 +83,7 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (33)
+## Injury designations (35)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
@@ -99,6 +99,7 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Broken Hand Club | Josh Jacobs | RB | QUESTIONABLE | RB | yes |
 | Broken Hand Club | Lamar Jackson | QB | INJURY_RESERVE | IR | NO |
 | Burrow's Bunch | Joe Burrow | QB | QUESTIONABLE | QB | yes |
+| From Puka with Love | Deebo Samuel Sr. | WR | QUESTIONABLE | WR | yes |
 | From Puka with Love | Tank Dell | WR | QUESTIONABLE | BENCH | NO |
 | Connor’s Team | A.J. Brown | WR | INJURY_RESERVE | BENCH | NO |
 | Connor’s Team | Davante Adams | WR | INJURY_RESERVE | BENCH | NO |
@@ -110,6 +111,7 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Giant Packer Fan | Denzel Boston | WR | QUESTIONABLE | WR | yes |
 | Giant Packer Fan | Bucky Irving | RB | QUESTIONABLE | BENCH | NO |
 | Giant Packer Fan | T.J. Hockenson | TE | QUESTIONABLE | BENCH | NO |
+| Nicole's Gnarly Team | Mike Evans | WR | QUESTIONABLE | FLEX | yes |
 | Nicole's Gnarly Team | Tucker Kraft | TE | INJURY_RESERVE | TE | yes |
 | Nicole's Gnarly Team | Kyle Pitts Sr. | TE | QUESTIONABLE | BENCH | NO |
 | Kelli's Top-Notch Team | Colston Loveland | TE | OUT | BENCH | NO |
@@ -131,24 +133,15 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Thu Dec 17, 12:11 PM CST`: 34 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Thu Dec 17, 6:27 PM CST`: 3 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| Adonai Mitchell | QUESTIONABLE | - | - | Giant Packer Fan |
-| Alvin Kamara | - | QUESTIONABLE | Dec 20 | - |
-| Ashton Dulin | QUESTIONABLE | - | - | - |
-| Brandin Cooks | - | INACTIVE | Dec 27 | - |
-| Caleb Douglas | QUESTIONABLE | - | - | - |
-| Connor Heyward | - | QUESTIONABLE | Dec 20 | - |
-| Dallas Goedert | QUESTIONABLE | OUT | Dec 24 | Commanders of Chaos |
-| Darius Cooper | QUESTIONABLE | OUT | Dec 24 | - |
-| Darren Waller | QUESTIONABLE | DOUBTFUL | Dec 20 | - |
-| DeAndre Carter | - | QUESTIONABLE | Dec 20 | - |
-| DeMario Douglas | - | QUESTIONABLE | Dec 21 | - |
-| Deebo Samuel Sr. | QUESTIONABLE | - | - | From Puka with Love |
+| De'Zhaun Stribling | IR | - | - | - |
+| Deebo Samuel Sr. | - | QUESTIONABLE | Dec 27 | From Puka with Love |
+| Mike Evans | - | QUESTIONABLE | Dec 27 | Nicole's Gnarly Team |
 
 ## Jason X
 
@@ -181,7 +174,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-91 players in this league's pool carry an NFL designation; 24 are on injured reserve (6 of them rostered). 3 affect Jason X.
+92 players in this league's pool carry an NFL designation; 23 are on injured reserve (6 of them rostered). 3 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
