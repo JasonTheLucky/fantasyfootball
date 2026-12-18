@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-18T12:15:02.495504+00:00` |
-| Fetched at (CT) | **Fri Dec 18, 6:15 AM CST** |
+| Fetched at (UTC) | `2026-12-18T18:13:40.358771+00:00` |
+| Fetched at (CT) | **Fri Dec 18, 12:13 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **15** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 194 |
 | Available players (FA + waivers) | 875 |
 | Players in lookup index | 1069 |
-| Fetch duration | 15.18s |
+| Fetch duration | 13.09s |
 | ESPN calls | 50 |
-| Workflow run | `50293084578` |
+| Workflow run | `50357923215` |
 
 ## Freshness and completeness gates
 
@@ -83,7 +83,7 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (35)
+## Injury designations (34)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
@@ -91,14 +91,13 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Jason X | Bhayshul Tuten | RB | QUESTIONABLE | RB | yes |
 | Jason X | Ollie Gordon II | RB | QUESTIONABLE | RB | yes |
 | The Bye Week Boys | Jeremiyah Love | RB | INJURY_RESERVE | RB | yes |
-| The Bye Week Boys | Trevor Lawrence | QB | QUESTIONABLE | BENCH | NO |
+| The Bye Week Boys | Trevor Lawrence | QB | OUT | BENCH | NO |
 | Auto Draft Champion | Quinshon Judkins | RB | QUESTIONABLE | FLEX | yes |
 | Auto Draft Champion | Michael Wilson | WR | INJURY_RESERVE | BENCH | NO |
 | Auto Draft Champion | Tyler Shough | QB | OUT | BENCH | NO |
 | Auto Draft Champion | Isiah Pacheco | RB | QUESTIONABLE | IR | NO |
 | Broken Hand Club | Josh Jacobs | RB | QUESTIONABLE | RB | yes |
 | Broken Hand Club | Lamar Jackson | QB | INJURY_RESERVE | IR | NO |
-| Burrow's Bunch | Joe Burrow | QB | QUESTIONABLE | QB | yes |
 | From Puka with Love | Deebo Samuel Sr. | WR | QUESTIONABLE | WR | yes |
 | From Puka with Love | Tank Dell | WR | QUESTIONABLE | BENCH | NO |
 | Connor’s Team | A.J. Brown | WR | INJURY_RESERVE | BENCH | NO |
@@ -109,7 +108,7 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Connor’s Team | Kenny Gainwell | RB | INJURY_RESERVE | IR | NO |
 | Giant Packer Fan | Jahmyr Gibbs | RB | QUESTIONABLE | RB | yes |
 | Giant Packer Fan | Denzel Boston | WR | QUESTIONABLE | WR | yes |
-| Giant Packer Fan | Bucky Irving | RB | QUESTIONABLE | BENCH | NO |
+| Giant Packer Fan | Bucky Irving | RB | OUT | BENCH | NO |
 | Giant Packer Fan | T.J. Hockenson | TE | QUESTIONABLE | BENCH | NO |
 | Nicole's Gnarly Team | Mike Evans | WR | QUESTIONABLE | FLEX | yes |
 | Nicole's Gnarly Team | Tucker Kraft | TE | INJURY_RESERVE | TE | yes |
@@ -133,7 +132,18 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Fri Dec 18, 12:17 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Fri Dec 18, 6:15 AM CST`: 6 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+
+**Injury changes**
+
+| Name | From | To | Expected Return | Fantasy Team |
+| --- | --- | --- | --- | --- |
+| Bucky Irving | QUESTIONABLE | OUT | Dec 27 | Giant Packer Fan |
+| Drew Ogletree | QUESTIONABLE | OUT | Dec 26 | - |
+| Feleipe Franks | QUESTIONABLE | OUT | Dec 27 | - |
+| Joe Burrow | QUESTIONABLE | - | - | Burrow's Bunch |
+| Trevor Lawrence | QUESTIONABLE | OUT | Dec 27 | The Bye Week Boys |
+| Will Mallory | QUESTIONABLE | OUT | Dec 26 | - |
 
 ## Jason X
 
@@ -157,7 +167,7 @@ No open bench spot: any add needs a drop.
 | QB | Cam Ward | QB | W9 | vs IND | 18.85 | - |
 | RB | Bhayshul Tuten | RB | W7 | @ HOU | 15.67 | QUESTIONABLE (back Dec 20) |
 | RB | Ollie Gordon II | RB | W6 | @ GB | 14.24 | QUESTIONABLE (back Dec 20) |
-| WR | Jaxon Smith-Njigba | WR | W11 | @ PHI | 22.05 | - |
+| WR | Jaxon Smith-Njigba | WR | W11 | @ PHI | 22.04 | - |
 | WR | Christian Watson | WR | W11 | vs MIA | 17.25 | - |
 | TE | Brock Bowers | TE | W13 | vs DEN | 13.78 | QUESTIONABLE (back Dec 20) |
 | FLEX | Amon-Ra St. Brown | WR | W6 | @ MIN | 18.22 | - |
@@ -166,7 +176,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-92 players in this league's pool carry an NFL designation; 23 are on injured reserve (6 of them rostered). 3 affect Jason X.
+91 players in this league's pool carry an NFL designation; 23 are on injured reserve (6 of them rostered). 3 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
