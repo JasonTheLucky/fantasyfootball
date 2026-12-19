@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-19T00:26:26.164699+00:00` |
-| Fetched at (CT) | **Fri Dec 18, 6:26 PM CST** |
+| Fetched at (UTC) | `2026-12-19T06:15:53.434952+00:00` |
+| Fetched at (CT) | **Sat Dec 19, 12:15 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **15** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 195 |
 | Available players (FA + waivers) | 874 |
 | Players in lookup index | 1069 |
-| Fetch duration | 13.54s |
+| Fetch duration | 17.53s |
 | ESPN calls | 50 |
-| Workflow run | `50417936733` |
+| Workflow run | `50453263110` |
 
 ## Freshness and completeness gates
 
@@ -123,37 +123,7 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Fri Dec 18, 12:13 PM CST`: 31 injury change(s) (2 affecting Jason X), 1 newly available, 2 claimed, 0 moved between teams.
-
-**Injury changes**
-
-| Name | From | To | Expected Return | Fantasy Team |
-| --- | --- | --- | --- | --- |
-| **Bhayshul Tuten** | QUESTIONABLE | - | - | Jason X |
-| **Brock Bowers** | QUESTIONABLE | - | - | Jason X |
-| Alvin Kamara | QUESTIONABLE | - | - | - |
-| Bam Knight | QUESTIONABLE | - | - | - |
-| Beaux Collins | QUESTIONABLE | - | - | - |
-| Charlie Smyth | QUESTIONABLE | - | - | - |
-| Colson Yankoff | QUESTIONABLE | - | - | - |
-| Connor Heyward | QUESTIONABLE | - | - | - |
-| Darnell Mooney | QUESTIONABLE | OUT | Dec 28 | - |
-| De'Zhaun Stribling | - | IR | Dec 27 | - |
-| Devontez Walker | QUESTIONABLE | OUT | Dec 27 | - |
-| Greg Dulcich | QUESTIONABLE | - | - | - |
-
-**Newly available**
-
-| Name | Position | Pro Team | Dropped By |
-| --- | --- | --- | --- |
-| Kaytron Allen | RB | MIA | The Bye Week Boys |
-
-**Claimed**
-
-| Name | Position | Pro Team | Added By |
-| --- | --- | --- | --- |
-| Cade Otton | TE | TB | The Bye Week Boys |
-| Josh Williams | RB | TB | The Bye Week Boys |
+Compared with the snapshot taken `Fri Dec 18, 6:26 PM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 ## Jason X
 
