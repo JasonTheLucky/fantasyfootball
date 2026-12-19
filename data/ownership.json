@@ -1,14 +1,14 @@
 {
   "explanation": "Ownership is resolved positively. rostered_players covers every player on all league rosters (starters, bench, IR). available_players is ESPN's own FREEAGENT/WAIVERS pool, not an inference from roster absence. A player absent from both lists is unknown to this snapshot and must not be treated as available.",
   "counts": {
-    "rostered": 194,
-    "available": 875,
+    "rostered": 195,
+    "available": 874,
     "available_by_position": {
       "D/ST": 15,
       "K": 42,
       "QB": 106,
       "RB": 193,
-      "TE": 190,
+      "TE": 189,
       "WR": 329
     },
     "conflicts": 0
@@ -87,6 +87,7 @@
     4241478,
     4241985,
     4242335,
+    4243331,
     4248528,
     4249087,
     4258173,
@@ -152,6 +153,7 @@
     4567048,
     4567104,
     4567750,
+    4568024,
     4568490,
     4569173,
     4569559,
@@ -172,7 +174,6 @@
     4682648,
     4682745,
     4683062,
-    4685246,
     4685247,
     4685278,
     4685382,
@@ -570,7 +571,6 @@
     4243315,
     4243319,
     4243322,
-    4243331,
     4243371,
     4243389,
     4243537,
@@ -869,7 +869,6 @@
     4567216,
     4567506,
     4567747,
-    4568024,
     4568263,
     4569156,
     4569371,
@@ -938,6 +937,7 @@
     4685110,
     4685116,
     4685201,
+    4685246,
     4685261,
     4685279,
     4685307,
@@ -1108,7 +1108,7 @@
       "owner_team_name": "Jason X",
       "lineup_slot": "TE",
       "status": "ROSTERED",
-      "injury_status": "QUESTIONABLE"
+      "injury_status": "ACTIVE"
     },
     "4882093": {
       "player_id": 4882093,
@@ -1119,7 +1119,7 @@
       "owner_team_name": "Jason X",
       "lineup_slot": "RB",
       "status": "ROSTERED",
-      "injury_status": "QUESTIONABLE"
+      "injury_status": "ACTIVE"
     },
     "4248528": {
       "player_id": 4248528,
@@ -1352,27 +1352,16 @@
       "status": "ROSTERED",
       "injury_status": "ACTIVE"
     },
-    "3116164": {
-      "player_id": 3116164,
-      "name": "Mike Gesicki",
+    "4243331": {
+      "player_id": 4243331,
+      "name": "Cade Otton",
       "position": "TE",
-      "pro_team": "CIN",
+      "pro_team": "TB",
       "owner_team_id": 2,
       "owner_team_name": "The Bye Week Boys",
       "lineup_slot": "TE",
       "status": "ROSTERED",
       "injury_status": "ACTIVE"
-    },
-    "4360310": {
-      "player_id": 4360310,
-      "name": "Trevor Lawrence",
-      "position": "QB",
-      "pro_team": "JAX",
-      "owner_team_id": 2,
-      "owner_team_name": "The Bye Week Boys",
-      "lineup_slot": "BENCH",
-      "status": "ROSTERED",
-      "injury_status": "OUT"
     },
     "4695883": {
       "player_id": 4695883,
@@ -1418,17 +1407,6 @@
       "status": "ROSTERED",
       "injury_status": "ACTIVE"
     },
-    "4685246": {
-      "player_id": 4685246,
-      "name": "Kaytron Allen",
-      "position": "RB",
-      "pro_team": "MIA",
-      "owner_team_id": 2,
-      "owner_team_name": "The Bye Week Boys",
-      "lineup_slot": "BENCH",
-      "status": "ROSTERED",
-      "injury_status": "ACTIVE"
-    },
     "4678008": {
       "player_id": 4678008,
       "name": "Jonathon Brooks",
@@ -1439,6 +1417,39 @@
       "lineup_slot": "BENCH",
       "status": "ROSTERED",
       "injury_status": "ACTIVE"
+    },
+    "3116164": {
+      "player_id": 3116164,
+      "name": "Mike Gesicki",
+      "position": "TE",
+      "pro_team": "CIN",
+      "owner_team_id": 2,
+      "owner_team_name": "The Bye Week Boys",
+      "lineup_slot": "BENCH",
+      "status": "ROSTERED",
+      "injury_status": "ACTIVE"
+    },
+    "4568024": {
+      "player_id": 4568024,
+      "name": "Josh Williams",
+      "position": "RB",
+      "pro_team": "TB",
+      "owner_team_id": 2,
+      "owner_team_name": "The Bye Week Boys",
+      "lineup_slot": "BENCH",
+      "status": "ROSTERED",
+      "injury_status": "ACTIVE"
+    },
+    "4360310": {
+      "player_id": 4360310,
+      "name": "Trevor Lawrence",
+      "position": "QB",
+      "pro_team": "JAX",
+      "owner_team_id": 2,
+      "owner_team_name": "The Bye Week Boys",
+      "lineup_slot": "IR",
+      "status": "ROSTERED",
+      "injury_status": "OUT"
     },
     "3117251": {
       "player_id": 3117251,
@@ -1482,7 +1493,7 @@
       "owner_team_name": "Auto Draft Champion",
       "lineup_slot": "FLEX",
       "status": "ROSTERED",
-      "injury_status": "QUESTIONABLE"
+      "injury_status": "OUT"
     },
     "4430027": {
       "player_id": 4430027,
@@ -1625,7 +1636,7 @@
       "owner_team_name": "Auto Draft Champion",
       "lineup_slot": "IR",
       "status": "ROSTERED",
-      "injury_status": "QUESTIONABLE"
+      "injury_status": "OUT"
     },
     "3040151": {
       "player_id": 3040151,
@@ -1647,7 +1658,7 @@
       "owner_team_name": "Broken Hand Club",
       "lineup_slot": "RB",
       "status": "ROSTERED",
-      "injury_status": "QUESTIONABLE"
+      "injury_status": "ACTIVE"
     },
     "4685247": {
       "player_id": 4685247,
@@ -2109,7 +2120,7 @@
       "owner_team_name": "From Puka with Love",
       "lineup_slot": "BENCH",
       "status": "ROSTERED",
-      "injury_status": "QUESTIONABLE"
+      "injury_status": "ACTIVE"
     },
     "4429059": {
       "player_id": 4429059,
@@ -2351,7 +2362,7 @@
       "owner_team_name": "Giant Packer Fan",
       "lineup_slot": "RB",
       "status": "ROSTERED",
-      "injury_status": "QUESTIONABLE"
+      "injury_status": "ACTIVE"
     },
     "3918298": {
       "player_id": 3918298,
@@ -2681,7 +2692,7 @@
       "owner_team_name": "Nicole's Gnarly Team",
       "lineup_slot": "BENCH",
       "status": "ROSTERED",
-      "injury_status": "QUESTIONABLE"
+      "injury_status": "ACTIVE"
     },
     "-16022": {
       "player_id": -16022,
@@ -2857,7 +2868,7 @@
       "owner_team_name": "Kelli's Top-Notch Team",
       "lineup_slot": "BENCH",
       "status": "ROSTERED",
-      "injury_status": "QUESTIONABLE"
+      "injury_status": "ACTIVE"
     },
     "4433970": {
       "player_id": 4433970,
@@ -3055,7 +3066,7 @@
       "owner_team_name": "Commanders of Chaos",
       "lineup_slot": "WR",
       "status": "ROSTERED",
-      "injury_status": "QUESTIONABLE"
+      "injury_status": "ACTIVE"
     },
     "5083076": {
       "player_id": 5083076,
@@ -3066,7 +3077,7 @@
       "owner_team_name": "Commanders of Chaos",
       "lineup_slot": "TE",
       "status": "ROSTERED",
-      "injury_status": "QUESTIONABLE"
+      "injury_status": "ACTIVE"
     },
     "4685382": {
       "player_id": 4685382,
@@ -3231,7 +3242,7 @@
       "pro_team": "LAR",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 62.25,
+      "percent_owned": 62.18,
       "injury_status": "INJURY_RESERVE"
     },
     "4360635": {
@@ -3241,7 +3252,7 @@
       "pro_team": "WSH",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 59.19,
+      "percent_owned": 59.1,
       "injury_status": "ACTIVE"
     },
     "4038815": {
@@ -3251,7 +3262,7 @@
       "pro_team": "PIT",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 55.47,
+      "percent_owned": 55.43,
       "injury_status": "ACTIVE"
     },
     "4576297": {
@@ -3261,7 +3272,7 @@
       "pro_team": "SEA",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 54.9,
+      "percent_owned": 54.7,
       "injury_status": "ACTIVE"
     },
     "2473037": {
@@ -3271,7 +3282,7 @@
       "pro_team": "SEA",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 53.14,
+      "percent_owned": 53.11,
       "injury_status": "ACTIVE"
     },
     "-16002": {
@@ -3281,7 +3292,7 @@
       "pro_team": "BUF",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 52.4,
+      "percent_owned": 52.25,
       "injury_status": null
     },
     "3128429": {
@@ -3291,7 +3302,7 @@
       "pro_team": "DEN",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 52.23,
+      "percent_owned": 52.2,
       "injury_status": "ACTIVE"
     },
     "4035538": {
@@ -3301,7 +3312,7 @@
       "pro_team": "HOU",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 52.23,
+      "percent_owned": 52.09,
       "injury_status": "INJURY_RESERVE"
     },
     "-16009": {
@@ -3311,18 +3322,8 @@
       "pro_team": "GB",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 48.97,
+      "percent_owned": 49.22,
       "injury_status": null
-    },
-    "4243331": {
-      "player_id": 4243331,
-      "name": "Cade Otton",
-      "position": "TE",
-      "pro_team": "TB",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 48.7,
-      "injury_status": "ACTIVE"
     },
     "3116365": {
       "player_id": 3116365,
@@ -3331,7 +3332,7 @@
       "pro_team": "BAL",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 44.42,
+      "percent_owned": 44.37,
       "injury_status": "ACTIVE"
     },
     "4870795": {
@@ -3341,7 +3342,7 @@
       "pro_team": "PHI",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 41.33,
+      "percent_owned": 41.28,
       "injury_status": "ACTIVE"
     },
     "4361411": {
@@ -3351,7 +3352,7 @@
       "pro_team": "PIT",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 41.06,
+      "percent_owned": 41.07,
       "injury_status": "ACTIVE"
     },
     "4869645": {
@@ -3361,7 +3362,7 @@
       "pro_team": "MIA",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 40.24,
+      "percent_owned": 40.3,
       "injury_status": "ACTIVE"
     },
     "4432710": {
@@ -3371,7 +3372,7 @@
       "pro_team": "NE",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 39.18,
+      "percent_owned": 39.17,
       "injury_status": "INJURY_RESERVE"
     },
     "3052587": {
@@ -3381,7 +3382,7 @@
       "pro_team": "TB",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 37.72,
+      "percent_owned": 38.14,
       "injury_status": "ACTIVE"
     },
     "4685512": {
@@ -3391,7 +3392,7 @@
       "pro_team": "SEA",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 37.59,
+      "percent_owned": 37.51,
       "injury_status": "INJURY_RESERVE"
     },
     "4428718": {
@@ -3401,7 +3402,7 @@
       "pro_team": "LV",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 37.43,
+      "percent_owned": 37.4,
       "injury_status": "ACTIVE"
     },
     "3054850": {
@@ -3411,8 +3412,8 @@
       "pro_team": "NO",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 36.89,
-      "injury_status": "QUESTIONABLE"
+      "percent_owned": 36.8,
+      "injury_status": "ACTIVE"
     },
     "-16021": {
       "player_id": -16021,
@@ -3421,7 +3422,7 @@
       "pro_team": "PHI",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 36.42,
+      "percent_owned": 36.3,
       "injury_status": null
     },
     "4427095": {
@@ -3431,7 +3432,7 @@
       "pro_team": "NE",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 35.92,
+      "percent_owned": 35.84,
       "injury_status": "QUESTIONABLE"
     },
     "4038941": {
@@ -3451,7 +3452,7 @@
       "pro_team": "CIN",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 31.56,
+      "percent_owned": 31.54,
       "injury_status": null
     },
     "4362619": {
@@ -3461,7 +3462,7 @@
       "pro_team": "JAX",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 31.34,
+      "percent_owned": 31.13,
       "injury_status": "ACTIVE"
     },
     "4432773": {
@@ -3471,7 +3472,7 @@
       "pro_team": "JAX",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 30.57,
+      "percent_owned": 30.54,
       "injury_status": "ACTIVE"
     },
     "3055899": {
@@ -3481,17 +3482,7 @@
       "pro_team": "KC",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 30.48,
-      "injury_status": "ACTIVE"
-    },
-    "5082424": {
-      "player_id": 5082424,
-      "name": "Dominic Zvada",
-      "position": "K",
-      "pro_team": "NYG",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 30.47,
+      "percent_owned": 30.43,
       "injury_status": "ACTIVE"
     },
     "4034949": {
@@ -3504,6 +3495,16 @@
       "percent_owned": 30.26,
       "injury_status": "ACTIVE"
     },
+    "5082424": {
+      "player_id": 5082424,
+      "name": "Dominic Zvada",
+      "position": "K",
+      "pro_team": "NYG",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 30.07,
+      "injury_status": "ACTIVE"
+    },
     "4569587": {
       "player_id": 4569587,
       "name": "Wan'Dale Robinson",
@@ -3511,7 +3512,7 @@
       "pro_team": "TEN",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 29.31,
+      "percent_owned": 29.28,
       "injury_status": "INJURY_RESERVE"
     },
     "4035687": {
@@ -3521,17 +3522,7 @@
       "pro_team": "PIT",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 29.23,
-      "injury_status": "ACTIVE"
-    },
-    "4360698": {
-      "player_id": 4360698,
-      "name": "Joe Milton III",
-      "position": "QB",
-      "pro_team": "PHI",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 28.99,
+      "percent_owned": 29.2,
       "injury_status": "ACTIVE"
     },
     "3150744": {
@@ -3541,7 +3532,17 @@
       "pro_team": "TB",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 28.96,
+      "percent_owned": 28.91,
+      "injury_status": "ACTIVE"
+    },
+    "4360698": {
+      "player_id": 4360698,
+      "name": "Joe Milton III",
+      "position": "QB",
+      "pro_team": "PHI",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 28.7,
       "injury_status": "ACTIVE"
     },
     "-16017": {
@@ -3551,7 +3552,7 @@
       "pro_team": "NE",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 26.86,
+      "percent_owned": 26.85,
       "injury_status": null
     },
     "3121422": {
@@ -3561,18 +3562,8 @@
       "pro_team": "WSH",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 26.36,
+      "percent_owned": 26.35,
       "injury_status": "INJURY_RESERVE"
-    },
-    "4912274": {
-      "player_id": 4912274,
-      "name": "Sione Vaki",
-      "position": "RB",
-      "pro_team": "DET",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 26.1,
-      "injury_status": "QUESTIONABLE"
     },
     "4242355": {
       "player_id": 4242355,
@@ -3581,7 +3572,7 @@
       "pro_team": "DAL",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 25.86,
+      "percent_owned": 25.85,
       "injury_status": "QUESTIONABLE"
     },
     "4710855": {
@@ -3591,8 +3582,18 @@
       "pro_team": "LAR",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 25.5,
+      "percent_owned": 25.65,
       "injury_status": "ACTIVE"
+    },
+    "4912274": {
+      "player_id": 4912274,
+      "name": "Sione Vaki",
+      "position": "RB",
+      "pro_team": "DET",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 25.57,
+      "injury_status": "OUT"
     },
     "4685261": {
       "player_id": 4685261,
@@ -3601,7 +3602,7 @@
       "pro_team": "PIT",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 24.95,
+      "percent_owned": 24.9,
       "injury_status": "ACTIVE"
     },
     "4429160": {
@@ -3611,7 +3612,7 @@
       "pro_team": "MIA",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 24.9,
+      "percent_owned": 24.89,
       "injury_status": "INJURY_RESERVE"
     },
     "3929645": {
@@ -3641,7 +3642,7 @@
       "pro_team": "PHI",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 23.38,
+      "percent_owned": 23.37,
       "injury_status": "INJURY_RESERVE"
     },
     "4723820": {
@@ -3651,7 +3652,7 @@
       "pro_team": "NYJ",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 23.07,
+      "percent_owned": 23.03,
       "injury_status": "ACTIVE"
     },
     "4879194": {
@@ -3661,7 +3662,7 @@
       "pro_team": "JAX",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 23.02,
+      "percent_owned": 22.86,
       "injury_status": "ACTIVE"
     },
     "5081432": {
@@ -3671,7 +3672,7 @@
       "pro_team": "WSH",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 21.89,
+      "percent_owned": 22.01,
       "injury_status": "QUESTIONABLE"
     },
     "4429023": {
@@ -3681,7 +3682,7 @@
       "pro_team": "GB",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 19.91,
+      "percent_owned": 19.89,
       "injury_status": "ACTIVE"
     },
     "4429086": {
@@ -3691,7 +3692,7 @@
       "pro_team": "LV",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 19.86,
+      "percent_owned": 19.83,
       "injury_status": "ACTIVE"
     },
     "2576925": {
@@ -3701,7 +3702,7 @@
       "pro_team": "CAR",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 19.5,
+      "percent_owned": 19.36,
       "injury_status": "DOUBTFUL"
     },
     "4689114": {
@@ -3721,7 +3722,7 @@
       "pro_team": "TB",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 16.94,
+      "percent_owned": 17.08,
       "injury_status": "ACTIVE"
     },
     "4710714": {
@@ -3734,6 +3735,16 @@
       "percent_owned": 16.6,
       "injury_status": "INJURY_RESERVE"
     },
+    "4372780": {
+      "player_id": 4372780,
+      "name": "Tommy Tremble",
+      "position": "TE",
+      "pro_team": "CAR",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 16.38,
+      "injury_status": "ACTIVE"
+    },
     "-16029": {
       "player_id": -16029,
       "name": "Panthers D/ST",
@@ -3741,7 +3752,7 @@
       "pro_team": "CAR",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 16.45,
+      "percent_owned": 16.31,
       "injury_status": null
     },
     "15864": {
@@ -3751,7 +3762,7 @@
       "pro_team": "NYJ",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 15.54,
+      "percent_owned": 15.72,
       "injury_status": "ACTIVE"
     },
     "4362249": {
@@ -3771,17 +3782,7 @@
       "pro_team": "SEA",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 15.38,
-      "injury_status": "ACTIVE"
-    },
-    "4372780": {
-      "player_id": 4372780,
-      "name": "Tommy Tremble",
-      "position": "TE",
-      "pro_team": "CAR",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 15.16,
+      "percent_owned": 15.37,
       "injury_status": "ACTIVE"
     },
     "4574716": {
@@ -3791,7 +3792,7 @@
       "pro_team": "FA",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 14.6,
+      "percent_owned": 14.59,
       "injury_status": "ACTIVE"
     },
     "-16019": {
@@ -3811,7 +3812,7 @@
       "pro_team": "BAL",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 14.2,
+      "percent_owned": 14.19,
       "injury_status": "INJURY_RESERVE"
     },
     "4428557": {
@@ -3821,18 +3822,8 @@
       "pro_team": "TEN",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 13.77,
+      "percent_owned": 13.76,
       "injury_status": "INJURY_RESERVE"
-    },
-    "4569682": {
-      "player_id": 4569682,
-      "name": "Audric Estime",
-      "position": "RB",
-      "pro_team": "NO",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 13.31,
-      "injury_status": "ACTIVE"
     },
     "2573401": {
       "player_id": 2573401,
@@ -3841,7 +3832,17 @@
       "pro_team": "LAR",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 13.31,
+      "percent_owned": 13.37,
+      "injury_status": "ACTIVE"
+    },
+    "4569682": {
+      "player_id": 4569682,
+      "name": "Audric Estime",
+      "position": "RB",
+      "pro_team": "NO",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 13.25,
       "injury_status": "ACTIVE"
     },
     "2985659": {
@@ -3851,7 +3852,7 @@
       "pro_team": "DEN",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 13.11,
+      "percent_owned": 13.12,
       "injury_status": "ACTIVE"
     },
     "2977187": {
@@ -3861,7 +3862,7 @@
       "pro_team": "SEA",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 12.75,
+      "percent_owned": 12.73,
       "injury_status": "ACTIVE"
     },
     "4686658": {
@@ -3871,7 +3872,7 @@
       "pro_team": "LV",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 12.55,
+      "percent_owned": 12.53,
       "injury_status": "ACTIVE"
     },
     "5083315": {
@@ -3891,7 +3892,7 @@
       "pro_team": "ATL",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 12.12,
+      "percent_owned": 12.11,
       "injury_status": "INJURY_RESERVE"
     },
     "-16024": {
@@ -3911,7 +3912,7 @@
       "pro_team": "MIA",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 11.39,
+      "percent_owned": 11.37,
       "injury_status": "INJURY_RESERVE"
     },
     "4596334": {
@@ -3931,7 +3932,7 @@
       "pro_team": "LV",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 10.94,
+      "percent_owned": 10.81,
       "injury_status": null
     },
     "4258620": {
@@ -3951,7 +3952,7 @@
       "pro_team": "GB",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 10.26,
+      "percent_owned": 10.41,
       "injury_status": "ACTIVE"
     },
     "4635008": {
@@ -3961,7 +3962,7 @@
       "pro_team": "BUF",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 10.07,
+      "percent_owned": 10.06,
       "injury_status": "ACTIVE"
     },
     "2578570": {
@@ -3971,7 +3972,7 @@
       "pro_team": "BAL",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 8.83,
+      "percent_owned": 8.82,
       "injury_status": "ACTIVE"
     },
     "3122840": {
@@ -3981,7 +3982,7 @@
       "pro_team": "CLE",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 8.65,
+      "percent_owned": 8.62,
       "injury_status": "INJURY_RESERVE"
     },
     "4431431": {
@@ -3991,7 +3992,7 @@
       "pro_team": "NE",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 8.17,
+      "percent_owned": 8.15,
       "injury_status": "ACTIVE"
     },
     "8439": {
@@ -4001,7 +4002,7 @@
       "pro_team": "FA",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 7.91,
+      "percent_owned": 7.88,
       "injury_status": "ACTIVE"
     },
     "4428850": {
@@ -4011,7 +4012,7 @@
       "pro_team": "PHI",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 7.69,
+      "percent_owned": 7.68,
       "injury_status": "INJURY_RESERVE"
     },
     "4363538": {
@@ -4022,16 +4023,6 @@
       "status": "FREEAGENT",
       "waiver_process_date": null,
       "percent_owned": 7.47,
-      "injury_status": "ACTIVE"
-    },
-    "4568024": {
-      "player_id": 4568024,
-      "name": "Josh Williams",
-      "position": "RB",
-      "pro_team": "TB",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 7.4,
       "injury_status": "ACTIVE"
     },
     "4242557": {
@@ -4051,7 +4042,7 @@
       "pro_team": "JAX",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 6.97,
+      "percent_owned": 6.92,
       "injury_status": "ACTIVE"
     },
     "-16006": {
@@ -4061,7 +4052,7 @@
       "pro_team": "DAL",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 6.65,
+      "percent_owned": 6.64,
       "injury_status": null
     },
     "3917792": {
@@ -4071,7 +4062,7 @@
       "pro_team": "ATL",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 6.59,
+      "percent_owned": 6.58,
       "injury_status": "ACTIVE"
     },
     "4570037": {
@@ -4081,7 +4072,7 @@
       "pro_team": "LAR",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 6.13,
+      "percent_owned": 6.12,
       "injury_status": "INJURY_RESERVE"
     },
     "4567156": {
@@ -4091,7 +4082,7 @@
       "pro_team": "WSH",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 5.99,
+      "percent_owned": 5.97,
       "injury_status": "ACTIVE"
     },
     "4715355": {
@@ -4101,7 +4092,7 @@
       "pro_team": "PHI",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 5.92,
+      "percent_owned": 5.89,
       "injury_status": "OUT"
     },
     "4360939": {
@@ -4124,16 +4115,6 @@
       "percent_owned": 5.45,
       "injury_status": "OUT"
     },
-    "4367209": {
-      "player_id": 4367209,
-      "name": "Greg Dulcich",
-      "position": "TE",
-      "pro_team": "MIA",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 5.24,
-      "injury_status": "QUESTIONABLE"
-    },
     "4242512": {
       "player_id": 4242512,
       "name": "Malik Willis",
@@ -4141,8 +4122,18 @@
       "pro_team": "MIA",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 5.21,
+      "percent_owned": 5.22,
       "injury_status": "INJURY_RESERVE"
+    },
+    "4367209": {
+      "player_id": 4367209,
+      "name": "Greg Dulcich",
+      "position": "TE",
+      "pro_team": "MIA",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 5.21,
+      "injury_status": "ACTIVE"
     },
     "2973405": {
       "player_id": 2973405,
@@ -4151,7 +4142,7 @@
       "pro_team": "CHI",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 5.09,
+      "percent_owned": 5.1,
       "injury_status": "ACTIVE"
     },
     "4360423": {
@@ -4161,7 +4152,7 @@
       "pro_team": "ATL",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 5.09,
+      "percent_owned": 5.08,
       "injury_status": "INJURY_RESERVE"
     },
     "3050478": {
@@ -4171,7 +4162,7 @@
       "pro_team": "PHI",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 4.98,
+      "percent_owned": 4.97,
       "injury_status": "ACTIVE"
     },
     "-16011": {
@@ -4181,7 +4172,7 @@
       "pro_team": "IND",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 4.97,
+      "percent_owned": 4.96,
       "injury_status": null
     },
     "4568263": {
@@ -4201,7 +4192,7 @@
       "pro_team": "NE",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 4.77,
+      "percent_owned": 4.74,
       "injury_status": "ACTIVE"
     },
     "4686468": {
@@ -4211,7 +4202,7 @@
       "pro_team": "IND",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 4.64,
+      "percent_owned": 4.62,
       "injury_status": "ACTIVE"
     },
     "4360238": {
@@ -4221,7 +4212,7 @@
       "pro_team": "PHI",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 4.53,
+      "percent_owned": 4.52,
       "injury_status": "ACTIVE"
     },
     "3124084": {
@@ -4231,7 +4222,7 @@
       "pro_team": "TEN",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 4.26,
+      "percent_owned": 4.25,
       "injury_status": "ACTIVE"
     },
     "4429013": {
@@ -4241,7 +4232,7 @@
       "pro_team": "PHI",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 4.18,
+      "percent_owned": 4.16,
       "injury_status": "ACTIVE"
     },
     "4430802": {
@@ -4281,7 +4272,7 @@
       "pro_team": "FA",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 3.88,
+      "percent_owned": 3.86,
       "injury_status": "SUSPENSION"
     },
     "4870847": {
@@ -4301,17 +4292,7 @@
       "pro_team": "ARI",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 3.59,
-      "injury_status": "QUESTIONABLE"
-    },
-    "4685504": {
-      "player_id": 4685504,
-      "name": "Sam Roush",
-      "position": "TE",
-      "pro_team": "CHI",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 3.57,
+      "percent_owned": 3.58,
       "injury_status": "ACTIVE"
     },
     "4808766": {
@@ -4321,7 +4302,17 @@
       "pro_team": "NYJ",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 3.56,
+      "percent_owned": 3.57,
+      "injury_status": "ACTIVE"
+    },
+    "4685504": {
+      "player_id": 4685504,
+      "name": "Sam Roush",
+      "position": "TE",
+      "pro_team": "CHI",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 3.55,
       "injury_status": "ACTIVE"
     },
     "-16018": {
@@ -4331,7 +4322,7 @@
       "pro_team": "NO",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 3.46,
+      "percent_owned": 3.48,
       "injury_status": null
     },
     "3116407": {
@@ -4371,7 +4362,7 @@
       "pro_team": "PIT",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 3.07,
+      "percent_owned": 3.06,
       "injury_status": "ACTIVE"
     },
     "3915411": {
@@ -4391,7 +4382,7 @@
       "pro_team": "SEA",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 2.71,
+      "percent_owned": 2.7,
       "injury_status": "INJURY_RESERVE"
     },
     "4586312": {
@@ -4401,7 +4392,7 @@
       "pro_team": "HOU",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 2.71,
+      "percent_owned": 2.7,
       "injury_status": "INJURY_RESERVE"
     },
     "4240391": {
@@ -4411,7 +4402,7 @@
       "pro_team": "NE",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 2.7,
+      "percent_owned": 2.68,
       "injury_status": "QUESTIONABLE"
     },
     "4686612": {
@@ -4431,7 +4422,7 @@
       "pro_team": "PHI",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 2.6,
+      "percent_owned": 2.59,
       "injury_status": "ACTIVE"
     },
     "4819231": {
@@ -4441,7 +4432,7 @@
       "pro_team": "GB",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 2.56,
+      "percent_owned": 2.55,
       "injury_status": "ACTIVE"
     },
     "3930086": {
@@ -4451,7 +4442,17 @@
       "pro_team": "BUF",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 2.53,
+      "percent_owned": 2.52,
+      "injury_status": "ACTIVE"
+    },
+    "4426339": {
+      "player_id": 4426339,
+      "name": "Spencer Rattler",
+      "position": "QB",
+      "pro_team": "NO",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 2.45,
       "injury_status": "ACTIVE"
     },
     "4382466": {
@@ -4462,16 +4463,6 @@
       "status": "FREEAGENT",
       "waiver_process_date": null,
       "percent_owned": 2.38,
-      "injury_status": "QUESTIONABLE"
-    },
-    "4426339": {
-      "player_id": 4426339,
-      "name": "Spencer Rattler",
-      "position": "QB",
-      "pro_team": "NO",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 2.37,
       "injury_status": "ACTIVE"
     },
     "4241464": {
@@ -4484,6 +4475,16 @@
       "percent_owned": 2.33,
       "injury_status": "ACTIVE"
     },
+    "4426386": {
+      "player_id": 4426386,
+      "name": "Roschon Johnson",
+      "position": "RB",
+      "pro_team": "CHI",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 2.28,
+      "injury_status": "ACTIVE"
+    },
     "4431268": {
       "player_id": 4431268,
       "name": "Chimere Dike",
@@ -4491,7 +4492,7 @@
       "pro_team": "TEN",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 2.28,
+      "percent_owned": 2.27,
       "injury_status": "INJURY_RESERVE"
     },
     "3051876": {
@@ -4501,17 +4502,7 @@
       "pro_team": "DEN",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 2.28,
-      "injury_status": "ACTIVE"
-    },
-    "4426386": {
-      "player_id": 4426386,
-      "name": "Roschon Johnson",
-      "position": "RB",
-      "pro_team": "CHI",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 2.28,
+      "percent_owned": 2.27,
       "injury_status": "ACTIVE"
     },
     "4429501": {
@@ -4531,7 +4522,7 @@
       "pro_team": "HOU",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 2.21,
+      "percent_owned": 2.2,
       "injury_status": "ACTIVE"
     },
     "4368003": {
@@ -4541,7 +4532,7 @@
       "pro_team": "CIN",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 2.2,
+      "percent_owned": 2.19,
       "injury_status": "ACTIVE"
     },
     "4686728": {
@@ -4561,7 +4552,7 @@
       "pro_team": "FA",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 1.93,
+      "percent_owned": 1.92,
       "injury_status": "ACTIVE"
     },
     "4361409": {
@@ -4594,6 +4585,16 @@
       "percent_owned": 1.91,
       "injury_status": "ACTIVE"
     },
+    "4429939": {
+      "player_id": 4429939,
+      "name": "Jawhar Jordan",
+      "position": "RB",
+      "pro_team": "HOU",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 1.9,
+      "injury_status": "ACTIVE"
+    },
     "-16010": {
       "player_id": -16010,
       "name": "Titans D/ST",
@@ -4604,16 +4605,6 @@
       "percent_owned": 1.86,
       "injury_status": null
     },
-    "4429939": {
-      "player_id": 4429939,
-      "name": "Jawhar Jordan",
-      "position": "RB",
-      "pro_team": "HOU",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 1.85,
-      "injury_status": "ACTIVE"
-    },
     "3045147": {
       "player_id": 3045147,
       "name": "James Conner",
@@ -4621,7 +4612,7 @@
       "pro_team": "ARI",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 1.8,
+      "percent_owned": 1.79,
       "injury_status": "INJURY_RESERVE"
     },
     "4428209": {
@@ -4644,6 +4635,16 @@
       "percent_owned": 1.63,
       "injury_status": "ACTIVE"
     },
+    "4428512": {
+      "player_id": 4428512,
+      "name": "Kedon Slovis",
+      "position": "QB",
+      "pro_team": "ARI",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 1.62,
+      "injury_status": "ACTIVE"
+    },
     "-16015": {
       "player_id": -16015,
       "name": "Dolphins D/ST",
@@ -4661,18 +4662,8 @@
       "pro_team": "LV",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 1.56,
+      "percent_owned": 1.55,
       "injury_status": "QUESTIONABLE"
-    },
-    "4428512": {
-      "player_id": 4428512,
-      "name": "Kedon Slovis",
-      "position": "QB",
-      "pro_team": "ARI",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 1.56,
-      "injury_status": "ACTIVE"
     },
     "4877706": {
       "player_id": 4877706,
@@ -4732,7 +4723,7 @@
       "status": "FREEAGENT",
       "waiver_process_date": null,
       "percent_owned": 1.32,
-      "injury_status": "QUESTIONABLE"
+      "injury_status": "ACTIVE"
     },
     "4608810": {
       "player_id": 4608810,
@@ -4784,6 +4775,16 @@
       "percent_owned": 1.02,
       "injury_status": "ACTIVE"
     },
+    "4685246": {
+      "player_id": 4685246,
+      "name": "Kaytron Allen",
+      "position": "RB",
+      "pro_team": "MIA",
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-20T08:00:00+00:00",
+      "percent_owned": 1.02,
+      "injury_status": "ACTIVE"
+    },
     "4869748": {
       "player_id": 4869748,
       "name": "Zavion Thomas",
@@ -4804,16 +4805,6 @@
       "percent_owned": 1.0,
       "injury_status": "ACTIVE"
     },
-    "4040655": {
-      "player_id": 4040655,
-      "name": "Darnell Mooney",
-      "position": "WR",
-      "pro_team": "NYG",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 0.99,
-      "injury_status": "QUESTIONABLE"
-    },
     "3123076": {
       "player_id": 3123076,
       "name": "David Njoku",
@@ -4832,7 +4823,17 @@
       "status": "FREEAGENT",
       "waiver_process_date": null,
       "percent_owned": 0.99,
-      "injury_status": "QUESTIONABLE"
+      "injury_status": "ACTIVE"
+    },
+    "4040655": {
+      "player_id": 4040655,
+      "name": "Darnell Mooney",
+      "position": "WR",
+      "pro_team": "NYG",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 0.98,
+      "injury_status": "OUT"
     },
     "4595342": {
       "player_id": 4595342,
@@ -4861,7 +4862,7 @@
       "pro_team": "ARI",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 0.94,
+      "percent_owned": 0.95,
       "injury_status": "ACTIVE"
     },
     "3895856": {
@@ -4881,17 +4882,7 @@
       "pro_team": "GB",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 0.91,
-      "injury_status": "ACTIVE"
-    },
-    "4431353": {
-      "player_id": 4431353,
-      "name": "Xavier Restrepo",
-      "position": "WR",
-      "pro_team": "TEN",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 0.9,
+      "percent_owned": 0.93,
       "injury_status": "ACTIVE"
     },
     "4360739": {
@@ -4899,6 +4890,16 @@
       "name": "Simi Fehoko",
       "position": "WR",
       "pro_team": "ARI",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 0.89,
+      "injury_status": "ACTIVE"
+    },
+    "4431353": {
+      "player_id": 4431353,
+      "name": "Xavier Restrepo",
+      "position": "WR",
+      "pro_team": "TEN",
       "status": "FREEAGENT",
       "waiver_process_date": null,
       "percent_owned": 0.89,
@@ -4924,6 +4925,16 @@
       "percent_owned": 0.85,
       "injury_status": "ACTIVE"
     },
+    "14012": {
+      "player_id": 14012,
+      "name": "Andy Dalton",
+      "position": "QB",
+      "pro_team": "ATL",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 0.84,
+      "injury_status": "ACTIVE"
+    },
     "4241555": {
       "player_id": 4241555,
       "name": "Elijah Mitchell",
@@ -4932,16 +4943,6 @@
       "status": "FREEAGENT",
       "waiver_process_date": null,
       "percent_owned": 0.83,
-      "injury_status": "ACTIVE"
-    },
-    "14012": {
-      "player_id": 14012,
-      "name": "Andy Dalton",
-      "position": "QB",
-      "pro_team": "ATL",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 0.82,
       "injury_status": "ACTIVE"
     },
     "4433971": {
@@ -4961,7 +4962,7 @@
       "pro_team": "WSH",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 0.75,
+      "percent_owned": 0.74,
       "injury_status": "ACTIVE"
     },
     "4695404": {
@@ -4981,7 +4982,7 @@
       "pro_team": "PHI",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 0.71,
+      "percent_owned": 0.7,
       "injury_status": "ACTIVE"
     },
     "16733": {
@@ -5014,6 +5015,16 @@
       "percent_owned": 0.65,
       "injury_status": "ACTIVE"
     },
+    "4429684": {
+      "player_id": 4429684,
+      "name": "Anthony Gould",
+      "position": "WR",
+      "pro_team": "IND",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 0.61,
+      "injury_status": "ACTIVE"
+    },
     "3051889": {
       "player_id": 3051889,
       "name": "Laquon Treadwell",
@@ -5032,16 +5043,6 @@
       "status": "FREEAGENT",
       "waiver_process_date": null,
       "percent_owned": 0.61,
-      "injury_status": "ACTIVE"
-    },
-    "4429684": {
-      "player_id": 4429684,
-      "name": "Anthony Gould",
-      "position": "WR",
-      "pro_team": "IND",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 0.59,
       "injury_status": "ACTIVE"
     },
     "4430841": {
@@ -5092,7 +5093,7 @@
       "status": "FREEAGENT",
       "waiver_process_date": null,
       "percent_owned": 0.54,
-      "injury_status": "QUESTIONABLE"
+      "injury_status": "ACTIVE"
     },
     "4685555": {
       "player_id": 4685555,
@@ -5212,7 +5213,7 @@
       "status": "FREEAGENT",
       "waiver_process_date": null,
       "percent_owned": 0.4,
-      "injury_status": "QUESTIONABLE"
+      "injury_status": "ACTIVE"
     },
     "4613202": {
       "player_id": 4613202,
@@ -5264,6 +5265,16 @@
       "percent_owned": 0.37,
       "injury_status": "ACTIVE"
     },
+    "4383429": {
+      "player_id": 4383429,
+      "name": "Jacob Saylors",
+      "position": "RB",
+      "pro_team": "DET",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 0.36,
+      "injury_status": "ACTIVE"
+    },
     "4722893": {
       "player_id": 4722893,
       "name": "Jaleel McLaughlin",
@@ -5282,16 +5293,6 @@
       "status": "FREEAGENT",
       "waiver_process_date": null,
       "percent_owned": 0.34,
-      "injury_status": "ACTIVE"
-    },
-    "4383429": {
-      "player_id": 4383429,
-      "name": "Jacob Saylors",
-      "position": "RB",
-      "pro_team": "DET",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 0.33,
       "injury_status": "ACTIVE"
     },
     "4367567": {
@@ -5332,6 +5333,16 @@
       "status": "FREEAGENT",
       "waiver_process_date": null,
       "percent_owned": 0.31,
+      "injury_status": "ACTIVE"
+    },
+    "4889929": {
+      "player_id": 4889929,
+      "name": "Quinn Ewers",
+      "position": "QB",
+      "pro_team": "JAX",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 0.3,
       "injury_status": "ACTIVE"
     },
     "4241479": {
@@ -5384,6 +5395,16 @@
       "percent_owned": 0.28,
       "injury_status": "INJURY_RESERVE"
     },
+    "4566158": {
+      "player_id": 4566158,
+      "name": "Ben Sauls",
+      "position": "K",
+      "pro_team": "NYG",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 0.27,
+      "injury_status": "ACTIVE"
+    },
     "4249417": {
       "player_id": 4249417,
       "name": "Jalen Tolbert",
@@ -5394,14 +5415,14 @@
       "percent_owned": 0.27,
       "injury_status": "ACTIVE"
     },
-    "4566158": {
-      "player_id": 4566158,
-      "name": "Ben Sauls",
-      "position": "K",
-      "pro_team": "NYG",
+    "15835": {
+      "player_id": 15835,
+      "name": "Zach Ertz",
+      "position": "TE",
+      "pro_team": "PHI",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 0.26,
+      "percent_owned": 0.27,
       "injury_status": "ACTIVE"
     },
     "4685350": {
@@ -5434,26 +5455,6 @@
       "percent_owned": 0.26,
       "injury_status": "ACTIVE"
     },
-    "15835": {
-      "player_id": 15835,
-      "name": "Zach Ertz",
-      "position": "TE",
-      "pro_team": "PHI",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 0.26,
-      "injury_status": "ACTIVE"
-    },
-    "4242433": {
-      "player_id": 4242433,
-      "name": "Joshua Palmer",
-      "position": "WR",
-      "pro_team": "BUF",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 0.25,
-      "injury_status": "INJURY_RESERVE"
-    },
     "4362887": {
       "player_id": 4362887,
       "name": "Justin Fields",
@@ -5483,6 +5484,16 @@
       "waiver_process_date": null,
       "percent_owned": 0.24,
       "injury_status": "ACTIVE"
+    },
+    "4242433": {
+      "player_id": 4242433,
+      "name": "Joshua Palmer",
+      "position": "WR",
+      "pro_team": "BUF",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 0.24,
+      "injury_status": "INJURY_RESERVE"
     },
     "4685307": {
       "player_id": 4685307,
@@ -5523,16 +5534,6 @@
       "waiver_process_date": null,
       "percent_owned": 0.23,
       "injury_status": "INJURY_RESERVE"
-    },
-    "4889929": {
-      "player_id": 4889929,
-      "name": "Quinn Ewers",
-      "position": "QB",
-      "pro_team": "JAX",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 0.22,
-      "injury_status": "ACTIVE"
     },
     "15168": {
       "player_id": 15168,
@@ -5802,7 +5803,7 @@
       "status": "FREEAGENT",
       "waiver_process_date": null,
       "percent_owned": 0.15,
-      "injury_status": "ACTIVE"
+      "injury_status": "QUESTIONABLE"
     },
     "4430191": {
       "player_id": 4430191,
@@ -5832,7 +5833,7 @@
       "status": "FREEAGENT",
       "waiver_process_date": null,
       "percent_owned": 0.14,
-      "injury_status": "QUESTIONABLE"
+      "injury_status": "OUT"
     },
     "4714771": {
       "player_id": 4714771,
@@ -6114,16 +6115,6 @@
       "percent_owned": 0.1,
       "injury_status": "ACTIVE"
     },
-    "4709392": {
-      "player_id": 4709392,
-      "name": "Anthony Tyus III",
-      "position": "RB",
-      "pro_team": "CAR",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 0.09,
-      "injury_status": "ACTIVE"
-    },
     "4808759": {
       "player_id": 4808759,
       "name": "Camden Brown",
@@ -6244,6 +6235,16 @@
       "percent_owned": 0.09,
       "injury_status": "ACTIVE"
     },
+    "4709392": {
+      "player_id": 4709392,
+      "name": "Anthony Tyus III",
+      "position": "RB",
+      "pro_team": "CAR",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 0.08,
+      "injury_status": "ACTIVE"
+    },
     "5091739": {
       "player_id": 5091739,
       "name": "Chris Brazzell II",
@@ -6272,7 +6273,7 @@
       "status": "FREEAGENT",
       "waiver_process_date": null,
       "percent_owned": 0.08,
-      "injury_status": "QUESTIONABLE"
+      "injury_status": "ACTIVE"
     },
     "4876132": {
       "player_id": 4876132,
@@ -6339,6 +6340,16 @@
       "name": "Adam Trautman",
       "position": "TE",
       "pro_team": "DEN",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 0.07,
+      "injury_status": "ACTIVE"
+    },
+    "4428532": {
+      "player_id": 4428532,
+      "name": "Ainias Smith",
+      "position": "WR",
+      "pro_team": "CAR",
       "status": "FREEAGENT",
       "waiver_process_date": null,
       "percent_owned": 0.07,
@@ -6472,16 +6483,6 @@
       "status": "FREEAGENT",
       "waiver_process_date": null,
       "percent_owned": 0.07,
-      "injury_status": "ACTIVE"
-    },
-    "4428532": {
-      "player_id": 4428532,
-      "name": "Ainias Smith",
-      "position": "WR",
-      "pro_team": "CAR",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 0.06,
       "injury_status": "ACTIVE"
     },
     "4690923": {
@@ -6684,6 +6685,16 @@
       "percent_owned": 0.05,
       "injury_status": "INJURY_RESERVE"
     },
+    "4433959": {
+      "player_id": 4433959,
+      "name": "Ben Yurosek",
+      "position": "TE",
+      "pro_team": "MIN",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 0.05,
+      "injury_status": "ACTIVE"
+    },
     "3123075": {
       "player_id": 3123075,
       "name": "Braxton Berrios",
@@ -6702,7 +6713,7 @@
       "status": "FREEAGENT",
       "waiver_process_date": null,
       "percent_owned": 0.05,
-      "injury_status": "QUESTIONABLE"
+      "injury_status": "ACTIVE"
     },
     "3116593": {
       "player_id": 3116593,
@@ -6892,7 +6903,7 @@
       "status": "FREEAGENT",
       "waiver_process_date": null,
       "percent_owned": 0.05,
-      "injury_status": "QUESTIONABLE"
+      "injury_status": "OUT"
     },
     "2998565": {
       "player_id": 2998565,
@@ -6962,7 +6973,7 @@
       "status": "FREEAGENT",
       "waiver_process_date": null,
       "percent_owned": 0.05,
-      "injury_status": "QUESTIONABLE"
+      "injury_status": "ACTIVE"
     },
     "3043234": {
       "player_id": 3043234,
@@ -6989,16 +7000,6 @@
       "name": "Adrian Martinez",
       "position": "QB",
       "pro_team": "FA",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 0.04,
-      "injury_status": "ACTIVE"
-    },
-    "4433959": {
-      "player_id": 4433959,
-      "name": "Ben Yurosek",
-      "position": "TE",
-      "pro_team": "MIN",
       "status": "FREEAGENT",
       "waiver_process_date": null,
       "percent_owned": 0.04,
@@ -7109,6 +7110,16 @@
       "name": "Jimmy Horn Jr.",
       "position": "WR",
       "pro_team": "CLE",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 0.04,
+      "injury_status": "ACTIVE"
+    },
+    "5097554": {
+      "player_id": 5097554,
+      "name": "Kameron Johnson",
+      "position": "WR",
+      "pro_team": "TB",
       "status": "FREEAGENT",
       "waiver_process_date": null,
       "percent_owned": 0.04,
@@ -7372,7 +7383,7 @@
       "status": "FREEAGENT",
       "waiver_process_date": null,
       "percent_owned": 0.03,
-      "injury_status": "QUESTIONABLE"
+      "injury_status": "ACTIVE"
     },
     "2972515": {
       "player_id": 2972515,
@@ -7514,26 +7525,6 @@
       "percent_owned": 0.03,
       "injury_status": "ACTIVE"
     },
-    "5092436": {
-      "player_id": 5092436,
-      "name": "Jude McAtamney",
-      "position": "K",
-      "pro_team": "FA",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 0.03,
-      "injury_status": "ACTIVE"
-    },
-    "5097554": {
-      "player_id": 5097554,
-      "name": "Kameron Johnson",
-      "position": "WR",
-      "pro_team": "TB",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 0.03,
-      "injury_status": "ACTIVE"
-    },
     "4428119": {
       "player_id": 4428119,
       "name": "Lew Nichols",
@@ -7559,6 +7550,16 @@
       "name": "Matt Prater",
       "position": "K",
       "pro_team": "FA",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 0.03,
+      "injury_status": "ACTIVE"
+    },
+    "4573398": {
+      "player_id": 4573398,
+      "name": "Max Brosmer",
+      "position": "QB",
+      "pro_team": "MIN",
       "status": "FREEAGENT",
       "waiver_process_date": null,
       "percent_owned": 0.03,
@@ -7768,11 +7769,11 @@
       "player_id": 4431210,
       "name": "Beaux Collins",
       "position": "WR",
-      "pro_team": "ATL",
+      "pro_team": "FA",
       "status": "FREEAGENT",
       "waiver_process_date": null,
       "percent_owned": 0.02,
-      "injury_status": "QUESTIONABLE"
+      "injury_status": "ACTIVE"
     },
     "4429435": {
       "player_id": 4429435,
@@ -7838,6 +7839,16 @@
       "player_id": 4428963,
       "name": "Cade York",
       "position": "K",
+      "pro_team": "FA",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 0.02,
+      "injury_status": "ACTIVE"
+    },
+    "4693331": {
+      "player_id": 4693331,
+      "name": "Cam Miller",
+      "position": "QB",
       "pro_team": "FA",
       "status": "FREEAGENT",
       "waiver_process_date": null,
@@ -8214,6 +8225,16 @@
       "percent_owned": 0.02,
       "injury_status": "INJURY_RESERVE"
     },
+    "5092436": {
+      "player_id": 5092436,
+      "name": "Jude McAtamney",
+      "position": "K",
+      "pro_team": "FA",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 0.02,
+      "injury_status": "ACTIVE"
+    },
     "4912052": {
       "player_id": 4912052,
       "name": "Justin Joly",
@@ -8299,16 +8320,6 @@
       "name": "Matthew Wright",
       "position": "K",
       "pro_team": "TEN",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 0.02,
-      "injury_status": "ACTIVE"
-    },
-    "4573398": {
-      "player_id": 4573398,
-      "name": "Max Brosmer",
-      "position": "QB",
-      "pro_team": "MIN",
       "status": "FREEAGENT",
       "waiver_process_date": null,
       "percent_owned": 0.02,
@@ -8462,7 +8473,7 @@
       "status": "FREEAGENT",
       "waiver_process_date": null,
       "percent_owned": 0.02,
-      "injury_status": "ACTIVE"
+      "injury_status": "QUESTIONABLE"
     },
     "4590292": {
       "player_id": 4590292,
@@ -8809,16 +8820,6 @@
       "name": "Cam Grandy",
       "position": "TE",
       "pro_team": "CIN",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 0.01,
-      "injury_status": "ACTIVE"
-    },
-    "4693331": {
-      "player_id": 4693331,
-      "name": "Cam Miller",
-      "position": "QB",
-      "pro_team": "FA",
       "status": "FREEAGENT",
       "waiver_process_date": null,
       "percent_owned": 0.01,
@@ -10274,16 +10275,6 @@
       "percent_owned": 0.01,
       "injury_status": "ACTIVE"
     },
-    "4249616": {
-      "player_id": 4249616,
-      "name": "Owen Wright",
-      "position": "RB",
-      "pro_team": "FA",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 0.01,
-      "injury_status": "ACTIVE"
-    },
     "3144991": {
       "player_id": 3144991,
       "name": "Parker Hesse",
@@ -10453,6 +10444,16 @@
       "waiver_process_date": null,
       "percent_owned": 0.01,
       "injury_status": null
+    },
+    "4250969": {
+      "player_id": 4250969,
+      "name": "Rodney Williams",
+      "position": "TE",
+      "pro_team": "FA",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 0.01,
+      "injury_status": "ACTIVE"
     },
     "4372063": {
       "player_id": 4372063,
@@ -11098,7 +11099,7 @@
       "player_id": 4362186,
       "name": "Erik Ezukanma",
       "position": "WR",
-      "pro_team": "FA",
+      "pro_team": "PHI",
       "status": "FREEAGENT",
       "waiver_process_date": null,
       "percent_owned": 0.0,
@@ -11614,6 +11615,16 @@
       "percent_owned": 0.0,
       "injury_status": "ACTIVE"
     },
+    "4249616": {
+      "player_id": 4249616,
+      "name": "Owen Wright",
+      "position": "RB",
+      "pro_team": "FA",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 0.0,
+      "injury_status": "ACTIVE"
+    },
     "4258248": {
       "player_id": 4258248,
       "name": "Peyton Hendershot",
@@ -11648,16 +11659,6 @@
       "player_id": 4431479,
       "name": "Ricky White III",
       "position": "WR",
-      "pro_team": "FA",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 0.0,
-      "injury_status": "ACTIVE"
-    },
-    "4250969": {
-      "player_id": 4250969,
-      "name": "Rodney Williams",
-      "position": "TE",
       "pro_team": "FA",
       "status": "FREEAGENT",
       "waiver_process_date": null,
@@ -11992,24 +11993,6 @@
       "waiver_rank": 9,
       "injury_designations": [
         {
-          "player_id": 4432665,
-          "name": "Brock Bowers",
-          "position": "TE",
-          "pro_team": "LV",
-          "injury_status": "QUESTIONABLE",
-          "lineup_slot": "TE",
-          "is_starting": true
-        },
-        {
-          "player_id": 4882093,
-          "name": "Bhayshul Tuten",
-          "position": "RB",
-          "pro_team": "JAX",
-          "injury_status": "QUESTIONABLE",
-          "lineup_slot": "RB",
-          "is_starting": true
-        },
-        {
           "player_id": 4711533,
           "name": "Ollie Gordon II",
           "position": "RB",
@@ -12025,8 +12008,8 @@
       "team_name": "The Bye Week Boys",
       "open_starting_slots": {},
       "bench_open": 0,
-      "ir_open": 1,
-      "roster_size": 16,
+      "ir_open": 0,
+      "roster_size": 17,
       "faab": {
         "budget": 200,
         "spent": 170,
@@ -12050,7 +12033,7 @@
           "position": "QB",
           "pro_team": "JAX",
           "injury_status": "OUT",
-          "lineup_slot": "BENCH",
+          "lineup_slot": "IR",
           "is_starting": false
         }
       ]
@@ -12075,7 +12058,7 @@
           "name": "Quinshon Judkins",
           "position": "RB",
           "pro_team": "CLE",
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "OUT",
           "lineup_slot": "FLEX",
           "is_starting": true
         },
@@ -12102,7 +12085,7 @@
           "name": "Isiah Pacheco",
           "position": "RB",
           "pro_team": "DET",
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "OUT",
           "lineup_slot": "IR",
           "is_starting": false
         }
@@ -12123,15 +12106,6 @@
       },
       "waiver_rank": 3,
       "injury_designations": [
-        {
-          "player_id": 4047365,
-          "name": "Josh Jacobs",
-          "position": "RB",
-          "pro_team": "GB",
-          "injury_status": "QUESTIONABLE",
-          "lineup_slot": "RB",
-          "is_starting": true
-        },
         {
           "player_id": 3916387,
           "name": "Lamar Jackson",
@@ -12182,15 +12156,6 @@
           "injury_status": "QUESTIONABLE",
           "lineup_slot": "WR",
           "is_starting": true
-        },
-        {
-          "player_id": 4366031,
-          "name": "Tank Dell",
-          "position": "WR",
-          "pro_team": "HOU",
-          "injury_status": "QUESTIONABLE",
-          "lineup_slot": "BENCH",
-          "is_starting": false
         }
       ]
     },
@@ -12281,15 +12246,6 @@
       "waiver_rank": 11,
       "injury_designations": [
         {
-          "player_id": 4429795,
-          "name": "Jahmyr Gibbs",
-          "position": "RB",
-          "pro_team": "DET",
-          "injury_status": "QUESTIONABLE",
-          "lineup_slot": "RB",
-          "is_starting": true
-        },
-        {
           "player_id": 4832800,
           "name": "Denzel Boston",
           "position": "WR",
@@ -12350,15 +12306,6 @@
           "injury_status": "INJURY_RESERVE",
           "lineup_slot": "TE",
           "is_starting": true
-        },
-        {
-          "player_id": 4360248,
-          "name": "Kyle Pitts Sr.",
-          "position": "TE",
-          "pro_team": "ATL",
-          "injury_status": "QUESTIONABLE",
-          "lineup_slot": "BENCH",
-          "is_starting": false
         }
       ]
     },
@@ -12391,15 +12338,6 @@
           "name": "Chris Boswell",
           "position": "K",
           "pro_team": "PIT",
-          "injury_status": "QUESTIONABLE",
-          "lineup_slot": "BENCH",
-          "is_starting": false
-        },
-        {
-          "player_id": 4686422,
-          "name": "Xavier Hutchinson",
-          "position": "WR",
-          "pro_team": "HOU",
           "injury_status": "QUESTIONABLE",
           "lineup_slot": "BENCH",
           "is_starting": false
@@ -12438,24 +12376,6 @@
       "waiver_rank": 4,
       "injury_designations": [
         {
-          "player_id": 4429615,
-          "name": "Zay Flowers",
-          "position": "WR",
-          "pro_team": "BAL",
-          "injury_status": "QUESTIONABLE",
-          "lineup_slot": "WR",
-          "is_starting": true
-        },
-        {
-          "player_id": 5083076,
-          "name": "Harold Fannin Jr.",
-          "position": "TE",
-          "pro_team": "CLE",
-          "injury_status": "QUESTIONABLE",
-          "lineup_slot": "TE",
-          "is_starting": true
-        },
-        {
           "player_id": 4569173,
           "name": "Rhamondre Stevenson",
           "position": "RB",
@@ -12488,5 +12408,5 @@
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 15,
-  "fetched_at": "2026-12-18T18:13:27.266402+00:00"
+  "fetched_at": "2026-12-19T00:26:12.629348+00:00"
 }
