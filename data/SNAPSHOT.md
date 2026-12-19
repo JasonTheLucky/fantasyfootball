@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-19T12:13:36.698826+00:00` |
-| Fetched at (CT) | **Sat Dec 19, 6:13 AM CST** |
+| Fetched at (UTC) | `2026-12-19T18:11:12.144195+00:00` |
+| Fetched at (CT) | **Sat Dec 19, 12:11 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **15** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 195 |
 | Available players (FA + waivers) | 874 |
 | Players in lookup index | 1069 |
-| Fetch duration | 13.02s |
+| Fetch duration | 12.94s |
 | ESPN calls | 50 |
-| Workflow run | `50485930963` |
+| Workflow run | `50521805854` |
 
 ## Freshness and completeness gates
 
@@ -123,13 +123,19 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Sat Dec 19, 12:15 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Sat Dec 19, 6:13 AM CST`: 1 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+
+**Injury changes**
+
+| Name | From | To | Expected Return | Fantasy Team |
+| --- | --- | --- | --- | --- |
+| Will Mallory | OUT | IR | out for the season | - |
 
 ## Jason X
 
 Record 8-6 · FAAB **$0** of $200 · waiver rank 9 · bench open **0** · IR open 1
 
-**This week:** vs 🔥Certified Dumpster Fire 🔥 — projected 140.68 to 118.51 (margin 22.17), win probability 0.6. Posture: **heavy favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
+**This week:** vs 🔥Certified Dumpster Fire 🔥 — projected 140.71 to 118.49 (margin 22.22), win probability 0.6. Posture: **heavy favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
 
 **FAAB plan** — $0 remaining, $0 reserve, **$0 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -149,14 +155,14 @@ No open bench spot: any add needs a drop.
 | RB | Ollie Gordon II | RB | W6 | @ GB | 14.24 | QUESTIONABLE (back Dec 20) |
 | WR | Jaxon Smith-Njigba | WR | W11 | @ PHI | 22.04 | - |
 | WR | Christian Watson | WR | W11 | vs MIA | 17.25 | - |
-| TE | Brock Bowers | TE | W13 | vs DEN | 13.78 | - |
-| FLEX | Amon-Ra St. Brown | WR | W6 | @ MIN | 18.22 | - |
+| TE | Brock Bowers | TE | W13 | vs DEN | 13.79 | - |
+| FLEX | Amon-Ra St. Brown | WR | W6 | @ MIN | 18.23 | - |
 | K | Jason Sanders | K | W13 | @ ARI | 13.2 | - |
 | D/ST | Buccaneers D/ST | D/ST | W10 | vs NO | 7.85 | - |
 
 ## Injuries and IR
 
-72 players in this league's pool carry an NFL designation; 24 are on injured reserve (6 of them rostered). 1 affect Jason X.
+72 players in this league's pool carry an NFL designation; 25 are on injured reserve (6 of them rostered). 1 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -185,7 +191,7 @@ Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]. Ranked 21
 | QB | 24 | 62 | 24 | yes |
 | RB | 60 | 144 | 60 | yes |
 | WR | 60 | 220 | 60 | yes |
-| TE | 24 | 131 | 24 | yes |
+| TE | 24 | 130 | 24 | yes |
 | K | 24 | 37 | 24 | yes |
 | D/ST | 20 | 32 | 20 | yes |
 
