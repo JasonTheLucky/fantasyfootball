@@ -3,7 +3,7 @@
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 15,
-  "fetched_at": "2026-12-20T12:13:29.673611+00:00",
+  "fetched_at": "2026-12-20T18:12:54.077670+00:00",
   "complete": true,
   "team_count": 12,
   "positions": [
@@ -125,7 +125,7 @@
       "waiver_rank": 9,
       "ranks": {
         "QB": 6,
-        "RB": 9,
+        "RB": 10,
         "WR": 1,
         "TE": 3,
         "K": 1,
@@ -137,7 +137,9 @@
         "K",
         "D/ST"
       ],
-      "weakest": []
+      "weakest": [
+        "RB"
+      ]
     },
     {
       "team_id": 11,
@@ -149,7 +151,7 @@
       "waiver_rank": 8,
       "ranks": {
         "QB": 3,
-        "RB": 10,
+        "RB": 9,
         "WR": 5,
         "TE": 11,
         "K": 5,
@@ -160,7 +162,6 @@
         "D/ST"
       ],
       "weakest": [
-        "RB",
         "TE"
       ]
     },
@@ -538,7 +539,7 @@
             "position": "QB",
             "pro_team": "JAX",
             "ros_projected_points": 58.3,
-            "designation": "OUT",
+            "designation": "INACTIVE",
             "weight": 0.2
           }
         ]
@@ -618,7 +619,7 @@
             "position": "QB",
             "pro_team": "NO",
             "ros_projected_points": 33.9,
-            "designation": "OUT",
+            "designation": "INACTIVE",
             "weight": 0.2
           }
         ]
@@ -682,7 +683,7 @@
             "position": "RB",
             "pro_team": "TB",
             "ros_projected_points": 62.2,
-            "designation": "OUT",
+            "designation": "INACTIVE",
             "weight": 0.5
           },
           {
@@ -810,7 +811,7 @@
             "position": "RB",
             "pro_team": "CLE",
             "ros_projected_points": 41.2,
-            "designation": "OUT",
+            "designation": "INACTIVE",
             "weight": 0.5
           },
           {
@@ -986,49 +987,6 @@
       },
       {
         "rank": 9,
-        "team_id": 1,
-        "team_name": "Jason X",
-        "is_jason_x": true,
-        "score": 153.0,
-        "depth_score": 29.6,
-        "players": [
-          {
-            "player_id": 4882093,
-            "name": "Bhayshul Tuten",
-            "position": "RB",
-            "pro_team": "JAX",
-            "ros_projected_points": 67.4,
-            "weight": 1.0
-          },
-          {
-            "player_id": 4711533,
-            "name": "Ollie Gordon II",
-            "position": "RB",
-            "pro_team": "MIA",
-            "ros_projected_points": 56.0,
-            "designation": "QUESTIONABLE",
-            "weight": 1.0
-          },
-          {
-            "player_id": 4696981,
-            "name": "Cam Skattebo",
-            "position": "RB",
-            "pro_team": "NYG",
-            "ros_projected_points": 44.8,
-            "weight": 0.5
-          },
-          {
-            "player_id": 4887558,
-            "name": "Emanuel Wilson",
-            "position": "RB",
-            "pro_team": "SEA",
-            "ros_projected_points": 28.8,
-            "weight": 0.25
-          }
-        ]
-      },
-      {
-        "rank": 10,
         "team_id": 11,
         "team_name": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
         "is_jason_x": false,
@@ -1062,6 +1020,49 @@
         ]
       },
       {
+        "rank": 10,
+        "team_id": 1,
+        "team_name": "Jason X",
+        "is_jason_x": true,
+        "score": 140.3,
+        "depth_score": 28.1,
+        "players": [
+          {
+            "player_id": 4882093,
+            "name": "Bhayshul Tuten",
+            "position": "RB",
+            "pro_team": "JAX",
+            "ros_projected_points": 67.4,
+            "weight": 1.0
+          },
+          {
+            "player_id": 4696981,
+            "name": "Cam Skattebo",
+            "position": "RB",
+            "pro_team": "NYG",
+            "ros_projected_points": 44.8,
+            "weight": 1.0
+          },
+          {
+            "player_id": 4711533,
+            "name": "Ollie Gordon II",
+            "position": "RB",
+            "pro_team": "MIA",
+            "ros_projected_points": 41.8,
+            "designation": "INACTIVE",
+            "weight": 0.5
+          },
+          {
+            "player_id": 4887558,
+            "name": "Emanuel Wilson",
+            "position": "RB",
+            "pro_team": "SEA",
+            "ros_projected_points": 28.8,
+            "weight": 0.25
+          }
+        ]
+      },
+      {
         "rank": 11,
         "team_id": 7,
         "team_name": "Connor\u2019s Team",
@@ -1091,7 +1092,6 @@
             "position": "RB",
             "pro_team": "CIN",
             "ros_projected_points": 34.2,
-            "designation": "QUESTIONABLE",
             "weight": 0.5
           },
           {
@@ -1424,7 +1424,6 @@
             "position": "WR",
             "pro_team": "CLE",
             "ros_projected_points": 44.2,
-            "designation": "QUESTIONABLE",
             "weight": 1.0
           },
           {
@@ -2414,7 +2413,7 @@
   },
   "trade_fits": {
     "min_gain_points": 5.0,
-    "jason_lineup_value": 485.8,
+    "jason_lineup_value": 474.6,
     "jason_lineup_by_ros": [
       {
         "slot": "QB",
@@ -2434,12 +2433,11 @@
       },
       {
         "slot": "RB",
-        "player_id": 4711533,
-        "name": "Ollie Gordon II",
+        "player_id": 4696981,
+        "name": "Cam Skattebo",
         "position": "RB",
-        "pro_team": "MIA",
-        "ros_projected_points": 56.0,
-        "designation": "QUESTIONABLE"
+        "pro_team": "NYG",
+        "ros_projected_points": 44.8
       },
       {
         "slot": "WR",
@@ -2483,11 +2481,12 @@
         "ros_projected_points": 71.2
       },
       {
-        "player_id": 4696981,
-        "name": "Cam Skattebo",
+        "player_id": 4711533,
+        "name": "Ollie Gordon II",
         "position": "RB",
-        "pro_team": "NYG",
-        "ros_projected_points": 44.8
+        "pro_team": "MIA",
+        "ros_projected_points": 41.8,
+        "designation": "INACTIVE"
       },
       {
         "player_id": 4699354,
@@ -2508,7 +2507,7 @@
         "name": "Jaylen Wright",
         "position": "RB",
         "pro_team": "MIA",
-        "ros_projected_points": 16.8
+        "ros_projected_points": 20.8
       },
       {
         "player_id": 4601080,
@@ -2523,7 +2522,7 @@
         "team_id": 3,
         "team_name": "Auto Draft Champion",
         "mutual": true,
-        "mutual_trades_found": 2,
+        "mutual_trades_found": 1,
         "best_trade": {
           "shape": "2-for-1",
           "jason_gives": [
@@ -2555,40 +2554,7 @@
           "their_roster_spots_needed": 1,
           "their_bench_open": 0
         },
-        "other_trades": [
-          {
-            "shape": "2-for-1",
-            "jason_gives": [
-              {
-                "player_id": 4711533,
-                "name": "Ollie Gordon II",
-                "position": "RB",
-                "pro_team": "MIA",
-                "ros_projected_points": 56.0,
-                "designation": "QUESTIONABLE"
-              },
-              {
-                "player_id": 4688380,
-                "name": "Cam Ward",
-                "position": "QB",
-                "pro_team": "TEN",
-                "ros_projected_points": 73.2
-              }
-            ],
-            "jason_gets": {
-              "player_id": 4890973,
-              "name": "Ashton Jeanty",
-              "position": "RB",
-              "pro_team": "LV",
-              "ros_projected_points": 66.7
-            },
-            "jason_gain": 8.6,
-            "their_gain": 5.4,
-            "frees_jason_roster_spots": 1,
-            "their_roster_spots_needed": 1,
-            "their_bench_open": 0
-          }
-        ]
+        "other_trades": []
       },
       {
         "team_id": 2,
