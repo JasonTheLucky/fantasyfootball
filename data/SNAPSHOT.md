@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-19T18:11:12.144195+00:00` |
-| Fetched at (CT) | **Sat Dec 19, 12:11 PM CST** |
+| Fetched at (UTC) | `2026-12-20T00:27:38.893238+00:00` |
+| Fetched at (CT) | **Sat Dec 19, 6:27 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **15** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 195 |
 | Available players (FA + waivers) | 874 |
 | Players in lookup index | 1069 |
-| Fetch duration | 12.94s |
+| Fetch duration | 12.52s |
 | ESPN calls | 50 |
-| Workflow run | `50521805854` |
+| Workflow run | `50559339739` |
 
 ## Freshness and completeness gates
 
@@ -37,12 +37,12 @@
 | Away | Pts | Home | Pts | Final |
 | --- | --- | --- | --- | --- |
 | None | None | Burrow's Bunch | 0.0 | NO |
-| 🔥Certified Dumpster Fire 🔥 | 0.0 | Jason X | 0.0 | NO |
-| Kelli's Top-Notch Team | 26.58 | Auto Draft Champion | 32.2 | NO |
+| 🔥Certified Dumpster Fire 🔥 | 0.0 | Jason X | 17.5 | NO |
+| Kelli's Top-Notch Team | 26.58 | Auto Draft Champion | 47.6 | NO |
 | None | None | Giant Packer Fan | 8.0 | NO |
-| None | None | The Bye Week Boys | 0.0 | NO |
+| None | None | The Bye Week Boys | 23.7 | NO |
 | None | None | From Puka with Love | 13.8 | NO |
-| None | None | Commanders of Chaos | 8.6 | NO |
+| None | None | Commanders of Chaos | 16.3 | NO |
 | None | None | Broken Hand Club | 13.8 | NO |
 | None | None | Nicole's Gnarly Team | 17.6 | NO |
 | None | None | Connor’s Team | 0.0 | NO |
@@ -83,12 +83,12 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (25)
+## Injury designations (24)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
 | Jason X | Ollie Gordon II | RB | QUESTIONABLE | RB | yes |
-| The Bye Week Boys | Jeremiyah Love | RB | INJURY_RESERVE | RB | yes |
+| The Bye Week Boys | Jeremiyah Love | RB | INJURY_RESERVE | BENCH | NO |
 | The Bye Week Boys | Trevor Lawrence | QB | OUT | IR | NO |
 | Auto Draft Champion | Quinshon Judkins | RB | OUT | FLEX | yes |
 | Auto Draft Champion | Michael Wilson | WR | INJURY_RESERVE | BENCH | NO |
@@ -107,10 +107,9 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Giant Packer Fan | T.J. Hockenson | TE | QUESTIONABLE | BENCH | NO |
 | Nicole's Gnarly Team | Mike Evans | WR | QUESTIONABLE | FLEX | yes |
 | Nicole's Gnarly Team | Tucker Kraft | TE | INJURY_RESERVE | TE | yes |
+| Kelli's Top-Notch Team | Saquon Barkley | RB | OUT | BENCH | NO |
 | Kelli's Top-Notch Team | Colston Loveland | TE | OUT | BENCH | NO |
 | Kelli's Top-Notch Team | Chris Boswell | K | QUESTIONABLE | BENCH | NO |
-| Commanders of Chaos | Rhamondre Stevenson | RB | QUESTIONABLE | RB | yes |
-| Commanders of Chaos | Zach Charbonnet | RB | QUESTIONABLE | FLEX | yes |
 | Commanders of Chaos | Dallas Goedert | TE | OUT | BENCH | NO |
 
 ## Available player pool by position
@@ -123,19 +122,30 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Sat Dec 19, 6:13 AM CST`: 1 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Sat Dec 19, 12:11 PM CST`: 24 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| Will Mallory | OUT | IR | out for the season | - |
+| Brian Robinson Jr. | IR-R | - | - | - |
+| Case Keenum | - | INACTIVE | Dec 25 | - |
+| Cole Payton | - | INACTIVE | Dec 24 | - |
+| Colston Loveland | OUT | INACTIVE | Dec 25 | Kelli's Top-Notch Team |
+| Dallas Goedert | OUT | INACTIVE | Dec 24 | Commanders of Chaos |
+| Darius Cooper | OUT | INACTIVE | Dec 24 | - |
+| DeAndre Carter | QUESTIONABLE | OUT | Dec 28 | - |
+| Devontez Walker | OUT | IR | Jan 17 | - |
+| Dyami Brown | OUT | IR | Jan 16 | - |
+| Feleipe Franks | OUT | IR | Jan 16 | - |
+| Hayden Large | IR-R | - | - | - |
+| Jadarian Price | IR | - | - | - |
 
 ## Jason X
 
 Record 8-6 · FAAB **$0** of $200 · waiver rank 9 · bench open **0** · IR open 1
 
-**This week:** vs 🔥Certified Dumpster Fire 🔥 — projected 140.71 to 118.49 (margin 22.22), win probability 0.6. Posture: **heavy favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
+**This week:** vs 🔥Certified Dumpster Fire 🔥 — projected 138.83 to 118.39 (margin 20.44), win probability 0.6. Posture: **heavy favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
 
 **FAAB plan** — $0 remaining, $0 reserve, **$0 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -162,7 +172,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-72 players in this league's pool carry an NFL designation; 25 are on injured reserve (6 of them rostered). 1 affect Jason X.
+70 players in this league's pool carry an NFL designation; 23 are on injured reserve (6 of them rostered). 1 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -171,7 +181,7 @@ No open bench spot: any add needs a drop.
 | A.J. Brown | Connor’s Team | 2027-01-16 |
 | Alec Pierce | Connor’s Team | 2027-01-03 |
 | Davante Adams | Connor’s Team | 2026-12-25 |
-| Jeremiyah Love | The Bye Week Boys | 2026-12-20 |
+| Jeremiyah Love | The Bye Week Boys | 2026-12-27 |
 | Tucker Kraft | Nicole's Gnarly Team | 2027-02-15 |
 
 **In a fantasy IR slot without an NFL IR designation:** Isiah Pacheco (Auto Draft Champion), Kenny Gainwell (Connor’s Team), Trevor Lawrence (The Bye Week Boys).
@@ -189,7 +199,7 @@ Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]. Ranked 21
 | Pos | Limit | Qualifying | Ranked | At limit |
 | --- | --- | --- | --- | --- |
 | QB | 24 | 62 | 24 | yes |
-| RB | 60 | 144 | 60 | yes |
+| RB | 60 | 145 | 60 | yes |
 | WR | 60 | 220 | 60 | yes |
 | TE | 24 | 130 | 24 | yes |
 | K | 24 | 37 | 24 | yes |
@@ -206,14 +216,14 @@ Top 5 overall by three-game average:
 | 1 | Jahmyr Gibbs | RB | DET | 11, 12, 13 | 35.17 | Giant Packer Fan |
 | 2 | Chuba Hubbard | RB | CAR | 12, 13, 14 | 33.57 | Kelli's Top-Notch Team |
 | 3 | Carnell Tate | WR | TEN | 12, 13, 14 | 28.00 | Connor’s Team |
-| 4 | Jaxon Smith-Njigba | WR | SEA | 12, 13, 14 | 27.37 | **Jason X** |
-| 5 | Justin Jefferson | WR | MIN | 12, 13, 14 | 25.87 | Giant Packer Fan |
+| 4 | Justin Jefferson | WR | MIN | 12, 13, 14 | 25.87 | Giant Packer Fan |
+| 5 | CeeDee Lamb | WR | DAL | 11, 12, 13 | 25.83 | Nicole's Gnarly Team |
 
 Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1417 total | 384 executed ownership changes | 748 lineup-only moves | 192 draft picks | 0 pending
+1418 total | 384 executed ownership changes | 749 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
