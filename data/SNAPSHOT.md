@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-20T06:16:36.233779+00:00` |
-| Fetched at (CT) | **Sun Dec 20, 12:16 AM CST** |
+| Fetched at (UTC) | `2026-12-20T12:13:43.297050+00:00` |
+| Fetched at (CT) | **Sun Dec 20, 6:13 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **15** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 195 |
 | Available players (FA + waivers) | 874 |
 | Players in lookup index | 1069 |
-| Fetch duration | 16.57s |
+| Fetch duration | 13.62s |
 | ESPN calls | 50 |
-| Workflow run | `50590172899` |
+| Workflow run | `50623592862` |
 
 ## Freshness and completeness gates
 
@@ -123,16 +123,7 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Sat Dec 19, 6:27 PM CST`: 4 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
-
-**Injury changes**
-
-| Name | From | To | Expected Return | Fantasy Team |
-| --- | --- | --- | --- | --- |
-| Joe Milton III | - | QUESTIONABLE | Dec 24 | - |
-| Saquon Barkley | OUT | QUESTIONABLE | Dec 24 | Kelli's Top-Notch Team |
-| Will Shipley | - | QUESTIONABLE | Dec 24 | - |
-| Zach Charbonnet | - | QUESTIONABLE | Dec 25 | Commanders of Chaos |
+Compared with the snapshot taken `Sun Dec 20, 12:16 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 ## Jason X
 
