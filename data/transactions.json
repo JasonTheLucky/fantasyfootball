@@ -1,9 +1,9 @@
 {
   "counts": {
-    "total": 1423,
+    "total": 1426,
     "ownership_changes": 477,
     "executed_ownership_changes": 384,
-    "lineup_only_moves": 754,
+    "lineup_only_moves": 757,
     "draft_picks": 192,
     "pending": 0,
     "failed": 54,
@@ -36,18 +36,6 @@
       ]
     },
     {
-      "team_id": 5,
-      "team": "Burrow's Bunch",
-      "bid_amount": 40,
-      "status": "EXECUTED",
-      "succeeded": true,
-      "scoring_period_id": 15,
-      "date": "2026-12-16T08:06:09.921000+00:00",
-      "players_added": [
-        4430871
-      ]
-    },
-    {
       "team_id": 11,
       "team": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
       "bid_amount": 19,
@@ -57,6 +45,18 @@
       "date": "2026-12-16T08:06:09.921000+00:00",
       "players_added": [
         -16012
+      ]
+    },
+    {
+      "team_id": 5,
+      "team": "Burrow's Bunch",
+      "bid_amount": 40,
+      "status": "EXECUTED",
+      "succeeded": true,
+      "scoring_period_id": 15,
+      "date": "2026-12-16T08:06:09.921000+00:00",
+      "players_added": [
+        4430871
       ]
     },
     {
@@ -1934,46 +1934,6 @@
       ]
     },
     {
-      "id": "fb5e4d25-2f25-4e86-83fb-15fd2790c021",
-      "type": "WAIVER",
-      "status": "EXECUTED",
-      "execution_type": "PROCESS",
-      "is_pending": false,
-      "scoring_period_id": 15,
-      "team_id": 5,
-      "team": "Burrow's Bunch",
-      "bid_amount": 40,
-      "proposed_date": "2026-12-16T08:06:09.747000+00:00",
-      "processed_date": "2026-12-16T08:06:09.921000+00:00",
-      "is_league_manager": false,
-      "items": [
-        {
-          "item_type": "ADD",
-          "player_id": 4430871,
-          "from_team_id": 0,
-          "from_team": null,
-          "to_team_id": 5,
-          "to_team": "Burrow's Bunch",
-          "from_slot": null,
-          "to_slot": "BENCH",
-          "overall_pick_number": 0,
-          "is_keeper": false
-        },
-        {
-          "item_type": "DROP",
-          "player_id": -16021,
-          "from_team_id": 5,
-          "from_team": "Burrow's Bunch",
-          "to_team_id": 0,
-          "to_team": null,
-          "from_slot": "D/ST",
-          "to_slot": null,
-          "overall_pick_number": 0,
-          "is_keeper": false
-        }
-      ]
-    },
-    {
       "id": "bbc41026-b7a0-4d69-a12d-0213c5c2baf0",
       "type": "WAIVER",
       "status": "EXECUTED",
@@ -2004,6 +1964,46 @@
           "player_id": -16013,
           "from_team_id": 11,
           "from_team": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "D/ST",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
+      "id": "fb5e4d25-2f25-4e86-83fb-15fd2790c021",
+      "type": "WAIVER",
+      "status": "EXECUTED",
+      "execution_type": "PROCESS",
+      "is_pending": false,
+      "scoring_period_id": 15,
+      "team_id": 5,
+      "team": "Burrow's Bunch",
+      "bid_amount": 40,
+      "proposed_date": "2026-12-16T08:06:09.747000+00:00",
+      "processed_date": "2026-12-16T08:06:09.921000+00:00",
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "ADD",
+          "player_id": 4430871,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 5,
+          "to_team": "Burrow's Bunch",
+          "from_slot": null,
+          "to_slot": "BENCH",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        },
+        {
+          "item_type": "DROP",
+          "player_id": -16021,
+          "from_team_id": 5,
+          "from_team": "Burrow's Bunch",
           "to_team_id": 0,
           "to_team": null,
           "from_slot": "D/ST",
@@ -15103,46 +15103,6 @@
       ]
     },
     {
-      "id": "615bddc9-f060-476b-affd-c306464a5a55",
-      "type": "WAIVER",
-      "status": "FAILED_INVALIDPLAYERSOURCE",
-      "execution_type": "PROCESS",
-      "is_pending": false,
-      "scoring_period_id": 15,
-      "team_id": 1,
-      "team": "Jason X",
-      "bid_amount": 0,
-      "proposed_date": "2026-12-16T08:06:09.747000+00:00",
-      "processed_date": "2026-12-16T08:06:09.924000+00:00",
-      "is_league_manager": false,
-      "items": [
-        {
-          "item_type": "ADD",
-          "player_id": 4430871,
-          "from_team_id": 0,
-          "from_team": null,
-          "to_team_id": 1,
-          "to_team": "Jason X",
-          "from_slot": "BENCH",
-          "to_slot": null,
-          "overall_pick_number": 0,
-          "is_keeper": false
-        },
-        {
-          "item_type": "DROP",
-          "player_id": 4912274,
-          "from_team_id": 1,
-          "from_team": "Jason X",
-          "to_team_id": 0,
-          "to_team": null,
-          "from_slot": "BENCH",
-          "to_slot": null,
-          "overall_pick_number": 0,
-          "is_keeper": false
-        }
-      ]
-    },
-    {
       "id": "0ef05e3e-415f-4bd4-9fa6-3cbd24467a56",
       "type": "WAIVER",
       "status": "FAILED_PLAYERALREADYDROPPED",
@@ -15176,6 +15136,46 @@
           "to_team_id": 0,
           "to_team": null,
           "from_slot": "D/ST",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
+      "id": "615bddc9-f060-476b-affd-c306464a5a55",
+      "type": "WAIVER",
+      "status": "FAILED_INVALIDPLAYERSOURCE",
+      "execution_type": "PROCESS",
+      "is_pending": false,
+      "scoring_period_id": 15,
+      "team_id": 1,
+      "team": "Jason X",
+      "bid_amount": 0,
+      "proposed_date": "2026-12-16T08:06:09.747000+00:00",
+      "processed_date": "2026-12-16T08:06:09.924000+00:00",
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "ADD",
+          "player_id": 4430871,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 1,
+          "to_team": "Jason X",
+          "from_slot": "BENCH",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        },
+        {
+          "item_type": "DROP",
+          "player_id": 4912274,
+          "from_team_id": 1,
+          "from_team": "Jason X",
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "BENCH",
           "to_slot": null,
           "overall_pick_number": 0,
           "is_keeper": false
@@ -17140,6 +17140,126 @@
     }
   ],
   "lineup_only_moves": [
+    {
+      "id": "c2cefd18-b672-49fb-8143-ed0ae85ff7de",
+      "type": "FUTURE_ROSTER",
+      "status": "EXECUTED",
+      "execution_type": "EXECUTE",
+      "is_pending": false,
+      "scoring_period_id": 16,
+      "team_id": 1,
+      "team": "Jason X",
+      "bid_amount": 0,
+      "proposed_date": "2026-12-20T21:11:14.499000+00:00",
+      "processed_date": null,
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "LINEUP",
+          "player_id": 4696981,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "RB",
+          "to_slot": "BENCH",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        },
+        {
+          "item_type": "LINEUP",
+          "player_id": 4711533,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "BENCH",
+          "to_slot": "RB",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
+      "id": "aba1949a-96d7-4422-9922-e7d4e9ccad7e",
+      "type": "FUTURE_ROSTER",
+      "status": "EXECUTED",
+      "execution_type": "EXECUTE",
+      "is_pending": false,
+      "scoring_period_id": 16,
+      "team_id": 1,
+      "team": "Jason X",
+      "bid_amount": 0,
+      "proposed_date": "2026-12-20T21:11:05.967000+00:00",
+      "processed_date": null,
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "LINEUP",
+          "player_id": -16005,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "BENCH",
+          "to_slot": "D/ST",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        },
+        {
+          "item_type": "LINEUP",
+          "player_id": -16027,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "D/ST",
+          "to_slot": "BENCH",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
+      "id": "75fdc507-328f-4231-bcd8-6e6703acfb34",
+      "type": "FUTURE_ROSTER",
+      "status": "EXECUTED",
+      "execution_type": "EXECUTE",
+      "is_pending": false,
+      "scoring_period_id": 16,
+      "team_id": 1,
+      "team": "Jason X",
+      "bid_amount": 0,
+      "proposed_date": "2026-12-20T21:10:57.648000+00:00",
+      "processed_date": null,
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "LINEUP",
+          "player_id": 4601080,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "RB",
+          "to_slot": "BENCH",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        },
+        {
+          "item_type": "LINEUP",
+          "player_id": 4696981,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "BENCH",
+          "to_slot": "RB",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
     {
       "id": "abbbd491-e572-4cb0-8b0c-067d401d645a",
       "type": "ROSTER",
@@ -48499,46 +48619,6 @@
       ]
     },
     {
-      "id": "615bddc9-f060-476b-affd-c306464a5a55",
-      "type": "WAIVER",
-      "status": "FAILED_INVALIDPLAYERSOURCE",
-      "execution_type": "PROCESS",
-      "is_pending": false,
-      "scoring_period_id": 15,
-      "team_id": 1,
-      "team": "Jason X",
-      "bid_amount": 0,
-      "proposed_date": "2026-12-16T08:06:09.747000+00:00",
-      "processed_date": "2026-12-16T08:06:09.924000+00:00",
-      "is_league_manager": false,
-      "items": [
-        {
-          "item_type": "ADD",
-          "player_id": 4430871,
-          "from_team_id": 0,
-          "from_team": null,
-          "to_team_id": 1,
-          "to_team": "Jason X",
-          "from_slot": "BENCH",
-          "to_slot": null,
-          "overall_pick_number": 0,
-          "is_keeper": false
-        },
-        {
-          "item_type": "DROP",
-          "player_id": 4912274,
-          "from_team_id": 1,
-          "from_team": "Jason X",
-          "to_team_id": 0,
-          "to_team": null,
-          "from_slot": "BENCH",
-          "to_slot": null,
-          "overall_pick_number": 0,
-          "is_keeper": false
-        }
-      ]
-    },
-    {
       "id": "0ef05e3e-415f-4bd4-9fa6-3cbd24467a56",
       "type": "WAIVER",
       "status": "FAILED_PLAYERALREADYDROPPED",
@@ -48572,6 +48652,46 @@
           "to_team_id": 0,
           "to_team": null,
           "from_slot": "D/ST",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
+      "id": "615bddc9-f060-476b-affd-c306464a5a55",
+      "type": "WAIVER",
+      "status": "FAILED_INVALIDPLAYERSOURCE",
+      "execution_type": "PROCESS",
+      "is_pending": false,
+      "scoring_period_id": 15,
+      "team_id": 1,
+      "team": "Jason X",
+      "bid_amount": 0,
+      "proposed_date": "2026-12-16T08:06:09.747000+00:00",
+      "processed_date": "2026-12-16T08:06:09.924000+00:00",
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "ADD",
+          "player_id": 4430871,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 1,
+          "to_team": "Jason X",
+          "from_slot": "BENCH",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        },
+        {
+          "item_type": "DROP",
+          "player_id": 4912274,
+          "from_team_id": 1,
+          "from_team": "Jason X",
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "BENCH",
           "to_slot": null,
           "overall_pick_number": 0,
           "is_keeper": false
@@ -48819,46 +48939,6 @@
       ]
     },
     {
-      "id": "fb5e4d25-2f25-4e86-83fb-15fd2790c021",
-      "type": "WAIVER",
-      "status": "EXECUTED",
-      "execution_type": "PROCESS",
-      "is_pending": false,
-      "scoring_period_id": 15,
-      "team_id": 5,
-      "team": "Burrow's Bunch",
-      "bid_amount": 40,
-      "proposed_date": "2026-12-16T08:06:09.747000+00:00",
-      "processed_date": "2026-12-16T08:06:09.921000+00:00",
-      "is_league_manager": false,
-      "items": [
-        {
-          "item_type": "ADD",
-          "player_id": 4430871,
-          "from_team_id": 0,
-          "from_team": null,
-          "to_team_id": 5,
-          "to_team": "Burrow's Bunch",
-          "from_slot": null,
-          "to_slot": "BENCH",
-          "overall_pick_number": 0,
-          "is_keeper": false
-        },
-        {
-          "item_type": "DROP",
-          "player_id": -16021,
-          "from_team_id": 5,
-          "from_team": "Burrow's Bunch",
-          "to_team_id": 0,
-          "to_team": null,
-          "from_slot": "D/ST",
-          "to_slot": null,
-          "overall_pick_number": 0,
-          "is_keeper": false
-        }
-      ]
-    },
-    {
       "id": "bbc41026-b7a0-4d69-a12d-0213c5c2baf0",
       "type": "WAIVER",
       "status": "EXECUTED",
@@ -48889,6 +48969,46 @@
           "player_id": -16013,
           "from_team_id": 11,
           "from_team": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "D/ST",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
+      "id": "fb5e4d25-2f25-4e86-83fb-15fd2790c021",
+      "type": "WAIVER",
+      "status": "EXECUTED",
+      "execution_type": "PROCESS",
+      "is_pending": false,
+      "scoring_period_id": 15,
+      "team_id": 5,
+      "team": "Burrow's Bunch",
+      "bid_amount": 40,
+      "proposed_date": "2026-12-16T08:06:09.747000+00:00",
+      "processed_date": "2026-12-16T08:06:09.921000+00:00",
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "ADD",
+          "player_id": 4430871,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 5,
+          "to_team": "Burrow's Bunch",
+          "from_slot": null,
+          "to_slot": "BENCH",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        },
+        {
+          "item_type": "DROP",
+          "player_id": -16021,
+          "from_team_id": 5,
+          "from_team": "Burrow's Bunch",
           "to_team_id": 0,
           "to_team": null,
           "from_slot": "D/ST",
@@ -70796,7 +70916,7 @@
     }
   ],
   "rows_per_scoring_period": {
-    "0": 46,
+    "0": 49,
     "1": 238,
     "2": 56,
     "3": 68,
@@ -70811,10 +70931,10 @@
     "12": 57,
     "13": 91,
     "14": 90,
-    "15": 46
+    "15": 49
   },
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 15,
-  "fetched_at": "2026-12-20T18:12:54.077670+00:00"
+  "fetched_at": "2026-12-21T00:33:02.653982+00:00"
 }
