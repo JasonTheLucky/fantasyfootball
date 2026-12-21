@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-21T12:15:43.015472+00:00` |
-| Fetched at (CT) | **Mon Dec 21, 6:15 AM CST** |
+| Fetched at (UTC) | `2026-12-21T18:13:05.004736+00:00` |
+| Fetched at (CT) | **Mon Dec 21, 12:13 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **15** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 195 |
 | Available players (FA + waivers) | 874 |
 | Players in lookup index | 1069 |
-| Fetch duration | 14.23s |
+| Fetch duration | 17.06s |
 | ESPN calls | 50 |
-| Workflow run | `50798409119` |
+| Workflow run | `50866497842` |
 
 ## Freshness and completeness gates
 
@@ -83,12 +83,13 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (28)
+## Injury designations (29)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
 | Jason X | Amon-Ra St. Brown | WR | QUESTIONABLE | FLEX | yes |
 | Jason X | Ollie Gordon II | RB | OUT | BENCH | NO |
+| Jason X | Jaylen Wright | RB | QUESTIONABLE | BENCH | NO |
 | The Bye Week Boys | Jeremiyah Love | RB | INJURY_RESERVE | BENCH | NO |
 | The Bye Week Boys | Trevor Lawrence | QB | OUT | IR | NO |
 | Auto Draft Champion | Quinshon Judkins | RB | OUT | BENCH | NO |
@@ -126,7 +127,24 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Mon Dec 21, 12:25 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Mon Dec 21, 6:15 AM CST`: 71 injury change(s) (2 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+
+**Injury changes**
+
+| Name | From | To | Expected Return | Fantasy Team |
+| --- | --- | --- | --- | --- |
+| **Jaylen Wright** | - | QUESTIONABLE | Dec 27 | Jason X |
+| **Ollie Gordon II** | INACTIVE | QUESTIONABLE | Dec 27 | Jason X |
+| Adam Randall | INACTIVE | - | - | - |
+| Anthony Smith | INACTIVE | - | - | - |
+| Athan Kaliakmanis | INACTIVE | - | - | - |
+| Barion Brown | INACTIVE | DOUBTFUL | Dec 27 | - |
+| Brady Cook | INACTIVE | - | - | - |
+| Brandin Cooks | INACTIVE | - | - | - |
+| Brennan Presley | INACTIVE | - | - | - |
+| Bryce Lance | INACTIVE | - | - | - |
+| Bucky Irving | INACTIVE | QUESTIONABLE | Dec 27 | Giant Packer Fan |
+| CJ Williams | INACTIVE | - | - | - |
 
 ## Jason X
 
@@ -159,7 +177,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-109 players in this league's pool carry an NFL designation; 20 are on injured reserve (5 of them rostered). 2 affect Jason X.
+65 players in this league's pool carry an NFL designation; 20 are on injured reserve (5 of them rostered). 3 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -177,7 +195,8 @@ Jason X players with a designation:
 
 | Player | Slot | Designation | Expected return | Injury |
 | --- | --- | --- | --- | --- |
-| Ollie Gordon II | BENCH | INACTIVE | Dec 27 | Ankle |
+| Ollie Gordon II | BENCH | QUESTIONABLE | Dec 27 | Ankle |
+| Jaylen Wright | BENCH | QUESTIONABLE | Dec 27 | Shoulder |
 | Amon-Ra St. Brown | FLEX | QUESTIONABLE | Dec 28 | Ribs |
 
 ## Recent form (last 3 completed games)
@@ -188,7 +207,7 @@ Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]. Ranked 21
 | --- | --- | --- | --- | --- |
 | QB | 24 | 64 | 24 | yes |
 | RB | 60 | 147 | 60 | yes |
-| WR | 60 | 224 | 60 | yes |
+| WR | 60 | 222 | 60 | yes |
 | TE | 24 | 134 | 24 | yes |
 | K | 24 | 37 | 24 | yes |
 | D/ST | 20 | 32 | 20 | yes |
@@ -211,7 +230,7 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1426 total | 384 executed ownership changes | 757 lineup-only moves | 192 draft picks | 0 pending
+1427 total | 384 executed ownership changes | 758 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 

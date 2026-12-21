@@ -93,7 +93,7 @@
     },
     "WR": {
       "limit": 60,
-      "qualifying": 224,
+      "qualifying": 222,
       "ranked": 60,
       "sufficient": true,
       "weeks_used": [
@@ -193,7 +193,7 @@
   "diagnostics": {
     "players_seen": 1069,
     "weekly_values_collected": 6823,
-    "excluded_out_for_season": 7,
+    "excluded_out_for_season": 9,
     "espn_requests": 30,
     "page_size": 1000,
     "invalid_values": 0,
@@ -241,6 +241,20 @@
       "name": "Will Mallory",
       "position": "TE",
       "designation": "IR",
+      "expected_return": "2027-02-15"
+    },
+    {
+      "player_id": 4696882,
+      "name": "Devontez Walker",
+      "position": "WR",
+      "designation": "IR",
+      "expected_return": "2027-02-15"
+    },
+    {
+      "player_id": 5097554,
+      "name": "Kameron Johnson",
+      "position": "WR",
+      "designation": "OUT",
       "expected_return": "2027-02-15"
     },
     {
@@ -550,7 +564,6 @@
       4428850,
       4567096,
       2976592,
-      4696882,
       4686612,
       4428331,
       4047646,
@@ -684,7 +697,6 @@
       4808839,
       5065495,
       5081338,
-      5097554,
       5150247,
       4613104,
       4690143,
@@ -1784,7 +1796,7 @@
         "fantasy_status": "ROSTERED",
         "is_jason_x": false,
         "injury": {
-          "designation": "INACTIVE",
+          "designation": "QUESTIONABLE",
           "nfl_status": "Out",
           "on_nfl_ir": false,
           "expected_return": "2026-12-27",
@@ -2454,7 +2466,7 @@
         "fantasy_status": "ROSTERED",
         "is_jason_x": false,
         "injury": {
-          "designation": "INACTIVE",
+          "designation": "QUESTIONABLE",
           "nfl_status": "Out",
           "on_nfl_ir": false,
           "expected_return": "2026-12-27",
@@ -2575,7 +2587,7 @@
         "fantasy_status": "ROSTERED",
         "is_jason_x": true,
         "injury": {
-          "designation": "INACTIVE",
+          "designation": "QUESTIONABLE",
           "nfl_status": "Out",
           "on_nfl_ir": false,
           "expected_return": "2026-12-27",
@@ -3171,7 +3183,16 @@
         "owner_label": "Jason X",
         "owner_team_id": 1,
         "fantasy_status": "ROSTERED",
-        "is_jason_x": true
+        "is_jason_x": true,
+        "injury": {
+          "designation": "QUESTIONABLE",
+          "nfl_status": "Questionable",
+          "on_nfl_ir": false,
+          "expected_return": "2026-12-27",
+          "expected_return_label": "Dec 27",
+          "injury_type": "Shoulder"
+        },
+        "on_nfl_ir": false
       },
       {
         "player_id": 4429939,
@@ -3313,7 +3334,7 @@
         "fantasy_status": "AVAILABLE",
         "is_jason_x": false,
         "injury": {
-          "designation": "INACTIVE",
+          "designation": "DOUBTFUL",
           "nfl_status": "Out",
           "on_nfl_ir": false,
           "expected_return": "2026-12-27",
@@ -4068,16 +4089,7 @@
         "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
-        "is_jason_x": false,
-        "injury": {
-          "designation": "INACTIVE",
-          "nfl_status": "Out",
-          "on_nfl_ir": false,
-          "expected_return": "2026-12-24",
-          "expected_return_label": "Dec 24",
-          "injury_type": "Coach's Decision"
-        },
-        "on_nfl_ir": false
+        "is_jason_x": false
       },
       {
         "player_id": 4374302,
@@ -4778,7 +4790,7 @@
         "fantasy_status": "AVAILABLE",
         "is_jason_x": false,
         "injury": {
-          "designation": "INACTIVE",
+          "designation": "QUESTIONABLE",
           "nfl_status": "Out",
           "on_nfl_ir": false,
           "expected_return": "2026-12-27",
@@ -5778,7 +5790,7 @@
         "fantasy_status": "AVAILABLE",
         "is_jason_x": false,
         "injury": {
-          "designation": "INACTIVE",
+          "designation": "QUESTIONABLE",
           "nfl_status": "Out",
           "on_nfl_ir": false,
           "expected_return": "2026-12-27",
@@ -5985,7 +5997,7 @@
         "fantasy_status": "ROSTERED",
         "is_jason_x": false,
         "injury": {
-          "designation": "INACTIVE",
+          "designation": "QUESTIONABLE",
           "nfl_status": "Out",
           "on_nfl_ir": false,
           "expected_return": "2026-12-27",
@@ -7037,5 +7049,5 @@
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 15,
-  "fetched_at": "2026-12-21T12:15:28.783363+00:00"
+  "fetched_at": "2026-12-21T18:12:47.949175+00:00"
 }
