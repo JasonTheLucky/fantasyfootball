@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-21T06:25:41.653611+00:00` |
-| Fetched at (CT) | **Mon Dec 21, 12:25 AM CST** |
+| Fetched at (UTC) | `2026-12-21T12:15:43.015472+00:00` |
+| Fetched at (CT) | **Mon Dec 21, 6:15 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **15** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 195 |
 | Available players (FA + waivers) | 874 |
 | Players in lookup index | 1069 |
-| Fetch duration | 13.52s |
+| Fetch duration | 14.23s |
 | ESPN calls | 50 |
-| Workflow run | `50742720763` |
+| Workflow run | `50798409119` |
 
 ## Freshness and completeness gates
 
@@ -126,16 +126,7 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Sun Dec 20, 6:33 PM CST`: 4 injury change(s) (1 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
-
-**Injury changes**
-
-| Name | From | To | Expected Return | Fantasy Team |
-| --- | --- | --- | --- | --- |
-| **Amon-Ra St. Brown** | - | QUESTIONABLE | Dec 28 | Jason X |
-| Josh Oliver | IR | - | - | - |
-| Lamar Jackson | IR | - | - | Broken Hand Club |
-| Mason Rudolph | - | QUESTIONABLE | Dec 27 | - |
+Compared with the snapshot taken `Mon Dec 21, 12:25 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 ## Jason X
 
