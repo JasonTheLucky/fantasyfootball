@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-22T12:15:28.148310+00:00` |
-| Fetched at (CT) | **Tue Dec 22, 6:15 AM CST** |
+| Fetched at (UTC) | `2026-12-22T18:12:43.316803+00:00` |
+| Fetched at (CT) | **Tue Dec 22, 12:12 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **16** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 195 |
 | Available players (FA + waivers) | 874 |
 | Players in lookup index | 1069 |
-| Fetch duration | 17.91s |
+| Fetch duration | 16.27s |
 | ESPN calls | 53 |
-| Workflow run | `51054825193` |
+| Workflow run | `51132783024` |
 
 ## Freshness and completeness gates
 
@@ -86,16 +86,16 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
-| Jason X | Ollie Gordon II | RB | OUT | RB | yes |
+| Jason X | Ollie Gordon II | RB | QUESTIONABLE | RB | yes |
 | Jason X | Amon-Ra St. Brown | WR | QUESTIONABLE | FLEX | yes |
 | Jason X | Jaylen Wright | RB | QUESTIONABLE | BENCH | NO |
 | The Bye Week Boys | DeVonta Smith | WR | QUESTIONABLE | WR | yes |
 | The Bye Week Boys | Jeremiyah Love | RB | INJURY_RESERVE | RB | yes |
-| The Bye Week Boys | Trevor Lawrence | QB | OUT | IR | NO |
-| Auto Draft Champion | Quinshon Judkins | RB | OUT | BENCH | NO |
+| The Bye Week Boys | Trevor Lawrence | QB | QUESTIONABLE | IR | NO |
+| Auto Draft Champion | Quinshon Judkins | RB | QUESTIONABLE | BENCH | NO |
 | Auto Draft Champion | Michael Wilson | WR | INJURY_RESERVE | BENCH | NO |
 | Auto Draft Champion | Tyler Shough | QB | OUT | BENCH | NO |
-| Auto Draft Champion | Isiah Pacheco | RB | OUT | IR | NO |
+| Auto Draft Champion | Isiah Pacheco | RB | QUESTIONABLE | IR | NO |
 | Broken Hand Club | Josh Jacobs | RB | QUESTIONABLE | RB | yes |
 | Broken Hand Club | Lamar Jackson | QB | INJURY_RESERVE | IR | NO |
 | From Puka with Love | Bijan Robinson | RB | QUESTIONABLE | RB | yes |
@@ -107,18 +107,18 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Connor’s Team | Drake Maye | QB | OUT | BENCH | NO |
 | Connor’s Team | Alec Pierce | WR | INJURY_RESERVE | BENCH | NO |
 | Connor’s Team | Kenny Gainwell | RB | INJURY_RESERVE | IR | NO |
-| Giant Packer Fan | Bucky Irving | RB | OUT | BENCH | NO |
+| Giant Packer Fan | Bucky Irving | RB | QUESTIONABLE | BENCH | NO |
 | Nicole's Gnarly Team | Chase Brown | RB | QUESTIONABLE | RB | yes |
 | Nicole's Gnarly Team | Mike Evans | WR | QUESTIONABLE | FLEX | yes |
 | Nicole's Gnarly Team | Tucker Kraft | TE | INJURY_RESERVE | BENCH | NO |
 | Kelli's Top-Notch Team | Saquon Barkley | RB | QUESTIONABLE | BENCH | NO |
-| Kelli's Top-Notch Team | Colston Loveland | TE | OUT | BENCH | NO |
-| Kelli's Top-Notch Team | Chris Boswell | K | OUT | BENCH | NO |
+| Kelli's Top-Notch Team | Colston Loveland | TE | QUESTIONABLE | BENCH | NO |
+| Kelli's Top-Notch Team | Chris Boswell | K | QUESTIONABLE | BENCH | NO |
 | Kelli's Top-Notch Team | Xavier Hutchinson | WR | QUESTIONABLE | BENCH | NO |
 | 🔥Certified Dumpster Fire 🔥 | Drake London | WR | QUESTIONABLE | WR | yes |
 | 🔥Certified Dumpster Fire 🔥 | Drew Stevens | K | INJURY_RESERVE | BENCH | NO |
 | Commanders of Chaos | Zach Charbonnet | RB | QUESTIONABLE | FLEX | yes |
-| Commanders of Chaos | Dallas Goedert | TE | OUT | BENCH | NO |
+| Commanders of Chaos | Dallas Goedert | TE | QUESTIONABLE | BENCH | NO |
 
 ## Available player pool by position
 
@@ -130,13 +130,24 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Tue Dec 22, 12:19 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Tue Dec 22, 6:15 AM CST`: 6 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+
+**Injury changes**
+
+| Name | From | To | Expected Return | Fantasy Team |
+| --- | --- | --- | --- | --- |
+| Colston Loveland | DOUBTFUL | QUESTIONABLE | Dec 25 | Kelli's Top-Notch Team |
+| Drake Maye | INACTIVE | OUT | Jan 3 | Connor’s Team |
+| Garrett Nussmeier | INACTIVE | - | - | - |
+| Harrison Butker | INACTIVE | - | - | - |
+| Rashod Bateman | - | RESERVE-CEL | out for the season | - |
+| Sione Vaki | QUESTIONABLE | - | - | - |
 
 ## Jason X
 
 Record 8-6 · FAAB **$0** of $200 · waiver rank 9 · bench open **0** · IR open 1
 
-**This week:** vs Burrow's Bunch — projected 134.59 to 141.96 (margin -7.37), win probability 0.47. Posture: **underdog**. Chase ceiling: prefer upside over floor, since a safe lineup still loses.
+**This week:** vs Burrow's Bunch — projected 148.46 to 141.23 (margin 7.23), win probability 0.53. Posture: **favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
 
 **FAAB plan** — $0 remaining, $0 reserve, **$0 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -154,8 +165,8 @@ No open bench spot: any add needs a drop.
 | QB | Cam Ward | QB | W9 | @ LV | 21.75 | - |
 | RB | Bhayshul Tuten | RB | W7 | @ DAL | 18.9 | - |
 | RB | Ollie Gordon II | RB | W6 | vs LAC | 13.84 | QUESTIONABLE (back Dec 27) |
-| WR | Jaxon Smith-Njigba | WR | W11 | vs LAR | 20.93 | - |
-| WR | Christian Watson | WR | W11 | @ CHI | 16.93 | - |
+| WR | Jaxon Smith-Njigba | WR | W11 | vs LAR | 20.94 | - |
+| WR | Christian Watson | WR | W11 | @ CHI | 16.94 | - |
 | TE | Brock Bowers | TE | W13 | vs TEN | 17.21 | - |
 | FLEX | Amon-Ra St. Brown | WR | W6 | vs NYG | 19.31 | QUESTIONABLE (back Dec 28) |
 | K | Jason Sanders | K | W13 | vs NE | 12.66 | - |
@@ -163,7 +174,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-73 players in this league's pool carry an NFL designation; 22 are on injured reserve (6 of them rostered). 3 affect Jason X.
+71 players in this league's pool carry an NFL designation; 22 are on injured reserve (6 of them rostered). 3 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -194,7 +205,7 @@ Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]. Ranke
 | --- | --- | --- | --- | --- |
 | QB | 24 | 64 | 24 | yes |
 | RB | 60 | 147 | 60 | yes |
-| WR | 60 | 222 | 60 | yes |
+| WR | 60 | 221 | 60 | yes |
 | TE | 24 | 134 | 24 | yes |
 | K | 24 | 38 | 24 | yes |
 | D/ST | 20 | 32 | 20 | yes |
