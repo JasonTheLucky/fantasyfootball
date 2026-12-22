@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-22T04:51:17.229737+00:00` |
-| Fetched at (CT) | **Mon Dec 21, 10:51 PM CST** |
+| Fetched at (UTC) | `2026-12-22T06:19:16.134969+00:00` |
+| Fetched at (CT) | **Tue Dec 22, 12:19 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **15** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 195 |
 | Available players (FA + waivers) | 874 |
 | Players in lookup index | 1069 |
-| Fetch duration | 14.09s |
+| Fetch duration | 12.26s |
 | ESPN calls | 50 |
-| Workflow run | `50975599802` |
+| Workflow run | `50989029442` |
 
 ## Freshness and completeness gates
 
@@ -131,17 +131,7 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Mon Dec 21, 6:27 PM CST`: 5 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
-
-**Injury changes**
-
-| Name | From | To | Expected Return | Fantasy Team |
-| --- | --- | --- | --- | --- |
-| Eli Stowers | - | QUESTIONABLE | Dec 24 | - |
-| George Holani | - | IR | Jan 3 | - |
-| Reggie Gilliam | - | QUESTIONABLE | Dec 21 | - |
-| Tank Dell | - | QUESTIONABLE | Dec 24 | From Puka with Love |
-| Xavier Hutchinson | - | QUESTIONABLE | Dec 24 | Kelli's Top-Notch Team |
+Compared with the snapshot taken `Mon Dec 21, 10:51 PM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 ## Jason X
 
