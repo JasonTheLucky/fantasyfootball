@@ -129,7 +129,7 @@
     },
     "K": {
       "limit": 24,
-      "qualifying": 37,
+      "qualifying": 36,
       "ranked": 24,
       "sufficient": true,
       "weeks_used": [
@@ -193,7 +193,7 @@
   "diagnostics": {
     "players_seen": 1069,
     "weekly_values_collected": 6823,
-    "excluded_out_for_season": 9,
+    "excluded_out_for_season": 10,
     "espn_requests": 30,
     "page_size": 1000,
     "invalid_values": 0,
@@ -201,6 +201,13 @@
     "zero_point_games_kept": 1918
   },
   "excluded_out_for_season": [
+    {
+      "player_id": 5081335,
+      "name": "Drew Stevens",
+      "position": "K",
+      "designation": "IR",
+      "expected_return": "2027-02-15"
+    },
     {
       "player_id": 4432208,
       "name": "Caleb Lohner",
@@ -866,7 +873,6 @@
       16339,
       3043234,
       4363538,
-      5081335,
       3055899,
       3917232,
       4362081,
@@ -1533,7 +1539,7 @@
         "fantasy_status": "ROSTERED",
         "is_jason_x": false,
         "injury": {
-          "designation": "OUT",
+          "designation": "INACTIVE",
           "nfl_status": "Out",
           "on_nfl_ir": false,
           "expected_return": "2027-01-03",
@@ -1801,7 +1807,7 @@
           "on_nfl_ir": false,
           "expected_return": "2026-12-27",
           "expected_return_label": "Dec 27",
-          "injury_type": "Ankle"
+          "injury_type": "Personal"
         },
         "on_nfl_ir": false
       },
@@ -4415,7 +4421,16 @@
         "owner_label": "The Bye Week Boys",
         "owner_team_id": 2,
         "fantasy_status": "ROSTERED",
-        "is_jason_x": false
+        "is_jason_x": false,
+        "injury": {
+          "designation": "QUESTIONABLE",
+          "nfl_status": "Questionable",
+          "on_nfl_ir": false,
+          "expected_return": "2026-12-24",
+          "expected_return_label": "Dec 24",
+          "injury_type": "Lower Body"
+        },
+        "on_nfl_ir": false
       },
       {
         "player_id": 4883647,
@@ -6346,7 +6361,7 @@
         "player_id": 4243371,
         "name": "Riley Patterson",
         "position": "K",
-        "pro_team": "FA",
+        "pro_team": "BAL",
         "games": [
           {
             "scoring_period_id": 11,
@@ -6365,7 +6380,7 @@
         "avg_3_game": 7.666667,
         "avg_3_game_display": "7.67",
         "rank": 20,
-        "owner_label": "FREE AGENT",
+        "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
         "is_jason_x": false
@@ -7049,5 +7064,5 @@
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 15,
-  "fetched_at": "2026-12-21T18:12:47.949175+00:00"
+  "fetched_at": "2026-12-22T00:26:56.752989+00:00"
 }
