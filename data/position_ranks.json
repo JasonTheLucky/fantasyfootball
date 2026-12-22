@@ -2,8 +2,8 @@
   "usage": "Section 8 of the daily report, precomputed. Every team is ranked 1 to team_count at QB, RB, WR, TE, K and D/ST, where 1 is the strongest room; each rank is used exactly once per position. A room's score is the weighted sum of its players' ESPN rest-of-season projections: weight 1.0 for each starting slot, 0.5 and 0.25 for the third and fourth RB or WR (FLEX plus bye and injury cover), 0.2 for a backup QB, TE or D/ST, and nothing for a second kicker. Ties break on depth_score, then team id. The projection already prices in byes and expected missed time, so an injured star counts for what ESPN expects him to add from here. matrix is one row per team in seed order with the ranks, FAAB remaining, waiver rank and the strongest and weakest positions (top and bottom quarter of the league). by_position shows the scores and which players counted. trade_fits tests every 1-for-1 trade and every 2-for-1 trade (two Jason X players for one of theirs) against each other team, scoring each by how much it changes both sides' best QB/RB/RB/WR/WR/TE/FLEX lineup on rest-of-season projection. A trade is listed only when both sides gain at least min_gain_points, and in a 2-for-1 both players sent must start for the other team. A 2-for-1 frees a Jason X roster spot and costs the other team one: their_bench_open says whether they have it or must drop someone. best_trade is the one whose smaller gain is largest, so it is the most clearly good for both teams; partners are sorted by that, and a partner with mutual false has no trade that helps both. K and D/ST are streamed rather than traded, so they are left out.",
   "league_id": "1787259003",
   "season": 2026,
-  "scoring_period_id": 15,
-  "fetched_at": "2026-12-22T06:19:03.878960+00:00",
+  "scoring_period_id": 16,
+  "fetched_at": "2026-12-22T12:15:10.241500+00:00",
   "complete": true,
   "team_count": 12,
   "positions": [

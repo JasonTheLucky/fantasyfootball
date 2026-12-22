@@ -215,19 +215,38 @@
     "note": "Tiers are shares of REMAINING budget, not the original, and are already costed in dollars. discretionary is remaining minus the reserve held back for injury replacement; a bid above it is allowed but must be flagged as breaching the reserve. A tier with affordable false must never be recommended."
   },
   "current_matchup": {
-    "opponent_team_id": 11,
-    "opponent": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
-    "my_points": 122.36,
-    "opponent_points": 88.9,
-    "my_projected": 122.36,
-    "opponent_projected": 88.9,
-    "projected_margin": 33.46,
-    "win_probability": 1.0,
-    "posture": "heavy favourite",
-    "guidance": "Protect the floor: prefer the safer projection and avoid volatile swings.",
+    "opponent_team_id": 5,
+    "opponent": "Burrow's Bunch",
+    "my_points": 0.0,
+    "opponent_points": 0.0,
+    "my_projected": 134.59,
+    "opponent_projected": 141.96,
+    "projected_margin": -7.37,
+    "win_probability": 0.47,
+    "posture": "underdog",
+    "guidance": "Chase ceiling: prefer upside over floor, since a safe lineup still loses.",
     "my_lineup_risk": {
-      "flagged_starters": [],
-      "projected_points_in_doubt": 0.0,
+      "flagged_starters": [
+        {
+          "name": "Ollie Gordon II",
+          "position": "RB",
+          "lineup_slot": "RB",
+          "designation": "QUESTIONABLE",
+          "expected_return_label": "Dec 27",
+          "on_bye": false,
+          "projected_points": 13.84
+        },
+        {
+          "name": "Amon-Ra St. Brown",
+          "position": "WR",
+          "lineup_slot": "FLEX",
+          "designation": "QUESTIONABLE",
+          "expected_return_label": "Dec 28",
+          "on_bye": false,
+          "projected_points": 19.31
+        }
+      ],
+      "projected_points_in_doubt": 33.1,
       "starters_unavailable": 0
     },
     "opponent_lineup_risk": {
@@ -237,13 +256,6 @@
     }
   },
   "bye_calendar": [
-    {
-      "scoring_period_id": 15,
-      "phase": "playoffs",
-      "starters_on_bye": [],
-      "bench_on_bye": [],
-      "uncovered_slots": []
-    },
     {
       "scoring_period_id": 16,
       "phase": "playoffs",
@@ -293,8 +305,8 @@
     "FLEX": 1
   },
   "weeks_ahead": [
-    15,
-    16
+    16,
+    17
   ],
   "starting_slot_order": [
     "QB",
@@ -315,22 +327,12 @@
       "pro_team": "TEN",
       "lineup_slot": "QB",
       "bye_week": 9,
-      "projected_points": 18.86,
+      "projected_points": 21.75,
       "ros_projected_points": 53.07,
-      "percent_owned": 61.79,
+      "percent_owned": 61.76,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
       "upcoming": [
-        {
-          "scoring_period_id": 15,
-          "bye": false,
-          "opponent_pro_team_id": 11,
-          "opponent": "IND",
-          "at_home": true,
-          "kickoff_utc": "2026-12-20T18:00:00+00:00",
-          "kickoff_ct": "Sun Dec 20, 12:00 PM CST",
-          "start_time_tbd": false
-        },
         {
           "scoring_period_id": 16,
           "bye": false,
@@ -339,6 +341,16 @@
           "at_home": false,
           "kickoff_utc": "2026-12-27T21:05:00+00:00",
           "kickoff_ct": "Sun Dec 27, 3:05 PM CST",
+          "start_time_tbd": false
+        },
+        {
+          "scoring_period_id": 17,
+          "bye": false,
+          "opponent_pro_team_id": 23,
+          "opponent": "PIT",
+          "at_home": true,
+          "kickoff_utc": "2027-01-03T18:00:00+00:00",
+          "kickoff_ct": "Sun Jan 3, 12:00 PM CST",
           "start_time_tbd": false
         }
       ]
@@ -350,22 +362,12 @@
       "pro_team": "JAX",
       "lineup_slot": "RB",
       "bye_week": 7,
-      "projected_points": 15.24,
+      "projected_points": 18.9,
       "ros_projected_points": 50.65,
-      "percent_owned": 94.08,
+      "percent_owned": 93.93,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
       "upcoming": [
-        {
-          "scoring_period_id": 15,
-          "bye": false,
-          "opponent_pro_team_id": 34,
-          "opponent": "HOU",
-          "at_home": false,
-          "kickoff_utc": "2026-12-20T18:00:00+00:00",
-          "kickoff_ct": "Sun Dec 20, 12:00 PM CST",
-          "start_time_tbd": false
-        },
         {
           "scoring_period_id": 16,
           "bye": false,
@@ -375,40 +377,58 @@
           "kickoff_utc": "2026-12-28T01:20:00+00:00",
           "kickoff_ct": "Sun Dec 27, 7:20 PM CST",
           "start_time_tbd": false
+        },
+        {
+          "scoring_period_id": 17,
+          "bye": false,
+          "opponent_pro_team_id": 28,
+          "opponent": "WSH",
+          "at_home": true,
+          "kickoff_utc": "2027-01-03T08:01:00+00:00",
+          "kickoff_ct": "Sun Jan 3, 2:01 AM CST",
+          "start_time_tbd": true
         }
       ]
     },
     {
-      "player_id": 4601080,
-      "name": "Raheim Sanders",
+      "player_id": 4711533,
+      "name": "Ollie Gordon II",
       "position": "RB",
-      "pro_team": "CLE",
+      "pro_team": "MIA",
       "lineup_slot": "RB",
-      "bye_week": 11,
-      "projected_points": 12.78,
-      "ros_projected_points": 1.54,
-      "percent_owned": 37.54,
+      "bye_week": 6,
+      "projected_points": 13.84,
+      "ros_projected_points": 39.71,
+      "percent_owned": 83.37,
+      "injury": {
+        "designation": "QUESTIONABLE",
+        "nfl_status": "Out",
+        "on_nfl_ir": false,
+        "expected_return": "2026-12-27",
+        "expected_return_label": "Dec 27",
+        "injury_type": "Ankle"
+      },
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
       "upcoming": [
         {
-          "scoring_period_id": 15,
+          "scoring_period_id": 16,
           "bye": false,
-          "opponent_pro_team_id": 19,
-          "opponent": "NYG",
-          "at_home": false,
-          "kickoff_utc": "2026-12-20T18:00:00+00:00",
-          "kickoff_ct": "Sun Dec 20, 12:00 PM CST",
+          "opponent_pro_team_id": 24,
+          "opponent": "LAC",
+          "at_home": true,
+          "kickoff_utc": "2026-12-27T18:00:00+00:00",
+          "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
           "start_time_tbd": false
         },
         {
-          "scoring_period_id": 16,
+          "scoring_period_id": 17,
           "bye": false,
-          "opponent_pro_team_id": 33,
-          "opponent": "BAL",
-          "at_home": false,
-          "kickoff_utc": "2026-12-27T18:00:00+00:00",
-          "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
+          "opponent_pro_team_id": 2,
+          "opponent": "BUF",
+          "at_home": true,
+          "kickoff_utc": "2027-01-03T18:00:00+00:00",
+          "kickoff_ct": "Sun Jan 3, 12:00 PM CST",
           "start_time_tbd": false
         }
       ]
@@ -420,22 +440,12 @@
       "pro_team": "SEA",
       "lineup_slot": "WR",
       "bye_week": 11,
-      "projected_points": 22.04,
+      "projected_points": 20.93,
       "ros_projected_points": 64.46,
-      "percent_owned": 99.94,
+      "percent_owned": 99.72,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
       "upcoming": [
-        {
-          "scoring_period_id": 15,
-          "bye": false,
-          "opponent_pro_team_id": 21,
-          "opponent": "PHI",
-          "at_home": false,
-          "kickoff_utc": "2026-12-19T22:00:00+00:00",
-          "kickoff_ct": "Sat Dec 19, 4:00 PM CST",
-          "start_time_tbd": false
-        },
         {
           "scoring_period_id": 16,
           "bye": false,
@@ -444,6 +454,16 @@
           "at_home": true,
           "kickoff_utc": "2026-12-26T01:15:00+00:00",
           "kickoff_ct": "Fri Dec 25, 7:15 PM CST",
+          "start_time_tbd": false
+        },
+        {
+          "scoring_period_id": 17,
+          "bye": false,
+          "opponent_pro_team_id": 29,
+          "opponent": "CAR",
+          "at_home": false,
+          "kickoff_utc": "2027-01-03T18:00:00+00:00",
+          "kickoff_ct": "Sun Jan 3, 12:00 PM CST",
           "start_time_tbd": false
         }
       ]
@@ -455,22 +475,12 @@
       "pro_team": "GB",
       "lineup_slot": "WR",
       "bye_week": 11,
-      "projected_points": 17.25,
+      "projected_points": 16.93,
       "ros_projected_points": 50.89,
-      "percent_owned": 97.83,
+      "percent_owned": 97.61,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
       "upcoming": [
-        {
-          "scoring_period_id": 15,
-          "bye": false,
-          "opponent_pro_team_id": 15,
-          "opponent": "MIA",
-          "at_home": true,
-          "kickoff_utc": "2026-12-20T18:00:00+00:00",
-          "kickoff_ct": "Sun Dec 20, 12:00 PM CST",
-          "start_time_tbd": false
-        },
         {
           "scoring_period_id": 16,
           "bye": false,
@@ -479,6 +489,16 @@
           "at_home": false,
           "kickoff_utc": "2026-12-25T18:00:00+00:00",
           "kickoff_ct": "Fri Dec 25, 12:00 PM CST",
+          "start_time_tbd": false
+        },
+        {
+          "scoring_period_id": 17,
+          "bye": false,
+          "opponent_pro_team_id": 34,
+          "opponent": "HOU",
+          "at_home": true,
+          "kickoff_utc": "2027-01-05T01:15:00+00:00",
+          "kickoff_ct": "Mon Jan 4, 7:15 PM CST",
           "start_time_tbd": false
         }
       ]
@@ -490,22 +510,12 @@
       "pro_team": "LV",
       "lineup_slot": "TE",
       "bye_week": 13,
-      "projected_points": 13.74,
+      "projected_points": 17.21,
       "ros_projected_points": 47.45,
-      "percent_owned": 99.79,
+      "percent_owned": 99.61,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
       "upcoming": [
-        {
-          "scoring_period_id": 15,
-          "bye": false,
-          "opponent_pro_team_id": 7,
-          "opponent": "DEN",
-          "at_home": true,
-          "kickoff_utc": "2026-12-20T21:25:00+00:00",
-          "kickoff_ct": "Sun Dec 20, 3:25 PM CST",
-          "start_time_tbd": false
-        },
         {
           "scoring_period_id": 16,
           "bye": false,
@@ -514,6 +524,16 @@
           "at_home": true,
           "kickoff_utc": "2026-12-27T21:05:00+00:00",
           "kickoff_ct": "Sun Dec 27, 3:05 PM CST",
+          "start_time_tbd": false
+        },
+        {
+          "scoring_period_id": 17,
+          "bye": false,
+          "opponent_pro_team_id": 22,
+          "opponent": "ARI",
+          "at_home": false,
+          "kickoff_utc": "2027-01-03T21:05:00+00:00",
+          "kickoff_ct": "Sun Jan 3, 3:05 PM CST",
           "start_time_tbd": false
         }
       ]
@@ -525,9 +545,9 @@
       "pro_team": "DET",
       "lineup_slot": "FLEX",
       "bye_week": 6,
-      "projected_points": 18.23,
+      "projected_points": 19.31,
       "ros_projected_points": 57.56,
-      "percent_owned": 99.93,
+      "percent_owned": 99.56,
       "injury": {
         "designation": "QUESTIONABLE",
         "nfl_status": "Questionable",
@@ -540,16 +560,6 @@
       "in_fantasy_ir_slot": false,
       "upcoming": [
         {
-          "scoring_period_id": 15,
-          "bye": false,
-          "opponent_pro_team_id": 16,
-          "opponent": "MIN",
-          "at_home": false,
-          "kickoff_utc": "2026-12-21T01:20:00+00:00",
-          "kickoff_ct": "Sun Dec 20, 7:20 PM CST",
-          "start_time_tbd": false
-        },
-        {
           "scoring_period_id": 16,
           "bye": false,
           "opponent_pro_team_id": 19,
@@ -557,6 +567,16 @@
           "at_home": true,
           "kickoff_utc": "2026-12-29T01:15:00+00:00",
           "kickoff_ct": "Mon Dec 28, 7:15 PM CST",
+          "start_time_tbd": false
+        },
+        {
+          "scoring_period_id": 17,
+          "bye": false,
+          "opponent_pro_team_id": 3,
+          "opponent": "CHI",
+          "at_home": false,
+          "kickoff_utc": "2027-01-03T21:25:00+00:00",
+          "kickoff_ct": "Sun Jan 3, 3:25 PM CST",
           "start_time_tbd": false
         }
       ]
@@ -568,22 +588,12 @@
       "pro_team": "NYJ",
       "lineup_slot": "K",
       "bye_week": 13,
-      "projected_points": 13.2,
+      "projected_points": 12.66,
       "ros_projected_points": 36.7,
-      "percent_owned": 70.91,
+      "percent_owned": 70.75,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
       "upcoming": [
-        {
-          "scoring_period_id": 15,
-          "bye": false,
-          "opponent_pro_team_id": 22,
-          "opponent": "ARI",
-          "at_home": false,
-          "kickoff_utc": "2026-12-20T21:05:00+00:00",
-          "kickoff_ct": "Sun Dec 20, 3:05 PM CST",
-          "start_time_tbd": false
-        },
         {
           "scoring_period_id": 16,
           "bye": false,
@@ -593,40 +603,50 @@
           "kickoff_utc": "2026-12-27T18:00:00+00:00",
           "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
           "start_time_tbd": false
+        },
+        {
+          "scoring_period_id": 17,
+          "bye": false,
+          "opponent_pro_team_id": 16,
+          "opponent": "MIN",
+          "at_home": true,
+          "kickoff_utc": "2027-01-03T18:00:00+00:00",
+          "kickoff_ct": "Sun Jan 3, 12:00 PM CST",
+          "start_time_tbd": false
         }
       ]
     },
     {
-      "player_id": -16027,
-      "name": "Buccaneers D/ST",
+      "player_id": -16005,
+      "name": "Browns D/ST",
       "position": "D/ST",
-      "pro_team": "TB",
+      "pro_team": "CLE",
       "lineup_slot": "D/ST",
-      "bye_week": 10,
-      "projected_points": 7.77,
-      "ros_projected_points": 14.99,
-      "percent_owned": 70.58,
+      "bye_week": 11,
+      "projected_points": 6.9,
+      "ros_projected_points": 18.38,
+      "percent_owned": 63.22,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
       "upcoming": [
         {
-          "scoring_period_id": 15,
-          "bye": false,
-          "opponent_pro_team_id": 18,
-          "opponent": "NO",
-          "at_home": true,
-          "kickoff_utc": "2026-12-20T18:00:00+00:00",
-          "kickoff_ct": "Sun Dec 20, 12:00 PM CST",
-          "start_time_tbd": false
-        },
-        {
           "scoring_period_id": 16,
           "bye": false,
-          "opponent_pro_team_id": 1,
-          "opponent": "ATL",
+          "opponent_pro_team_id": 33,
+          "opponent": "BAL",
           "at_home": false,
           "kickoff_utc": "2026-12-27T18:00:00+00:00",
           "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
+          "start_time_tbd": false
+        },
+        {
+          "scoring_period_id": 17,
+          "bye": false,
+          "opponent_pro_team_id": 11,
+          "opponent": "IND",
+          "at_home": true,
+          "kickoff_utc": "2027-01-03T18:00:00+00:00",
+          "kickoff_ct": "Sun Jan 3, 12:00 PM CST",
           "start_time_tbd": false
         }
       ]
@@ -640,22 +660,12 @@
       "pro_team": "NYG",
       "lineup_slot": "BENCH",
       "bye_week": 8,
-      "projected_points": 10.22,
+      "projected_points": 10.18,
       "ros_projected_points": 35.75,
-      "percent_owned": 90.24,
+      "percent_owned": 90.21,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
       "upcoming": [
-        {
-          "scoring_period_id": 15,
-          "bye": false,
-          "opponent_pro_team_id": 5,
-          "opponent": "CLE",
-          "at_home": true,
-          "kickoff_utc": "2026-12-20T18:00:00+00:00",
-          "kickoff_ct": "Sun Dec 20, 12:00 PM CST",
-          "start_time_tbd": false
-        },
         {
           "scoring_period_id": 16,
           "bye": false,
@@ -665,48 +675,15 @@
           "kickoff_utc": "2026-12-29T01:15:00+00:00",
           "kickoff_ct": "Mon Dec 28, 7:15 PM CST",
           "start_time_tbd": false
-        }
-      ]
-    },
-    {
-      "player_id": 4711533,
-      "name": "Ollie Gordon II",
-      "position": "RB",
-      "pro_team": "MIA",
-      "lineup_slot": "BENCH",
-      "bye_week": 6,
-      "projected_points": 0.0,
-      "ros_projected_points": 39.71,
-      "percent_owned": 83.41,
-      "injury": {
-        "designation": "QUESTIONABLE",
-        "nfl_status": "Out",
-        "on_nfl_ir": false,
-        "expected_return": "2026-12-27",
-        "expected_return_label": "Dec 27",
-        "injury_type": "Ankle"
-      },
-      "on_nfl_ir": false,
-      "in_fantasy_ir_slot": false,
-      "upcoming": [
-        {
-          "scoring_period_id": 15,
-          "bye": false,
-          "opponent_pro_team_id": 9,
-          "opponent": "GB",
-          "at_home": false,
-          "kickoff_utc": "2026-12-20T18:00:00+00:00",
-          "kickoff_ct": "Sun Dec 20, 12:00 PM CST",
-          "start_time_tbd": false
         },
         {
-          "scoring_period_id": 16,
+          "scoring_period_id": 17,
           "bye": false,
-          "opponent_pro_team_id": 24,
-          "opponent": "LAC",
-          "at_home": true,
-          "kickoff_utc": "2026-12-27T18:00:00+00:00",
-          "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
+          "opponent_pro_team_id": 6,
+          "opponent": "DAL",
+          "at_home": false,
+          "kickoff_utc": "2027-01-03T18:00:00+00:00",
+          "kickoff_ct": "Sun Jan 3, 12:00 PM CST",
           "start_time_tbd": false
         }
       ]
@@ -718,22 +695,12 @@
       "pro_team": "WSH",
       "lineup_slot": "BENCH",
       "bye_week": 7,
-      "projected_points": 19.65,
+      "projected_points": 14.33,
       "ros_projected_points": 50.25,
-      "percent_owned": 92.29,
+      "percent_owned": 92.2,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
       "upcoming": [
-        {
-          "scoring_period_id": 15,
-          "bye": false,
-          "opponent_pro_team_id": 1,
-          "opponent": "ATL",
-          "at_home": true,
-          "kickoff_utc": "2026-12-20T18:00:00+00:00",
-          "kickoff_ct": "Sun Dec 20, 12:00 PM CST",
-          "start_time_tbd": false
-        },
         {
           "scoring_period_id": 16,
           "bye": false,
@@ -743,6 +710,51 @@
           "kickoff_utc": "2026-12-27T01:00:00+00:00",
           "kickoff_ct": "Sat Dec 26, 7:00 PM CST",
           "start_time_tbd": false
+        },
+        {
+          "scoring_period_id": 17,
+          "bye": false,
+          "opponent_pro_team_id": 30,
+          "opponent": "JAX",
+          "at_home": false,
+          "kickoff_utc": "2027-01-03T08:01:00+00:00",
+          "kickoff_ct": "Sun Jan 3, 2:01 AM CST",
+          "start_time_tbd": true
+        }
+      ]
+    },
+    {
+      "player_id": -16027,
+      "name": "Buccaneers D/ST",
+      "position": "D/ST",
+      "pro_team": "TB",
+      "lineup_slot": "BENCH",
+      "bye_week": 10,
+      "projected_points": 5.81,
+      "ros_projected_points": 14.99,
+      "percent_owned": 70.47,
+      "on_nfl_ir": false,
+      "in_fantasy_ir_slot": false,
+      "upcoming": [
+        {
+          "scoring_period_id": 16,
+          "bye": false,
+          "opponent_pro_team_id": 1,
+          "opponent": "ATL",
+          "at_home": false,
+          "kickoff_utc": "2026-12-27T18:00:00+00:00",
+          "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
+          "start_time_tbd": false
+        },
+        {
+          "scoring_period_id": 17,
+          "bye": false,
+          "opponent_pro_team_id": 14,
+          "opponent": "LAR",
+          "at_home": true,
+          "kickoff_utc": "2027-01-03T08:01:00+00:00",
+          "kickoff_ct": "Sun Jan 3, 2:01 AM CST",
+          "start_time_tbd": true
         }
       ]
     },
@@ -753,9 +765,9 @@
       "pro_team": "MIA",
       "lineup_slot": "BENCH",
       "bye_week": 6,
-      "projected_points": 8.33,
+      "projected_points": 3.55,
       "ros_projected_points": 10.31,
-      "percent_owned": 20.22,
+      "percent_owned": 20.19,
       "injury": {
         "designation": "QUESTIONABLE",
         "nfl_status": "Questionable",
@@ -768,16 +780,6 @@
       "in_fantasy_ir_slot": false,
       "upcoming": [
         {
-          "scoring_period_id": 15,
-          "bye": false,
-          "opponent_pro_team_id": 9,
-          "opponent": "GB",
-          "at_home": false,
-          "kickoff_utc": "2026-12-20T18:00:00+00:00",
-          "kickoff_ct": "Sun Dec 20, 12:00 PM CST",
-          "start_time_tbd": false
-        },
-        {
           "scoring_period_id": 16,
           "bye": false,
           "opponent_pro_team_id": 24,
@@ -786,40 +788,15 @@
           "kickoff_utc": "2026-12-27T18:00:00+00:00",
           "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
           "start_time_tbd": false
-        }
-      ]
-    },
-    {
-      "player_id": -16005,
-      "name": "Browns D/ST",
-      "position": "D/ST",
-      "pro_team": "CLE",
-      "lineup_slot": "BENCH",
-      "bye_week": 11,
-      "projected_points": 7.35,
-      "ros_projected_points": 18.38,
-      "percent_owned": 63.28,
-      "on_nfl_ir": false,
-      "in_fantasy_ir_slot": false,
-      "upcoming": [
-        {
-          "scoring_period_id": 15,
-          "bye": false,
-          "opponent_pro_team_id": 19,
-          "opponent": "NYG",
-          "at_home": false,
-          "kickoff_utc": "2026-12-20T18:00:00+00:00",
-          "kickoff_ct": "Sun Dec 20, 12:00 PM CST",
-          "start_time_tbd": false
         },
         {
-          "scoring_period_id": 16,
+          "scoring_period_id": 17,
           "bye": false,
-          "opponent_pro_team_id": 33,
-          "opponent": "BAL",
-          "at_home": false,
-          "kickoff_utc": "2026-12-27T18:00:00+00:00",
-          "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
+          "opponent_pro_team_id": 2,
+          "opponent": "BUF",
+          "at_home": true,
+          "kickoff_utc": "2027-01-03T18:00:00+00:00",
+          "kickoff_ct": "Sun Jan 3, 12:00 PM CST",
           "start_time_tbd": false
         }
       ]
@@ -831,22 +808,12 @@
       "pro_team": "SEA",
       "lineup_slot": "BENCH",
       "bye_week": 11,
-      "projected_points": 7.78,
+      "projected_points": 7.4,
       "ros_projected_points": 23.05,
-      "percent_owned": 29.89,
+      "percent_owned": 29.9,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
       "upcoming": [
-        {
-          "scoring_period_id": 15,
-          "bye": false,
-          "opponent_pro_team_id": 21,
-          "opponent": "PHI",
-          "at_home": false,
-          "kickoff_utc": "2026-12-19T22:00:00+00:00",
-          "kickoff_ct": "Sat Dec 19, 4:00 PM CST",
-          "start_time_tbd": false
-        },
         {
           "scoring_period_id": 16,
           "bye": false,
@@ -855,6 +822,51 @@
           "at_home": true,
           "kickoff_utc": "2026-12-26T01:15:00+00:00",
           "kickoff_ct": "Fri Dec 25, 7:15 PM CST",
+          "start_time_tbd": false
+        },
+        {
+          "scoring_period_id": 17,
+          "bye": false,
+          "opponent_pro_team_id": 29,
+          "opponent": "CAR",
+          "at_home": false,
+          "kickoff_utc": "2027-01-03T18:00:00+00:00",
+          "kickoff_ct": "Sun Jan 3, 12:00 PM CST",
+          "start_time_tbd": false
+        }
+      ]
+    },
+    {
+      "player_id": 4601080,
+      "name": "Raheim Sanders",
+      "position": "RB",
+      "pro_team": "CLE",
+      "lineup_slot": "BENCH",
+      "bye_week": 11,
+      "projected_points": 0.45,
+      "ros_projected_points": 1.54,
+      "percent_owned": 37.42,
+      "on_nfl_ir": false,
+      "in_fantasy_ir_slot": false,
+      "upcoming": [
+        {
+          "scoring_period_id": 16,
+          "bye": false,
+          "opponent_pro_team_id": 33,
+          "opponent": "BAL",
+          "at_home": false,
+          "kickoff_utc": "2026-12-27T18:00:00+00:00",
+          "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
+          "start_time_tbd": false
+        },
+        {
+          "scoring_period_id": 17,
+          "bye": false,
+          "opponent_pro_team_id": 11,
+          "opponent": "IND",
+          "at_home": true,
+          "kickoff_utc": "2027-01-03T18:00:00+00:00",
+          "kickoff_ct": "Sun Jan 3, 12:00 PM CST",
           "start_time_tbd": false
         }
       ]
@@ -866,22 +878,12 @@
       "pro_team": "ARI",
       "lineup_slot": "BENCH",
       "bye_week": 14,
-      "projected_points": 9.46,
+      "projected_points": 10.46,
       "ros_projected_points": 31.8,
-      "percent_owned": 13.16,
+      "percent_owned": 13.18,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
       "upcoming": [
-        {
-          "scoring_period_id": 15,
-          "bye": false,
-          "opponent_pro_team_id": 20,
-          "opponent": "NYJ",
-          "at_home": true,
-          "kickoff_utc": "2026-12-20T21:05:00+00:00",
-          "kickoff_ct": "Sun Dec 20, 3:05 PM CST",
-          "start_time_tbd": false
-        },
         {
           "scoring_period_id": 16,
           "bye": false,
@@ -891,6 +893,16 @@
           "kickoff_utc": "2026-12-27T18:00:00+00:00",
           "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
           "start_time_tbd": false
+        },
+        {
+          "scoring_period_id": 17,
+          "bye": false,
+          "opponent_pro_team_id": 13,
+          "opponent": "LV",
+          "at_home": true,
+          "kickoff_utc": "2027-01-03T21:05:00+00:00",
+          "kickoff_ct": "Sun Jan 3, 3:05 PM CST",
+          "start_time_tbd": false
         }
       ]
     }
@@ -898,17 +910,17 @@
   "injured_reserve": [],
   "injury_designations": [
     {
+      "name": "Ollie Gordon II",
+      "lineup_slot": "RB",
+      "designation": "QUESTIONABLE",
+      "expected_return": "Dec 27",
+      "on_nfl_ir": false
+    },
+    {
       "name": "Amon-Ra St. Brown",
       "lineup_slot": "FLEX",
       "designation": "QUESTIONABLE",
       "expected_return": "Dec 28",
-      "on_nfl_ir": false
-    },
-    {
-      "name": "Ollie Gordon II",
-      "lineup_slot": "BENCH",
-      "designation": "QUESTIONABLE",
-      "expected_return": "Dec 27",
       "on_nfl_ir": false
     },
     {
@@ -923,10 +935,10 @@
   "has_open_bench_spot": false,
   "has_open_ir_spot": true,
   "usage": "Jason X's team, precomputed from this snapshot so the report does not have to rebuild it. starters, bench and injured_reserve are the current lineup; open_starting_slots and capacity give the roster-spot answer directly, and has_open_bench_spot is the flag that decides whether an add needs a drop. bye_pressure lists which starters are on bye in each of weeks_ahead. injury_designations is every designated player on the roster with the expected return. Every player carries bye_week, their upcoming opponents and projected_points, which is ESPN's projection for the current week and the only forward-looking number on the roster; a 0.0 is usually a bye or a player not expected to play rather than a missing value. faab_plan costs the bid tiers against the remaining balance so an unaffordable bid cannot be recommended, and current_matchup gives this week's opponent with the risk posture it implies, plus my_lineup_risk and opponent_lineup_risk: each side's starters who are designated or on bye, and the projected points hanging on game-time decisions. Players whose game has started are left out of those. season_outlook is the standings against the playoff cut line: cushion_games is games ahead of the first team out (negative when behind the last team in), status and guidance say what that implies, and standings lists all teams. bye_calendar runs from this week to the end of the season, naming each starter on bye, the best bench cover chosen on rest-of-season projection, and uncovered_slots where the roster has no answer. ir_outlook says what happens to the roster when each fantasy-IR player is activated: a swap with a player on NFL IR, an open bench spot, or a forced drop; swap_at_risk means the swap partner is due back no later. ros_projected_points is ESPN's rest-of-season projection.",
-  "projection_scoring_period_id": 15,
+  "projection_scoring_period_id": 16,
   "league_id": "1787259003",
   "season": 2026,
-  "scoring_period_id": 15,
-  "fetched_at": "2026-12-22T06:19:03.878960+00:00",
-  "fetched_at_ct_label": "Tue Dec 22, 12:19 AM CST"
+  "scoring_period_id": 16,
+  "fetched_at": "2026-12-22T12:15:10.241500+00:00",
+  "fetched_at_ct_label": "Tue Dec 22, 6:15 AM CST"
 }
