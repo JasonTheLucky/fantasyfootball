@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-22T00:27:11.325687+00:00` |
-| Fetched at (CT) | **Mon Dec 21, 6:27 PM CST** |
+| Fetched at (UTC) | `2026-12-22T04:51:17.229737+00:00` |
+| Fetched at (CT) | **Mon Dec 21, 10:51 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **15** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 195 |
 | Available players (FA + waivers) | 874 |
 | Players in lookup index | 1069 |
-| Fetch duration | 14.57s |
+| Fetch duration | 14.09s |
 | ESPN calls | 50 |
-| Workflow run | `50935030267` |
+| Workflow run | `50975599802` |
 
 ## Freshness and completeness gates
 
@@ -36,16 +36,16 @@
 
 | Away | Pts | Home | Pts | Final |
 | --- | --- | --- | --- | --- |
-| None | None | Burrow's Bunch | 107.88 | NO |
-| 🔥Certified Dumpster Fire 🔥 | 67.9 | Jason X | 122.36 | NO |
-| Kelli's Top-Notch Team | 138.28 | Auto Draft Champion | 151.54 | NO |
-| None | None | Giant Packer Fan | 117.54 | NO |
+| None | None | Burrow's Bunch | 134.68 | NO |
+| 🔥Certified Dumpster Fire 🔥 | 88.9 | Jason X | 122.36 | NO |
+| Kelli's Top-Notch Team | 146.28 | Auto Draft Champion | 151.54 | NO |
+| None | None | Giant Packer Fan | 128.74 | NO |
 | None | None | The Bye Week Boys | 115.32 | NO |
-| None | None | From Puka with Love | 82.3 | NO |
-| None | None | Commanders of Chaos | 135.7 | NO |
+| None | None | From Puka with Love | 88.0 | NO |
+| None | None | Commanders of Chaos | 152.1 | NO |
 | None | None | Broken Hand Club | 122.78 | NO |
 | None | None | Nicole's Gnarly Team | 148.64 | NO |
-| None | None | Connor’s Team | 76.68 | NO |
+| None | None | Connor’s Team | 78.28 | NO |
 
 ## Rosters
 
@@ -83,7 +83,7 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (31)
+## Injury designations (33)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
@@ -101,6 +101,7 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Broken Hand Club | Lamar Jackson | QB | INJURY_RESERVE | IR | NO |
 | From Puka with Love | Bijan Robinson | RB | QUESTIONABLE | RB | yes |
 | From Puka with Love | Deebo Samuel Sr. | WR | QUESTIONABLE | WR | yes |
+| From Puka with Love | Tank Dell | WR | QUESTIONABLE | BENCH | NO |
 | Connor’s Team | Carnell Tate | WR | QUESTIONABLE | WR | yes |
 | Connor’s Team | A.J. Brown | WR | INJURY_RESERVE | BENCH | NO |
 | Connor’s Team | Davante Adams | WR | INJURY_RESERVE | BENCH | NO |
@@ -114,6 +115,7 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Kelli's Top-Notch Team | Saquon Barkley | RB | QUESTIONABLE | BENCH | NO |
 | Kelli's Top-Notch Team | Colston Loveland | TE | OUT | BENCH | NO |
 | Kelli's Top-Notch Team | Chris Boswell | K | OUT | BENCH | NO |
+| Kelli's Top-Notch Team | Xavier Hutchinson | WR | QUESTIONABLE | BENCH | NO |
 | 🔥Certified Dumpster Fire 🔥 | Drake London | WR | QUESTIONABLE | WR | yes |
 | 🔥Certified Dumpster Fire 🔥 | Drew Stevens | K | INJURY_RESERVE | BENCH | NO |
 | Commanders of Chaos | Zach Charbonnet | RB | QUESTIONABLE | FLEX | yes |
@@ -129,27 +131,23 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Mon Dec 21, 12:13 PM CST`: 9 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Mon Dec 21, 6:27 PM CST`: 5 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| DeMario Douglas | QUESTIONABLE | - | - | - |
-| DeVonta Smith | - | QUESTIONABLE | Dec 24 | The Bye Week Boys |
-| Drake Maye | OUT | INACTIVE | Jan 3 | Connor’s Team |
-| Drew Stevens | - | IR | out for the season | 🔥Certified Dumpster Fire 🔥 |
-| Garrett Nussmeier | - | INACTIVE | Dec 27 | - |
-| Harrison Butker | - | INACTIVE | Dec 27 | - |
-| Mason Rudolph | QUESTIONABLE | OUT | Jan 10 | - |
-| Tommy DeVito | QUESTIONABLE | - | - | - |
-| Treylon Burks | - | DOUBTFUL | Dec 26 | - |
+| Eli Stowers | - | QUESTIONABLE | Dec 24 | - |
+| George Holani | - | IR | Jan 3 | - |
+| Reggie Gilliam | - | QUESTIONABLE | Dec 21 | - |
+| Tank Dell | - | QUESTIONABLE | Dec 24 | From Puka with Love |
+| Xavier Hutchinson | - | QUESTIONABLE | Dec 24 | Kelli's Top-Notch Team |
 
 ## Jason X
 
 Record 8-6 · FAAB **$0** of $200 · waiver rank 9 · bench open **0** · IR open 1
 
-**This week:** vs 🔥Certified Dumpster Fire 🔥 — projected 122.36 to 83.25 (margin 39.11), win probability 0.99. Posture: **heavy favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
+**This week:** vs 🔥Certified Dumpster Fire 🔥 — projected 122.36 to 88.9 (margin 33.46), win probability 1.0. Posture: **heavy favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
 
 **FAAB plan** — $0 remaining, $0 reserve, **$0 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -176,7 +174,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-68 players in this league's pool carry an NFL designation; 21 are on injured reserve (6 of them rostered). 3 affect Jason X.
+73 players in this league's pool carry an NFL designation; 22 are on injured reserve (6 of them rostered). 3 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -185,7 +183,7 @@ No open bench spot: any add needs a drop.
 | A.J. Brown | Connor’s Team | 2027-01-16 |
 | Alec Pierce | Connor’s Team | 2027-01-03 |
 | Davante Adams | Connor’s Team | 2026-12-25 |
-| Drew Stevens | 🔥Certified Dumpster Fire 🔥 | 2027-02-15 |
+| Drew Stevens | 🔥Certified Dumpster Fire 🔥 | 2027-01-23 |
 | Jeremiyah Love | The Bye Week Boys | 2026-12-27 |
 | Tucker Kraft | Nicole's Gnarly Team | 2027-02-15 |
 
@@ -209,7 +207,7 @@ Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]. Ranked 21
 | RB | 60 | 147 | 60 | yes |
 | WR | 60 | 222 | 60 | yes |
 | TE | 24 | 134 | 24 | yes |
-| K | 24 | 36 | 24 | yes |
+| K | 24 | 38 | 24 | yes |
 | D/ST | 20 | 32 | 20 | yes |
 
 ESPN `appliedTotal` vs recomputed league scoring: max absolute delta **0.0** across 636 values (tolerance 0.01). `appliedTotal` is the authoritative value; this is drift detection only.
