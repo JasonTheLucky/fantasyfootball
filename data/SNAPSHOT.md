@@ -4,18 +4,18 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-23T00:27:13.086925+00:00` |
-| Fetched at (CT) | **Tue Dec 22, 6:27 PM CST** |
+| Fetched at (UTC) | `2026-12-23T06:18:31.673399+00:00` |
+| Fetched at (CT) | **Wed Dec 23, 12:18 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **16** |
 | League id | `1787259003` |
 | Teams retrieved | 12 / 12 |
-| Rostered players | 195 |
-| Available players (FA + waivers) | 874 |
+| Rostered players | 193 |
+| Available players (FA + waivers) | 876 |
 | Players in lookup index | 1069 |
-| Fetch duration | 11.96s |
+| Fetch duration | 14.47s |
 | ESPN calls | 53 |
-| Workflow run | `51208195677` |
+| Workflow run | `51264402268` |
 
 ## Freshness and completeness gates
 
@@ -51,7 +51,7 @@
 | # | Team | Owner | Roster | Start | Bench | IR | Bench open |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Jason X | Jason Prinsen | 16 | 9 | 7 | 0 | 0 |
-| 2 | The Bye Week Boys | Ravinder Battu | 17 | 9 | 7 | 1 | 0 |
+| 2 | The Bye Week Boys | Ravinder Battu | 15 | 9 | 6 | 0 | 1 |
 | 3 | Auto Draft Champion | Amanda Spence | 17 | 9 | 7 | 1 | 0 |
 | 4 | Broken Hand Club | Jeffrey Clark | 17 | 9 | 7 | 1 | 0 |
 | 5 | Burrow's Bunch | Norberto Vargas | 16 | 9 | 7 | 0 | 0 |
@@ -90,8 +90,8 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Jason X | Ollie Gordon II | RB | QUESTIONABLE | RB | yes |
 | Jason X | Amon-Ra St. Brown | WR | QUESTIONABLE | FLEX | yes |
 | Jason X | Jaylen Wright | RB | QUESTIONABLE | BENCH | NO |
+| The Bye Week Boys | Trevor Lawrence | QB | QUESTIONABLE | QB | yes |
 | The Bye Week Boys | Jeremiyah Love | RB | INJURY_RESERVE | RB | yes |
-| The Bye Week Boys | Trevor Lawrence | QB | QUESTIONABLE | IR | NO |
 | Auto Draft Champion | Quinshon Judkins | RB | QUESTIONABLE | BENCH | NO |
 | Auto Draft Champion | Michael Wilson | WR | INJURY_RESERVE | BENCH | NO |
 | Auto Draft Champion | Tyler Shough | QB | OUT | BENCH | NO |
@@ -127,30 +127,27 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 
 | D/ST | K | QB | RB | TE | WR | Total |
 | --- | --- | --- | --- | --- | --- | --- |
-| 15 | 42 | 106 | 193 | 189 | 329 | 874 |
+| 15 | 42 | 107 | 193 | 189 | 330 | 876 |
 
 This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Availability is never inferred from a player's absence from the rosters above.
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Tue Dec 22, 12:12 PM CST`: 19 injury change(s) (1 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Tue Dec 22, 6:27 PM CST`: 2 injury change(s) (0 affecting Jason X), 2 newly available, 0 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| **Christian Watson** | - | QUESTIONABLE | Dec 25 | Jason X |
-| Aaron Jones Sr. | - | QUESTIONABLE | Dec 26 | Burrow's Bunch |
-| Antonio Williams | - | QUESTIONABLE | Dec 26 | - |
-| Barion Brown | DOUBTFUL | OUT | Jan 3 | - |
-| Colbie Young | - | QUESTIONABLE | Dec 26 | - |
-| Cole Kmet | IR | - | - | - |
-| Dallas Goedert | QUESTIONABLE | - | - | Commanders of Chaos |
-| Davante Adams | IR | IR-R | Dec 25 | Connor’s Team |
-| DeAndre Carter | QUESTIONABLE | - | - | - |
-| DeVonta Smith | QUESTIONABLE | - | - | The Bye Week Boys |
-| Dyami Brown | IR | - | - | - |
-| Joe Burrow | - | QUESTIONABLE | Dec 26 | Burrow's Bunch |
+| A.J. Brown | IR | - | - | Connor’s Team |
+| CJ Donaldson | - | IR | Jan 10 | - |
+
+**Newly available**
+
+| Name | Position | Pro Team | Dropped By |
+| --- | --- | --- | --- |
+| Brandon Aiyuk | WR | FA | The Bye Week Boys |
+| Shedeur Sanders | QB | CLE | The Bye Week Boys |
 
 ## Jason X
 
@@ -183,20 +180,19 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-73 players in this league's pool carry an NFL designation; 21 are on injured reserve (6 of them rostered). 4 affect Jason X.
+73 players in this league's pool carry an NFL designation; 21 are on injured reserve (5 of them rostered). 4 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
 | Player | Fantasy team | Expected return |
 | --- | --- | --- |
-| A.J. Brown | Connor’s Team | 2027-01-16 |
 | Alec Pierce | Connor’s Team | 2027-01-03 |
 | Davante Adams | Connor’s Team | 2026-12-25 |
 | Drew Stevens | 🔥Certified Dumpster Fire 🔥 | 2027-01-23 |
 | Jeremiyah Love | The Bye Week Boys | 2026-12-27 |
 | Tucker Kraft | Nicole's Gnarly Team | 2027-02-15 |
 
-**In a fantasy IR slot without an NFL IR designation:** Isiah Pacheco (Auto Draft Champion), Kenny Gainwell (Connor’s Team), Lamar Jackson (Broken Hand Club), Trevor Lawrence (The Bye Week Boys).
+**In a fantasy IR slot without an NFL IR designation:** Isiah Pacheco (Auto Draft Champion), Kenny Gainwell (Connor’s Team), Lamar Jackson (Broken Hand Club).
 
 Jason X players with a designation:
 
@@ -238,12 +234,14 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1431 total | 384 executed ownership changes | 762 lineup-only moves | 192 draft picks | 0 pending
+1434 total | 386 executed ownership changes | 763 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
 | When | Team | Type | Moves |
 | --- | --- | --- | --- |
+| 2026-12-23T03:49 | The Bye Week Boys | ROSTER | DROP Brandon Aiyuk |
+| 2026-12-23T03:49 | The Bye Week Boys | ROSTER | DROP Shedeur Sanders |
 | 2026-12-18T23:05 | The Bye Week Boys | FREEAGENT | ADD Cade Otton |
 | 2026-12-18T23:05 | The Bye Week Boys | ROSTER | DROP Kaytron Allen |
 | 2026-12-18T23:04 | The Bye Week Boys | FREEAGENT | ADD Josh Williams |
@@ -254,8 +252,6 @@ Most recent ownership changes:
 | 2026-12-16T08:06 | The Bye Week Boys | WAIVER | ADD Mike Gesicki, DROP AJ Barner |
 | 2026-12-16T08:06 | Broken Hand Club | WAIVER | ADD Jets D/ST, DROP Panthers D/ST |
 | 2026-12-16T08:06 | Burrow's Bunch | WAIVER | ADD Spencer Shrader, DROP Dominic Zvada |
-| 2026-12-16T08:06 | Jason X | WAIVER | ADD Jason Sanders, DROP Ameer Abdullah |
-| 2026-12-16T08:06 | The Bye Week Boys | WAIVER | ADD Jonathon Brooks, DROP Audric Estime |
 
 ## League format
 

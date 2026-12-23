@@ -1,9 +1,9 @@
 {
   "counts": {
-    "total": 1431,
-    "ownership_changes": 477,
-    "executed_ownership_changes": 384,
-    "lineup_only_moves": 762,
+    "total": 1434,
+    "ownership_changes": 479,
+    "executed_ownership_changes": 386,
+    "lineup_only_moves": 763,
     "draft_picks": 192,
     "pending": 0,
     "failed": 54,
@@ -1489,6 +1489,62 @@
     }
   ],
   "executed_ownership_changes": [
+    {
+      "id": "90a10db8-bb78-476f-8535-3ca012a500e0",
+      "type": "ROSTER",
+      "status": "EXECUTED",
+      "execution_type": "EXECUTE",
+      "is_pending": false,
+      "scoring_period_id": 16,
+      "team_id": 2,
+      "team": "The Bye Week Boys",
+      "bid_amount": 0,
+      "proposed_date": "2026-12-23T03:49:32.496000+00:00",
+      "processed_date": null,
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "DROP",
+          "player_id": 4360438,
+          "from_team_id": 2,
+          "from_team": "The Bye Week Boys",
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "BENCH",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
+      "id": "dd50e3f0-244b-4a46-b502-ce872b8cf9c7",
+      "type": "ROSTER",
+      "status": "EXECUTED",
+      "execution_type": "EXECUTE",
+      "is_pending": false,
+      "scoring_period_id": 16,
+      "team_id": 2,
+      "team": "The Bye Week Boys",
+      "bid_amount": 0,
+      "proposed_date": "2026-12-23T03:49:16.010000+00:00",
+      "processed_date": null,
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "DROP",
+          "player_id": 4432762,
+          "from_team_id": 2,
+          "from_team": "The Bye Week Boys",
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "QB",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
     {
       "id": "443a2a2c-3f06-427f-a704-28681136ca5c",
       "type": "FREEAGENT",
@@ -17140,6 +17196,34 @@
     }
   ],
   "lineup_only_moves": [
+    {
+      "id": "11d35365-1c5b-44ef-be2f-054d0a9a32eb",
+      "type": "ROSTER",
+      "status": "EXECUTED",
+      "execution_type": "EXECUTE",
+      "is_pending": false,
+      "scoring_period_id": 16,
+      "team_id": 2,
+      "team": "The Bye Week Boys",
+      "bid_amount": 0,
+      "proposed_date": "2026-12-23T03:49:21.915000+00:00",
+      "processed_date": null,
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "LINEUP",
+          "player_id": 4360310,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "IR",
+          "to_slot": "QB",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
     {
       "id": "d8bc3d81-1675-4264-b0ef-dafd4be1e0ec",
       "type": "ROSTER",
@@ -48559,6 +48643,62 @@
   ],
   "all_ownership_changes": [
     {
+      "id": "90a10db8-bb78-476f-8535-3ca012a500e0",
+      "type": "ROSTER",
+      "status": "EXECUTED",
+      "execution_type": "EXECUTE",
+      "is_pending": false,
+      "scoring_period_id": 16,
+      "team_id": 2,
+      "team": "The Bye Week Boys",
+      "bid_amount": 0,
+      "proposed_date": "2026-12-23T03:49:32.496000+00:00",
+      "processed_date": null,
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "DROP",
+          "player_id": 4360438,
+          "from_team_id": 2,
+          "from_team": "The Bye Week Boys",
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "BENCH",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
+      "id": "dd50e3f0-244b-4a46-b502-ce872b8cf9c7",
+      "type": "ROSTER",
+      "status": "EXECUTED",
+      "execution_type": "EXECUTE",
+      "is_pending": false,
+      "scoring_period_id": 16,
+      "team_id": 2,
+      "team": "The Bye Week Boys",
+      "bid_amount": 0,
+      "proposed_date": "2026-12-23T03:49:16.010000+00:00",
+      "processed_date": null,
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "DROP",
+          "player_id": 4432762,
+          "from_team_id": 2,
+          "from_team": "The Bye Week Boys",
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "QB",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
       "id": "443a2a2c-3f06-427f-a704-28681136ca5c",
       "type": "FREEAGENT",
       "status": "EXECUTED",
@@ -71140,7 +71280,7 @@
     }
   ],
   "rows_per_scoring_period": {
-    "0": 2,
+    "0": 5,
     "1": 238,
     "2": 56,
     "3": 68,
@@ -71156,10 +71296,10 @@
     "13": 91,
     "14": 90,
     "15": 52,
-    "16": 2
+    "16": 5
   },
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 16,
-  "fetched_at": "2026-12-23T00:27:01.124202+00:00"
+  "fetched_at": "2026-12-23T06:18:17.205044+00:00"
 }
