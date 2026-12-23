@@ -94,7 +94,7 @@
     },
     "WR": {
       "limit": 60,
-      "qualifying": 221,
+      "qualifying": 220,
       "ranked": 60,
       "sufficient": true,
       "weeks_used": [
@@ -116,7 +116,7 @@
     },
     "TE": {
       "limit": 24,
-      "qualifying": 135,
+      "qualifying": 134,
       "ranked": 24,
       "sufficient": true,
       "weeks_used": [
@@ -189,12 +189,12 @@
     "entries": 212,
     "resolved": 212,
     "unknown": 0,
-    "is_jason_x_count": 15
+    "is_jason_x_count": 14
   },
   "diagnostics": {
     "players_seen": 1069,
     "weekly_values_collected": 6852,
-    "excluded_out_for_season": 9,
+    "excluded_out_for_season": 11,
     "espn_requests": 32,
     "page_size": 1000,
     "invalid_values": 0,
@@ -205,6 +205,13 @@
     {
       "player_id": 4432208,
       "name": "Caleb Lohner",
+      "position": "TE",
+      "designation": "IR",
+      "expected_return": "2027-02-15"
+    },
+    {
+      "player_id": 4242355,
+      "name": "Jake Ferguson",
       "position": "TE",
       "designation": "IR",
       "expected_return": "2027-02-15"
@@ -248,7 +255,7 @@
       "player_id": 5097554,
       "name": "Kameron Johnson",
       "position": "WR",
-      "designation": "OUT",
+      "designation": "IR",
       "expected_return": "2027-02-15"
     },
     {
@@ -263,6 +270,13 @@
       "name": "Rashod Bateman",
       "position": "WR",
       "designation": "RESERVE-CEL",
+      "expected_return": "2027-02-15"
+    },
+    {
+      "player_id": 4569587,
+      "name": "Wan'Dale Robinson",
+      "position": "WR",
+      "designation": "IR",
       "expected_return": "2027-02-15"
     }
   ],
@@ -546,7 +560,6 @@
       2973405,
       4427095,
       4880281,
-      4569587,
       4366031,
       4870795,
       4695883,
@@ -756,7 +769,6 @@
       3116365,
       4427834,
       4360967,
-      4242355,
       4430802,
       4258595,
       4040612,
@@ -1751,8 +1763,8 @@
         "fantasy_status": "ROSTERED",
         "is_jason_x": false,
         "injury": {
-          "designation": "QUESTIONABLE",
-          "nfl_status": "Questionable",
+          "designation": "DOUBTFUL",
+          "nfl_status": "Doubtful",
           "on_nfl_ir": false,
           "expected_return": "2026-12-27",
           "expected_return_label": "Dec 27",
@@ -2332,10 +2344,10 @@
         "avg_3_game": 12.733333,
         "avg_3_game_display": "12.73",
         "rank": 24,
-        "owner_label": "Jason X",
-        "owner_team_id": 1,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": true
+        "owner_label": "WAIVERS",
+        "owner_team_id": null,
+        "fantasy_status": "AVAILABLE",
+        "is_jason_x": false
       },
       {
         "player_id": 4685247,
@@ -3172,10 +3184,10 @@
         "avg_3_game": 6.9,
         "avg_3_game_display": "6.90",
         "rank": 53,
-        "owner_label": "Jason X",
-        "owner_team_id": 1,
-        "fantasy_status": "ROSTERED",
-        "is_jason_x": true,
+        "owner_label": "WAIVERS",
+        "owner_team_id": null,
+        "fantasy_status": "AVAILABLE",
+        "is_jason_x": false,
         "injury": {
           "designation": "QUESTIONABLE",
           "nfl_status": "Questionable",
@@ -4739,10 +4751,10 @@
         "avg_3_game": 10.8,
         "avg_3_game_display": "10.80",
         "rank": 46,
-        "owner_label": "FREE AGENT",
-        "owner_team_id": null,
-        "fantasy_status": "AVAILABLE",
-        "is_jason_x": false
+        "owner_label": "Jason X",
+        "owner_team_id": 1,
+        "fantasy_status": "ROSTERED",
+        "is_jason_x": true
       },
       {
         "player_id": 15818,
@@ -7105,5 +7117,5 @@
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 16,
-  "fetched_at": "2026-12-23T12:15:20.646003+00:00"
+  "fetched_at": "2026-12-23T18:12:59.338750+00:00"
 }
