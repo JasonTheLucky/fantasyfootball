@@ -4,18 +4,18 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-23T06:18:31.673399+00:00` |
-| Fetched at (CT) | **Wed Dec 23, 12:18 AM CST** |
+| Fetched at (UTC) | `2026-12-23T12:15:34.980940+00:00` |
+| Fetched at (CT) | **Wed Dec 23, 6:15 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **16** |
 | League id | `1787259003` |
 | Teams retrieved | 12 / 12 |
-| Rostered players | 193 |
-| Available players (FA + waivers) | 876 |
+| Rostered players | 194 |
+| Available players (FA + waivers) | 875 |
 | Players in lookup index | 1069 |
-| Fetch duration | 14.47s |
+| Fetch duration | 14.33s |
 | ESPN calls | 53 |
-| Workflow run | `51264402268` |
+| Workflow run | `51329720683` |
 
 ## Freshness and completeness gates
 
@@ -51,7 +51,7 @@
 | # | Team | Owner | Roster | Start | Bench | IR | Bench open |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Jason X | Jason Prinsen | 16 | 9 | 7 | 0 | 0 |
-| 2 | The Bye Week Boys | Ravinder Battu | 15 | 9 | 6 | 0 | 1 |
+| 2 | The Bye Week Boys | Ravinder Battu | 16 | 9 | 7 | 0 | 0 |
 | 3 | Auto Draft Champion | Amanda Spence | 17 | 9 | 7 | 1 | 0 |
 | 4 | Broken Hand Club | Jeffrey Clark | 17 | 9 | 7 | 1 | 0 |
 | 5 | Burrow's Bunch | Norberto Vargas | 16 | 9 | 7 | 0 | 0 |
@@ -69,15 +69,15 @@
 | --- | --- | --- | --- | --- |
 | Nicole's Gnarly Team | **$200** | $0 | 100.0% | 2 |
 | Commanders of Chaos | **$200** | $0 | 100.0% | 4 |
-| Auto Draft Champion | **$198** | $2 | 99.0% | 10 |
-| Kelli's Top-Notch Team | **$198** | $2 | 99.0% | 7 |
-| Giant Packer Fan | **$195** | $5 | 97.5% | 11 |
+| Auto Draft Champion | **$198** | $2 | 99.0% | 9 |
+| Kelli's Top-Notch Team | **$198** | $2 | 99.0% | 6 |
+| Giant Packer Fan | **$195** | $5 | 97.5% | 10 |
 | Connor’s Team | **$158** | $42 | 79.0% | 1 |
-| 🔥Certified Dumpster Fire 🔥 | **$111** | $89 | 55.5% | 8 |
+| 🔥Certified Dumpster Fire 🔥 | **$111** | $89 | 55.5% | 7 |
 | Burrow's Bunch | **$104** | $96 | 52.0% | 12 |
-| The Bye Week Boys | **$30** | $170 | 15.0% | 6 |
 | Broken Hand Club | **$25** | $175 | 12.5% | 3 |
-| Jason X | **$0** | $200 | 0.0% | 9 |
+| The Bye Week Boys | **$15** | $185 | 7.5% | 11 |
+| Jason X | **$0** | $200 | 0.0% | 8 |
 | From Puka with Love | **$0** | $200 | 0.0% | 5 |
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
@@ -127,33 +127,38 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 
 | D/ST | K | QB | RB | TE | WR | Total |
 | --- | --- | --- | --- | --- | --- | --- |
-| 15 | 42 | 107 | 193 | 189 | 330 | 876 |
+| 14 | 42 | 106 | 192 | 191 | 330 | 875 |
 
 This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Availability is never inferred from a player's absence from the rosters above.
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Tue Dec 22, 6:27 PM CST`: 2 injury change(s) (0 affecting Jason X), 2 newly available, 0 claimed, 0 moved between teams.
-
-**Injury changes**
-
-| Name | From | To | Expected Return | Fantasy Team |
-| --- | --- | --- | --- | --- |
-| A.J. Brown | IR | - | - | Connor’s Team |
-| CJ Donaldson | - | IR | Jan 10 | - |
+Compared with the snapshot taken `Wed Dec 23, 12:18 AM CST`: 0 injury change(s) (0 affecting Jason X), 4 newly available, 5 claimed, 0 moved between teams.
 
 **Newly available**
 
 | Name | Position | Pro Team | Dropped By |
 | --- | --- | --- | --- |
-| Brandon Aiyuk | WR | FA | The Bye Week Boys |
-| Shedeur Sanders | QB | CLE | The Bye Week Boys |
+| Brenton Strange | TE | JAX | Burrow's Bunch |
+| Josh Williams | RB | TB | The Bye Week Boys |
+| Mike Gesicki | TE | CIN | The Bye Week Boys |
+| Spencer Shrader | K | IND | Burrow's Bunch |
+
+**Claimed**
+
+| Name | Position | Pro Team | Added By |
+| --- | --- | --- | --- |
+| Brian Robinson Jr. | RB | ATL | The Bye Week Boys |
+| Chargers D/ST | D/ST | LAC | Burrow's Bunch |
+| Jason Myers | K | SEA | Burrow's Bunch |
+| Justin Herbert | QB | LAC | The Bye Week Boys |
+| Tyrone Tracy Jr. | RB | NYG | The Bye Week Boys |
 
 ## Jason X
 
-Record 8-6 · FAAB **$0** of $200 · waiver rank 9 · bench open **0** · IR open 1
+Record 8-6 · FAAB **$0** of $200 · waiver rank 8 · bench open **0** · IR open 1
 
-**This week:** vs Burrow's Bunch — projected 148.46 to 140.52 (margin 7.94), win probability 0.53. Posture: **favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
+**This week:** vs Burrow's Bunch — projected 148.46 to 139.77 (margin 8.69), win probability 0.54. Posture: **favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
 
 **FAAB plan** — $0 remaining, $0 reserve, **$0 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -234,12 +239,17 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1434 total | 386 executed ownership changes | 763 lineup-only moves | 192 draft picks | 0 pending
+1441 total | 391 executed ownership changes | 763 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
 | When | Team | Type | Moves |
 | --- | --- | --- | --- |
+| 2026-12-23T08:18 | Burrow's Bunch | WAIVER | ADD Chargers D/ST, DROP Brenton Strange |
+| 2026-12-23T08:18 | Burrow's Bunch | WAIVER | ADD Jason Myers, DROP Spencer Shrader |
+| 2026-12-23T08:18 | The Bye Week Boys | WAIVER | ADD Tyrone Tracy Jr., DROP Josh Williams |
+| 2026-12-23T08:18 | The Bye Week Boys | WAIVER | ADD Justin Herbert |
+| 2026-12-23T08:18 | The Bye Week Boys | WAIVER | ADD Brian Robinson Jr., DROP Mike Gesicki |
 | 2026-12-23T03:49 | The Bye Week Boys | ROSTER | DROP Brandon Aiyuk |
 | 2026-12-23T03:49 | The Bye Week Boys | ROSTER | DROP Shedeur Sanders |
 | 2026-12-18T23:05 | The Bye Week Boys | FREEAGENT | ADD Cade Otton |
@@ -247,11 +257,6 @@ Most recent ownership changes:
 | 2026-12-18T23:04 | The Bye Week Boys | FREEAGENT | ADD Josh Williams |
 | 2026-12-16T23:12 | Jason X | FREEAGENT | ADD Harrison Wallace III, DROP Omar Cooper Jr. |
 | 2026-12-16T13:39 | Jason X | FREEAGENT | ADD Raheim Sanders, DROP Harrison Wallace III |
-| 2026-12-16T12:04 | Jason X | FREEAGENT | ADD Emanuel Wilson, DROP Sione Vaki |
-| 2026-12-16T11:45 | Jason X | FREEAGENT | ADD Harrison Wallace III, DROP Chase McLaughlin |
-| 2026-12-16T08:06 | The Bye Week Boys | WAIVER | ADD Mike Gesicki, DROP AJ Barner |
-| 2026-12-16T08:06 | Broken Hand Club | WAIVER | ADD Jets D/ST, DROP Panthers D/ST |
-| 2026-12-16T08:06 | Burrow's Bunch | WAIVER | ADD Spencer Shrader, DROP Dominic Zvada |
 
 ## League format
 
