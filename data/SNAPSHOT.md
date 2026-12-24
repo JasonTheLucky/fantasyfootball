@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-24T00:27:16.619660+00:00` |
-| Fetched at (CT) | **Wed Dec 23, 6:27 PM CST** |
+| Fetched at (UTC) | `2026-12-24T06:18:21.765208+00:00` |
+| Fetched at (CT) | **Thu Dec 24, 12:18 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **16** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 193 |
 | Available players (FA + waivers) | 876 |
 | Players in lookup index | 1069 |
-| Fetch duration | 15.64s |
+| Fetch duration | 15.2s |
 | ESPN calls | 53 |
-| Workflow run | `51473020970` |
+| Workflow run | `51525259451` |
 
 ## Freshness and completeness gates
 
@@ -136,36 +136,13 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Wed Dec 23, 12:13 PM CST`: 40 injury change(s) (2 affecting Jason X), 1 newly available, 1 claimed, 0 moved between teams.
+Compared with the snapshot taken `Wed Dec 23, 6:27 PM CST`: 1 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| **Bhayshul Tuten** | - | QUESTIONABLE | Dec 27 | Jason X |
-| **Brock Bowers** | - | QUESTIONABLE | Dec 27 | Jason X |
-| Anthony Gould | - | QUESTIONABLE | Dec 26 | - |
-| CJ Donaldson | IR | - | - | - |
-| Caleb Lohner | IR | - | - | - |
-| Camden Brown | - | QUESTIONABLE | Dec 27 | - |
-| Carson Wentz | QUESTIONABLE | - | - | - |
-| Chris Rodriguez Jr. | - | QUESTIONABLE | Dec 27 | - |
-| Colston Loveland | QUESTIONABLE | - | - | Kelli's Top-Notch Team |
-| Darius Cooper | QUESTIONABLE | OUT | Jan 3 | - |
-| David Njoku | - | QUESTIONABLE | Dec 27 | - |
-| DeMario Douglas | - | QUESTIONABLE | Dec 27 | - |
-
-**Newly available**
-
-| Name | Position | Pro Team | Dropped By |
-| --- | --- | --- | --- |
-| Rico Dowdle | RB | PIT | Jason X |
-
-**Claimed**
-
-| Name | Position | Pro Team | Added By |
-| --- | --- | --- | --- |
-| **Tank Bigsby** | RB | PHI | Jason X |
+| Isaac Guerendo | - | PUP-R | Dec 27 | - |
 
 ## Jason X
 
@@ -198,7 +175,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-90 players in this league's pool carry an NFL designation; 26 are on injured reserve (5 of them rostered). 5 affect Jason X.
+91 players in this league's pool carry an NFL designation; 26 are on injured reserve (5 of them rostered). 5 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -253,7 +230,7 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1453 total | 395 executed ownership changes | 771 lineup-only moves | 192 draft picks | 0 pending
+1454 total | 395 executed ownership changes | 772 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
@@ -263,8 +240,8 @@ Most recent ownership changes:
 | 2026-12-23T15:41 | 🔥Certified Dumpster Fire 🔥 | ROSTER | DROP Drew Stevens |
 | 2026-12-23T14:07 | Jason X | FREEAGENT | ADD Xavier Restrepo, DROP Jaylen Wright |
 | 2026-12-23T14:07 | Jason X | FREEAGENT | ADD Rico Dowdle, DROP Raheim Sanders |
-| 2026-12-23T08:18 | Burrow's Bunch | WAIVER | ADD Chargers D/ST, DROP Brenton Strange |
 | 2026-12-23T08:18 | Burrow's Bunch | WAIVER | ADD Jason Myers, DROP Spencer Shrader |
+| 2026-12-23T08:18 | Burrow's Bunch | WAIVER | ADD Chargers D/ST, DROP Brenton Strange |
 | 2026-12-23T08:18 | The Bye Week Boys | WAIVER | ADD Tyrone Tracy Jr., DROP Josh Williams |
 | 2026-12-23T08:18 | The Bye Week Boys | WAIVER | ADD Justin Herbert |
 | 2026-12-23T08:18 | The Bye Week Boys | WAIVER | ADD Brian Robinson Jr., DROP Mike Gesicki |
