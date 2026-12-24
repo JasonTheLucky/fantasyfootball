@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-24T12:15:44.808850+00:00` |
-| Fetched at (CT) | **Thu Dec 24, 6:15 AM CST** |
+| Fetched at (UTC) | `2026-12-24T18:12:56.404559+00:00` |
+| Fetched at (CT) | **Thu Dec 24, 12:12 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **16** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 193 |
 | Available players (FA + waivers) | 876 |
 | Players in lookup index | 1069 |
-| Fetch duration | 17.75s |
+| Fetch duration | 14.3s |
 | ESPN calls | 53 |
-| Workflow run | `51582910557` |
+| Workflow run | `51641400678` |
 
 ## Freshness and completeness gates
 
@@ -121,8 +121,8 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Nicole's Gnarly Team | Tucker Kraft | TE | INJURY_RESERVE | BENCH | NO |
 | Kelli's Top-Notch Team | Saquon Barkley | RB | INJURY_RESERVE | BENCH | NO |
 | Kelli's Top-Notch Team | Chris Boswell | K | QUESTIONABLE | BENCH | NO |
-| 🔥Certified Dumpster Fire 🔥 | Drake London | WR | QUESTIONABLE | WR | yes |
 | 🔥Certified Dumpster Fire 🔥 | Stefon Diggs | WR | QUESTIONABLE | FLEX | yes |
+| 🔥Certified Dumpster Fire 🔥 | Drake London | WR | QUESTIONABLE | BENCH | NO |
 | Commanders of Chaos | Rhamondre Stevenson | RB | QUESTIONABLE | RB | yes |
 | Commanders of Chaos | Zach Charbonnet | RB | QUESTIONABLE | FLEX | yes |
 
@@ -136,13 +136,21 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Thu Dec 24, 12:18 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Thu Dec 24, 6:15 AM CST`: 3 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+
+**Injury changes**
+
+| Name | From | To | Expected Return | Fantasy Team |
+| --- | --- | --- | --- | --- |
+| Jalen Reagor | QUESTIONABLE | DOUBTFUL | Dec 27 | - |
+| Olamide Zaccheaus | QUESTIONABLE | Questionable | - | - |
+| Treylon Burks | DOUBTFUL | OUT | Jan 2 | - |
 
 ## Jason X
 
 Record 8-6 · FAAB **$0** of $200 · waiver rank 8 · bench open **0** · IR open 1
 
-**This week:** vs Burrow's Bunch — projected 148.41 to 140.37 (margin 8.04), win probability 0.54. Posture: **favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
+**This week:** vs Burrow's Bunch — projected 148.41 to 140.31 (margin 8.1), win probability 0.54. Posture: **favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
 
 **FAAB plan** — $0 remaining, $0 reserve, **$0 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -203,7 +211,7 @@ Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]. Ranke
 | RB | 60 | 146 | 60 | yes |
 | WR | 60 | 220 | 60 | yes |
 | TE | 24 | 134 | 24 | yes |
-| K | 24 | 38 | 24 | yes |
+| K | 24 | 37 | 24 | yes |
 | D/ST | 20 | 32 | 20 | yes |
 
 ESPN `appliedTotal` vs recomputed league scoring: max absolute delta **0.0** across 636 values (tolerance 0.01). `appliedTotal` is the authoritative value; this is drift detection only.
@@ -224,7 +232,7 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1454 total | 395 executed ownership changes | 772 lineup-only moves | 192 draft picks | 0 pending
+1455 total | 395 executed ownership changes | 773 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
