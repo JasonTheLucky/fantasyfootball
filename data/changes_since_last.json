@@ -1,44 +1,26 @@
 {
   "usage": "What changed since the previous snapshot, which is the delta the daily report's 'last ~24 hours' framing needs. Compared against the player_index.json present when this run started, so the window is one snapshot interval (roughly six hours), not exactly 24 hours: previous_snapshot_at says when. injury_changes is the highest-value list and is sorted with Jason X players first; direction is new, changed or cleared. became_available are players dropped by a rival and now addable. became_rostered are players claimed, which is how a target you were considering disappears. changed_team is a trade or a waiver move between teams. comparable is false on a first run or when no previous snapshot was present, in which case every list is empty and absence of change must not be reported as stability.",
   "comparable": true,
-  "previous_snapshot_at": "2026-12-25T00:28:07.372670+00:00",
-  "previous_snapshot_at_ct": "Thu Dec 24, 6:28 PM CST",
+  "previous_snapshot_at": "2026-12-25T06:18:46.840106+00:00",
+  "previous_snapshot_at_ct": "Fri Dec 25, 12:18 AM CST",
   "previous_scoring_period_id": 16,
   "counts": {
     "injury_changes": 0,
     "jason_x_injury_changes": 0,
-    "became_available": 1,
-    "became_rostered": 1,
+    "became_available": 0,
+    "became_rostered": 0,
     "changed_team": 0,
     "new_to_pool": 0
   },
   "injury_changes": [],
   "jason_x_injury_changes": [],
-  "became_available": [
-    {
-      "player_id": 4426348,
-      "name": "Jayden Daniels",
-      "position": "QB",
-      "pro_team": "WSH",
-      "dropped_by": "Jason X",
-      "now": "WAIVERS"
-    }
-  ],
-  "became_rostered": [
-    {
-      "player_id": 4038815,
-      "name": "Rico Dowdle",
-      "position": "RB",
-      "pro_team": "PIT",
-      "added_by": "Jason X",
-      "is_jason_x": true
-    }
-  ],
+  "became_available": [],
+  "became_rostered": [],
   "changed_team": [],
   "new_to_pool": [],
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 16,
-  "fetched_at": "2026-12-25T06:18:25.539539+00:00",
-  "fetched_at_ct_label": "Fri Dec 25, 12:18 AM CST"
+  "fetched_at": "2026-12-25T12:15:01.517460+00:00",
+  "fetched_at_ct_label": "Fri Dec 25, 6:15 AM CST"
 }

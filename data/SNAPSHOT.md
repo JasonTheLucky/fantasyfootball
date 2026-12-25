@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-25T06:18:46.840106+00:00` |
-| Fetched at (CT) | **Fri Dec 25, 12:18 AM CST** |
+| Fetched at (UTC) | `2026-12-25T12:15:15.630788+00:00` |
+| Fetched at (CT) | **Fri Dec 25, 6:15 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **16** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 193 |
 | Available players (FA + waivers) | 876 |
 | Players in lookup index | 1069 |
-| Fetch duration | 21.3s |
+| Fetch duration | 14.11s |
 | ESPN calls | 53 |
-| Workflow run | `51738348815` |
+| Workflow run | `51783422337` |
 
 ## Freshness and completeness gates
 
@@ -115,7 +115,7 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Kelli's Top-Notch Team | Saquon Barkley | RB | INJURY_RESERVE | BENCH | NO |
 | 🔥Certified Dumpster Fire 🔥 | Drake London | WR | QUESTIONABLE | BENCH | NO |
 | Commanders of Chaos | Rhamondre Stevenson | RB | QUESTIONABLE | RB | yes |
-| Commanders of Chaos | Zach Charbonnet | RB | OUT | FLEX | yes |
+| Commanders of Chaos | Zach Charbonnet | RB | OUT | BENCH | NO |
 
 ## Available player pool by position
 
@@ -127,19 +127,7 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Thu Dec 24, 6:28 PM CST`: 0 injury change(s) (0 affecting Jason X), 1 newly available, 1 claimed, 0 moved between teams.
-
-**Newly available**
-
-| Name | Position | Pro Team | Dropped By |
-| --- | --- | --- | --- |
-| Jayden Daniels | QB | WSH | Jason X |
-
-**Claimed**
-
-| Name | Position | Pro Team | Added By |
-| --- | --- | --- | --- |
-| **Rico Dowdle** | RB | PIT | Jason X |
+Compared with the snapshot taken `Fri Dec 25, 12:18 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 ## Jason X
 
@@ -224,7 +212,7 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1459 total | 396 executed ownership changes | 776 lineup-only moves | 192 draft picks | 0 pending
+1460 total | 396 executed ownership changes | 777 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
