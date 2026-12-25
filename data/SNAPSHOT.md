@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-25T00:28:07.372670+00:00` |
-| Fetched at (CT) | **Thu Dec 24, 6:28 PM CST** |
+| Fetched at (UTC) | `2026-12-25T06:18:46.840106+00:00` |
+| Fetched at (CT) | **Fri Dec 25, 12:18 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **16** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 193 |
 | Available players (FA + waivers) | 876 |
 | Players in lookup index | 1069 |
-| Fetch duration | 14.01s |
+| Fetch duration | 21.3s |
 | ESPN calls | 53 |
-| Workflow run | `51693970687` |
+| Workflow run | `51738348815` |
 
 ## Freshness and completeness gates
 
@@ -37,12 +37,12 @@
 | Away | Pts | Home | Pts | Final |
 | --- | --- | --- | --- | --- |
 | Jason X | 0.0 | Burrow's Bunch | 0.0 | NO |
-| Auto Draft Champion | 0.0 | Giant Packer Fan | 0.0 | NO |
-| Kelli's Top-Notch Team | 0.0 | 🔥Certified Dumpster Fire 🔥 | 0.0 | NO |
-| None | None | The Bye Week Boys | 0.0 | NO |
+| Auto Draft Champion | 10.0 | Giant Packer Fan | 0.0 | NO |
+| Kelli's Top-Notch Team | 3.5 | 🔥Certified Dumpster Fire 🔥 | 0.0 | NO |
+| None | None | The Bye Week Boys | 7.4 | NO |
 | None | None | From Puka with Love | 0.0 | NO |
 | None | None | Commanders of Chaos | 0.0 | NO |
-| None | None | Broken Hand Club | 0.0 | NO |
+| None | None | Broken Hand Club | 4.3 | NO |
 | None | None | Nicole's Gnarly Team | 0.0 | NO |
 | None | None | Connor’s Team | 0.0 | NO |
 
@@ -121,30 +121,25 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 
 | D/ST | K | QB | RB | TE | WR | Total |
 | --- | --- | --- | --- | --- | --- | --- |
-| 14 | 43 | 106 | 193 | 191 | 329 | 876 |
+| 14 | 43 | 107 | 192 | 191 | 329 | 876 |
 
 This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Availability is never inferred from a player's absence from the rosters above.
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Thu Dec 24, 12:12 PM CST`: 26 injury change(s) (2 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Thu Dec 24, 6:28 PM CST`: 0 injury change(s) (0 affecting Jason X), 1 newly available, 1 claimed, 0 moved between teams.
 
-**Injury changes**
+**Newly available**
 
-| Name | From | To | Expected Return | Fantasy Team |
-| --- | --- | --- | --- | --- |
-| **Brock Bowers** | QUESTIONABLE | - | - | Jason X |
-| **Christian Watson** | QUESTIONABLE | - | - | Jason X |
-| Aaron Jones Sr. | QUESTIONABLE | - | - | Burrow's Bunch |
-| Anthony Gould | QUESTIONABLE | - | - | - |
-| Antonio Williams | QUESTIONABLE | - | - | - |
-| Chris Boswell | QUESTIONABLE | - | - | Kelli's Top-Notch Team |
-| Chris Manhertz | - | QUESTIONABLE | Dec 28 | - |
-| Chris Rodriguez Jr. | QUESTIONABLE | - | - | - |
-| Darius Cooper | OUT | INACTIVE | Jan 3 | - |
-| David Njoku | QUESTIONABLE | - | - | - |
-| DeMario Douglas | QUESTIONABLE | - | - | - |
-| Grant Calcaterra | - | INACTIVE | Jan 3 | - |
+| Name | Position | Pro Team | Dropped By |
+| --- | --- | --- | --- |
+| Jayden Daniels | QB | WSH | Jason X |
+
+**Claimed**
+
+| Name | Position | Pro Team | Added By |
+| --- | --- | --- | --- |
+| **Rico Dowdle** | RB | PIT | Jason X |
 
 ## Jason X
 
@@ -205,7 +200,7 @@ Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]. Ranke
 | Pos | Limit | Qualifying | Ranked | At limit |
 | --- | --- | --- | --- | --- |
 | QB | 24 | 63 | 24 | yes |
-| RB | 60 | 146 | 60 | yes |
+| RB | 60 | 147 | 60 | yes |
 | WR | 60 | 220 | 60 | yes |
 | TE | 24 | 134 | 24 | yes |
 | K | 24 | 37 | 24 | yes |
@@ -229,12 +224,13 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1458 total | 395 executed ownership changes | 776 lineup-only moves | 192 draft picks | 0 pending
+1459 total | 396 executed ownership changes | 776 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
 | When | Team | Type | Moves |
 | --- | --- | --- | --- |
+| 2026-12-25T04:20 | Jason X | FREEAGENT | ADD Rico Dowdle, DROP Jayden Daniels |
 | 2026-12-23T20:58 | Jason X | FREEAGENT | ADD Tank Bigsby, DROP Rico Dowdle |
 | 2026-12-23T15:41 | 🔥Certified Dumpster Fire 🔥 | ROSTER | DROP Drew Stevens |
 | 2026-12-23T14:07 | Jason X | FREEAGENT | ADD Xavier Restrepo, DROP Jaylen Wright |
@@ -246,7 +242,6 @@ Most recent ownership changes:
 | 2026-12-23T08:18 | The Bye Week Boys | WAIVER | ADD Brian Robinson Jr., DROP Mike Gesicki |
 | 2026-12-23T03:49 | The Bye Week Boys | ROSTER | DROP Brandon Aiyuk |
 | 2026-12-23T03:49 | The Bye Week Boys | ROSTER | DROP Shedeur Sanders |
-| 2026-12-18T23:05 | The Bye Week Boys | FREEAGENT | ADD Cade Otton |
 
 ## League format
 

@@ -1,8 +1,8 @@
 {
   "counts": {
-    "total": 1458,
-    "ownership_changes": 490,
-    "executed_ownership_changes": 395,
+    "total": 1459,
+    "ownership_changes": 491,
+    "executed_ownership_changes": 396,
     "lineup_only_moves": 776,
     "draft_picks": 192,
     "pending": 0,
@@ -1537,6 +1537,46 @@
     }
   ],
   "executed_ownership_changes": [
+    {
+      "id": "87539b49-7926-4764-9dff-dc342cb5f1f0",
+      "type": "FREEAGENT",
+      "status": "EXECUTED",
+      "execution_type": "EXECUTE",
+      "is_pending": false,
+      "scoring_period_id": 16,
+      "team_id": 1,
+      "team": "Jason X",
+      "bid_amount": 0,
+      "proposed_date": "2026-12-25T04:20:47.216000+00:00",
+      "processed_date": null,
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "ADD",
+          "player_id": 4038815,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 1,
+          "to_team": "Jason X",
+          "from_slot": null,
+          "to_slot": "BENCH",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        },
+        {
+          "item_type": "DROP",
+          "player_id": 4426348,
+          "from_team_id": 1,
+          "from_team": "Jason X",
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "BENCH",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
     {
       "id": "ce999575-a2c1-4f03-a7bc-f076bcbe61e9",
       "type": "FREEAGENT",
@@ -49651,6 +49691,46 @@
   ],
   "all_ownership_changes": [
     {
+      "id": "87539b49-7926-4764-9dff-dc342cb5f1f0",
+      "type": "FREEAGENT",
+      "status": "EXECUTED",
+      "execution_type": "EXECUTE",
+      "is_pending": false,
+      "scoring_period_id": 16,
+      "team_id": 1,
+      "team": "Jason X",
+      "bid_amount": 0,
+      "proposed_date": "2026-12-25T04:20:47.216000+00:00",
+      "processed_date": null,
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "ADD",
+          "player_id": 4038815,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 1,
+          "to_team": "Jason X",
+          "from_slot": null,
+          "to_slot": "BENCH",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        },
+        {
+          "item_type": "DROP",
+          "player_id": 4426348,
+          "from_team_id": 1,
+          "from_team": "Jason X",
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "BENCH",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
       "id": "ce999575-a2c1-4f03-a7bc-f076bcbe61e9",
       "type": "FREEAGENT",
       "status": "EXECUTED",
@@ -72704,7 +72784,7 @@
     }
   ],
   "rows_per_scoring_period": {
-    "0": 29,
+    "0": 30,
     "1": 238,
     "2": 56,
     "3": 68,
@@ -72720,10 +72800,10 @@
     "13": 91,
     "14": 90,
     "15": 52,
-    "16": 29
+    "16": 30
   },
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 16,
-  "fetched_at": "2026-12-25T00:27:53.358197+00:00"
+  "fetched_at": "2026-12-25T06:18:25.539539+00:00"
 }
