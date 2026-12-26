@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-26T12:14:07.993823+00:00` |
-| Fetched at (CT) | **Sat Dec 26, 6:14 AM CST** |
+| Fetched at (UTC) | `2026-12-26T18:11:55.105759+00:00` |
+| Fetched at (CT) | **Sat Dec 26, 12:11 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **16** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 193 |
 | Available players (FA + waivers) | 876 |
 | Players in lookup index | 1069 |
-| Fetch duration | 17.31s |
+| Fetch duration | 12.45s |
 | ESPN calls | 53 |
-| Workflow run | `51946087391` |
+| Workflow run | `51987833258` |
 
 ## Freshness and completeness gates
 
@@ -82,7 +82,7 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (28)
+## Injury designations (27)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
@@ -109,7 +109,6 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Nicole's Gnarly Team | Mike Evans | WR | OUT | FLEX | yes |
 | Nicole's Gnarly Team | Tucker Kraft | TE | INJURY_RESERVE | BENCH | NO |
 | Kelli's Top-Notch Team | Saquon Barkley | RB | INJURY_RESERVE | BENCH | NO |
-| Kelli's Top-Notch Team | Chris Boswell | K | QUESTIONABLE | BENCH | NO |
 | 🔥Certified Dumpster Fire 🔥 | Drake London | WR | OUT | BENCH | NO |
 | Commanders of Chaos | Rhamondre Stevenson | RB | QUESTIONABLE | RB | yes |
 | Commanders of Chaos | Kyle Monangai | RB | QUESTIONABLE | BENCH | NO |
@@ -125,13 +124,20 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Sat Dec 26, 12:16 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Sat Dec 26, 6:14 AM CST`: 2 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+
+**Injury changes**
+
+| Name | From | To | Expected Return | Fantasy Team |
+| --- | --- | --- | --- | --- |
+| Chris Boswell | QUESTIONABLE | - | - | Kelli's Top-Notch Team |
+| Pat Freiermuth | QUESTIONABLE | OUT | Jan 3 | - |
 
 ## Jason X
 
 Record 8-6 · FAAB **$0** of $200 · waiver rank 8 · bench open **0** · IR open 1
 
-**This week:** vs Burrow's Bunch — projected 149.83 to 153.04 (margin -3.21), win probability 0.48. Posture: **coin flip**. Close matchup: small edges decide it, so weigh projection and matchup carefully.
+**This week:** vs Burrow's Bunch — projected 150.48 to 152.9 (margin -2.42), win probability 0.49. Posture: **coin flip**. Close matchup: small edges decide it, so weigh projection and matchup carefully.
 
 **FAAB plan** — $0 remaining, $0 reserve, **$0 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -146,19 +152,19 @@ No open bench spot: any add needs a drop.
 
 | Slot | Player | Pos | Bye | Next | Proj | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| QB | Cam Ward | QB | W9 | @ LV | 21.75 | - |
+| QB | Cam Ward | QB | W9 | @ LV | 21.7 | - |
 | RB | Bhayshul Tuten | RB | W7 | @ DAL | 18.9 | - |
-| RB | Ollie Gordon II | RB | W6 | vs LAC | 13.84 | - |
+| RB | Ollie Gordon II | RB | W6 | vs LAC | 13.83 | - |
 | WR | Jaxon Smith-Njigba | WR | W11 | vs LAR | 20.87 | - |
 | WR | Christian Watson | WR | W11 | @ CHI | 16.93 | - |
-| TE | Brock Bowers | TE | W13 | vs TEN | 17.22 | - |
+| TE | Brock Bowers | TE | W13 | vs TEN | 17.92 | - |
 | FLEX | Amon-Ra St. Brown | WR | W6 | vs NYG | 19.32 | QUESTIONABLE (back Dec 28) |
 | K | Jason Sanders | K | W13 | vs NE | 12.66 | - |
 | D/ST | Browns D/ST | D/ST | W11 | @ BAL | 6.88 | - |
 
 ## Injuries and IR
 
-79 players in this league's pool carry an NFL designation; 22 are on injured reserve (3 of them rostered). 1 affect Jason X.
+78 players in this league's pool carry an NFL designation; 22 are on injured reserve (3 of them rostered). 1 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
