@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-26T06:16:41.429919+00:00` |
-| Fetched at (CT) | **Sat Dec 26, 12:16 AM CST** |
+| Fetched at (UTC) | `2026-12-26T12:14:07.993823+00:00` |
+| Fetched at (CT) | **Sat Dec 26, 6:14 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **16** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 193 |
 | Available players (FA + waivers) | 876 |
 | Players in lookup index | 1069 |
-| Fetch duration | 14.24s |
+| Fetch duration | 17.31s |
 | ESPN calls | 53 |
-| Workflow run | `51907987463` |
+| Workflow run | `51946087391` |
 
 ## Freshness and completeness gates
 
@@ -125,14 +125,7 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Fri Dec 25, 6:27 PM CST`: 2 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
-
-**Injury changes**
-
-| Name | From | To | Expected Return | Fantasy Team |
-| --- | --- | --- | --- | --- |
-| DJ Moore | - | QUESTIONABLE | Jan 3 | The Bye Week Boys |
-| Dalton Kincaid | - | QUESTIONABLE | Jan 3 | Connor’s Team |
+Compared with the snapshot taken `Sat Dec 26, 12:16 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 ## Jason X
 
