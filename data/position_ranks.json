@@ -3,7 +3,7 @@
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 16,
-  "fetched_at": "2026-12-26T18:11:42.653288+00:00",
+  "fetched_at": "2026-12-27T00:29:55.843424+00:00",
   "complete": true,
   "team_count": 12,
   "positions": [
@@ -200,7 +200,7 @@
       "waiver_rank": 11,
       "ranks": {
         "QB": 6,
-        "RB": 10,
+        "RB": 11,
         "WR": 4,
         "TE": 11,
         "K": 9,
@@ -222,7 +222,7 @@
       "waiver_rank": 5,
       "ranks": {
         "QB": 3,
-        "RB": 9,
+        "RB": 10,
         "WR": 12,
         "TE": 3,
         "K": 10,
@@ -233,6 +233,7 @@
         "TE"
       ],
       "weakest": [
+        "RB",
         "WR",
         "K",
         "D/ST"
@@ -310,7 +311,7 @@
       "waiver_rank": 1,
       "ranks": {
         "QB": 12,
-        "RB": 11,
+        "RB": 9,
         "WR": 8,
         "TE": 12,
         "K": 2,
@@ -321,7 +322,6 @@
       ],
       "weakest": [
         "QB",
-        "RB",
         "TE"
       ]
     }
@@ -375,7 +375,7 @@
         "team_id": 10,
         "team_name": "Kelli's Top-Notch Team",
         "is_jason_x": false,
-        "score": 81.8,
+        "score": 81.7,
         "depth_score": 10.6,
         "players": [
           {
@@ -505,7 +505,7 @@
         "team_id": 5,
         "team_name": "Burrow's Bunch",
         "is_jason_x": false,
-        "score": 62.0,
+        "score": 61.8,
         "depth_score": 0.0,
         "players": [
           {
@@ -513,7 +513,7 @@
             "name": "Joe Burrow",
             "position": "QB",
             "pro_team": "CIN",
-            "ros_projected_points": 62.0,
+            "ros_projected_points": 61.8,
             "weight": 1.0
           }
         ]
@@ -691,7 +691,7 @@
         "team_id": 3,
         "team_name": "Auto Draft Champion",
         "is_jason_x": false,
-        "score": 148.3,
+        "score": 148.2,
         "depth_score": 27.5,
         "players": [
           {
@@ -733,7 +733,7 @@
         "team_id": 8,
         "team_name": "Giant Packer Fan",
         "is_jason_x": false,
-        "score": 148.0,
+        "score": 148.1,
         "depth_score": 26.0,
         "players": [
           {
@@ -749,7 +749,7 @@
             "name": "Jaylen Warren",
             "position": "RB",
             "pro_team": "PIT",
-            "ros_projected_points": 41.8,
+            "ros_projected_points": 41.9,
             "weight": 1.0
           },
           {
@@ -784,7 +784,7 @@
             "name": "Chuba Hubbard",
             "position": "RB",
             "pro_team": "CAR",
-            "ros_projected_points": 66.5,
+            "ros_projected_points": 66.6,
             "weight": 1.0
           },
           {
@@ -818,8 +818,8 @@
         "team_id": 9,
         "team_name": "Nicole's Gnarly Team",
         "is_jason_x": false,
-        "score": 128.5,
-        "depth_score": 28.5,
+        "score": 119.6,
+        "depth_score": 26.1,
         "players": [
           {
             "player_id": 4429096,
@@ -830,21 +830,12 @@
             "weight": 1.0
           },
           {
-            "player_id": 4362238,
-            "name": "Chase Brown",
-            "position": "RB",
-            "pro_team": "CIN",
-            "ros_projected_points": 44.7,
-            "designation": "QUESTIONABLE",
-            "weight": 1.0
-          },
-          {
             "player_id": 4427366,
             "name": "Breece Hall",
             "position": "RB",
             "pro_team": "NYJ",
             "ros_projected_points": 38.2,
-            "weight": 0.5
+            "weight": 1.0
           },
           {
             "player_id": 4568490,
@@ -852,6 +843,15 @@
             "position": "RB",
             "pro_team": "DEN",
             "ros_projected_points": 37.6,
+            "weight": 0.5
+          },
+          {
+            "player_id": 4362238,
+            "name": "Chase Brown",
+            "position": "RB",
+            "pro_team": "CIN",
+            "ros_projected_points": 29.2,
+            "designation": "INACTIVE",
             "weight": 0.25
           }
         ]
@@ -949,7 +949,7 @@
         "team_name": "Jason X",
         "is_jason_x": true,
         "score": 115.9,
-        "depth_score": 25.5,
+        "depth_score": 25.6,
         "players": [
           {
             "player_id": 4882093,
@@ -972,7 +972,7 @@
             "name": "Cam Skattebo",
             "position": "RB",
             "pro_team": "NYG",
-            "ros_projected_points": 35.7,
+            "ros_projected_points": 35.9,
             "weight": 0.5
           },
           {
@@ -987,6 +987,48 @@
       },
       {
         "rank": 9,
+        "team_id": 7,
+        "team_name": "Connor\u2019s Team",
+        "is_jason_x": false,
+        "score": 104.6,
+        "depth_score": 15.0,
+        "players": [
+          {
+            "player_id": 3043078,
+            "name": "Derrick Henry",
+            "position": "RB",
+            "pro_team": "BAL",
+            "ros_projected_points": 45.8,
+            "weight": 1.0
+          },
+          {
+            "player_id": 4239996,
+            "name": "Travis Etienne Jr.",
+            "position": "RB",
+            "pro_team": "NO",
+            "ros_projected_points": 43.8,
+            "weight": 1.0
+          },
+          {
+            "player_id": 3116389,
+            "name": "Samaje Perine",
+            "position": "RB",
+            "pro_team": "CIN",
+            "ros_projected_points": 29.9,
+            "weight": 0.5
+          },
+          {
+            "player_id": 4371733,
+            "name": "Kenny Gainwell",
+            "position": "RB",
+            "pro_team": "TB",
+            "ros_projected_points": 0.0,
+            "weight": 0.25
+          }
+        ]
+      },
+      {
+        "rank": 10,
         "team_id": 6,
         "team_name": "From Puka with Love",
         "is_jason_x": false,
@@ -1021,7 +1063,7 @@
         ]
       },
       {
-        "rank": 10,
+        "rank": 11,
         "team_id": 2,
         "team_name": "The Bye Week Boys",
         "is_jason_x": false,
@@ -1058,48 +1100,6 @@
             "position": "RB",
             "pro_team": "NYG",
             "ros_projected_points": 25.6,
-            "weight": 0.25
-          }
-        ]
-      },
-      {
-        "rank": 11,
-        "team_id": 7,
-        "team_name": "Connor\u2019s Team",
-        "is_jason_x": false,
-        "score": 99.9,
-        "depth_score": 10.3,
-        "players": [
-          {
-            "player_id": 3043078,
-            "name": "Derrick Henry",
-            "position": "RB",
-            "pro_team": "BAL",
-            "ros_projected_points": 45.8,
-            "weight": 1.0
-          },
-          {
-            "player_id": 4239996,
-            "name": "Travis Etienne Jr.",
-            "position": "RB",
-            "pro_team": "NO",
-            "ros_projected_points": 43.8,
-            "weight": 1.0
-          },
-          {
-            "player_id": 3116389,
-            "name": "Samaje Perine",
-            "position": "RB",
-            "pro_team": "CIN",
-            "ros_projected_points": 20.6,
-            "weight": 0.5
-          },
-          {
-            "player_id": 4371733,
-            "name": "Kenny Gainwell",
-            "position": "RB",
-            "pro_team": "TB",
-            "ros_projected_points": 0.0,
             "weight": 0.25
           }
         ]
@@ -1188,7 +1188,7 @@
         "team_id": 5,
         "team_name": "Burrow's Bunch",
         "is_jason_x": false,
-        "score": 145.6,
+        "score": 145.3,
         "depth_score": 33.1,
         "players": [
           {
@@ -1196,7 +1196,7 @@
             "name": "Ja'Marr Chase",
             "position": "WR",
             "pro_team": "CIN",
-            "ros_projected_points": 64.3,
+            "ros_projected_points": 63.9,
             "weight": 1.0
           },
           {
@@ -1529,7 +1529,7 @@
         "team_id": 11,
         "team_name": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
         "is_jason_x": false,
-        "score": 101.7,
+        "score": 101.5,
         "depth_score": 24.2,
         "players": [
           {
@@ -1537,7 +1537,7 @@
             "name": "Tee Higgins",
             "position": "WR",
             "pro_team": "CIN",
-            "ros_projected_points": 42.9,
+            "ros_projected_points": 42.7,
             "weight": 1.0
           },
           {
@@ -1818,7 +1818,7 @@
             "name": "Colston Loveland",
             "position": "TE",
             "pro_team": "CHI",
-            "ros_projected_points": 29.5,
+            "ros_projected_points": 29.4,
             "weight": 1.0
           },
           {
@@ -2302,7 +2302,7 @@
             "name": "Cardinals D/ST",
             "position": "D/ST",
             "pro_team": "ARI",
-            "ros_projected_points": 9.8,
+            "ros_projected_points": 10.1,
             "weight": 0.2
           }
         ]
@@ -2467,7 +2467,7 @@
         "name": "Cam Skattebo",
         "position": "RB",
         "pro_team": "NYG",
-        "ros_projected_points": 35.7
+        "ros_projected_points": 35.9
       },
       {
         "player_id": 4699354,
@@ -2495,7 +2495,7 @@
         "name": "Rico Dowdle",
         "position": "RB",
         "pro_team": "PIT",
-        "ros_projected_points": 28.4
+        "ros_projected_points": 28.8
       },
       {
         "player_id": 4431353,
