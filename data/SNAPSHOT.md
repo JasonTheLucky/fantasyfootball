@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-27T12:14:36.988958+00:00` |
-| Fetched at (CT) | **Sun Dec 27, 6:14 AM CST** |
+| Fetched at (UTC) | `2026-12-27T18:11:51.655699+00:00` |
+| Fetched at (CT) | **Sun Dec 27, 12:11 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **16** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 193 |
 | Available players (FA + waivers) | 876 |
 | Players in lookup index | 1069 |
-| Fetch duration | 14.15s |
+| Fetch duration | 12.93s |
 | ESPN calls | 53 |
-| Workflow run | `52106874943` |
+| Workflow run | `52150397174` |
 
 ## Freshness and completeness gates
 
@@ -36,15 +36,15 @@
 
 | Away | Pts | Home | Pts | Final |
 | --- | --- | --- | --- | --- |
-| Jason X | 39.26 | Burrow's Bunch | 45.48 | NO |
-| Auto Draft Champion | 67.82 | Giant Packer Fan | 44.04 | NO |
-| Kelli's Top-Notch Team | 22.3 | 🔥Certified Dumpster Fire 🔥 | 67.14 | NO |
+| Jason X | 49.26 | Burrow's Bunch | 56.48 | NO |
+| Auto Draft Champion | 69.22 | Giant Packer Fan | 44.14 | NO |
+| Kelli's Top-Notch Team | 20.9 | 🔥Certified Dumpster Fire 🔥 | 67.14 | NO |
 | None | None | The Bye Week Boys | 36.4 | NO |
-| None | None | From Puka with Love | 59.42 | NO |
-| None | None | Commanders of Chaos | 3.0 | NO |
-| None | None | Broken Hand Club | 27.1 | NO |
-| None | None | Nicole's Gnarly Team | 32.5 | NO |
-| None | None | Connor’s Team | 54.94 | NO |
+| None | None | From Puka with Love | 64.72 | NO |
+| None | None | Commanders of Chaos | 7.06 | NO |
+| None | None | Broken Hand Club | 38.1 | NO |
+| None | None | Nicole's Gnarly Team | 46.5 | NO |
+| None | None | Connor’s Team | 56.94 | NO |
 
 ## Rosters
 
@@ -82,13 +82,12 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (27)
+## Injury designations (25)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
 | Jason X | Amon-Ra St. Brown | WR | QUESTIONABLE | FLEX | yes |
 | The Bye Week Boys | DJ Moore | WR | QUESTIONABLE | WR | yes |
-| The Bye Week Boys | Jalen Coker | WR | QUESTIONABLE | BENCH | NO |
 | Auto Draft Champion | Michael Wilson | WR | INJURY_RESERVE | BENCH | NO |
 | Auto Draft Champion | Travis Hunter | WR | QUESTIONABLE | BENCH | NO |
 | Auto Draft Champion | Tyler Shough | QB | OUT | BENCH | NO |
@@ -110,8 +109,7 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Nicole's Gnarly Team | Tucker Kraft | TE | INJURY_RESERVE | BENCH | NO |
 | Kelli's Top-Notch Team | Saquon Barkley | RB | INJURY_RESERVE | BENCH | NO |
 | 🔥Certified Dumpster Fire 🔥 | Drake London | WR | OUT | BENCH | NO |
-| Commanders of Chaos | Rhamondre Stevenson | RB | QUESTIONABLE | RB | yes |
-| Commanders of Chaos | Kyle Monangai | RB | QUESTIONABLE | BENCH | NO |
+| Commanders of Chaos | Kyle Monangai | RB | DOUBTFUL | BENCH | NO |
 | Commanders of Chaos | Zach Charbonnet | RB | OUT | BENCH | NO |
 
 ## Available player pool by position
@@ -124,13 +122,30 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Sun Dec 27, 12:16 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Sun Dec 27, 6:14 AM CST`: 39 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+
+**Injury changes**
+
+| Name | From | To | Expected Return | Fantasy Team |
+| --- | --- | --- | --- | --- |
+| Adam Randall | - | INACTIVE | Dec 31 | - |
+| Austin Hooper | - | INACTIVE | Jan 3 | - |
+| Barion Brown | OUT | INACTIVE | Jan 3 | - |
+| Bijan Robinson | OUT | INACTIVE | Jan 3 | From Puka with Love |
+| Brady Cook | - | INACTIVE | Jan 3 | - |
+| Bryce Lance | - | INACTIVE | Jan 3 | - |
+| Bucky Irving | OUT | INACTIVE | out for the season | Giant Packer Fan |
+| Carlos Washington Jr. | - | INACTIVE | Jan 3 | - |
+| Cooper Rush | - | INACTIVE | Jan 3 | - |
+| Darren Waller | DOUBTFUL | INACTIVE | Jan 3 | - |
+| David Njoku | QUESTIONABLE | - | - | - |
+| Drake London | OUT | INACTIVE | Jan 3 | 🔥Certified Dumpster Fire 🔥 |
 
 ## Jason X
 
 Record 8-6 · FAAB **$0** of $200 · waiver rank 8 · bench open **0** · IR open 1
 
-**This week:** vs Burrow's Bunch — projected 150.47 to 146.2 (margin 4.27), win probability 0.53. Posture: **coin flip**. Close matchup: small edges decide it, so weigh projection and matchup carefully.
+**This week:** vs Burrow's Bunch — projected 144.79 to 145.57 (margin -0.78), win probability 0.5. Posture: **coin flip**. Close matchup: small edges decide it, so weigh projection and matchup carefully.
 
 **FAAB plan** — $0 remaining, $0 reserve, **$0 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -151,13 +166,13 @@ No open bench spot: any add needs a drop.
 | WR | Jaxon Smith-Njigba | WR | W11 | vs LAR | 20.87 | - |
 | WR | Christian Watson | WR | W11 | @ CHI | 16.93 | - |
 | TE | Brock Bowers | TE | W13 | vs TEN | 17.92 | - |
-| FLEX | Amon-Ra St. Brown | WR | W6 | vs NYG | 19.31 | QUESTIONABLE (back Dec 28) |
+| FLEX | Amon-Ra St. Brown | WR | W6 | vs NYG | 15.82 | QUESTIONABLE (back Dec 28) |
 | K | Jason Sanders | K | W13 | vs NE | 12.66 | - |
-| D/ST | Browns D/ST | D/ST | W11 | @ BAL | 6.88 | - |
+| D/ST | Browns D/ST | D/ST | W11 | @ BAL | 6.85 | - |
 
 ## Injuries and IR
 
-81 players in this league's pool carry an NFL designation; 21 are on injured reserve (3 of them rostered). 1 affect Jason X.
+93 players in this league's pool carry an NFL designation; 22 are on injured reserve (4 of them rostered). 1 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -167,7 +182,7 @@ No open bench spot: any add needs a drop.
 | Davante Adams | Connor’s Team | 2027-01-03 |
 | Tucker Kraft | Nicole's Gnarly Team | 2027-02-15 |
 
-**In a fantasy IR slot without an NFL IR designation:** Isiah Pacheco (Auto Draft Champion), Kenny Gainwell (Connor’s Team), Lamar Jackson (Broken Hand Club).
+**In a fantasy IR slot without an NFL IR designation:** Isiah Pacheco (Auto Draft Champion), Kenny Gainwell (Connor’s Team).
 
 Jason X players with a designation:
 
@@ -182,7 +197,7 @@ Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]. Ranke
 | Pos | Limit | Qualifying | Ranked | At limit |
 | --- | --- | --- | --- | --- |
 | QB | 24 | 64 | 24 | yes |
-| RB | 60 | 148 | 60 | yes |
+| RB | 60 | 147 | 60 | yes |
 | WR | 60 | 219 | 60 | yes |
 | TE | 24 | 138 | 24 | yes |
 | K | 24 | 37 | 24 | yes |
@@ -199,14 +214,14 @@ Top 5 overall by three-game average:
 | 1 | Jahmyr Gibbs | RB | DET | 12, 13, 15 | 37.30 | Giant Packer Fan |
 | 2 | Josh Allen | QB | BUF | 14, 15, 16 | 31.27 | Giant Packer Fan |
 | 3 | Jaxon Smith-Njigba | WR | SEA | 14, 15, 16 | 30.93 | **Jason X** |
-| 4 | Bryce Young | QB | CAR | 13, 14, 15 | 28.96 | Commanders of Chaos |
-| 5 | Chuba Hubbard | RB | CAR | 13, 14, 15 | 27.57 | Kelli's Top-Notch Team |
+| 4 | Brock Purdy | QB | SF | 13, 14, 15 | 25.79 | Kelli's Top-Notch Team |
+| 5 | Khalil Shakir | WR | BUF | 14, 15, 16 | 24.53 | Auto Draft Champion |
 
 Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1468 total | 397 executed ownership changes | 784 lineup-only moves | 192 draft picks | 0 pending
+1469 total | 397 executed ownership changes | 785 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
