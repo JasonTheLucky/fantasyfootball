@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-27T00:30:10.373761+00:00` |
-| Fetched at (CT) | **Sat Dec 26, 6:30 PM CST** |
+| Fetched at (UTC) | `2026-12-27T06:16:58.500352+00:00` |
+| Fetched at (CT) | **Sun Dec 27, 12:16 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **16** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 193 |
 | Available players (FA + waivers) | 876 |
 | Players in lookup index | 1069 |
-| Fetch duration | 14.53s |
+| Fetch duration | 14.67s |
 | ESPN calls | 53 |
-| Workflow run | `52031676176` |
+| Workflow run | `52067711398` |
 
 ## Freshness and completeness gates
 
@@ -37,14 +37,14 @@
 | Away | Pts | Home | Pts | Final |
 | --- | --- | --- | --- | --- |
 | Jason X | 39.26 | Burrow's Bunch | 45.48 | NO |
-| Auto Draft Champion | 67.82 | Giant Packer Fan | 32.14 | NO |
-| Kelli's Top-Notch Team | 22.3 | 🔥Certified Dumpster Fire 🔥 | 42.24 | NO |
-| None | None | The Bye Week Boys | 30.4 | NO |
+| Auto Draft Champion | 67.82 | Giant Packer Fan | 44.04 | NO |
+| Kelli's Top-Notch Team | 22.3 | 🔥Certified Dumpster Fire 🔥 | 67.14 | NO |
+| None | None | The Bye Week Boys | 36.4 | NO |
 | None | None | From Puka with Love | 59.42 | NO |
 | None | None | Commanders of Chaos | 3.0 | NO |
 | None | None | Broken Hand Club | 27.1 | NO |
 | None | None | Nicole's Gnarly Team | 32.5 | NO |
-| None | None | Connor’s Team | 34.6 | NO |
+| None | None | Connor’s Team | 54.94 | NO |
 
 ## Rosters
 
@@ -124,30 +124,13 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Sat Dec 26, 12:11 PM CST`: 16 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
-
-**Injury changes**
-
-| Name | From | To | Expected Return | Fantasy Team |
-| --- | --- | --- | --- | --- |
-| Athan Kaliakmanis | - | INACTIVE | Jan 2 | - |
-| Camden Brown | OUT | IR | out for the season | - |
-| Carson Wentz | - | INACTIVE | Jan 3 | - |
-| Chase Brown | QUESTIONABLE | INACTIVE | Dec 31 | Nicole's Gnarly Team |
-| Chris Manhertz | QUESTIONABLE | - | - | - |
-| Colbie Young | QUESTIONABLE | INACTIVE | Dec 26 | - |
-| Darnell Mooney | QUESTIONABLE | OUT | Jan 3 | - |
-| Gavin Bartholomew | IR | - | - | - |
-| Jeshaun Jones | - | INACTIVE | - | - |
-| Max Brosmer | - | INACTIVE | - | - |
-| Reggie Gilliam | OUT | IR | Jan 23 | - |
-| Robert Henry Jr. | - | INACTIVE | - | - |
+Compared with the snapshot taken `Sat Dec 26, 6:30 PM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 ## Jason X
 
 Record 8-6 · FAAB **$0** of $200 · waiver rank 8 · bench open **0** · IR open 1
 
-**This week:** vs Burrow's Bunch — projected 150.47 to 148.7 (margin 1.77), win probability 0.51. Posture: **coin flip**. Close matchup: small edges decide it, so weigh projection and matchup carefully.
+**This week:** vs Burrow's Bunch — projected 150.47 to 146.2 (margin 4.27), win probability 0.53. Posture: **coin flip**. Close matchup: small edges decide it, so weigh projection and matchup carefully.
 
 **FAAB plan** — $0 remaining, $0 reserve, **$0 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -201,7 +184,7 @@ Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]. Ranke
 | QB | 24 | 64 | 24 | yes |
 | RB | 60 | 148 | 60 | yes |
 | WR | 60 | 219 | 60 | yes |
-| TE | 24 | 136 | 24 | yes |
+| TE | 24 | 138 | 24 | yes |
 | K | 24 | 37 | 24 | yes |
 | D/ST | 20 | 32 | 20 | yes |
 
