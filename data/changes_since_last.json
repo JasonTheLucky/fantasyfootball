@@ -1,104 +1,26 @@
 {
   "usage": "What changed since the previous snapshot, which is the delta the daily report's 'last ~24 hours' framing needs. Compared against the player_index.json present when this run started, so the window is one snapshot interval (roughly six hours), not exactly 24 hours: previous_snapshot_at says when. injury_changes is the highest-value list and is sorted with Jason X players first; direction is new, changed or cleared. became_available are players dropped by a rival and now addable. became_rostered are players claimed, which is how a target you were considering disappears. changed_team is a trade or a waiver move between teams. comparable is false on a first run or when no previous snapshot was present, in which case every list is empty and absence of change must not be reported as stability.",
   "comparable": true,
-  "previous_snapshot_at": "2026-12-28T00:30:25.304594+00:00",
-  "previous_snapshot_at_ct": "Sun Dec 27, 6:30 PM CST",
+  "previous_snapshot_at": "2026-12-28T06:26:25.552558+00:00",
+  "previous_snapshot_at_ct": "Mon Dec 28, 12:26 AM CST",
   "previous_scoring_period_id": 16,
   "counts": {
-    "injury_changes": 5,
+    "injury_changes": 0,
     "jason_x_injury_changes": 0,
     "became_available": 0,
     "became_rostered": 0,
     "changed_team": 0,
-    "new_to_pool": 1
+    "new_to_pool": 0
   },
-  "injury_changes": [
-    {
-      "player_id": 4432773,
-      "name": "Brian Thomas Jr.",
-      "position": "WR",
-      "pro_team": "JAX",
-      "from": null,
-      "to": "QUESTIONABLE",
-      "expected_return": "Jan 2",
-      "on_nfl_ir": false,
-      "fantasy_status": "AVAILABLE",
-      "fantasy_team": null,
-      "is_jason_x": false,
-      "direction": "new"
-    },
-    {
-      "player_id": 4241389,
-      "name": "CeeDee Lamb",
-      "position": "WR",
-      "pro_team": "DAL",
-      "from": null,
-      "to": "QUESTIONABLE",
-      "expected_return": "Jan 3",
-      "on_nfl_ir": false,
-      "fantasy_status": "ROSTERED",
-      "fantasy_team": "Nicole's Gnarly Team",
-      "is_jason_x": false,
-      "direction": "new"
-    },
-    {
-      "player_id": 4879194,
-      "name": "Josh Cameron",
-      "position": "WR",
-      "pro_team": "JAX",
-      "from": null,
-      "to": "QUESTIONABLE",
-      "expected_return": "Jan 2",
-      "on_nfl_ir": false,
-      "fantasy_status": "AVAILABLE",
-      "fantasy_team": null,
-      "is_jason_x": false,
-      "direction": "new"
-    },
-    {
-      "player_id": 4372096,
-      "name": "Luke Schoonmaker",
-      "position": "TE",
-      "pro_team": "DAL",
-      "from": null,
-      "to": "QUESTIONABLE",
-      "expected_return": "Jan 3",
-      "on_nfl_ir": false,
-      "fantasy_status": "AVAILABLE",
-      "fantasy_team": null,
-      "is_jason_x": false,
-      "direction": "new"
-    },
-    {
-      "player_id": 4360423,
-      "name": "Michael Penix Jr.",
-      "position": "QB",
-      "pro_team": "ATL",
-      "from": null,
-      "to": "IR",
-      "expected_return": "Jan 10",
-      "on_nfl_ir": true,
-      "fantasy_status": "AVAILABLE",
-      "fantasy_team": null,
-      "is_jason_x": false,
-      "direction": "new"
-    }
-  ],
+  "injury_changes": [],
   "jason_x_injury_changes": [],
   "became_available": [],
   "became_rostered": [],
   "changed_team": [],
-  "new_to_pool": [
-    {
-      "player_id": 5103197,
-      "name": "Tyren Montgomery",
-      "position": "WR",
-      "pro_team": "TEN"
-    }
-  ],
+  "new_to_pool": [],
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 16,
-  "fetched_at": "2026-12-28T06:26:11.041833+00:00",
-  "fetched_at_ct_label": "Mon Dec 28, 12:26 AM CST"
+  "fetched_at": "2026-12-28T12:15:50.506247+00:00",
+  "fetched_at_ct_label": "Mon Dec 28, 6:15 AM CST"
 }

@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-28T06:26:25.552558+00:00` |
-| Fetched at (CT) | **Mon Dec 28, 12:26 AM CST** |
+| Fetched at (UTC) | `2026-12-28T12:16:04.920819+00:00` |
+| Fetched at (CT) | **Mon Dec 28, 6:16 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **16** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 193 |
 | Available players (FA + waivers) | 878 |
 | Players in lookup index | 1071 |
-| Fetch duration | 14.51s |
+| Fetch duration | 14.41s |
 | ESPN calls | 53 |
-| Workflow run | `52239315056` |
+| Workflow run | `52292876215` |
 
 ## Freshness and completeness gates
 
@@ -123,17 +123,7 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Sun Dec 27, 6:30 PM CST`: 5 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
-
-**Injury changes**
-
-| Name | From | To | Expected Return | Fantasy Team |
-| --- | --- | --- | --- | --- |
-| Brian Thomas Jr. | - | QUESTIONABLE | Jan 2 | - |
-| CeeDee Lamb | - | QUESTIONABLE | Jan 3 | Nicole's Gnarly Team |
-| Josh Cameron | - | QUESTIONABLE | Jan 2 | - |
-| Luke Schoonmaker | - | QUESTIONABLE | Jan 3 | - |
-| Michael Penix Jr. | - | IR | Jan 10 | - |
+Compared with the snapshot taken `Mon Dec 28, 12:26 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 ## Jason X
 
