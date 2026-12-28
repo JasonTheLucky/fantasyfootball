@@ -2,14 +2,14 @@
   "explanation": "Ownership is resolved positively. rostered_players covers every player on all league rosters (starters, bench, IR). available_players is ESPN's own FREEAGENT/WAIVERS pool, not an inference from roster absence. A player absent from both lists is unknown to this snapshot and must not be treated as available.",
   "counts": {
     "rostered": 193,
-    "available": 877,
+    "available": 878,
     "available_by_position": {
       "D/ST": 14,
       "K": 43,
       "QB": 107,
       "RB": 192,
       "TE": 191,
-      "WR": 330
+      "WR": 331
     },
     "conflicts": 0
   },
@@ -1072,6 +1072,7 @@
     5092508,
     5093923,
     5097554,
+    5103197,
     5123663,
     5150247,
     5150662,
@@ -2528,7 +2529,7 @@
       "owner_team_name": "Nicole's Gnarly Team",
       "lineup_slot": "FLEX",
       "status": "ROSTERED",
-      "injury_status": "ACTIVE"
+      "injury_status": "QUESTIONABLE"
     },
     "4427366": {
       "player_id": 4427366,
@@ -3359,9 +3360,9 @@
       "name": "Brenton Strange",
       "position": "TE",
       "pro_team": "JAX",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 37.6,
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-30T08:00:00+00:00",
+      "percent_owned": 37.59,
       "injury_status": "ACTIVE"
     },
     "4361411": {
@@ -3449,10 +3450,10 @@
       "name": "Brian Thomas Jr.",
       "position": "WR",
       "pro_team": "JAX",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-30T08:00:00+00:00",
       "percent_owned": 29.71,
-      "injury_status": "ACTIVE"
+      "injury_status": "QUESTIONABLE"
     },
     "4034949": {
       "player_id": 4034949,
@@ -3544,16 +3545,6 @@
       "percent_owned": 26.61,
       "injury_status": null
     },
-    "4362619": {
-      "player_id": 4362619,
-      "name": "Chris Rodriguez Jr.",
-      "position": "RB",
-      "pro_team": "JAX",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 25.92,
-      "injury_status": "ACTIVE"
-    },
     "3121422": {
       "player_id": 3121422,
       "name": "Terry McLaurin",
@@ -3563,6 +3554,16 @@
       "waiver_process_date": "2026-12-30T08:00:00+00:00",
       "percent_owned": 25.92,
       "injury_status": "INJURY_RESERVE"
+    },
+    "4362619": {
+      "player_id": 4362619,
+      "name": "Chris Rodriguez Jr.",
+      "position": "RB",
+      "pro_team": "JAX",
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-30T08:00:00+00:00",
+      "percent_owned": 25.9,
+      "injury_status": "ACTIVE"
     },
     "4686728": {
       "player_id": 4686728,
@@ -3609,9 +3610,9 @@
       "name": "Jake Ferguson",
       "position": "TE",
       "pro_team": "DAL",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 24.35,
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-30T08:00:00+00:00",
+      "percent_owned": 24.34,
       "injury_status": "INJURY_RESERVE"
     },
     "4678008": {
@@ -3701,7 +3702,7 @@
       "pro_team": "NYG",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 21.03,
+      "percent_owned": 20.93,
       "injury_status": "ACTIVE"
     },
     "4723820": {
@@ -3739,10 +3740,10 @@
       "name": "Josh Cameron",
       "position": "WR",
       "pro_team": "JAX",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 18.38,
-      "injury_status": "ACTIVE"
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-30T08:00:00+00:00",
+      "percent_owned": 18.37,
+      "injury_status": "QUESTIONABLE"
     },
     "4429086": {
       "player_id": 4429086,
@@ -3791,7 +3792,7 @@
       "pro_team": "DET",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 16.05,
+      "percent_owned": 16.03,
       "injury_status": "ACTIVE"
     },
     "5220680": {
@@ -3931,7 +3932,7 @@
       "pro_team": "NYG",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 12.07,
+      "percent_owned": 12.05,
       "injury_status": null
     },
     "4258620": {
@@ -4001,7 +4002,7 @@
       "pro_team": "FA",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 9.28,
+      "percent_owned": 9.26,
       "injury_status": "ACTIVE"
     },
     "2578570": {
@@ -4129,8 +4130,8 @@
       "name": "Cowboys D/ST",
       "position": "D/ST",
       "pro_team": "DAL",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-30T08:00:00+00:00",
       "percent_owned": 6.37,
       "injury_status": null
     },
@@ -4149,8 +4150,8 @@
       "name": "Ameer Abdullah",
       "position": "RB",
       "pro_team": "JAX",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-30T08:00:00+00:00",
       "percent_owned": 5.73,
       "injury_status": "ACTIVE"
     },
@@ -4161,7 +4162,7 @@
       "pro_team": "DET",
       "status": "FREEAGENT",
       "waiver_process_date": null,
-      "percent_owned": 5.41,
+      "percent_owned": 5.72,
       "injury_status": "ACTIVE"
     },
     "4715355": {
@@ -4739,8 +4740,8 @@
       "name": "KaVontae Turpin",
       "position": "WR",
       "pro_team": "DAL",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-30T08:00:00+00:00",
       "percent_owned": 1.39,
       "injury_status": "ACTIVE"
     },
@@ -5099,8 +5100,8 @@
       "name": "Nate Boerkircher",
       "position": "TE",
       "pro_team": "JAX",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-30T08:00:00+00:00",
       "percent_owned": 0.54,
       "injury_status": "ACTIVE"
     },
@@ -5111,6 +5112,16 @@
       "pro_team": "IND",
       "status": "WAIVERS",
       "waiver_process_date": "2026-12-30T08:00:00+00:00",
+      "percent_owned": 0.51,
+      "injury_status": "ACTIVE"
+    },
+    "4566158": {
+      "player_id": 4566158,
+      "name": "Ben Sauls",
+      "position": "K",
+      "pro_team": "NYG",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
       "percent_owned": 0.51,
       "injury_status": "ACTIVE"
     },
@@ -5174,16 +5185,6 @@
       "percent_owned": 0.43,
       "injury_status": "ACTIVE"
     },
-    "4566158": {
-      "player_id": 4566158,
-      "name": "Ben Sauls",
-      "position": "K",
-      "pro_team": "NYG",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 0.42,
-      "injury_status": "ACTIVE"
-    },
     "2573079": {
       "player_id": 2573079,
       "name": "Carson Wentz",
@@ -5193,6 +5194,16 @@
       "waiver_process_date": "2026-12-30T08:00:00+00:00",
       "percent_owned": 0.42,
       "injury_status": "OUT"
+    },
+    "4427278": {
+      "player_id": 4427278,
+      "name": "Xavier Gipson",
+      "position": "WR",
+      "pro_team": "NYG",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 0.42,
+      "injury_status": "ACTIVE"
     },
     "4366963": {
       "player_id": 4366963,
@@ -5221,16 +5232,6 @@
       "pro_team": "ATL",
       "status": "WAIVERS",
       "waiver_process_date": "2026-12-30T08:00:00+00:00",
-      "percent_owned": 0.41,
-      "injury_status": "ACTIVE"
-    },
-    "4427278": {
-      "player_id": 4427278,
-      "name": "Xavier Gipson",
-      "position": "WR",
-      "pro_team": "NYG",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
       "percent_owned": 0.41,
       "injury_status": "ACTIVE"
     },
@@ -5309,8 +5310,8 @@
       "name": "Malik Davis",
       "position": "RB",
       "pro_team": "DAL",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-30T08:00:00+00:00",
       "percent_owned": 0.37,
       "injury_status": "INJURY_RESERVE"
     },
@@ -5359,8 +5360,8 @@
       "name": "Brevyn Spann-Ford",
       "position": "TE",
       "pro_team": "DAL",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-30T08:00:00+00:00",
       "percent_owned": 0.31,
       "injury_status": "ACTIVE"
     },
@@ -5409,8 +5410,8 @@
       "name": "Quinn Ewers",
       "position": "QB",
       "pro_team": "JAX",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-30T08:00:00+00:00",
       "percent_owned": 0.28,
       "injury_status": "ACTIVE"
     },
@@ -5429,8 +5430,8 @@
       "name": "Tyler Goodson",
       "position": "RB",
       "pro_team": "DAL",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-30T08:00:00+00:00",
       "percent_owned": 0.28,
       "injury_status": "ACTIVE"
     },
@@ -5459,8 +5460,8 @@
       "name": "LeQuint Allen Jr.",
       "position": "RB",
       "pro_team": "JAX",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-30T08:00:00+00:00",
       "percent_owned": 0.27,
       "injury_status": "OUT"
     },
@@ -5769,8 +5770,8 @@
       "name": "Jashaun Corbin",
       "position": "RB",
       "pro_team": "DAL",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-30T08:00:00+00:00",
       "percent_owned": 0.16,
       "injury_status": "ACTIVE"
     },
@@ -5969,8 +5970,8 @@
       "name": "Hunter Luepke",
       "position": "RB",
       "pro_team": "DAL",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-30T08:00:00+00:00",
       "percent_owned": 0.12,
       "injury_status": "ACTIVE"
     },
@@ -5979,8 +5980,8 @@
       "name": "Israel Abanikanda",
       "position": "RB",
       "pro_team": "DAL",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-30T08:00:00+00:00",
       "percent_owned": 0.12,
       "injury_status": "ACTIVE"
     },
@@ -6059,10 +6060,10 @@
       "name": "Luke Schoonmaker",
       "position": "TE",
       "pro_team": "DAL",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-30T08:00:00+00:00",
       "percent_owned": 0.11,
-      "injury_status": "ACTIVE"
+      "injury_status": "QUESTIONABLE"
     },
     "3917914": {
       "player_id": 3917914,
@@ -6149,8 +6150,8 @@
       "name": "Camden Brown",
       "position": "WR",
       "pro_team": "DAL",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-30T08:00:00+00:00",
       "percent_owned": 0.09,
       "injury_status": "INJURY_RESERVE"
     },
@@ -6319,8 +6320,8 @@
       "name": "Jonathan Mingo",
       "position": "WR",
       "pro_team": "DAL",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-30T08:00:00+00:00",
       "percent_owned": 0.08,
       "injury_status": "ACTIVE"
     },
@@ -6359,8 +6360,8 @@
       "name": "Sam Howell",
       "position": "QB",
       "pro_team": "DAL",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-30T08:00:00+00:00",
       "percent_owned": 0.08,
       "injury_status": "ACTIVE"
     },
@@ -6854,6 +6855,16 @@
       "percent_owned": 0.05,
       "injury_status": "ACTIVE"
     },
+    "4692590": {
+      "player_id": 4692590,
+      "name": "Jalin Hyatt",
+      "position": "WR",
+      "pro_team": "NYG",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 0.05,
+      "injury_status": "ACTIVE"
+    },
     "4429582": {
       "player_id": 4429582,
       "name": "Joe Fagnano",
@@ -7093,16 +7104,6 @@
       "waiver_process_date": "2026-12-30T08:00:00+00:00",
       "percent_owned": 0.04,
       "injury_status": "QUESTIONABLE"
-    },
-    "4692590": {
-      "player_id": 4692590,
-      "name": "Jalin Hyatt",
-      "position": "WR",
-      "pro_team": "NYG",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 0.04,
-      "injury_status": "ACTIVE"
     },
     "4602667": {
       "player_id": 4602667,
@@ -7749,8 +7750,8 @@
       "name": "Anthony Smith",
       "position": "WR",
       "pro_team": "DAL",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-30T08:00:00+00:00",
       "percent_owned": 0.02,
       "injury_status": "ACTIVE"
     },
@@ -7839,8 +7840,8 @@
       "name": "CJ Williams",
       "position": "WR",
       "pro_team": "JAX",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-30T08:00:00+00:00",
       "percent_owned": 0.02,
       "injury_status": "ACTIVE"
     },
@@ -8134,6 +8135,16 @@
       "percent_owned": 0.02,
       "injury_status": "ACTIVE"
     },
+    "3135321": {
+      "player_id": 3135321,
+      "name": "Hunter Renfrow",
+      "position": "WR",
+      "pro_team": "FA",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 0.02,
+      "injury_status": "ACTIVE"
+    },
     "4428943": {
       "player_id": 4428943,
       "name": "Jacardia Wright",
@@ -8354,6 +8365,16 @@
       "percent_owned": 0.02,
       "injury_status": "ACTIVE"
     },
+    "4685039": {
+      "player_id": 4685039,
+      "name": "Michael Pratt",
+      "position": "QB",
+      "pro_team": "FA",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 0.02,
+      "injury_status": "ACTIVE"
+    },
     "3059989": {
       "player_id": 3059989,
       "name": "Nick Mullens",
@@ -8489,8 +8510,8 @@
       "name": "Tanner Koziol",
       "position": "TE",
       "pro_team": "JAX",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-30T08:00:00+00:00",
       "percent_owned": 0.02,
       "injury_status": "ACTIVE"
     },
@@ -8629,8 +8650,8 @@
       "name": "Austin Trammell",
       "position": "WR",
       "pro_team": "JAX",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-30T08:00:00+00:00",
       "percent_owned": 0.01,
       "injury_status": "ACTIVE"
     },
@@ -9414,16 +9435,6 @@
       "percent_owned": 0.01,
       "injury_status": "ACTIVE"
     },
-    "3135321": {
-      "player_id": 3135321,
-      "name": "Hunter Renfrow",
-      "position": "WR",
-      "pro_team": "FA",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 0.01,
-      "injury_status": "ACTIVE"
-    },
     "4240573": {
       "player_id": 4240573,
       "name": "Ihmir Smith-Marsette",
@@ -9659,8 +9670,8 @@
       "name": "James Mitchell",
       "position": "TE",
       "pro_team": "DAL",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-30T08:00:00+00:00",
       "percent_owned": 0.01,
       "injury_status": "ACTIVE"
     },
@@ -9728,16 +9739,6 @@
       "player_id": 4429001,
       "name": "Jase McClellan",
       "position": "RB",
-      "pro_team": "FA",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 0.01,
-      "injury_status": "ACTIVE"
-    },
-    "4379405": {
-      "player_id": 4379405,
-      "name": "Jaylen Johnson",
-      "position": "WR",
       "pro_team": "FA",
       "status": "FREEAGENT",
       "waiver_process_date": null,
@@ -10134,16 +10135,6 @@
       "percent_owned": 0.01,
       "injury_status": "ACTIVE"
     },
-    "4685039": {
-      "player_id": 4685039,
-      "name": "Michael Pratt",
-      "position": "QB",
-      "pro_team": "FA",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 0.01,
-      "injury_status": "ACTIVE"
-    },
     "4569156": {
       "player_id": 4569156,
       "name": "Michael Wiley",
@@ -10329,8 +10320,8 @@
       "name": "Parris Campbell",
       "position": "WR",
       "pro_team": "DAL",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-30T08:00:00+00:00",
       "percent_owned": 0.01,
       "injury_status": "ACTIVE"
     },
@@ -10379,8 +10370,8 @@
       "name": "Princeton Fant",
       "position": "TE",
       "pro_team": "DAL",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-30T08:00:00+00:00",
       "percent_owned": 0.01,
       "injury_status": "INJURY_RESERVE"
     },
@@ -10409,8 +10400,8 @@
       "name": "Quintin Morris",
       "position": "TE",
       "pro_team": "JAX",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-30T08:00:00+00:00",
       "percent_owned": 0.01,
       "injury_status": "ACTIVE"
     },
@@ -10563,16 +10554,6 @@
       "waiver_process_date": "2026-12-30T08:00:00+00:00",
       "percent_owned": 0.01,
       "injury_status": "INJURY_RESERVE"
-    },
-    "4250764": {
-      "player_id": 4250764,
-      "name": "Stone Smartt",
-      "position": "TE",
-      "pro_team": "FA",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
-      "percent_owned": 0.01,
-      "injury_status": "ACTIVE"
     },
     "4683308": {
       "player_id": 4683308,
@@ -11304,6 +11285,16 @@
       "percent_owned": 0.0,
       "injury_status": "ACTIVE"
     },
+    "4379405": {
+      "player_id": 4379405,
+      "name": "Jaylen Johnson",
+      "position": "WR",
+      "pro_team": "FA",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 0.0,
+      "injury_status": "ACTIVE"
+    },
     "3122976": {
       "player_id": 3122976,
       "name": "Jeff Wilson Jr.",
@@ -11389,8 +11380,8 @@
       "name": "Jordan Hudson",
       "position": "WR",
       "pro_team": "DAL",
-      "status": "FREEAGENT",
-      "waiver_process_date": null,
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-30T08:00:00+00:00",
       "percent_owned": 0.0,
       "injury_status": "ACTIVE"
     },
@@ -11784,6 +11775,16 @@
       "percent_owned": 0.0,
       "injury_status": "ACTIVE"
     },
+    "4250764": {
+      "player_id": 4250764,
+      "name": "Stone Smartt",
+      "position": "TE",
+      "pro_team": "FA",
+      "status": "FREEAGENT",
+      "waiver_process_date": null,
+      "percent_owned": 0.0,
+      "injury_status": "ACTIVE"
+    },
     "4567506": {
       "player_id": 4567506,
       "name": "Tahj Washington",
@@ -11962,6 +11963,16 @@
       "status": "FREEAGENT",
       "waiver_process_date": null,
       "percent_owned": 0.0,
+      "injury_status": "ACTIVE"
+    },
+    "5103197": {
+      "player_id": 5103197,
+      "name": "Tyren Montgomery",
+      "position": "WR",
+      "pro_team": "TEN",
+      "status": "WAIVERS",
+      "waiver_process_date": "2026-12-30T08:00:00+00:00",
+      "percent_owned": null,
       "injury_status": "ACTIVE"
     },
     "3127292": {
@@ -12301,6 +12312,15 @@
       "waiver_rank": 2,
       "injury_designations": [
         {
+          "player_id": 4241389,
+          "name": "CeeDee Lamb",
+          "position": "WR",
+          "pro_team": "DAL",
+          "injury_status": "QUESTIONABLE",
+          "lineup_slot": "FLEX",
+          "is_starting": true
+        },
+        {
           "player_id": 4362238,
           "name": "Chase Brown",
           "position": "RB",
@@ -12420,5 +12440,5 @@
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 16,
-  "fetched_at": "2026-12-28T00:30:11.507601+00:00"
+  "fetched_at": "2026-12-28T06:26:11.041833+00:00"
 }
