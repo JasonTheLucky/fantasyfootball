@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-28T12:16:04.920819+00:00` |
-| Fetched at (CT) | **Mon Dec 28, 6:16 AM CST** |
+| Fetched at (UTC) | `2026-12-28T18:12:32.028361+00:00` |
+| Fetched at (CT) | **Mon Dec 28, 12:12 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **16** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 193 |
 | Available players (FA + waivers) | 878 |
 | Players in lookup index | 1071 |
-| Fetch duration | 14.41s |
+| Fetch duration | 13.66s |
 | ESPN calls | 53 |
-| Workflow run | `52292876215` |
+| Workflow run | `52355366795` |
 
 ## Freshness and completeness gates
 
@@ -86,7 +86,7 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
-| Jason X | Amon-Ra St. Brown | WR | QUESTIONABLE | FLEX | yes |
+| Jason X | Amon-Ra St. Brown | WR | QUESTIONABLE | BENCH | NO |
 | The Bye Week Boys | DJ Moore | WR | QUESTIONABLE | WR | yes |
 | Auto Draft Champion | Michael Wilson | WR | INJURY_RESERVE | BENCH | NO |
 | Auto Draft Champion | Travis Hunter | WR | OUT | BENCH | NO |
@@ -123,13 +123,22 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Mon Dec 28, 12:26 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Mon Dec 28, 6:16 AM CST`: 4 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+
+**Injury changes**
+
+| Name | From | To | Expected Return | Fantasy Team |
+| --- | --- | --- | --- | --- |
+| Kenny Gainwell | - | IR | out for the season | Connor’s Team |
+| Malik Willis | - | QUESTIONABLE | Jan 3 | - |
+| Teagan Quitoriano | IR | - | - | - |
+| Travis Hunter | INACTIVE | QUESTIONABLE | Jan 2 | Auto Draft Champion |
 
 ## Jason X
 
 Record 8-6 · FAAB **$0** of $200 · waiver rank 8 · bench open **0** · IR open 1
 
-**This week:** vs Burrow's Bunch — projected 136.88 to 130.61 (margin 6.27), win probability 0.74. Posture: **favourite**. Protect the floor: prefer the safer projection and avoid volatile swings.
+**This week:** vs Burrow's Bunch — projected 131.4 to 130.61 (margin 0.79), win probability 0.54. Posture: **coin flip**. Close matchup: small edges decide it, so weigh projection and matchup carefully.
 
 **FAAB plan** — $0 remaining, $0 reserve, **$0 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -150,13 +159,13 @@ No open bench spot: any add needs a drop.
 | WR | Jaxon Smith-Njigba | WR | W11 | vs LAR | 20.87 | - |
 | WR | Christian Watson | WR | W11 | @ CHI | 16.93 | - |
 | TE | Brock Bowers | TE | W13 | vs TEN | 17.92 | - |
-| FLEX | Amon-Ra St. Brown | WR | W6 | vs NYG | 15.82 | QUESTIONABLE (back Dec 28) |
+| FLEX | Cam Skattebo | RB | W8 | @ DET | 10.34 | - |
 | K | Jason Sanders | K | W13 | vs NE | 12.66 | - |
 | D/ST | Browns D/ST | D/ST | W11 | @ BAL | 6.85 | - |
 
 ## Injuries and IR
 
-101 players in this league's pool carry an NFL designation; 21 are on injured reserve (4 of them rostered). 1 affect Jason X.
+102 players in this league's pool carry an NFL designation; 21 are on injured reserve (5 of them rostered). 1 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -166,13 +175,13 @@ No open bench spot: any add needs a drop.
 | Davante Adams | Connor’s Team | 2027-01-03 |
 | Tucker Kraft | Nicole's Gnarly Team | 2027-02-15 |
 
-**In a fantasy IR slot without an NFL IR designation:** Isiah Pacheco (Auto Draft Champion), Kenny Gainwell (Connor’s Team).
+**In a fantasy IR slot without an NFL IR designation:** Isiah Pacheco (Auto Draft Champion).
 
 Jason X players with a designation:
 
 | Player | Slot | Designation | Expected return | Injury |
 | --- | --- | --- | --- | --- |
-| Amon-Ra St. Brown | FLEX | QUESTIONABLE | Dec 28 | Ribs |
+| Amon-Ra St. Brown | BENCH | QUESTIONABLE | Dec 28 | Ribs |
 
 ## Recent form (last 3 completed games)
 
@@ -181,9 +190,9 @@ Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]. Ranke
 | Pos | Limit | Qualifying | Ranked | At limit |
 | --- | --- | --- | --- | --- |
 | QB | 24 | 65 | 24 | yes |
-| RB | 60 | 150 | 60 | yes |
+| RB | 60 | 149 | 60 | yes |
 | WR | 60 | 224 | 60 | yes |
-| TE | 24 | 138 | 24 | yes |
+| TE | 24 | 139 | 24 | yes |
 | K | 24 | 38 | 24 | yes |
 | D/ST | 20 | 32 | 20 | yes |
 
@@ -205,7 +214,7 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1469 total | 397 executed ownership changes | 785 lineup-only moves | 192 draft picks | 0 pending
+1470 total | 397 executed ownership changes | 786 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
