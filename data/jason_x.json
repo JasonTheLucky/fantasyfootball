@@ -219,12 +219,12 @@
     "opponent": "Burrow's Bunch",
     "my_points": 121.06,
     "opponent_points": 116.38,
-    "my_projected": 131.4,
+    "my_projected": 136.88,
     "opponent_projected": 130.61,
-    "projected_margin": 0.79,
-    "win_probability": 0.54,
-    "posture": "coin flip",
-    "guidance": "Close matchup: small edges decide it, so weigh projection and matchup carefully.",
+    "projected_margin": 6.27,
+    "win_probability": 0.74,
+    "posture": "favourite",
+    "guidance": "Protect the floor: prefer the safer projection and avoid volatile swings.",
     "my_lineup_risk": {
       "flagged_starters": [],
       "projected_points_in_doubt": 0.0,
@@ -309,7 +309,7 @@
       "lineup_slot": "QB",
       "bye_week": 9,
       "projected_points": 21.7,
-      "ros_projected_points": 28.99,
+      "ros_projected_points": 28.98,
       "percent_owned": 70.19,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
@@ -344,7 +344,7 @@
       "lineup_slot": "RB",
       "bye_week": 7,
       "projected_points": 18.9,
-      "ros_projected_points": 32.51,
+      "ros_projected_points": 28.07,
       "percent_owned": 95.62,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
@@ -379,7 +379,7 @@
       "lineup_slot": "RB",
       "bye_week": 6,
       "projected_points": 13.83,
-      "ros_projected_points": 24.78,
+      "ros_projected_points": 25.08,
       "percent_owned": 83.01,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
@@ -414,7 +414,7 @@
       "lineup_slot": "WR",
       "bye_week": 11,
       "projected_points": 20.87,
-      "ros_projected_points": 43.47,
+      "ros_projected_points": 43.48,
       "percent_owned": 99.93,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
@@ -484,7 +484,7 @@
       "lineup_slot": "TE",
       "bye_week": 13,
       "projected_points": 17.92,
-      "ros_projected_points": 31.61,
+      "ros_projected_points": 31.6,
       "percent_owned": 99.84,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
@@ -512,24 +512,24 @@
       ]
     },
     {
-      "player_id": 4696981,
-      "name": "Cam Skattebo",
-      "position": "RB",
-      "pro_team": "NYG",
+      "player_id": 4374302,
+      "name": "Amon-Ra St. Brown",
+      "position": "WR",
+      "pro_team": "DET",
       "lineup_slot": "FLEX",
-      "bye_week": 8,
-      "projected_points": 10.34,
-      "ros_projected_points": 24.68,
-      "percent_owned": 90.45,
+      "bye_week": 6,
+      "projected_points": 15.82,
+      "ros_projected_points": 38.02,
+      "percent_owned": 99.88,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
       "upcoming": [
         {
           "scoring_period_id": 16,
           "bye": false,
-          "opponent_pro_team_id": 8,
-          "opponent": "DET",
-          "at_home": false,
+          "opponent_pro_team_id": 19,
+          "opponent": "NYG",
+          "at_home": true,
           "kickoff_utc": "2026-12-29T01:15:00+00:00",
           "kickoff_ct": "Mon Dec 28, 7:15 PM CST",
           "start_time_tbd": false
@@ -537,11 +537,11 @@
         {
           "scoring_period_id": 17,
           "bye": false,
-          "opponent_pro_team_id": 6,
-          "opponent": "DAL",
+          "opponent_pro_team_id": 3,
+          "opponent": "CHI",
           "at_home": false,
-          "kickoff_utc": "2027-01-03T18:00:00+00:00",
-          "kickoff_ct": "Sun Jan 3, 12:00 PM CST",
+          "kickoff_utc": "2027-01-03T21:25:00+00:00",
+          "kickoff_ct": "Sun Jan 3, 3:25 PM CST",
           "start_time_tbd": false
         }
       ]
@@ -589,7 +589,7 @@
       "lineup_slot": "D/ST",
       "bye_week": 11,
       "projected_points": 6.85,
-      "ros_projected_points": 11.45,
+      "ros_projected_points": 11.41,
       "percent_owned": 59.85,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
@@ -619,6 +619,41 @@
   ],
   "bench": [
     {
+      "player_id": 4696981,
+      "name": "Cam Skattebo",
+      "position": "RB",
+      "pro_team": "NYG",
+      "lineup_slot": "BENCH",
+      "bye_week": 8,
+      "projected_points": 10.34,
+      "ros_projected_points": 24.51,
+      "percent_owned": 90.44,
+      "on_nfl_ir": false,
+      "in_fantasy_ir_slot": false,
+      "upcoming": [
+        {
+          "scoring_period_id": 16,
+          "bye": false,
+          "opponent_pro_team_id": 8,
+          "opponent": "DET",
+          "at_home": false,
+          "kickoff_utc": "2026-12-29T01:15:00+00:00",
+          "kickoff_ct": "Mon Dec 28, 7:15 PM CST",
+          "start_time_tbd": false
+        },
+        {
+          "scoring_period_id": 17,
+          "bye": false,
+          "opponent_pro_team_id": 6,
+          "opponent": "DAL",
+          "at_home": false,
+          "kickoff_utc": "2027-01-03T18:00:00+00:00",
+          "kickoff_ct": "Sun Jan 3, 12:00 PM CST",
+          "start_time_tbd": false
+        }
+      ]
+    },
+    {
       "player_id": -16027,
       "name": "Buccaneers D/ST",
       "position": "D/ST",
@@ -626,7 +661,7 @@
       "lineup_slot": "BENCH",
       "bye_week": 10,
       "projected_points": 7.28,
-      "ros_projected_points": 12.04,
+      "ros_projected_points": 12.16,
       "percent_owned": 68.9,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
@@ -654,49 +689,6 @@
       ]
     },
     {
-      "player_id": 4374302,
-      "name": "Amon-Ra St. Brown",
-      "position": "WR",
-      "pro_team": "DET",
-      "lineup_slot": "BENCH",
-      "bye_week": 6,
-      "projected_points": 15.82,
-      "ros_projected_points": 38.02,
-      "percent_owned": 99.88,
-      "injury": {
-        "designation": "QUESTIONABLE",
-        "nfl_status": "Questionable",
-        "on_nfl_ir": false,
-        "expected_return": "2026-12-28",
-        "expected_return_label": "Dec 28",
-        "injury_type": "Ribs"
-      },
-      "on_nfl_ir": false,
-      "in_fantasy_ir_slot": false,
-      "upcoming": [
-        {
-          "scoring_period_id": 16,
-          "bye": false,
-          "opponent_pro_team_id": 19,
-          "opponent": "NYG",
-          "at_home": true,
-          "kickoff_utc": "2026-12-29T01:15:00+00:00",
-          "kickoff_ct": "Mon Dec 28, 7:15 PM CST",
-          "start_time_tbd": false
-        },
-        {
-          "scoring_period_id": 17,
-          "bye": false,
-          "opponent_pro_team_id": 3,
-          "opponent": "CHI",
-          "at_home": false,
-          "kickoff_utc": "2027-01-03T21:25:00+00:00",
-          "kickoff_ct": "Sun Jan 3, 3:25 PM CST",
-          "start_time_tbd": false
-        }
-      ]
-    },
-    {
       "player_id": 4887558,
       "name": "Emanuel Wilson",
       "position": "RB",
@@ -704,7 +696,7 @@
       "lineup_slot": "BENCH",
       "bye_week": 11,
       "projected_points": 13.86,
-      "ros_projected_points": 15.37,
+      "ros_projected_points": 17.62,
       "percent_owned": 57.25,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
@@ -844,7 +836,7 @@
       "lineup_slot": "BENCH",
       "bye_week": 9,
       "projected_points": 10.33,
-      "ros_projected_points": 17.82,
+      "ros_projected_points": 17.81,
       "percent_owned": 56.09,
       "on_nfl_ir": false,
       "in_fantasy_ir_slot": false,
@@ -873,15 +865,7 @@
     }
   ],
   "injured_reserve": [],
-  "injury_designations": [
-    {
-      "name": "Amon-Ra St. Brown",
-      "lineup_slot": "BENCH",
-      "designation": "QUESTIONABLE",
-      "expected_return": "Dec 28",
-      "on_nfl_ir": false
-    }
-  ],
+  "injury_designations": [],
   "bye_pressure": [],
   "has_open_bench_spot": false,
   "has_open_ir_spot": true,
@@ -890,6 +874,6 @@
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 16,
-  "fetched_at": "2026-12-28T18:12:18.365922+00:00",
-  "fetched_at_ct_label": "Mon Dec 28, 12:12 PM CST"
+  "fetched_at": "2026-12-29T00:31:36.467502+00:00",
+  "fetched_at_ct_label": "Mon Dec 28, 6:31 PM CST"
 }
