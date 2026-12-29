@@ -4,18 +4,18 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-29T12:15:44.119551+00:00` |
-| Fetched at (CT) | **Tue Dec 29, 6:15 AM CST** |
+| Fetched at (UTC) | `2026-12-29T18:13:27.298506+00:00` |
+| Fetched at (CT) | **Tue Dec 29, 12:13 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **17** |
 | League id | `1787259003` |
 | Teams retrieved | 12 / 12 |
 | Rostered players | 193 |
-| Available players (FA + waivers) | 878 |
-| Players in lookup index | 1071 |
-| Fetch duration | 15.48s |
+| Available players (FA + waivers) | 879 |
+| Players in lookup index | 1072 |
+| Fetch duration | 15.25s |
 | ESPN calls | 56 |
-| Workflow run | `52518436647` |
+| Workflow run | `52583111341` |
 
 ## Freshness and completeness gates
 
@@ -82,7 +82,7 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (27)
+## Injury designations (28)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
@@ -96,20 +96,21 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | From Puka with Love | Bijan Robinson | RB | QUESTIONABLE | BENCH | NO |
 | From Puka with Love | Deebo Samuel Sr. | WR | QUESTIONABLE | BENCH | NO |
 | Connor’s Team | Dalton Kincaid | TE | QUESTIONABLE | TE | yes |
+| Connor’s Team | Carnell Tate | WR | QUESTIONABLE | WR | yes |
+| Connor’s Team | Samaje Perine | RB | QUESTIONABLE | RB | yes |
 | Connor’s Team | A.J. Brown | WR | INJURY_RESERVE | BENCH | NO |
 | Connor’s Team | Davante Adams | WR | INJURY_RESERVE | BENCH | NO |
 | Connor’s Team | Drake Maye | QB | OUT | BENCH | NO |
 | Connor’s Team | Alec Pierce | WR | INJURY_RESERVE | BENCH | NO |
-| Connor’s Team | Carnell Tate | WR | QUESTIONABLE | BENCH | NO |
-| Connor’s Team | Samaje Perine | RB | QUESTIONABLE | BENCH | NO |
 | Connor’s Team | Kenny Gainwell | RB | INJURY_RESERVE | IR | NO |
 | Giant Packer Fan | Jahmyr Gibbs | RB | QUESTIONABLE | RB | yes |
 | Giant Packer Fan | Bucky Irving | RB | OUT | BENCH | NO |
+| Giant Packer Fan | Xavier Worthy | WR | QUESTIONABLE | BENCH | NO |
 | Nicole's Gnarly Team | CeeDee Lamb | WR | QUESTIONABLE | FLEX | yes |
 | Nicole's Gnarly Team | Mike Evans | WR | QUESTIONABLE | BENCH | NO |
 | Nicole's Gnarly Team | Tucker Kraft | TE | INJURY_RESERVE | BENCH | NO |
 | Kelli's Top-Notch Team | Saquon Barkley | RB | INJURY_RESERVE | BENCH | NO |
-| Kelli's Top-Notch Team | J.J. McCarthy | QB | QUESTIONABLE | BENCH | NO |
+| Kelli's Top-Notch Team | J.J. McCarthy | QB | DOUBTFUL | BENCH | NO |
 | 🔥Certified Dumpster Fire 🔥 | Drake London | WR | QUESTIONABLE | BENCH | NO |
 | Commanders of Chaos | Kyle Monangai | RB | DOUBTFUL | BENCH | NO |
 | Commanders of Chaos | Zach Charbonnet | RB | QUESTIONABLE | BENCH | NO |
@@ -118,23 +119,21 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 
 | D/ST | K | QB | RB | TE | WR | Total |
 | --- | --- | --- | --- | --- | --- | --- |
-| 14 | 43 | 107 | 192 | 191 | 331 | 878 |
+| 14 | 43 | 107 | 192 | 191 | 332 | 879 |
 
 This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Availability is never inferred from a player's absence from the rosters above.
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Tue Dec 29, 12:19 AM CST`: 5 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Tue Dec 29, 6:15 AM CST`: 3 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| Darnell Mooney | INACTIVE | QUESTIONABLE | Jan 3 | - |
-| Dominic Zvada | INACTIVE | - | - | - |
-| Isaac TeSlaa | INACTIVE | - | - | - |
-| Isiah Pacheco | INACTIVE | QUESTIONABLE | Jan 3 | Auto Draft Champion |
-| Thomas Fidone II | INACTIVE | - | - | - |
+| Drake London | INACTIVE | QUESTIONABLE | Jan 3 | 🔥Certified Dumpster Fire 🔥 |
+| J.J. McCarthy | QUESTIONABLE | DOUBTFUL | Jan 3 | Kelli's Top-Notch Team |
+| Xavier Worthy | - | QUESTIONABLE | Jan 2 | Giant Packer Fan |
 
 ## Jason X
 
@@ -167,7 +166,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-63 players in this league's pool carry an NFL designation; 19 are on injured reserve (4 of them rostered). 0 affect Jason X.
+64 players in this league's pool carry an NFL designation; 19 are on injured reserve (4 of them rostered). 0 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -209,7 +208,7 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1472 total | 397 executed ownership changes | 788 lineup-only moves | 192 draft picks | 0 pending
+1473 total | 397 executed ownership changes | 789 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
