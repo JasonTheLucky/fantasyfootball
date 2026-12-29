@@ -2,10 +2,10 @@
   "usage": "The top 25 available players per position by rostered percentage, with acquisition cost, bye week, injury badge and upcoming opponents already attached. This is a trimmed view of available_players.json for when a report needs candidates rather than the whole ~850-player pool. Availability still comes from the same snapshot, and player_index.json remains the authority on ownership. acquisition is FREE AGENT ($0, instant) or WAIVERS (needs a FAAB bid, processing at waiver_process_ct). recent_form_rank and recent_form_avg are this player's standing in recent_form_rankings.json, attached here so a report does not have to cross-reference. When those are absent, recent_form_note says why: either outside the ranked top N for the position, or fewer than three confirmed appearances. Players ESPN expects back only next season are excluded from the rankings entirely, so they carry the fewer-than-three note. projected_points is ESPN's projection for projection_scoring_period_id, which is the current week, and is the only forward-looking number here: recent_form_rank looks backwards at three completed games. A projection of 0.0 is usually real rather than missing - the player's NFL team is on bye that week, or he has no NFL team, or ESPN does not expect him to play - so check the upcoming block for a bye before reading 0.0 as poor form. An absent projected_points means ESPN published no projection for him at all, which is common deep in the pool; treat that as unknown, not as zero.",
   "league_id": "1787259003",
   "season": 2026,
-  "scoring_period_id": 16,
-  "fetched_at": "2026-12-29T06:18:56.279698+00:00",
+  "scoring_period_id": 17,
+  "fetched_at": "2026-12-29T12:15:28.637064+00:00",
   "per_position": 25,
-  "projection_scoring_period_id": 16,
+  "projection_scoring_period_id": 17,
   "counts": {
     "QB": 25,
     "RB": 25,
@@ -14,8 +14,8 @@
     "K": 25,
     "D/ST": 14
   },
-  "free_agents_in_pool": 307,
-  "waivers_in_pool": 571,
+  "free_agents_in_pool": 0,
+  "waivers_in_pool": 878,
   "players_by_position": {
     "QB": [
       {
@@ -28,21 +28,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 88.09,
-        "percent_change": 0.0,
+        "percent_owned": 88.06,
+        "percent_change": -0.04,
         "bye_week": 7,
-        "projected_points": 14.35,
+        "projected_points": 13.77,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 16,
-            "opponent": "MIN",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T01:00:00+00:00",
-            "kickoff_ct": "Sat Dec 26, 7:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -68,21 +58,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 34.55,
-        "percent_change": -0.01,
+        "percent_owned": 34.54,
+        "percent_change": -0.02,
         "bye_week": 10,
-        "projected_points": 16.39,
+        "projected_points": 14.02,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 1,
-            "opponent": "ATL",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -108,21 +88,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 24.53,
+        "percent_owned": 24.52,
         "percent_change": -0.01,
         "bye_week": 11,
-        "projected_points": 15.69,
+        "projected_points": 17.15,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 33,
-            "opponent": "BAL",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -153,16 +123,6 @@
         "projected_points": 0.0,
         "upcoming": [
           {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 34,
-            "opponent": "HOU",
-            "at_home": true,
-            "kickoff_utc": "2026-12-25T01:15:00+00:00",
-            "kickoff_ct": "Thu Dec 24, 7:15 PM CST",
-            "start_time_tbd": false
-          },
-          {
             "scoring_period_id": 17,
             "bye": false,
             "opponent_pro_team_id": 25,
@@ -187,21 +147,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 22.19,
-        "percent_change": -0.01,
+        "percent_owned": 22.17,
+        "percent_change": -0.03,
         "bye_week": 10,
         "projected_points": 0.0,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 34,
-            "opponent": "HOU",
-            "at_home": true,
-            "kickoff_utc": "2026-12-25T01:15:00+00:00",
-            "kickoff_ct": "Thu Dec 24, 7:15 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -240,16 +190,6 @@
         },
         "upcoming": [
           {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 8,
-            "opponent": "DET",
-            "at_home": false,
-            "kickoff_utc": "2026-12-29T01:15:00+00:00",
-            "kickoff_ct": "Mon Dec 28, 7:15 PM CST",
-            "start_time_tbd": false
-          },
-          {
             "scoring_period_id": 17,
             "bye": false,
             "opponent_pro_team_id": 6,
@@ -273,10 +213,10 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 15.17,
-        "percent_change": 0.0,
+        "percent_owned": 15.15,
+        "percent_change": -0.02,
         "bye_week": 13,
-        "projected_points": 16.69,
+        "projected_points": 0.0,
         "injury": {
           "designation": "QUESTIONABLE",
           "nfl_status": "Questionable",
@@ -286,16 +226,6 @@
           "injury_type": "Knee - MCL"
         },
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 17,
-            "opponent": "NE",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -323,18 +253,8 @@
         "percent_owned": 8.33,
         "percent_change": 0.0,
         "bye_week": 13,
-        "projected_points": 12.62,
+        "projected_points": 13.5,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 5,
-            "opponent": "CLE",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -360,21 +280,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 7.88,
-        "percent_change": 0.0,
+        "percent_owned": 7.87,
+        "percent_change": -0.01,
         "bye_week": 11,
         "projected_points": 0.0,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 33,
-            "opponent": "BAL",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -396,16 +306,14 @@
         "name": "Aaron Rodgers",
         "position": "QB",
         "pro_team": "FA",
-        "availability_status": "FREEAGENT",
-        "acquisition": "FREE AGENT",
+        "availability_status": "WAIVERS",
+        "acquisition": "WAIVERS",
+        "waiver_process_date": "2026-12-30T08:00:00+00:00",
+        "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
         "percent_owned": 7.21,
         "percent_change": -0.01,
         "projected_points": 0.0,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": true
-          },
           {
             "scoring_period_id": 17,
             "bye": true
@@ -424,21 +332,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 7.11,
-        "percent_change": 0.0,
+        "percent_owned": 7.12,
+        "percent_change": 0.01,
         "bye_week": 8,
-        "projected_points": 18.15,
+        "projected_points": 16.65,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 22,
-            "opponent": "ARI",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -467,18 +365,8 @@
         "percent_owned": 6.71,
         "percent_change": 0.0,
         "bye_week": 11,
-        "projected_points": 14.24,
+        "projected_points": 13.96,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 27,
-            "opponent": "TB",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -503,10 +391,10 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 5.28,
-        "percent_change": 0.0,
+        "percent_owned": 5.27,
+        "percent_change": -0.01,
         "bye_week": 6,
-        "projected_points": 15.81,
+        "projected_points": 14.02,
         "injury": {
           "designation": "OUT",
           "nfl_status": "Out",
@@ -516,16 +404,6 @@
           "injury_type": "Groin"
         },
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 24,
-            "opponent": "LAC",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -564,16 +442,6 @@
         },
         "upcoming": [
           {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 27,
-            "opponent": "TB",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
-          {
             "scoring_period_id": 17,
             "bye": false,
             "opponent_pro_team_id": 18,
@@ -600,18 +468,8 @@
         "percent_owned": 4.08,
         "percent_change": 0.0,
         "bye_week": 11,
-        "projected_points": 17.14,
+        "projected_points": 15.12,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 20,
-            "opponent": "NYJ",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -642,16 +500,6 @@
         "projected_points": 0.0,
         "upcoming": [
           {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 14,
-            "opponent": "LAR",
-            "at_home": true,
-            "kickoff_utc": "2026-12-26T01:15:00+00:00",
-            "kickoff_ct": "Fri Dec 25, 7:15 PM CST",
-            "start_time_tbd": false
-          },
-          {
             "scoring_period_id": 17,
             "bye": false,
             "opponent_pro_team_id": 29,
@@ -675,7 +523,7 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 2.47,
+        "percent_owned": 2.46,
         "percent_change": 0.0,
         "bye_week": 9,
         "projected_points": 0.0,
@@ -688,16 +536,6 @@
           "injury_type": "Hamstring"
         },
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 29,
-            "opponent": "CAR",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -728,16 +566,6 @@
         "projected_points": 0.0,
         "upcoming": [
           {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 12,
-            "opponent": "KC",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T21:25:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 3:25 PM CST",
-            "start_time_tbd": false
-          },
-          {
             "scoring_period_id": 17,
             "bye": false,
             "opponent_pro_team_id": 21,
@@ -764,18 +592,8 @@
         "percent_owned": 1.86,
         "percent_change": 0.0,
         "bye_week": 8,
-        "projected_points": 1.77,
+        "projected_points": 2.33,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 8,
-            "opponent": "DET",
-            "at_home": false,
-            "kickoff_utc": "2026-12-29T01:15:00+00:00",
-            "kickoff_ct": "Mon Dec 28, 7:15 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -806,23 +624,13 @@
         "projected_points": 0.0,
         "injury": {
           "designation": "QUESTIONABLE",
-          "nfl_status": "Out",
+          "nfl_status": "Questionable",
           "on_nfl_ir": false,
           "expected_return": "2027-01-03",
           "expected_return_label": "Jan 3",
           "injury_type": "Abdomen"
         },
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 18,
-            "opponent": "NO",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -847,21 +655,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 1.02,
-        "percent_change": 0.0,
+        "percent_owned": 1.01,
+        "percent_change": -0.01,
         "bye_week": 9,
-        "projected_points": 14.47,
+        "projected_points": 0.0,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 29,
-            "opponent": "CAR",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -888,18 +686,8 @@
         "percent_owned": 0.88,
         "percent_change": 0.0,
         "bye_week": 14,
-        "projected_points": 14.44,
+        "projected_points": 15.57,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 18,
-            "opponent": "NO",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -927,18 +715,8 @@
         "percent_owned": 0.81,
         "percent_change": 0.0,
         "bye_week": 10,
-        "projected_points": 11.46,
+        "projected_points": 10.6,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 34,
-            "opponent": "HOU",
-            "at_home": true,
-            "kickoff_utc": "2026-12-25T01:15:00+00:00",
-            "kickoff_ct": "Thu Dec 24, 7:15 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -969,16 +747,6 @@
         "projected_points": 0.0,
         "upcoming": [
           {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 16,
-            "opponent": "MIN",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T01:00:00+00:00",
-            "kickoff_ct": "Sat Dec 26, 7:00 PM CST",
-            "start_time_tbd": false
-          },
-          {
             "scoring_period_id": 17,
             "bye": false,
             "opponent_pro_team_id": 30,
@@ -1008,16 +776,6 @@
         "projected_points": 0.0,
         "upcoming": [
           {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 24,
-            "opponent": "LAC",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
-          {
             "scoring_period_id": 17,
             "bye": false,
             "opponent_pro_team_id": 2,
@@ -1044,21 +802,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 49.18,
-        "percent_change": 0.0,
+        "percent_owned": 49.16,
+        "percent_change": -0.02,
         "bye_week": 8,
         "projected_points": 0.0,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 21,
-            "opponent": "PHI",
-            "at_home": false,
-            "kickoff_utc": "2026-12-25T01:15:00+00:00",
-            "kickoff_ct": "Thu Dec 24, 7:15 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -1084,8 +832,8 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 38.13,
-        "percent_change": 0.0,
+        "percent_owned": 38.12,
+        "percent_change": -0.01,
         "bye_week": 11,
         "projected_points": 0.0,
         "injury": {
@@ -1097,16 +845,6 @@
           "injury_type": "Illness"
         },
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 20,
-            "opponent": "NYJ",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -1132,20 +870,10 @@
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
         "percent_owned": 35.92,
-        "percent_change": 0.0,
+        "percent_change": -0.01,
         "bye_week": 11,
         "projected_points": 0.0,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 14,
-            "opponent": "LAR",
-            "at_home": true,
-            "kickoff_utc": "2026-12-26T01:15:00+00:00",
-            "kickoff_ct": "Fri Dec 25, 7:15 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -1171,21 +899,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 34.24,
+        "percent_owned": 34.23,
         "percent_change": -0.01,
         "bye_week": 8,
-        "projected_points": 4.36,
+        "projected_points": 2.86,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 22,
-            "opponent": "ARI",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -1210,21 +928,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 25.89,
-        "percent_change": -0.01,
+        "percent_owned": 25.88,
+        "percent_change": -0.02,
         "bye_week": 7,
-        "projected_points": 1.81,
+        "projected_points": 1.44,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 6,
-            "opponent": "DAL",
-            "at_home": false,
-            "kickoff_utc": "2026-12-28T01:20:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 7:20 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -1255,16 +963,6 @@
         "projected_points": 0.0,
         "upcoming": [
           {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 24,
-            "opponent": "LAC",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
-          {
             "scoring_period_id": 17,
             "bye": false,
             "opponent_pro_team_id": 2,
@@ -1289,21 +987,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 23.77,
-        "percent_change": 0.0,
+        "percent_owned": 23.76,
+        "percent_change": -0.01,
         "bye_week": 5,
-        "projected_points": 4.78,
+        "projected_points": 4.53,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 23,
-            "opponent": "PIT",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -1329,21 +1017,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 21.67,
-        "percent_change": -0.02,
+        "percent_owned": 21.65,
+        "percent_change": -0.04,
         "bye_week": 11,
-        "projected_points": 0.45,
+        "projected_points": 1.42,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 33,
-            "opponent": "BAL",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -1372,18 +1050,8 @@
         "percent_owned": 19.34,
         "percent_change": 0.0,
         "bye_week": 11,
-        "projected_points": 1.07,
+        "projected_points": 0.0,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 3,
-            "opponent": "CHI",
-            "at_home": false,
-            "kickoff_utc": "2026-12-25T18:00:00+00:00",
-            "kickoff_ct": "Fri Dec 25, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -1409,20 +1077,10 @@
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
         "percent_owned": 16.04,
-        "percent_change": 0.01,
+        "percent_change": -0.01,
         "bye_week": 6,
-        "projected_points": 2.54,
+        "projected_points": 2.4,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 19,
-            "opponent": "NYG",
-            "at_home": true,
-            "kickoff_utc": "2026-12-29T01:15:00+00:00",
-            "kickoff_ct": "Mon Dec 28, 7:15 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -1448,21 +1106,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 15.43,
+        "percent_owned": 15.42,
         "percent_change": -0.01,
         "bye_week": 6,
-        "projected_points": 3.55,
+        "projected_points": 1.93,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 24,
-            "opponent": "LAC",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -1488,21 +1136,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 13.47,
-        "percent_change": 0.0,
+        "percent_owned": 13.5,
+        "percent_change": 0.03,
         "bye_week": 8,
-        "projected_points": 5.9,
+        "projected_points": 10.77,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 22,
-            "opponent": "ARI",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -1528,21 +1166,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 13.43,
-        "percent_change": 0.0,
+        "percent_owned": 13.42,
+        "percent_change": -0.01,
         "bye_week": 9,
         "projected_points": 0.0,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 13,
-            "opponent": "LV",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T21:05:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 3:05 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -1568,9 +1196,9 @@
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
         "percent_owned": 12.41,
-        "percent_change": 0.0,
+        "percent_change": -0.01,
         "bye_week": 13,
-        "projected_points": 7.46,
+        "projected_points": 7.3,
         "injury": {
           "designation": "QUESTIONABLE",
           "nfl_status": "Questionable",
@@ -1580,16 +1208,6 @@
           "injury_type": "Concussion"
         },
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 10,
-            "opponent": "TEN",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T21:05:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 3:05 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -1615,20 +1233,10 @@
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
         "percent_owned": 10.37,
-        "percent_change": 0.0,
+        "percent_change": -0.01,
         "bye_week": 7,
-        "projected_points": 2.76,
+        "projected_points": 2.21,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 15,
-            "opponent": "MIA",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -1654,20 +1262,10 @@
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
         "percent_owned": 7.57,
-        "percent_change": 0.0,
+        "percent_change": -0.01,
         "bye_week": 11,
-        "projected_points": 3.04,
+        "projected_points": 3.87,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 20,
-            "opponent": "NYJ",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -1692,21 +1290,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 7.4,
-        "percent_change": 0.0,
+        "percent_owned": 7.39,
+        "percent_change": -0.01,
         "bye_week": 10,
-        "projected_points": 8.28,
+        "projected_points": 5.61,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 1,
-            "opponent": "ATL",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -1734,18 +1322,8 @@
         "percent_owned": 5.72,
         "percent_change": 0.0,
         "bye_week": 7,
-        "projected_points": 0.04,
+        "projected_points": 0.11,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 6,
-            "opponent": "DAL",
-            "at_home": false,
-            "kickoff_utc": "2026-12-28T01:20:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 7:20 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -1773,18 +1351,8 @@
         "percent_owned": 5.12,
         "percent_change": 0.0,
         "bye_week": 7,
-        "projected_points": 4.16,
+        "projected_points": 2.98,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 15,
-            "opponent": "MIA",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -1809,21 +1377,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 4.36,
+        "percent_owned": 4.35,
         "percent_change": 0.0,
         "bye_week": 10,
         "projected_points": 0.0,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 34,
-            "opponent": "HOU",
-            "at_home": true,
-            "kickoff_utc": "2026-12-25T01:15:00+00:00",
-            "kickoff_ct": "Thu Dec 24, 7:15 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -1849,21 +1407,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 4.34,
+        "percent_owned": 4.33,
         "percent_change": 0.0,
         "bye_week": 13,
-        "projected_points": 4.65,
+        "projected_points": 4.58,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 4,
-            "opponent": "CIN",
-            "at_home": true,
-            "kickoff_utc": "2026-12-26T21:30:00+00:00",
-            "kickoff_ct": "Sat Dec 26, 3:30 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -1892,18 +1440,8 @@
         "percent_owned": 3.64,
         "percent_change": 0.0,
         "bye_week": 14,
-        "projected_points": 1.67,
+        "projected_points": 0.0,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 18,
-            "opponent": "NO",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -1931,18 +1469,8 @@
         "percent_owned": 2.7,
         "percent_change": 0.0,
         "bye_week": 7,
-        "projected_points": 5.37,
+        "projected_points": 6.03,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 7,
-            "opponent": "DEN",
-            "at_home": false,
-            "kickoff_utc": "2026-12-25T21:30:00+00:00",
-            "kickoff_ct": "Fri Dec 25, 3:30 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -1970,7 +1498,7 @@
         "percent_owned": 2.64,
         "percent_change": 0.0,
         "bye_week": 10,
-        "projected_points": 0.0,
+        "projected_points": 6.25,
         "injury": {
           "designation": "QUESTIONABLE",
           "nfl_status": "Out",
@@ -1980,16 +1508,6 @@
           "injury_type": "Oblique"
         },
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 34,
-            "opponent": "HOU",
-            "at_home": true,
-            "kickoff_utc": "2026-12-25T01:15:00+00:00",
-            "kickoff_ct": "Thu Dec 24, 7:15 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -2014,21 +1532,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 2.38,
-        "percent_change": 0.0,
+        "percent_owned": 2.37,
+        "percent_change": -0.01,
         "bye_week": 8,
         "projected_points": 0.0,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 21,
-            "opponent": "PHI",
-            "at_home": false,
-            "kickoff_utc": "2026-12-25T01:15:00+00:00",
-            "kickoff_ct": "Thu Dec 24, 7:15 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -2056,21 +1564,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 60.5,
-        "percent_change": 0.0,
+        "percent_owned": 60.47,
+        "percent_change": -0.03,
         "bye_week": 11,
         "projected_points": 0.0,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 26,
-            "opponent": "SEA",
-            "at_home": false,
-            "kickoff_utc": "2026-12-26T01:15:00+00:00",
-            "kickoff_ct": "Fri Dec 25, 7:15 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -2096,21 +1594,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 50.95,
-        "percent_change": 0.0,
+        "percent_owned": 50.94,
+        "percent_change": -0.01,
         "bye_week": 10,
-        "projected_points": 6.38,
+        "projected_points": 4.62,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 2,
-            "opponent": "BUF",
-            "at_home": true,
-            "kickoff_utc": "2026-12-25T21:30:00+00:00",
-            "kickoff_ct": "Fri Dec 25, 3:30 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -2138,18 +1626,8 @@
         "percent_owned": 40.18,
         "percent_change": 0.0,
         "bye_week": 10,
-        "projected_points": 7.58,
+        "projected_points": 7.81,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 34,
-            "opponent": "HOU",
-            "at_home": true,
-            "kickoff_utc": "2026-12-25T01:15:00+00:00",
-            "kickoff_ct": "Thu Dec 24, 7:15 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -2175,20 +1653,10 @@
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
         "percent_owned": 38.22,
-        "percent_change": 0.0,
+        "percent_change": 0.01,
         "bye_week": 6,
-        "projected_points": 10.65,
+        "projected_points": 12.7,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 24,
-            "opponent": "LAC",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -2214,21 +1682,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 38.04,
-        "percent_change": 0.01,
+        "percent_owned": 38.02,
+        "percent_change": -0.01,
         "bye_week": 13,
-        "projected_points": 10.41,
+        "projected_points": 8.02,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 10,
-            "opponent": "TEN",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T21:05:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 3:05 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -2254,21 +1712,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 32.44,
+        "percent_owned": 32.43,
         "percent_change": -0.01,
         "bye_week": 11,
-        "projected_points": 7.56,
+        "projected_points": 7.35,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 20,
-            "opponent": "NYJ",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -2296,7 +1744,7 @@
         "percent_owned": 29.71,
         "percent_change": 0.0,
         "bye_week": 7,
-        "projected_points": 5.26,
+        "projected_points": 4.59,
         "injury": {
           "designation": "QUESTIONABLE",
           "nfl_status": "Questionable",
@@ -2306,16 +1754,6 @@
           "injury_type": "Hamstring"
         },
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 6,
-            "opponent": "DAL",
-            "at_home": false,
-            "kickoff_utc": "2026-12-28T01:20:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 7:20 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -2340,7 +1778,7 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 28.49,
+        "percent_owned": 28.48,
         "percent_change": 0.0,
         "bye_week": 9,
         "projected_points": 0.0,
@@ -2353,16 +1791,6 @@
           "injury_type": "Ankle"
         },
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 13,
-            "opponent": "LV",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T21:05:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 3:05 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -2390,18 +1818,8 @@
         "percent_owned": 28.08,
         "percent_change": 0.0,
         "bye_week": 9,
-        "projected_points": 3.73,
+        "projected_points": 2.57,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 29,
-            "opponent": "CAR",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -2426,21 +1844,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 25.92,
+        "percent_owned": 25.91,
         "percent_change": 0.0,
         "bye_week": 7,
         "projected_points": 0.0,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 16,
-            "opponent": "MIN",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T01:00:00+00:00",
-            "kickoff_ct": "Sat Dec 26, 7:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -2466,21 +1874,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 24.48,
+        "percent_owned": 24.47,
         "percent_change": 0.0,
         "bye_week": 7,
-        "projected_points": 9.25,
+        "projected_points": 7.97,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 15,
-            "opponent": "MIA",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -2498,45 +1896,6 @@
       },
       {
         "rank": 12,
-        "player_id": 4685261,
-        "name": "Germie Bernard",
-        "position": "WR",
-        "pro_team": "PIT",
-        "availability_status": "WAIVERS",
-        "acquisition": "WAIVERS",
-        "waiver_process_date": "2026-12-30T08:00:00+00:00",
-        "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 23.36,
-        "percent_change": 0.0,
-        "bye_week": 9,
-        "projected_points": 7.4,
-        "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 29,
-            "opponent": "CAR",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
-          {
-            "scoring_period_id": 17,
-            "bye": false,
-            "opponent_pro_team_id": 10,
-            "opponent": "TEN",
-            "at_home": false,
-            "kickoff_utc": "2027-01-03T18:00:00+00:00",
-            "kickoff_ct": "Sun Jan 3, 12:00 PM CST",
-            "start_time_tbd": false
-          }
-        ],
-        "recent_form_position": "WR",
-        "recent_form_note": "outside the ranked top 60"
-      },
-      {
-        "rank": 13,
         "player_id": 4710855,
         "name": "Konata Mumpfield",
         "position": "WR",
@@ -2548,18 +1907,8 @@
         "percent_owned": 23.36,
         "percent_change": 0.0,
         "bye_week": 11,
-        "projected_points": 9.2,
+        "projected_points": 11.66,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 26,
-            "opponent": "SEA",
-            "at_home": false,
-            "kickoff_utc": "2026-12-26T01:15:00+00:00",
-            "kickoff_ct": "Fri Dec 25, 7:15 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -2576,6 +1925,35 @@
         "recent_form_avg": "13.30"
       },
       {
+        "rank": 13,
+        "player_id": 4685261,
+        "name": "Germie Bernard",
+        "position": "WR",
+        "pro_team": "PIT",
+        "availability_status": "WAIVERS",
+        "acquisition": "WAIVERS",
+        "waiver_process_date": "2026-12-30T08:00:00+00:00",
+        "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
+        "percent_owned": 23.35,
+        "percent_change": 0.0,
+        "bye_week": 9,
+        "projected_points": 8.2,
+        "upcoming": [
+          {
+            "scoring_period_id": 17,
+            "bye": false,
+            "opponent_pro_team_id": 10,
+            "opponent": "TEN",
+            "at_home": false,
+            "kickoff_utc": "2027-01-03T18:00:00+00:00",
+            "kickoff_ct": "Sun Jan 3, 12:00 PM CST",
+            "start_time_tbd": false
+          }
+        ],
+        "recent_form_position": "WR",
+        "recent_form_note": "outside the ranked top 60"
+      },
+      {
         "rank": 14,
         "player_id": 5081432,
         "name": "Antonio Williams",
@@ -2585,21 +1963,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 22.24,
-        "percent_change": 0.0,
+        "percent_owned": 22.26,
+        "percent_change": 0.01,
         "bye_week": 7,
-        "projected_points": 9.45,
+        "projected_points": 11.04,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 16,
-            "opponent": "MIN",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T01:00:00+00:00",
-            "kickoff_ct": "Sat Dec 26, 7:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -2626,20 +1994,10 @@
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
         "percent_owned": 20.39,
-        "percent_change": 0.0,
+        "percent_change": -0.01,
         "bye_week": 13,
-        "projected_points": 8.06,
+        "projected_points": 6.17,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 17,
-            "opponent": "NE",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -2664,10 +2022,10 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 18.37,
-        "percent_change": 0.0,
+        "percent_owned": 18.36,
+        "percent_change": -0.01,
         "bye_week": 7,
-        "projected_points": 5.32,
+        "projected_points": 4.16,
         "injury": {
           "designation": "QUESTIONABLE",
           "nfl_status": "Questionable",
@@ -2677,16 +2035,6 @@
           "injury_type": "Neck"
         },
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 6,
-            "opponent": "DAL",
-            "at_home": false,
-            "kickoff_utc": "2026-12-28T01:20:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 7:20 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -2725,16 +2073,6 @@
         },
         "upcoming": [
           {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 12,
-            "opponent": "KC",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T21:25:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 3:25 PM CST",
-            "start_time_tbd": false
-          },
-          {
             "scoring_period_id": 17,
             "bye": false,
             "opponent_pro_team_id": 21,
@@ -2757,21 +2095,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 15.98,
-        "percent_change": 0.0,
+        "percent_owned": 15.97,
+        "percent_change": -0.01,
         "bye_week": 10,
-        "projected_points": 10.52,
+        "projected_points": 10.47,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 1,
-            "opponent": "ATL",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -2803,16 +2131,6 @@
         "projected_points": 0.0,
         "upcoming": [
           {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 3,
-            "opponent": "CHI",
-            "at_home": false,
-            "kickoff_utc": "2026-12-25T18:00:00+00:00",
-            "kickoff_ct": "Fri Dec 25, 12:00 PM CST",
-            "start_time_tbd": false
-          },
-          {
             "scoring_period_id": 17,
             "bye": false,
             "opponent_pro_team_id": 34,
@@ -2838,18 +2156,8 @@
         "percent_owned": 15.02,
         "percent_change": 0.0,
         "bye_week": 11,
-        "projected_points": 5.1,
+        "projected_points": 6.17,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 14,
-            "opponent": "LAR",
-            "at_home": true,
-            "kickoff_utc": "2026-12-26T01:15:00+00:00",
-            "kickoff_ct": "Fri Dec 25, 7:15 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -2877,18 +2185,8 @@
         "percent_owned": 12.63,
         "percent_change": 0.0,
         "bye_week": 11,
-        "projected_points": 7.28,
+        "projected_points": 7.58,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 14,
-            "opponent": "LAR",
-            "at_home": true,
-            "kickoff_utc": "2026-12-26T01:15:00+00:00",
-            "kickoff_ct": "Fri Dec 25, 7:15 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -2914,20 +2212,10 @@
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
         "percent_owned": 10.57,
-        "percent_change": 0.0,
+        "percent_change": -0.01,
         "bye_week": 6,
         "projected_points": 0.0,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 24,
-            "opponent": "LAC",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -2952,21 +2240,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 9.82,
+        "percent_owned": 9.81,
         "percent_change": 0.0,
         "bye_week": 7,
-        "projected_points": 6.17,
+        "projected_points": 6.63,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 7,
-            "opponent": "DEN",
-            "at_home": false,
-            "kickoff_utc": "2026-12-25T21:30:00+00:00",
-            "kickoff_ct": "Fri Dec 25, 3:30 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -2987,16 +2265,14 @@
         "name": "Brandon Aiyuk",
         "position": "WR",
         "pro_team": "FA",
-        "availability_status": "FREEAGENT",
-        "acquisition": "FREE AGENT",
-        "percent_owned": 9.23,
+        "availability_status": "WAIVERS",
+        "acquisition": "WAIVERS",
+        "waiver_process_date": "2026-12-30T08:00:00+00:00",
+        "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
+        "percent_owned": 9.22,
         "percent_change": -0.03,
         "projected_points": 0.0,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": true
-          },
           {
             "scoring_period_id": 17,
             "bye": true
@@ -3014,21 +2290,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 7.48,
-        "percent_change": 0.0,
+        "percent_owned": 7.47,
+        "percent_change": -0.01,
         "bye_week": 10,
         "projected_points": 0.0,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 34,
-            "opponent": "HOU",
-            "at_home": true,
-            "kickoff_utc": "2026-12-25T01:15:00+00:00",
-            "kickoff_ct": "Thu Dec 24, 7:15 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -3055,21 +2321,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 47.91,
-        "percent_change": 0.0,
+        "percent_owned": 47.9,
+        "percent_change": -0.01,
         "bye_week": 11,
-        "projected_points": 7.21,
+        "projected_points": 7.8,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 14,
-            "opponent": "LAR",
-            "at_home": true,
-            "kickoff_utc": "2026-12-26T01:15:00+00:00",
-            "kickoff_ct": "Fri Dec 25, 7:15 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -3095,21 +2351,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 47.18,
-        "percent_change": 0.0,
+        "percent_owned": 47.16,
+        "percent_change": -0.02,
         "bye_week": 7,
-        "projected_points": 6.89,
+        "projected_points": 5.18,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 16,
-            "opponent": "MIN",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T01:00:00+00:00",
-            "kickoff_ct": "Sat Dec 26, 7:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -3137,18 +2383,8 @@
         "percent_owned": 42.53,
         "percent_change": 0.0,
         "bye_week": 13,
-        "projected_points": 4.62,
+        "projected_points": 5.92,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 5,
-            "opponent": "CLE",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -3173,21 +2409,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 37.59,
-        "percent_change": 0.0,
+        "percent_owned": 37.57,
+        "percent_change": -0.02,
         "bye_week": 7,
-        "projected_points": 7.43,
+        "projected_points": 6.37,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 6,
-            "opponent": "DAL",
-            "at_home": false,
-            "kickoff_utc": "2026-12-28T01:20:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 7:20 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -3212,29 +2438,19 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 36.54,
-        "percent_change": -0.01,
+        "percent_owned": 36.53,
+        "percent_change": -0.03,
         "bye_week": 9,
-        "projected_points": 0.0,
+        "projected_points": 7.7,
         "injury": {
           "designation": "QUESTIONABLE",
-          "nfl_status": "Out",
+          "nfl_status": "Questionable",
           "on_nfl_ir": false,
           "expected_return": "2027-01-03",
           "expected_return_label": "Jan 3",
           "injury_type": "Knee"
         },
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 29,
-            "opponent": "CAR",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -3260,21 +2476,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 34.54,
-        "percent_change": 0.01,
+        "percent_owned": 34.53,
+        "percent_change": 0.0,
         "bye_week": 8,
-        "projected_points": 9.62,
+        "projected_points": 8.34,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 22,
-            "opponent": "ARI",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -3300,21 +2506,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 27.91,
-        "percent_change": 0.0,
+        "percent_owned": 27.9,
+        "percent_change": -0.01,
         "bye_week": 6,
-        "projected_points": 6.55,
+        "projected_points": 6.68,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 11,
-            "opponent": "IND",
-            "at_home": false,
-            "kickoff_utc": "2026-12-26T21:30:00+00:00",
-            "kickoff_ct": "Sat Dec 26, 3:30 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -3339,21 +2535,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 27.41,
-        "percent_change": 0.01,
+        "percent_owned": 27.35,
+        "percent_change": -0.05,
         "bye_week": 5,
-        "projected_points": 9.75,
+        "projected_points": 6.21,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 23,
-            "opponent": "PIT",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -3379,21 +2565,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 25.85,
-        "percent_change": 0.02,
+        "percent_owned": 25.73,
+        "percent_change": -0.1,
         "bye_week": 9,
-        "projected_points": 10.08,
+        "projected_points": 6.34,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 13,
-            "opponent": "LV",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T21:05:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 3:05 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -3420,7 +2596,7 @@
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
         "percent_owned": 24.34,
-        "percent_change": 0.0,
+        "percent_change": -0.01,
         "bye_week": 14,
         "projected_points": 0.0,
         "injury": {
@@ -3432,16 +2608,6 @@
           "injury_type": "Knee - MCL"
         },
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 30,
-            "opponent": "JAX",
-            "at_home": true,
-            "kickoff_utc": "2026-12-28T01:20:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 7:20 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -3466,29 +2632,19 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 17.5,
-        "percent_change": 0.0,
+        "percent_owned": 17.49,
+        "percent_change": -0.01,
         "bye_week": 13,
-        "projected_points": 0.0,
+        "projected_points": 8.42,
         "injury": {
           "designation": "QUESTIONABLE",
-          "nfl_status": "Out",
+          "nfl_status": "Questionable",
           "on_nfl_ir": false,
           "expected_return": "2027-01-03",
           "expected_return_label": "Jan 3",
           "injury_type": "Knee"
         },
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 10,
-            "opponent": "TEN",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T21:05:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 3:05 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -3514,29 +2670,19 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 16.16,
+        "percent_owned": 16.15,
         "percent_change": -0.01,
         "bye_week": 5,
-        "projected_points": 0.0,
+        "projected_points": 6.24,
         "injury": {
           "designation": "QUESTIONABLE",
-          "nfl_status": "Out",
+          "nfl_status": "Questionable",
           "on_nfl_ir": false,
           "expected_return": "2027-01-03",
           "expected_return_label": "Jan 3",
           "injury_type": "Knee"
         },
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 23,
-            "opponent": "PIT",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -3565,18 +2711,8 @@
         "percent_owned": 12.33,
         "percent_change": 0.0,
         "bye_week": 13,
-        "projected_points": 5.69,
+        "projected_points": 5.39,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 17,
-            "opponent": "NE",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -3605,18 +2741,8 @@
         "percent_owned": 10.72,
         "percent_change": 0.0,
         "bye_week": 11,
-        "projected_points": 5.83,
+        "projected_points": 5.79,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 26,
-            "opponent": "SEA",
-            "at_home": false,
-            "kickoff_utc": "2026-12-26T01:15:00+00:00",
-            "kickoff_ct": "Fri Dec 25, 7:15 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -3644,7 +2770,7 @@
         "percent_owned": 7.45,
         "percent_change": 0.0,
         "bye_week": 11,
-        "projected_points": 8.84,
+        "projected_points": 8.83,
         "injury": {
           "designation": "QUESTIONABLE",
           "nfl_status": "Questionable",
@@ -3654,16 +2780,6 @@
           "injury_type": "Hip"
         },
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 26,
-            "opponent": "SEA",
-            "at_home": false,
-            "kickoff_utc": "2026-12-26T01:15:00+00:00",
-            "kickoff_ct": "Fri Dec 25, 7:15 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -3695,16 +2811,6 @@
         "projected_points": 0.0,
         "upcoming": [
           {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 26,
-            "opponent": "SEA",
-            "at_home": false,
-            "kickoff_utc": "2026-12-26T01:15:00+00:00",
-            "kickoff_ct": "Fri Dec 25, 7:15 PM CST",
-            "start_time_tbd": false
-          },
-          {
             "scoring_period_id": 17,
             "bye": false,
             "opponent_pro_team_id": 27,
@@ -3731,18 +2837,8 @@
         "percent_owned": 5.32,
         "percent_change": 0.0,
         "bye_week": 11,
-        "projected_points": 7.41,
+        "projected_points": 6.97,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 20,
-            "opponent": "NYJ",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -3770,18 +2866,8 @@
         "percent_owned": 4.6,
         "percent_change": 0.0,
         "bye_week": 6,
-        "projected_points": 7.77,
+        "projected_points": 8.02,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 24,
-            "opponent": "LAC",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -3809,18 +2895,8 @@
         "percent_owned": 4.03,
         "percent_change": 0.0,
         "bye_week": 9,
-        "projected_points": 7.47,
+        "projected_points": 4.07,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 29,
-            "opponent": "CAR",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -3848,18 +2924,8 @@
         "percent_owned": 3.33,
         "percent_change": 0.0,
         "bye_week": 13,
-        "projected_points": 7.24,
+        "projected_points": 5.78,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 17,
-            "opponent": "NE",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -3888,18 +2954,8 @@
         "percent_owned": 2.85,
         "percent_change": 0.0,
         "bye_week": 10,
-        "projected_points": 1.53,
+        "projected_points": 2.0,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 9,
-            "opponent": "GB",
-            "at_home": true,
-            "kickoff_utc": "2026-12-25T18:00:00+00:00",
-            "kickoff_ct": "Fri Dec 25, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -3927,18 +2983,8 @@
         "percent_owned": 2.39,
         "percent_change": 0.0,
         "bye_week": 7,
-        "projected_points": 3.77,
+        "projected_points": 3.5,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 7,
-            "opponent": "DEN",
-            "at_home": false,
-            "kickoff_utc": "2026-12-25T21:30:00+00:00",
-            "kickoff_ct": "Fri Dec 25, 3:30 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -3966,18 +3012,8 @@
         "percent_owned": 2.17,
         "percent_change": 0.0,
         "bye_week": 10,
-        "projected_points": 4.13,
+        "projected_points": 4.21,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 2,
-            "opponent": "BUF",
-            "at_home": true,
-            "kickoff_utc": "2026-12-25T21:30:00+00:00",
-            "kickoff_ct": "Fri Dec 25, 3:30 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -4005,18 +3041,8 @@
         "percent_owned": 1.0,
         "percent_change": 0.0,
         "bye_week": 7,
-        "projected_points": 6.37,
+        "projected_points": 6.02,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 15,
-            "opponent": "MIA",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -4044,18 +3070,8 @@
         "percent_owned": 0.96,
         "percent_change": 0.0,
         "bye_week": 7,
-        "projected_points": 2.71,
+        "projected_points": 2.38,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 15,
-            "opponent": "MIA",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -4082,21 +3098,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 67.76,
-        "percent_change": 0.0,
+        "percent_owned": 67.69,
+        "percent_change": -0.07,
         "bye_week": 13,
-        "projected_points": 9.92,
+        "projected_points": 8.59,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 4,
-            "opponent": "CIN",
-            "at_home": true,
-            "kickoff_utc": "2026-12-26T21:30:00+00:00",
-            "kickoff_ct": "Sat Dec 26, 3:30 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -4121,21 +3127,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 29.69,
-        "percent_change": 0.0,
+        "percent_owned": 29.68,
+        "percent_change": -0.01,
         "bye_week": 8,
-        "projected_points": 7.5,
+        "projected_points": 9.04,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 12,
-            "opponent": "KC",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T21:25:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 3:25 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -4162,20 +3158,10 @@
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
         "percent_owned": 28.3,
-        "percent_change": 0.0,
+        "percent_change": -0.01,
         "bye_week": 5,
         "projected_points": 0.0,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 25,
-            "opponent": "SF",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T21:25:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 3:25 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -4201,21 +3187,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 26.63,
-        "percent_change": 0.0,
+        "percent_owned": 26.62,
+        "percent_change": -0.01,
         "bye_week": 10,
-        "projected_points": 7.92,
+        "projected_points": 8.47,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 1,
-            "opponent": "ATL",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -4241,21 +3217,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 21.49,
-        "percent_change": -0.02,
+        "percent_owned": 21.48,
+        "percent_change": -0.03,
         "bye_week": 7,
         "projected_points": 0.0,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 16,
-            "opponent": "MIN",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T01:00:00+00:00",
-            "kickoff_ct": "Sat Dec 26, 7:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -4281,29 +3247,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 20.76,
-        "percent_change": -0.17,
+        "percent_owned": 20.75,
+        "percent_change": -0.16,
         "bye_week": 8,
         "projected_points": 0.0,
-        "injury": {
-          "designation": "INACTIVE",
-          "nfl_status": "Out",
-          "on_nfl_ir": false,
-          "expected_return": "2027-01-03",
-          "expected_return_label": "Jan 3",
-          "injury_type": "Coach's Decision"
-        },
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 8,
-            "opponent": "DET",
-            "at_home": false,
-            "kickoff_utc": "2026-12-29T01:15:00+00:00",
-            "kickoff_ct": "Mon Dec 28, 7:15 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -4324,16 +3272,14 @@
         "name": "Harrison Mevis",
         "position": "K",
         "pro_team": "FA",
-        "availability_status": "FREEAGENT",
-        "acquisition": "FREE AGENT",
-        "percent_owned": 14.37,
+        "availability_status": "WAIVERS",
+        "acquisition": "WAIVERS",
+        "waiver_process_date": "2026-12-30T08:00:00+00:00",
+        "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
+        "percent_owned": 14.36,
         "percent_change": -0.01,
         "projected_points": 0.0,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": true
-          },
           {
             "scoring_period_id": 17,
             "bye": true
@@ -4353,21 +3299,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 13.66,
+        "percent_owned": 13.65,
         "percent_change": 0.0,
         "bye_week": 13,
-        "projected_points": 7.81,
+        "projected_points": 8.07,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 5,
-            "opponent": "CLE",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -4396,18 +3332,8 @@
         "percent_owned": 13.41,
         "percent_change": 0.0,
         "bye_week": 10,
-        "projected_points": 8.72,
+        "projected_points": 9.25,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 2,
-            "opponent": "BUF",
-            "at_home": true,
-            "kickoff_utc": "2026-12-25T21:30:00+00:00",
-            "kickoff_ct": "Fri Dec 25, 3:30 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -4433,21 +3359,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 11.43,
+        "percent_owned": 11.42,
         "percent_change": 0.0,
         "bye_week": 11,
-        "projected_points": 8.95,
+        "projected_points": 9.34,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 33,
-            "opponent": "BAL",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -4476,18 +3392,8 @@
         "percent_owned": 10.89,
         "percent_change": 0.0,
         "bye_week": 11,
-        "projected_points": 8.0,
+        "projected_points": 8.08,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 3,
-            "opponent": "CHI",
-            "at_home": false,
-            "kickoff_utc": "2026-12-25T18:00:00+00:00",
-            "kickoff_ct": "Fri Dec 25, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -4515,18 +3421,8 @@
         "percent_owned": 7.06,
         "percent_change": 0.0,
         "bye_week": 14,
-        "projected_points": 7.43,
+        "projected_points": 8.44,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 18,
-            "opponent": "NO",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -4552,21 +3448,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 6.56,
+        "percent_owned": 6.55,
         "percent_change": 0.0,
         "bye_week": 9,
-        "projected_points": 9.19,
+        "projected_points": 7.54,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 13,
-            "opponent": "LV",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T21:05:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 3:05 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -4591,21 +3477,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 4.78,
+        "percent_owned": 4.77,
         "percent_change": 0.0,
         "bye_week": 5,
-        "projected_points": 7.18,
+        "projected_points": 7.04,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 23,
-            "opponent": "PIT",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -4634,18 +3510,8 @@
         "percent_owned": 4.76,
         "percent_change": 0.0,
         "bye_week": 10,
-        "projected_points": 4.79,
+        "projected_points": 5.23,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 34,
-            "opponent": "HOU",
-            "at_home": true,
-            "kickoff_utc": "2026-12-25T01:15:00+00:00",
-            "kickoff_ct": "Thu Dec 24, 7:15 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -4670,21 +3536,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 1.49,
-        "percent_change": 0.0,
+        "percent_owned": 1.48,
+        "percent_change": -0.01,
         "bye_week": 11,
-        "projected_points": 7.71,
+        "projected_points": 7.29,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 20,
-            "opponent": "NYJ",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -4706,16 +3562,14 @@
         "name": "Nick Folk",
         "position": "K",
         "pro_team": "FA",
-        "availability_status": "FREEAGENT",
-        "acquisition": "FREE AGENT",
+        "availability_status": "WAIVERS",
+        "acquisition": "WAIVERS",
+        "waiver_process_date": "2026-12-30T08:00:00+00:00",
+        "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
         "percent_owned": 1.24,
         "percent_change": 0.0,
         "projected_points": 0.0,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": true
-          },
           {
             "scoring_period_id": 17,
             "bye": true
@@ -4739,16 +3593,6 @@
         "bye_week": 9,
         "projected_points": 0.0,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 29,
-            "opponent": "CAR",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -4775,18 +3619,8 @@
         "percent_owned": 0.7,
         "percent_change": 0.0,
         "bye_week": 8,
-        "projected_points": 8.61,
+        "projected_points": 8.19,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 22,
-            "opponent": "ARI",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -4813,20 +3647,10 @@
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
         "percent_owned": 0.66,
-        "percent_change": 0.15,
+        "percent_change": 0.13,
         "bye_week": 8,
-        "projected_points": 8.48,
+        "projected_points": 9.04,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 8,
-            "opponent": "DET",
-            "at_home": false,
-            "kickoff_utc": "2026-12-29T01:15:00+00:00",
-            "kickoff_ct": "Mon Dec 28, 7:15 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -4853,18 +3677,8 @@
         "percent_owned": 0.56,
         "percent_change": 0.0,
         "bye_week": 6,
-        "projected_points": 7.57,
+        "projected_points": 7.48,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 24,
-            "opponent": "LAC",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -4896,16 +3710,6 @@
         "projected_points": 0.0,
         "upcoming": [
           {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 26,
-            "opponent": "SEA",
-            "at_home": false,
-            "kickoff_utc": "2026-12-26T01:15:00+00:00",
-            "kickoff_ct": "Fri Dec 25, 7:15 PM CST",
-            "start_time_tbd": false
-          },
-          {
             "scoring_period_id": 17,
             "bye": false,
             "opponent_pro_team_id": 27,
@@ -4931,18 +3735,8 @@
         "percent_owned": 0.39,
         "percent_change": 0.0,
         "bye_week": 7,
-        "projected_points": 8.26,
+        "projected_points": 7.93,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 16,
-            "opponent": "MIN",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T01:00:00+00:00",
-            "kickoff_ct": "Sat Dec 26, 7:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -4970,18 +3764,8 @@
         "percent_owned": 0.17,
         "percent_change": 0.0,
         "bye_week": 11,
-        "projected_points": 5.46,
+        "projected_points": 6.56,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 27,
-            "opponent": "TB",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -5002,16 +3786,14 @@
         "name": "Younghoe Koo",
         "position": "K",
         "pro_team": "FA",
-        "availability_status": "FREEAGENT",
-        "acquisition": "FREE AGENT",
+        "availability_status": "WAIVERS",
+        "acquisition": "WAIVERS",
+        "waiver_process_date": "2026-12-30T08:00:00+00:00",
+        "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
         "percent_owned": 0.15,
         "percent_change": 0.0,
         "projected_points": 0.0,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": true
-          },
           {
             "scoring_period_id": 17,
             "bye": true
@@ -5031,21 +3813,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 51.53,
-        "percent_change": 0.05,
+        "percent_owned": 51.42,
+        "percent_change": -0.07,
         "bye_week": 8,
-        "projected_points": 7.74,
+        "projected_points": 6.77,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 22,
-            "opponent": "ARI",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -5074,18 +3846,8 @@
         "percent_owned": 47.22,
         "percent_change": 0.0,
         "bye_week": 7,
-        "projected_points": 4.27,
+        "projected_points": 7.71,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 7,
-            "opponent": "DEN",
-            "at_home": false,
-            "kickoff_utc": "2026-12-25T21:30:00+00:00",
-            "kickoff_ct": "Fri Dec 25, 3:30 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -5110,21 +3872,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 36.4,
-        "percent_change": -0.01,
+        "percent_owned": 36.39,
+        "percent_change": -0.03,
         "bye_week": 11,
-        "projected_points": 3.55,
+        "projected_points": 5.04,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 3,
-            "opponent": "CHI",
-            "at_home": false,
-            "kickoff_utc": "2026-12-25T18:00:00+00:00",
-            "kickoff_ct": "Fri Dec 25, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -5150,21 +3902,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 33.78,
+        "percent_owned": 33.77,
         "percent_change": -0.01,
         "bye_week": 10,
-        "projected_points": 4.5,
+        "projected_points": 2.48,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 34,
-            "opponent": "HOU",
-            "at_home": true,
-            "kickoff_utc": "2026-12-25T01:15:00+00:00",
-            "kickoff_ct": "Thu Dec 24, 7:15 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -5189,21 +3931,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 29.26,
-        "percent_change": 0.0,
+        "percent_owned": 29.25,
+        "percent_change": -0.01,
         "bye_week": 6,
-        "projected_points": 4.82,
+        "projected_points": 6.29,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 11,
-            "opponent": "IND",
-            "at_home": false,
-            "kickoff_utc": "2026-12-26T21:30:00+00:00",
-            "kickoff_ct": "Sat Dec 26, 3:30 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -5228,21 +3960,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 26.61,
-        "percent_change": 0.0,
+        "percent_owned": 26.6,
+        "percent_change": -0.01,
         "bye_week": 11,
-        "projected_points": 3.97,
+        "projected_points": 4.07,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 20,
-            "opponent": "NYJ",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -5267,21 +3989,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 16.74,
-        "percent_change": 0.0,
+        "percent_owned": 16.73,
+        "percent_change": -0.02,
         "bye_week": 5,
-        "projected_points": 6.2,
+        "projected_points": 4.85,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 23,
-            "opponent": "PIT",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -5307,21 +4019,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 12.04,
-        "percent_change": -0.01,
+        "percent_owned": 12.03,
+        "percent_change": -0.02,
         "bye_week": 8,
-        "projected_points": 2.76,
+        "projected_points": 2.99,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 8,
-            "opponent": "DET",
-            "at_home": false,
-            "kickoff_utc": "2026-12-29T01:15:00+00:00",
-            "kickoff_ct": "Mon Dec 28, 7:15 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -5347,21 +4049,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 7.72,
-        "percent_change": 0.0,
+        "percent_owned": 7.73,
+        "percent_change": 0.01,
         "bye_week": 13,
-        "projected_points": 2.99,
+        "projected_points": 7.01,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 10,
-            "opponent": "TEN",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T21:05:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 3:05 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -5390,18 +4082,8 @@
         "percent_owned": 6.37,
         "percent_change": 0.0,
         "bye_week": 14,
-        "projected_points": 2.71,
+        "projected_points": 4.45,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 30,
-            "opponent": "JAX",
-            "at_home": true,
-            "kickoff_utc": "2026-12-28T01:20:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 7:20 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -5429,18 +4111,8 @@
         "percent_owned": 4.46,
         "percent_change": 0.0,
         "bye_week": 13,
-        "projected_points": 3.83,
+        "projected_points": 4.6,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 4,
-            "opponent": "CIN",
-            "at_home": true,
-            "kickoff_utc": "2026-12-26T21:30:00+00:00",
-            "kickoff_ct": "Sat Dec 26, 3:30 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -5466,21 +4138,11 @@
         "acquisition": "WAIVERS",
         "waiver_process_date": "2026-12-30T08:00:00+00:00",
         "waiver_process_ct": "Wed Dec 30, 2:00 AM CST",
-        "percent_owned": 2.34,
+        "percent_owned": 2.33,
         "percent_change": 0.0,
         "bye_week": 6,
-        "projected_points": 6.46,
+        "projected_points": 2.85,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 24,
-            "opponent": "LAC",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -5508,18 +4170,8 @@
         "percent_owned": 1.78,
         "percent_change": 0.0,
         "bye_week": 9,
-        "projected_points": 3.3,
+        "projected_points": 5.93,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 13,
-            "opponent": "LV",
-            "at_home": false,
-            "kickoff_utc": "2026-12-27T21:05:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 3:05 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
@@ -5547,18 +4199,8 @@
         "percent_owned": 1.58,
         "percent_change": 0.0,
         "bye_week": 11,
-        "projected_points": 5.37,
+        "projected_points": 6.11,
         "upcoming": [
-          {
-            "scoring_period_id": 16,
-            "bye": false,
-            "opponent_pro_team_id": 27,
-            "opponent": "TB",
-            "at_home": true,
-            "kickoff_utc": "2026-12-27T18:00:00+00:00",
-            "kickoff_ct": "Sun Dec 27, 12:00 PM CST",
-            "start_time_tbd": false
-          },
           {
             "scoring_period_id": 17,
             "bye": false,
