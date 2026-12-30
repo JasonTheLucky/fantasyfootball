@@ -1,40 +1,40 @@
 {
   "usage": "What changed since the previous snapshot, which is the delta the daily report's 'last ~24 hours' framing needs. Compared against the player_index.json present when this run started, so the window is one snapshot interval (roughly six hours), not exactly 24 hours: previous_snapshot_at says when. injury_changes is the highest-value list and is sorted with Jason X players first; direction is new, changed or cleared. became_available are players dropped by a rival and now addable. became_rostered are players claimed, which is how a target you were considering disappears. changed_team is a trade or a waiver move between teams. comparable is false on a first run or when no previous snapshot was present, in which case every list is empty and absence of change must not be reported as stability.",
   "comparable": true,
-  "previous_snapshot_at": "2026-12-29T12:15:44.119551+00:00",
-  "previous_snapshot_at_ct": "Tue Dec 29, 6:15 AM CST",
+  "previous_snapshot_at": "2026-12-29T18:13:27.298506+00:00",
+  "previous_snapshot_at_ct": "Tue Dec 29, 12:13 PM CST",
   "previous_scoring_period_id": 17,
   "counts": {
-    "injury_changes": 3,
+    "injury_changes": 6,
     "jason_x_injury_changes": 0,
     "became_available": 0,
     "became_rostered": 0,
     "changed_team": 0,
-    "new_to_pool": 1
+    "new_to_pool": 0
   },
   "injury_changes": [
     {
-      "player_id": 4426502,
-      "name": "Drake London",
-      "position": "WR",
-      "pro_team": "ATL",
-      "from": "INACTIVE",
-      "to": "QUESTIONABLE",
-      "expected_return": "Jan 3",
-      "on_nfl_ir": false,
-      "fantasy_status": "ROSTERED",
-      "fantasy_team": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
+      "player_id": 4360978,
+      "name": "David Martin-Robinson",
+      "position": "TE",
+      "pro_team": "TEN",
+      "from": null,
+      "to": "IR",
+      "expected_return": "out for the season",
+      "on_nfl_ir": true,
+      "fantasy_status": "AVAILABLE",
+      "fantasy_team": null,
       "is_jason_x": false,
-      "direction": "changed"
+      "direction": "new"
     },
     {
       "player_id": 4433970,
       "name": "J.J. McCarthy",
       "position": "QB",
       "pro_team": "NYG",
-      "from": "QUESTIONABLE",
-      "to": "DOUBTFUL",
-      "expected_return": "Jan 3",
+      "from": "DOUBTFUL",
+      "to": "OUT",
+      "expected_return": "Jan 16",
       "on_nfl_ir": false,
       "fantasy_status": "ROSTERED",
       "fantasy_team": "Kelli's Top-Notch Team",
@@ -42,16 +42,58 @@
       "direction": "changed"
     },
     {
-      "player_id": 4683062,
-      "name": "Xavier Worthy",
+      "player_id": 4608686,
+      "name": "Kyle Monangai",
+      "position": "RB",
+      "pro_team": "CHI",
+      "from": "DOUBTFUL",
+      "to": "OUT",
+      "expected_return": "Jan 10",
+      "on_nfl_ir": false,
+      "fantasy_status": "ROSTERED",
+      "fantasy_team": "Commanders of Chaos",
+      "is_jason_x": false,
+      "direction": "changed"
+    },
+    {
+      "player_id": 4242512,
+      "name": "Malik Willis",
+      "position": "QB",
+      "pro_team": "MIA",
+      "from": "OUT",
+      "to": "IR",
+      "expected_return": "out for the season",
+      "on_nfl_ir": true,
+      "fantasy_status": "AVAILABLE",
+      "fantasy_team": null,
+      "is_jason_x": false,
+      "direction": "changed"
+    },
+    {
+      "player_id": 4429086,
+      "name": "Michael Mayer",
+      "position": "TE",
+      "pro_team": "LV",
+      "from": "QUESTIONABLE",
+      "to": "IR",
+      "expected_return": "out for the season",
+      "on_nfl_ir": true,
+      "fantasy_status": "AVAILABLE",
+      "fantasy_team": null,
+      "is_jason_x": false,
+      "direction": "changed"
+    },
+    {
+      "player_id": 2976212,
+      "name": "Stefon Diggs",
       "position": "WR",
-      "pro_team": "KC",
+      "pro_team": "WSH",
       "from": null,
       "to": "QUESTIONABLE",
       "expected_return": "Jan 2",
       "on_nfl_ir": false,
       "fantasy_status": "ROSTERED",
-      "fantasy_team": "Giant Packer Fan",
+      "fantasy_team": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
       "is_jason_x": false,
       "direction": "new"
     }
@@ -60,17 +102,10 @@
   "became_available": [],
   "became_rostered": [],
   "changed_team": [],
-  "new_to_pool": [
-    {
-      "player_id": 3915802,
-      "name": "Lucky Jackson",
-      "position": "WR",
-      "pro_team": "DET"
-    }
-  ],
+  "new_to_pool": [],
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 17,
-  "fetched_at": "2026-12-29T18:13:12.051027+00:00",
-  "fetched_at_ct_label": "Tue Dec 29, 12:13 PM CST"
+  "fetched_at": "2026-12-30T00:27:25.259822+00:00",
+  "fetched_at_ct_label": "Tue Dec 29, 6:27 PM CST"
 }

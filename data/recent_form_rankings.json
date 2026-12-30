@@ -122,7 +122,7 @@
     },
     "TE": {
       "limit": 24,
-      "qualifying": 139,
+      "qualifying": 137,
       "ranked": 24,
       "sufficient": true,
       "weeks_used": [
@@ -200,7 +200,7 @@
   "diagnostics": {
     "players_seen": 1072,
     "weekly_values_collected": 7332,
-    "excluded_out_for_season": 10,
+    "excluded_out_for_season": 12,
     "espn_requests": 34,
     "page_size": 1000,
     "invalid_values": 0,
@@ -226,7 +226,7 @@
       "player_id": 4242512,
       "name": "Malik Willis",
       "position": "QB",
-      "designation": "OUT",
+      "designation": "IR",
       "expected_return": "2027-02-15"
     },
     {
@@ -244,6 +244,13 @@
       "expected_return": "2027-02-15"
     },
     {
+      "player_id": 4360978,
+      "name": "David Martin-Robinson",
+      "position": "TE",
+      "designation": "IR",
+      "expected_return": "2027-02-15"
+    },
+    {
       "player_id": 4242355,
       "name": "Jake Ferguson",
       "position": "TE",
@@ -255,6 +262,13 @@
       "name": "Luke Schoonmaker",
       "position": "TE",
       "designation": "OUT",
+      "expected_return": "2027-02-15"
+    },
+    {
+      "player_id": 4429086,
+      "name": "Michael Mayer",
+      "position": "TE",
+      "designation": "IR",
       "expected_return": "2027-02-15"
     },
     {
@@ -741,7 +755,6 @@
       4242557,
       3040151,
       4360967,
-      4429086,
       4385690,
       4808766,
       5083315,
@@ -839,7 +852,6 @@
       4249624,
       4360086,
       4360290,
-      4360978,
       4361088,
       4361112,
       4362504,
@@ -2417,11 +2429,11 @@
         "fantasy_status": "ROSTERED",
         "is_jason_x": false,
         "injury": {
-          "designation": "DOUBTFUL",
-          "nfl_status": "Doubtful",
+          "designation": "OUT",
+          "nfl_status": "Out",
           "on_nfl_ir": false,
-          "expected_return": "2027-01-03",
-          "expected_return_label": "Jan 3",
+          "expected_return": "2027-01-10",
+          "expected_return_label": "Jan 10",
           "injury_type": "Knee - MCL"
         },
         "on_nfl_ir": false
@@ -5564,43 +5576,6 @@
         "is_jason_x": false
       },
       {
-        "player_id": 4429086,
-        "name": "Michael Mayer",
-        "position": "TE",
-        "pro_team": "LV",
-        "games": [
-          {
-            "scoring_period_id": 12,
-            "points": 18.3
-          },
-          {
-            "scoring_period_id": 14,
-            "points": 5.7
-          },
-          {
-            "scoring_period_id": 15,
-            "points": 3.8
-          }
-        ],
-        "avg_3_game_exact": 9.266666666666667,
-        "avg_3_game": 9.266667,
-        "avg_3_game_display": "9.27",
-        "rank": 17,
-        "owner_label": "WAIVERS",
-        "owner_team_id": null,
-        "fantasy_status": "AVAILABLE",
-        "is_jason_x": false,
-        "injury": {
-          "designation": "QUESTIONABLE",
-          "nfl_status": "Questionable",
-          "on_nfl_ir": false,
-          "expected_return": "2027-01-03",
-          "expected_return_label": "Jan 3",
-          "injury_type": "Knee"
-        },
-        "on_nfl_ir": false
-      },
-      {
         "player_id": 4385690,
         "name": "Dalton Kincaid",
         "position": "TE",
@@ -5622,7 +5597,7 @@
         "avg_3_game_exact": 9.166666666666666,
         "avg_3_game": 9.166667,
         "avg_3_game_display": "9.17",
-        "rank": 18,
+        "rank": 17,
         "owner_label": "Connor\u2019s Team",
         "owner_team_id": 7,
         "fantasy_status": "ROSTERED",
@@ -5659,7 +5634,7 @@
         "avg_3_game_exact": 8.866666666666667,
         "avg_3_game": 8.866667,
         "avg_3_game_display": "8.87",
-        "rank": 19,
+        "rank": 18,
         "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -5687,7 +5662,7 @@
         "avg_3_game_exact": 8.733333333333334,
         "avg_3_game": 8.733333,
         "avg_3_game_display": "8.73",
-        "rank": 20,
+        "rank": 19,
         "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -5715,7 +5690,7 @@
         "avg_3_game_exact": 8.666666666666666,
         "avg_3_game": 8.666667,
         "avg_3_game_display": "8.67",
-        "rank": 21,
+        "rank": 20,
         "owner_label": "\ud83d\udd25Certified Dumpster Fire \ud83d\udd25",
         "owner_team_id": 11,
         "fantasy_status": "ROSTERED",
@@ -5743,7 +5718,7 @@
         "avg_3_game_exact": 8.466666666666667,
         "avg_3_game": 8.466667,
         "avg_3_game_display": "8.47",
-        "rank": 22,
+        "rank": 21,
         "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -5771,7 +5746,7 @@
         "avg_3_game_exact": 7.233333333333333,
         "avg_3_game": 7.233333,
         "avg_3_game_display": "7.23",
-        "rank": 23,
+        "rank": 22,
         "owner_label": "WAIVERS",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
@@ -5808,6 +5783,34 @@
         "avg_3_game_exact": 6.766666666666667,
         "avg_3_game": 6.766667,
         "avg_3_game_display": "6.77",
+        "rank": 23,
+        "owner_label": "WAIVERS",
+        "owner_team_id": null,
+        "fantasy_status": "AVAILABLE",
+        "is_jason_x": false
+      },
+      {
+        "player_id": 3123076,
+        "name": "David Njoku",
+        "position": "TE",
+        "pro_team": "LAC",
+        "games": [
+          {
+            "scoring_period_id": 14,
+            "points": 4.4
+          },
+          {
+            "scoring_period_id": 15,
+            "points": 10.8
+          },
+          {
+            "scoring_period_id": 16,
+            "points": 4.1
+          }
+        ],
+        "avg_3_game_exact": 6.433333333333334,
+        "avg_3_game": 6.433333,
+        "avg_3_game_display": "6.43",
         "rank": 24,
         "owner_label": "WAIVERS",
         "owner_team_id": null,
@@ -7055,5 +7058,5 @@
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 17,
-  "fetched_at": "2026-12-29T18:13:12.051027+00:00"
+  "fetched_at": "2026-12-30T00:27:25.259822+00:00"
 }

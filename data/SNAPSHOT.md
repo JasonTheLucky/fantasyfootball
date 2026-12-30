@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-29T18:13:27.298506+00:00` |
-| Fetched at (CT) | **Tue Dec 29, 12:13 PM CST** |
+| Fetched at (UTC) | `2026-12-30T00:27:43.378615+00:00` |
+| Fetched at (CT) | **Tue Dec 29, 6:27 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **17** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 193 |
 | Available players (FA + waivers) | 879 |
 | Players in lookup index | 1072 |
-| Fetch duration | 15.25s |
+| Fetch duration | 18.12s |
 | ESPN calls | 56 |
-| Workflow run | `52583111341` |
+| Workflow run | `52645846321` |
 
 ## Freshness and completeness gates
 
@@ -82,7 +82,7 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (28)
+## Injury designations (29)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
@@ -92,9 +92,9 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Auto Draft Champion | Tyler Shough | QB | OUT | BENCH | NO |
 | Auto Draft Champion | Isiah Pacheco | RB | QUESTIONABLE | IR | NO |
 | Broken Hand Club | Lamar Jackson | QB | INJURY_RESERVE | IR | NO |
+| From Puka with Love | Bijan Robinson | RB | QUESTIONABLE | RB | yes |
+| From Puka with Love | Deebo Samuel Sr. | WR | QUESTIONABLE | WR | yes |
 | From Puka with Love | Tank Dell | WR | QUESTIONABLE | BENCH | NO |
-| From Puka with Love | Bijan Robinson | RB | QUESTIONABLE | BENCH | NO |
-| From Puka with Love | Deebo Samuel Sr. | WR | QUESTIONABLE | BENCH | NO |
 | Connor’s Team | Dalton Kincaid | TE | QUESTIONABLE | TE | yes |
 | Connor’s Team | Carnell Tate | WR | QUESTIONABLE | WR | yes |
 | Connor’s Team | Samaje Perine | RB | QUESTIONABLE | RB | yes |
@@ -110,9 +110,10 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Nicole's Gnarly Team | Mike Evans | WR | QUESTIONABLE | BENCH | NO |
 | Nicole's Gnarly Team | Tucker Kraft | TE | INJURY_RESERVE | BENCH | NO |
 | Kelli's Top-Notch Team | Saquon Barkley | RB | INJURY_RESERVE | BENCH | NO |
-| Kelli's Top-Notch Team | J.J. McCarthy | QB | DOUBTFUL | BENCH | NO |
+| Kelli's Top-Notch Team | J.J. McCarthy | QB | OUT | BENCH | NO |
+| 🔥Certified Dumpster Fire 🔥 | Stefon Diggs | WR | QUESTIONABLE | FLEX | yes |
 | 🔥Certified Dumpster Fire 🔥 | Drake London | WR | QUESTIONABLE | BENCH | NO |
-| Commanders of Chaos | Kyle Monangai | RB | DOUBTFUL | BENCH | NO |
+| Commanders of Chaos | Kyle Monangai | RB | OUT | BENCH | NO |
 | Commanders of Chaos | Zach Charbonnet | RB | QUESTIONABLE | BENCH | NO |
 
 ## Available player pool by position
@@ -125,21 +126,24 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Tue Dec 29, 6:15 AM CST`: 3 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Tue Dec 29, 12:13 PM CST`: 6 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| Drake London | INACTIVE | QUESTIONABLE | Jan 3 | 🔥Certified Dumpster Fire 🔥 |
-| J.J. McCarthy | QUESTIONABLE | DOUBTFUL | Jan 3 | Kelli's Top-Notch Team |
-| Xavier Worthy | - | QUESTIONABLE | Jan 2 | Giant Packer Fan |
+| David Martin-Robinson | - | IR | out for the season | - |
+| J.J. McCarthy | DOUBTFUL | OUT | Jan 16 | Kelli's Top-Notch Team |
+| Kyle Monangai | DOUBTFUL | OUT | Jan 10 | Commanders of Chaos |
+| Malik Willis | OUT | IR | out for the season | - |
+| Michael Mayer | QUESTIONABLE | IR | out for the season | - |
+| Stefon Diggs | - | QUESTIONABLE | Jan 2 | 🔥Certified Dumpster Fire 🔥 |
 
 ## Jason X
 
 Record 8-6 · FAAB **$0** of $200 · waiver rank 9 · bench open **0** · IR open 1
 
-**This week:** vs Giant Packer Fan — projected 131.59 to 133.18 (margin -1.59), win probability 0.49. Posture: **coin flip**. Close matchup: small edges decide it, so weigh projection and matchup carefully.
+**This week:** vs Giant Packer Fan — projected 132.84 to 133.1 (margin -0.26), win probability 0.5. Posture: **coin flip**. Close matchup: small edges decide it, so weigh projection and matchup carefully.
 
 **FAAB plan** — $0 remaining, $0 reserve, **$0 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -154,19 +158,19 @@ No open bench spot: any add needs a drop.
 
 | Slot | Player | Pos | Bye | Next | Proj | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| QB | Cam Ward | QB | W9 | vs PIT | 14.11 | - |
-| RB | Bhayshul Tuten | RB | W7 | vs WSH | 13.18 | - |
-| RB | Ollie Gordon II | RB | W6 | vs BUF | 12.37 | - |
-| WR | Jaxon Smith-Njigba | WR | W11 | @ CAR | 22.36 | - |
+| QB | Cam Ward | QB | W9 | vs PIT | 14.13 | - |
+| RB | Bhayshul Tuten | RB | W7 | vs WSH | 13.19 | - |
+| RB | Ollie Gordon II | RB | W6 | vs BUF | 13.58 | - |
+| WR | Jaxon Smith-Njigba | WR | W11 | @ CAR | 22.37 | - |
 | WR | Christian Watson | WR | W11 | vs HOU | 15.18 | - |
 | TE | Brock Bowers | TE | W13 | @ ARI | 17.29 | - |
-| FLEX | Amon-Ra St. Brown | WR | W6 | @ CHI | 19.0 | - |
+| FLEX | Amon-Ra St. Brown | WR | W6 | @ CHI | 18.98 | - |
 | K | Jason Sanders | K | W13 | vs MIN | 11.76 | - |
 | D/ST | Browns D/ST | D/ST | W11 | vs IND | 6.35 | - |
 
 ## Injuries and IR
 
-64 players in this league's pool carry an NFL designation; 19 are on injured reserve (4 of them rostered). 0 affect Jason X.
+66 players in this league's pool carry an NFL designation; 22 are on injured reserve (4 of them rostered). 0 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -186,7 +190,7 @@ Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]. R
 | QB | 24 | 64 | 24 | yes |
 | RB | 60 | 149 | 60 | yes |
 | WR | 60 | 225 | 60 | yes |
-| TE | 24 | 139 | 24 | yes |
+| TE | 24 | 137 | 24 | yes |
 | K | 24 | 38 | 24 | yes |
 | D/ST | 20 | 32 | 20 | yes |
 
@@ -208,7 +212,7 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1473 total | 397 executed ownership changes | 789 lineup-only moves | 192 draft picks | 0 pending
+1475 total | 397 executed ownership changes | 791 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
