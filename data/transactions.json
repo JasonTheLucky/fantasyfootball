@@ -1,9 +1,9 @@
 {
   "counts": {
-    "total": 1479,
-    "ownership_changes": 495,
-    "executed_ownership_changes": 400,
-    "lineup_only_moves": 792,
+    "total": 1481,
+    "ownership_changes": 496,
+    "executed_ownership_changes": 401,
+    "lineup_only_moves": 793,
     "draft_picks": 192,
     "pending": 0,
     "failed": 56,
@@ -1561,6 +1561,46 @@
     }
   ],
   "executed_ownership_changes": [
+    {
+      "id": "dbbec61f-eb67-4a93-ae22-758fa9801620",
+      "type": "FREEAGENT",
+      "status": "EXECUTED",
+      "execution_type": "EXECUTE",
+      "is_pending": false,
+      "scoring_period_id": 17,
+      "team_id": 5,
+      "team": "Burrow's Bunch",
+      "bid_amount": 0,
+      "proposed_date": "2026-12-30T14:57:18.165000+00:00",
+      "processed_date": null,
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "ADD",
+          "player_id": 4869645,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 5,
+          "to_team": "Burrow's Bunch",
+          "from_slot": null,
+          "to_slot": "BENCH",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        },
+        {
+          "item_type": "DROP",
+          "player_id": 4360569,
+          "from_team_id": 5,
+          "from_team": "Burrow's Bunch",
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "BENCH",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
     {
       "id": "191f22bd-cacd-417f-88db-bd368a15711e",
       "type": "WAIVER",
@@ -17884,6 +17924,46 @@
     }
   ],
   "lineup_only_moves": [
+    {
+      "id": "6b22d29b-968a-456a-8fa9-76c476c0b65e",
+      "type": "ROSTER",
+      "status": "EXECUTED",
+      "execution_type": "EXECUTE",
+      "is_pending": false,
+      "scoring_period_id": 17,
+      "team_id": 1,
+      "team": "Jason X",
+      "bid_amount": 0,
+      "proposed_date": "2026-12-30T13:31:08.028000+00:00",
+      "processed_date": null,
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "LINEUP",
+          "player_id": 4688380,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "QB",
+          "to_slot": "BENCH",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        },
+        {
+          "item_type": "LINEUP",
+          "player_id": 4426339,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "BENCH",
+          "to_slot": "QB",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
     {
       "id": "b4f3d4b3-0496-4b53-ad44-bc98a23e3c68",
       "type": "ROSTER",
@@ -50563,6 +50643,46 @@
   ],
   "all_ownership_changes": [
     {
+      "id": "dbbec61f-eb67-4a93-ae22-758fa9801620",
+      "type": "FREEAGENT",
+      "status": "EXECUTED",
+      "execution_type": "EXECUTE",
+      "is_pending": false,
+      "scoring_period_id": 17,
+      "team_id": 5,
+      "team": "Burrow's Bunch",
+      "bid_amount": 0,
+      "proposed_date": "2026-12-30T14:57:18.165000+00:00",
+      "processed_date": null,
+      "is_league_manager": false,
+      "items": [
+        {
+          "item_type": "ADD",
+          "player_id": 4869645,
+          "from_team_id": 0,
+          "from_team": null,
+          "to_team_id": 5,
+          "to_team": "Burrow's Bunch",
+          "from_slot": null,
+          "to_slot": "BENCH",
+          "overall_pick_number": 0,
+          "is_keeper": false
+        },
+        {
+          "item_type": "DROP",
+          "player_id": 4360569,
+          "from_team_id": 5,
+          "from_team": "Burrow's Bunch",
+          "to_team_id": 0,
+          "to_team": null,
+          "from_slot": "BENCH",
+          "to_slot": null,
+          "overall_pick_number": 0,
+          "is_keeper": false
+        }
+      ]
+    },
+    {
       "id": "191f22bd-cacd-417f-88db-bd368a15711e",
       "type": "WAIVER",
       "status": "EXECUTED",
@@ -73816,7 +73936,7 @@
     }
   ],
   "rows_per_scoring_period": {
-    "0": 7,
+    "0": 9,
     "1": 238,
     "2": 56,
     "3": 68,
@@ -73833,10 +73953,10 @@
     "14": 90,
     "15": 52,
     "16": 43,
-    "17": 7
+    "17": 9
   },
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 17,
-  "fetched_at": "2026-12-30T12:15:08.631864+00:00"
+  "fetched_at": "2026-12-30T18:12:38.415787+00:00"
 }

@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-30T12:15:25.077232+00:00` |
-| Fetched at (CT) | **Wed Dec 30, 6:15 AM CST** |
+| Fetched at (UTC) | `2026-12-30T18:12:54.604605+00:00` |
+| Fetched at (CT) | **Wed Dec 30, 12:12 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **17** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 193 |
 | Available players (FA + waivers) | 879 |
 | Players in lookup index | 1072 |
-| Fetch duration | 16.45s |
+| Fetch duration | 16.19s |
 | ESPN calls | 56 |
-| Workflow run | `52747829958` |
+| Workflow run | `52810323380` |
 
 ## Freshness and completeness gates
 
@@ -120,35 +120,40 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 
 | D/ST | K | QB | RB | TE | WR | Total |
 | --- | --- | --- | --- | --- | --- | --- |
-| 15 | 44 | 106 | 191 | 191 | 332 | 879 |
+| 15 | 44 | 106 | 192 | 191 | 331 | 879 |
 
 This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Availability is never inferred from a player's absence from the rosters above.
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Wed Dec 30, 12:18 AM CST`: 0 injury change(s) (0 affecting Jason X), 3 newly available, 3 claimed, 0 moved between teams.
+Compared with the snapshot taken `Wed Dec 30, 6:15 AM CST`: 4 injury change(s) (0 affecting Jason X), 1 newly available, 1 claimed, 0 moved between teams.
+
+**Injury changes**
+
+| Name | From | To | Expected Return | Fantasy Team |
+| --- | --- | --- | --- | --- |
+| Alec Ingold | - | IR | out for the season | - |
+| Brenen Thompson | - | IR | out for the season | - |
+| Trey Lance | - | IR | out for the season | - |
+| Tyquan Thornton | - | IR | Jan 16 | - |
 
 **Newly available**
 
 | Name | Position | Pro Team | Dropped By |
 | --- | --- | --- | --- |
-| Chargers D/ST | D/ST | LAC | Burrow's Bunch |
-| Jason Myers | K | SEA | Burrow's Bunch |
-| Xavier Restrepo | WR | TEN | Jason X |
+| Jordan Mason | RB | MIN | Burrow's Bunch |
 
 **Claimed**
 
 | Name | Position | Pro Team | Added By |
 | --- | --- | --- | --- |
-| **Spencer Rattler** | QB | NO | Jason X |
-| Antonio Williams | WR | WSH | Burrow's Bunch |
-| Audric Estime | RB | NO | Burrow's Bunch |
+| Caleb Douglas | WR | MIA | Burrow's Bunch |
 
 ## Jason X
 
 Record 8-6 · FAAB **$0** of $200 · waiver rank 12 · bench open **0** · IR open 1
 
-**This week:** vs Giant Packer Fan — projected 133.59 to 133.11 (margin 0.48), win probability 0.5. Posture: **coin flip**. Close matchup: small edges decide it, so weigh projection and matchup carefully.
+**This week:** vs Giant Packer Fan — projected 136.13 to 133.11 (margin 3.02), win probability 0.51. Posture: **coin flip**. Close matchup: small edges decide it, so weigh projection and matchup carefully.
 
 **FAAB plan** — $0 remaining, $0 reserve, **$0 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -163,7 +168,7 @@ No open bench spot: any add needs a drop.
 
 | Slot | Player | Pos | Bye | Next | Proj | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| QB | Cam Ward | QB | W9 | vs PIT | 14.13 | - |
+| QB | Spencer Rattler | QB | W8 | @ ATL | 16.67 | - |
 | RB | Bhayshul Tuten | RB | W7 | vs WSH | 13.19 | - |
 | RB | Ollie Gordon II | RB | W6 | vs BUF | 13.58 | - |
 | WR | Jaxon Smith-Njigba | WR | W11 | @ CAR | 22.37 | - |
@@ -175,7 +180,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-67 players in this league's pool carry an NFL designation; 22 are on injured reserve (4 of them rostered). 0 affect Jason X.
+71 players in this league's pool carry an NFL designation; 26 are on injured reserve (4 of them rostered). 0 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -193,7 +198,7 @@ Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]. R
 | Pos | Limit | Qualifying | Ranked | At limit |
 | --- | --- | --- | --- | --- |
 | QB | 24 | 64 | 24 | yes |
-| RB | 60 | 149 | 60 | yes |
+| RB | 60 | 148 | 60 | yes |
 | WR | 60 | 225 | 60 | yes |
 | TE | 24 | 137 | 24 | yes |
 | K | 24 | 38 | 24 | yes |
@@ -217,12 +222,13 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1479 total | 400 executed ownership changes | 792 lineup-only moves | 192 draft picks | 0 pending
+1481 total | 401 executed ownership changes | 793 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
 | When | Team | Type | Moves |
 | --- | --- | --- | --- |
+| 2026-12-30T14:57 | Burrow's Bunch | FREEAGENT | ADD Caleb Douglas, DROP Jordan Mason |
 | 2026-12-30T08:25 | Burrow's Bunch | WAIVER | ADD Audric Estime, DROP Jason Myers |
 | 2026-12-30T08:25 | Jason X | WAIVER | ADD Spencer Rattler, DROP Xavier Restrepo |
 | 2026-12-30T08:25 | Burrow's Bunch | WAIVER | ADD Antonio Williams, DROP Chargers D/ST |
@@ -234,7 +240,6 @@ Most recent ownership changes:
 | 2026-12-23T14:07 | Jason X | FREEAGENT | ADD Rico Dowdle, DROP Raheim Sanders |
 | 2026-12-23T08:18 | Burrow's Bunch | WAIVER | ADD Jason Myers, DROP Spencer Shrader |
 | 2026-12-23T08:18 | Burrow's Bunch | WAIVER | ADD Chargers D/ST, DROP Brenton Strange |
-| 2026-12-23T08:18 | The Bye Week Boys | WAIVER | ADD Tyrone Tracy Jr., DROP Josh Williams |
 
 ## League format
 
