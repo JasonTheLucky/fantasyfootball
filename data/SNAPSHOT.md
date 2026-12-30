@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-30T00:27:43.378615+00:00` |
-| Fetched at (CT) | **Tue Dec 29, 6:27 PM CST** |
+| Fetched at (UTC) | `2026-12-30T06:18:49.453681+00:00` |
+| Fetched at (CT) | **Wed Dec 30, 12:18 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **17** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 193 |
 | Available players (FA + waivers) | 879 |
 | Players in lookup index | 1072 |
-| Fetch duration | 18.12s |
+| Fetch duration | 17.29s |
 | ESPN calls | 56 |
-| Workflow run | `52645846321` |
+| Workflow run | `52693524136` |
 
 ## Freshness and completeness gates
 
@@ -126,24 +126,19 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Tue Dec 29, 12:13 PM CST`: 6 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Tue Dec 29, 6:27 PM CST`: 1 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| David Martin-Robinson | - | IR | out for the season | - |
-| J.J. McCarthy | DOUBTFUL | OUT | Jan 16 | Kelli's Top-Notch Team |
-| Kyle Monangai | DOUBTFUL | OUT | Jan 10 | Commanders of Chaos |
-| Malik Willis | OUT | IR | out for the season | - |
-| Michael Mayer | QUESTIONABLE | IR | out for the season | - |
-| Stefon Diggs | - | QUESTIONABLE | Jan 2 | 🔥Certified Dumpster Fire 🔥 |
+| Chris Rodriguez Jr. | - | QUESTIONABLE | Jan 2 | - |
 
 ## Jason X
 
 Record 8-6 · FAAB **$0** of $200 · waiver rank 9 · bench open **0** · IR open 1
 
-**This week:** vs Giant Packer Fan — projected 132.84 to 133.1 (margin -0.26), win probability 0.5. Posture: **coin flip**. Close matchup: small edges decide it, so weigh projection and matchup carefully.
+**This week:** vs Giant Packer Fan — projected 133.59 to 133.11 (margin 0.48), win probability 0.5. Posture: **coin flip**. Close matchup: small edges decide it, so weigh projection and matchup carefully.
 
 **FAAB plan** — $0 remaining, $0 reserve, **$0 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -163,14 +158,14 @@ No open bench spot: any add needs a drop.
 | RB | Ollie Gordon II | RB | W6 | vs BUF | 13.58 | - |
 | WR | Jaxon Smith-Njigba | WR | W11 | @ CAR | 22.37 | - |
 | WR | Christian Watson | WR | W11 | vs HOU | 15.18 | - |
-| TE | Brock Bowers | TE | W13 | @ ARI | 17.29 | - |
+| TE | Brock Bowers | TE | W13 | @ ARI | 18.05 | - |
 | FLEX | Amon-Ra St. Brown | WR | W6 | @ CHI | 18.98 | - |
 | K | Jason Sanders | K | W13 | vs MIN | 11.76 | - |
 | D/ST | Browns D/ST | D/ST | W11 | vs IND | 6.35 | - |
 
 ## Injuries and IR
 
-66 players in this league's pool carry an NFL designation; 22 are on injured reserve (4 of them rostered). 0 affect Jason X.
+67 players in this league's pool carry an NFL designation; 22 are on injured reserve (4 of them rostered). 0 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
