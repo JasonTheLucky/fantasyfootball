@@ -3,7 +3,7 @@
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 17,
-  "fetched_at": "2026-12-30T06:18:32.165121+00:00",
+  "fetched_at": "2026-12-30T12:15:08.631864+00:00",
   "complete": true,
   "team_count": 12,
   "positions": [
@@ -50,14 +50,14 @@
       "is_jason_x": false,
       "playoff_seed": 1,
       "record": "11-3",
-      "faab_remaining": 104,
-      "waiver_rank": 12,
+      "faab_remaining": 14,
+      "waiver_rank": 11,
       "ranks": {
         "QB": 7,
         "RB": 1,
         "WR": 2,
         "TE": 3,
-        "K": 6,
+        "K": 12,
         "D/ST": 3
       },
       "strongest": [
@@ -66,7 +66,9 @@
         "TE",
         "D/ST"
       ],
-      "weakest": []
+      "weakest": [
+        "K"
+      ]
     },
     {
       "team_id": 8,
@@ -75,7 +77,7 @@
       "playoff_seed": 2,
       "record": "9-5",
       "faab_remaining": 195,
-      "waiver_rank": 11,
+      "waiver_rank": 10,
       "ranks": {
         "QB": 1,
         "RB": 5,
@@ -99,13 +101,13 @@
       "playoff_seed": 3,
       "record": "9-5",
       "faab_remaining": 198,
-      "waiver_rank": 10,
+      "waiver_rank": 9,
       "ranks": {
         "QB": 12,
         "RB": 2,
         "WR": 12,
         "TE": 7,
-        "K": 11,
+        "K": 10,
         "D/ST": 7
       },
       "strongest": [
@@ -124,9 +126,9 @@
       "playoff_seed": 4,
       "record": "8-6",
       "faab_remaining": 0,
-      "waiver_rank": 9,
+      "waiver_rank": 12,
       "ranks": {
-        "QB": 11,
+        "QB": 9,
         "RB": 10,
         "WR": 1,
         "TE": 2,
@@ -139,7 +141,6 @@
         "K"
       ],
       "weakest": [
-        "QB",
         "RB"
       ]
     },
@@ -205,13 +206,12 @@
         "RB": 9,
         "WR": 4,
         "TE": 12,
-        "K": 10,
+        "K": 9,
         "D/ST": 6
       },
       "strongest": [],
       "weakest": [
-        "TE",
-        "K"
+        "TE"
       ]
     },
     {
@@ -227,7 +227,7 @@
         "RB": 4,
         "WR": 11,
         "TE": 4,
-        "K": 7,
+        "K": 6,
         "D/ST": 12
       },
       "strongest": [
@@ -251,7 +251,7 @@
         "RB": 7,
         "WR": 5,
         "TE": 5,
-        "K": 9,
+        "K": 8,
         "D/ST": 5
       },
       "strongest": [],
@@ -266,15 +266,16 @@
       "faab_remaining": 25,
       "waiver_rank": 3,
       "ranks": {
-        "QB": 9,
+        "QB": 10,
         "RB": 8,
         "WR": 8,
         "TE": 6,
-        "K": 12,
+        "K": 11,
         "D/ST": 11
       },
       "strongest": [],
       "weakest": [
+        "QB",
         "K",
         "D/ST"
       ]
@@ -292,7 +293,7 @@
         "RB": 6,
         "WR": 3,
         "TE": 11,
-        "K": 8,
+        "K": 7,
         "D/ST": 8
       },
       "strongest": [
@@ -311,7 +312,7 @@
       "faab_remaining": 158,
       "waiver_rank": 1,
       "ranks": {
-        "QB": 10,
+        "QB": 11,
         "RB": 12,
         "WR": 7,
         "TE": 9,
@@ -340,7 +341,7 @@
     "RB": "Connor\u2019s Team",
     "WR": "Auto Draft Champion",
     "TE": "The Bye Week Boys",
-    "K": "Broken Hand Club",
+    "K": "Burrow's Bunch",
     "D/ST": "From Puka with Love"
   },
   "by_position": {
@@ -548,6 +549,32 @@
       },
       {
         "rank": 9,
+        "team_id": 1,
+        "team_name": "Jason X",
+        "is_jason_x": true,
+        "score": 37.9,
+        "depth_score": 5.8,
+        "players": [
+          {
+            "player_id": 4426339,
+            "name": "Spencer Rattler",
+            "position": "QB",
+            "pro_team": "NO",
+            "ros_projected_points": 32.1,
+            "weight": 1.0
+          },
+          {
+            "player_id": 4688380,
+            "name": "Cam Ward",
+            "position": "QB",
+            "pro_team": "TEN",
+            "ros_projected_points": 29.0,
+            "weight": 0.2
+          }
+        ]
+      },
+      {
+        "rank": 10,
         "team_id": 4,
         "team_name": "Broken Hand Club",
         "is_jason_x": false,
@@ -574,7 +601,7 @@
         ]
       },
       {
-        "rank": 10,
+        "rank": 11,
         "team_id": 7,
         "team_name": "Connor\u2019s Team",
         "is_jason_x": false,
@@ -597,24 +624,6 @@
             "ros_projected_points": 18.9,
             "designation": "OUT",
             "weight": 0.2
-          }
-        ]
-      },
-      {
-        "rank": 11,
-        "team_id": 1,
-        "team_name": "Jason X",
-        "is_jason_x": true,
-        "score": 29.0,
-        "depth_score": 0.0,
-        "players": [
-          {
-            "player_id": 4688380,
-            "name": "Cam Ward",
-            "position": "QB",
-            "pro_team": "TEN",
-            "ros_projected_points": 29.0,
-            "weight": 1.0
           }
         ]
       },
@@ -2008,24 +2017,6 @@
       },
       {
         "rank": 6,
-        "team_id": 5,
-        "team_name": "Burrow's Bunch",
-        "is_jason_x": false,
-        "score": 18.3,
-        "depth_score": 0.0,
-        "players": [
-          {
-            "player_id": 2473037,
-            "name": "Jason Myers",
-            "position": "K",
-            "pro_team": "SEA",
-            "ros_projected_points": 18.3,
-            "weight": 1.0
-          }
-        ]
-      },
-      {
-        "rank": 7,
         "team_id": 6,
         "team_name": "From Puka with Love",
         "is_jason_x": false,
@@ -2043,7 +2034,7 @@
         ]
       },
       {
-        "rank": 8,
+        "rank": 7,
         "team_id": 9,
         "team_name": "Nicole's Gnarly Team",
         "is_jason_x": false,
@@ -2061,7 +2052,7 @@
         ]
       },
       {
-        "rank": 9,
+        "rank": 8,
         "team_id": 12,
         "team_name": "Commanders of Chaos",
         "is_jason_x": false,
@@ -2079,7 +2070,7 @@
         ]
       },
       {
-        "rank": 10,
+        "rank": 9,
         "team_id": 2,
         "team_name": "The Bye Week Boys",
         "is_jason_x": false,
@@ -2097,7 +2088,7 @@
         ]
       },
       {
-        "rank": 11,
+        "rank": 10,
         "team_id": 3,
         "team_name": "Auto Draft Champion",
         "is_jason_x": false,
@@ -2115,7 +2106,7 @@
         ]
       },
       {
-        "rank": 12,
+        "rank": 11,
         "team_id": 4,
         "team_name": "Broken Hand Club",
         "is_jason_x": false,
@@ -2131,6 +2122,15 @@
             "weight": 1.0
           }
         ]
+      },
+      {
+        "rank": 12,
+        "team_id": 5,
+        "team_name": "Burrow's Bunch",
+        "is_jason_x": false,
+        "score": 0.0,
+        "depth_score": 0.0,
+        "players": []
       }
     ],
     "D/ST": [
@@ -2191,8 +2191,8 @@
         "team_id": 5,
         "team_name": "Burrow's Bunch",
         "is_jason_x": false,
-        "score": 16.4,
-        "depth_score": 1.5,
+        "score": 14.8,
+        "depth_score": 0.0,
         "players": [
           {
             "player_id": -16023,
@@ -2201,14 +2201,6 @@
             "pro_team": "PIT",
             "ros_projected_points": 14.8,
             "weight": 1.0
-          },
-          {
-            "player_id": -16024,
-            "name": "Chargers D/ST",
-            "position": "D/ST",
-            "pro_team": "LAC",
-            "ros_projected_points": 7.6,
-            "weight": 0.2
           }
         ]
       },
@@ -2402,15 +2394,15 @@
   },
   "trade_fits": {
     "min_gain_points": 5.0,
-    "jason_lineup_value": 230.6,
+    "jason_lineup_value": 233.7,
     "jason_lineup_by_ros": [
       {
         "slot": "QB",
-        "player_id": 4688380,
-        "name": "Cam Ward",
+        "player_id": 4426339,
+        "name": "Spencer Rattler",
         "position": "QB",
-        "pro_team": "TEN",
-        "ros_projected_points": 29.0
+        "pro_team": "NO",
+        "ros_projected_points": 32.1
       },
       {
         "slot": "RB",
@@ -2463,6 +2455,13 @@
     ],
     "jason_spare": [
       {
+        "player_id": 4688380,
+        "name": "Cam Ward",
+        "position": "QB",
+        "pro_team": "TEN",
+        "ros_projected_points": 29.0
+      },
+      {
         "player_id": 4699354,
         "name": "Harrison Wallace III",
         "position": "WR",
@@ -2489,13 +2488,6 @@
         "position": "RB",
         "pro_team": "SEA",
         "ros_projected_points": 17.6
-      },
-      {
-        "player_id": 4431353,
-        "name": "Xavier Restrepo",
-        "position": "WR",
-        "pro_team": "TEN",
-        "ros_projected_points": 17.3
       },
       {
         "player_id": 4429013,

@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-30T06:18:49.453681+00:00` |
-| Fetched at (CT) | **Wed Dec 30, 12:18 AM CST** |
+| Fetched at (UTC) | `2026-12-30T12:15:25.077232+00:00` |
+| Fetched at (CT) | **Wed Dec 30, 6:15 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **17** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 193 |
 | Available players (FA + waivers) | 879 |
 | Players in lookup index | 1072 |
-| Fetch duration | 17.29s |
+| Fetch duration | 16.45s |
 | ESPN calls | 56 |
-| Workflow run | `52693524136` |
+| Workflow run | `52747829958` |
 
 ## Freshness and completeness gates
 
@@ -54,7 +54,7 @@
 | 2 | The Bye Week Boys | Ravinder Battu | 16 | 9 | 7 | 0 | 0 |
 | 3 | Auto Draft Champion | Amanda Spence | 17 | 9 | 7 | 1 | 0 |
 | 4 | Broken Hand Club | Jeffrey Clark | 17 | 9 | 7 | 1 | 0 |
-| 5 | Burrow's Bunch | Norberto Vargas | 16 | 9 | 7 | 0 | 0 |
+| 5 | Burrow's Bunch | Norberto Vargas | 16 | 8 | 8 | 0 | 0 |
 | 6 | From Puka with Love | Brandon Daab | 15 | 9 | 6 | 0 | 1 |
 | 7 | Connor’s Team | Connor Hartland | 17 | 9 | 7 | 1 | 0 |
 | 8 | Giant Packer Fan | Brian Seehafer | 16 | 9 | 7 | 0 | 0 |
@@ -69,15 +69,15 @@
 | --- | --- | --- | --- | --- |
 | Nicole's Gnarly Team | **$200** | $0 | 100.0% | 2 |
 | Commanders of Chaos | **$200** | $0 | 100.0% | 4 |
-| Auto Draft Champion | **$198** | $2 | 99.0% | 10 |
+| Auto Draft Champion | **$198** | $2 | 99.0% | 9 |
 | Kelli's Top-Notch Team | **$198** | $2 | 99.0% | 7 |
-| Giant Packer Fan | **$195** | $5 | 97.5% | 11 |
+| Giant Packer Fan | **$195** | $5 | 97.5% | 10 |
 | Connor’s Team | **$158** | $42 | 79.0% | 1 |
 | 🔥Certified Dumpster Fire 🔥 | **$111** | $89 | 55.5% | 8 |
-| Burrow's Bunch | **$104** | $96 | 52.0% | 12 |
 | Broken Hand Club | **$25** | $175 | 12.5% | 3 |
 | The Bye Week Boys | **$15** | $185 | 7.5% | 6 |
-| Jason X | **$0** | $200 | 0.0% | 9 |
+| Burrow's Bunch | **$14** | $186 | 7.0% | 11 |
+| Jason X | **$0** | $200 | 0.0% | 12 |
 | From Puka with Love | **$0** | $200 | 0.0% | 5 |
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
@@ -120,23 +120,33 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 
 | D/ST | K | QB | RB | TE | WR | Total |
 | --- | --- | --- | --- | --- | --- | --- |
-| 14 | 43 | 107 | 192 | 191 | 332 | 879 |
+| 15 | 44 | 106 | 191 | 191 | 332 | 879 |
 
 This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Availability is never inferred from a player's absence from the rosters above.
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Tue Dec 29, 6:27 PM CST`: 1 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Wed Dec 30, 12:18 AM CST`: 0 injury change(s) (0 affecting Jason X), 3 newly available, 3 claimed, 0 moved between teams.
 
-**Injury changes**
+**Newly available**
 
-| Name | From | To | Expected Return | Fantasy Team |
-| --- | --- | --- | --- | --- |
-| Chris Rodriguez Jr. | - | QUESTIONABLE | Jan 2 | - |
+| Name | Position | Pro Team | Dropped By |
+| --- | --- | --- | --- |
+| Chargers D/ST | D/ST | LAC | Burrow's Bunch |
+| Jason Myers | K | SEA | Burrow's Bunch |
+| Xavier Restrepo | WR | TEN | Jason X |
+
+**Claimed**
+
+| Name | Position | Pro Team | Added By |
+| --- | --- | --- | --- |
+| **Spencer Rattler** | QB | NO | Jason X |
+| Antonio Williams | WR | WSH | Burrow's Bunch |
+| Audric Estime | RB | NO | Burrow's Bunch |
 
 ## Jason X
 
-Record 8-6 · FAAB **$0** of $200 · waiver rank 9 · bench open **0** · IR open 1
+Record 8-6 · FAAB **$0** of $200 · waiver rank 12 · bench open **0** · IR open 1
 
 **This week:** vs Giant Packer Fan — projected 133.59 to 133.11 (margin 0.48), win probability 0.5. Posture: **coin flip**. Close matchup: small edges decide it, so weigh projection and matchup carefully.
 
@@ -200,19 +210,22 @@ Top 5 overall by three-game average:
 | 1 | Josh Allen | QB | BUF | 14, 15, 16 | 31.27 | Giant Packer Fan |
 | 2 | Jaxon Smith-Njigba | WR | SEA | 14, 15, 16 | 30.93 | **Jason X** |
 | 3 | Chuba Hubbard | RB | CAR | 14, 15, 16 | 29.73 | Kelli's Top-Notch Team |
-| 4 | Puka Nacua | WR | LAR | 7, 8, 9 | 27.93 | WAIVERS |
+| 4 | Puka Nacua | WR | LAR | 7, 8, 9 | 27.93 | FREE AGENT |
 | 5 | Jahmyr Gibbs | RB | DET | 13, 15, 16 | 27.37 | Giant Packer Fan |
 
 Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1475 total | 397 executed ownership changes | 791 lineup-only moves | 192 draft picks | 0 pending
+1479 total | 400 executed ownership changes | 792 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
 | When | Team | Type | Moves |
 | --- | --- | --- | --- |
+| 2026-12-30T08:25 | Burrow's Bunch | WAIVER | ADD Audric Estime, DROP Jason Myers |
+| 2026-12-30T08:25 | Jason X | WAIVER | ADD Spencer Rattler, DROP Xavier Restrepo |
+| 2026-12-30T08:25 | Burrow's Bunch | WAIVER | ADD Antonio Williams, DROP Chargers D/ST |
 | 2026-12-25T19:54 | The Bye Week Boys | FREEAGENT | ADD Joe Mixon, DROP Jonathon Brooks |
 | 2026-12-25T04:20 | Jason X | FREEAGENT | ADD Rico Dowdle, DROP Jayden Daniels |
 | 2026-12-23T20:58 | Jason X | FREEAGENT | ADD Tank Bigsby, DROP Rico Dowdle |
@@ -222,9 +235,6 @@ Most recent ownership changes:
 | 2026-12-23T08:18 | Burrow's Bunch | WAIVER | ADD Jason Myers, DROP Spencer Shrader |
 | 2026-12-23T08:18 | Burrow's Bunch | WAIVER | ADD Chargers D/ST, DROP Brenton Strange |
 | 2026-12-23T08:18 | The Bye Week Boys | WAIVER | ADD Tyrone Tracy Jr., DROP Josh Williams |
-| 2026-12-23T08:18 | The Bye Week Boys | WAIVER | ADD Justin Herbert |
-| 2026-12-23T08:18 | The Bye Week Boys | WAIVER | ADD Brian Robinson Jr., DROP Mike Gesicki |
-| 2026-12-23T03:49 | The Bye Week Boys | ROSTER | DROP Brandon Aiyuk |
 
 ## League format
 
