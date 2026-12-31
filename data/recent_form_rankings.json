@@ -57,7 +57,7 @@
   "counts": {
     "QB": {
       "limit": 24,
-      "qualifying": 64,
+      "qualifying": 63,
       "ranked": 24,
       "sufficient": true,
       "weeks_used": [
@@ -122,7 +122,7 @@
     },
     "TE": {
       "limit": 24,
-      "qualifying": 137,
+      "qualifying": 138,
       "ranked": 24,
       "sufficient": true,
       "weeks_used": [
@@ -237,6 +237,13 @@
       "expected_return": "2027-02-15"
     },
     {
+      "player_id": 4360689,
+      "name": "Tyler Shough",
+      "position": "QB",
+      "designation": "IR",
+      "expected_return": "2027-02-15"
+    },
+    {
       "player_id": 3917668,
       "name": "Alec Ingold",
       "position": "RB",
@@ -260,13 +267,6 @@
     {
       "player_id": 4360978,
       "name": "David Martin-Robinson",
-      "position": "TE",
-      "designation": "IR",
-      "expected_return": "2027-02-15"
-    },
-    {
-      "player_id": 4242355,
-      "name": "Jake Ferguson",
       "position": "TE",
       "designation": "IR",
       "expected_return": "2027-02-15"
@@ -300,10 +300,10 @@
       "expected_return": "2027-02-15"
     },
     {
-      "player_id": 5097554,
-      "name": "Kameron Johnson",
+      "player_id": 4426485,
+      "name": "Jonathan Mingo",
       "position": "WR",
-      "designation": "IR",
+      "designation": "OUT",
       "expected_return": "2027-02-15"
     },
     {
@@ -341,7 +341,6 @@
       2578570,
       4433971,
       3116407,
-      4360689,
       14880,
       4360698,
       8439,
@@ -684,7 +683,6 @@
       4039057,
       4686472,
       4682648,
-      4426485,
       4613202,
       4382466,
       4602667,
@@ -751,6 +749,7 @@
       4808839,
       5065495,
       5081338,
+      5097554,
       5150247,
       4690143,
       4037235,
@@ -808,6 +807,7 @@
       15835,
       4427834,
       4360635,
+      4242355,
       4240472,
       4258595,
       4430802,
@@ -1711,16 +1711,7 @@
         "owner_label": "Giant Packer Fan",
         "owner_team_id": 8,
         "fantasy_status": "ROSTERED",
-        "is_jason_x": false,
-        "injury": {
-          "designation": "QUESTIONABLE",
-          "nfl_status": "Questionable",
-          "on_nfl_ir": false,
-          "expected_return": "2027-01-03",
-          "expected_return_label": "Jan 3",
-          "injury_type": "Hip"
-        },
-        "on_nfl_ir": false
+        "is_jason_x": false
       },
       {
         "player_id": 3916148,
@@ -2037,7 +2028,16 @@
         "owner_label": "Burrow's Bunch",
         "owner_team_id": 5,
         "fantasy_status": "ROSTERED",
-        "is_jason_x": false
+        "is_jason_x": false,
+        "injury": {
+          "designation": "QUESTIONABLE",
+          "nfl_status": "Questionable",
+          "on_nfl_ir": false,
+          "expected_return": "2027-01-03",
+          "expected_return_label": "Jan 3",
+          "injury_type": "Illness"
+        },
+        "on_nfl_ir": false
       },
       {
         "player_id": 4373626,
@@ -2205,16 +2205,7 @@
         "owner_label": "From Puka with Love",
         "owner_team_id": 6,
         "fantasy_status": "ROSTERED",
-        "is_jason_x": false,
-        "injury": {
-          "designation": "QUESTIONABLE",
-          "nfl_status": "Questionable",
-          "on_nfl_ir": false,
-          "expected_return": "2027-01-03",
-          "expected_return_label": "Jan 3",
-          "injury_type": "Knee"
-        },
-        "on_nfl_ir": false
+        "is_jason_x": false
       },
       {
         "player_id": 4575131,
@@ -2270,16 +2261,7 @@
         "owner_label": "Connor\u2019s Team",
         "owner_team_id": 7,
         "fantasy_status": "ROSTERED",
-        "is_jason_x": false,
-        "injury": {
-          "designation": "QUESTIONABLE",
-          "nfl_status": "Questionable",
-          "on_nfl_ir": false,
-          "expected_return": "2026-12-31",
-          "expected_return_label": "Dec 31",
-          "injury_type": "Knee"
-        },
-        "on_nfl_ir": false
+        "is_jason_x": false
       },
       {
         "player_id": 4568490,
@@ -2335,7 +2317,16 @@
         "owner_label": "Jason X",
         "owner_team_id": 1,
         "fantasy_status": "ROSTERED",
-        "is_jason_x": true
+        "is_jason_x": true,
+        "injury": {
+          "designation": "QUESTIONABLE",
+          "nfl_status": "Questionable",
+          "on_nfl_ir": false,
+          "expected_return": "2027-01-03",
+          "expected_return_label": "Jan 3",
+          "injury_type": "Ankle"
+        },
+        "on_nfl_ir": false
       },
       {
         "player_id": 3929630,
@@ -2540,7 +2531,16 @@
         "owner_label": "Jason X",
         "owner_team_id": 1,
         "fantasy_status": "ROSTERED",
-        "is_jason_x": true
+        "is_jason_x": true,
+        "injury": {
+          "designation": "QUESTIONABLE",
+          "nfl_status": "Questionable",
+          "on_nfl_ir": false,
+          "expected_return": "2027-01-03",
+          "expected_return_label": "Jan 3",
+          "injury_type": "Shoulder"
+        },
+        "on_nfl_ir": false
       },
       {
         "player_id": 5081397,
@@ -2596,7 +2596,16 @@
         "owner_label": "Commanders of Chaos",
         "owner_team_id": 12,
         "fantasy_status": "ROSTERED",
-        "is_jason_x": false
+        "is_jason_x": false,
+        "injury": {
+          "designation": "QUESTIONABLE",
+          "nfl_status": "Questionable",
+          "on_nfl_ir": false,
+          "expected_return": "2027-01-03",
+          "expected_return_label": "Jan 3",
+          "injury_type": "Knee"
+        },
+        "on_nfl_ir": false
       },
       {
         "player_id": 4685382,
@@ -3296,7 +3305,16 @@
         "owner_label": "FREE AGENT",
         "owner_team_id": null,
         "fantasy_status": "AVAILABLE",
-        "is_jason_x": false
+        "is_jason_x": false,
+        "injury": {
+          "designation": "QUESTIONABLE",
+          "nfl_status": "Questionable",
+          "on_nfl_ir": false,
+          "expected_return": "2027-01-03",
+          "expected_return_label": "Jan 3",
+          "injury_type": "Ribs"
+        },
+        "on_nfl_ir": false
       },
       {
         "player_id": 4569987,
@@ -4561,8 +4579,8 @@
           "designation": "IR-R",
           "nfl_status": "Injured Reserve",
           "on_nfl_ir": true,
-          "expected_return": "2027-01-03",
-          "expected_return_label": "Jan 3",
+          "expected_return": "2027-01-10",
+          "expected_return_label": "Jan 10",
           "injury_type": "Hamstring"
         },
         "on_nfl_ir": true
@@ -4966,7 +4984,16 @@
         "owner_label": "The Bye Week Boys",
         "owner_team_id": 2,
         "fantasy_status": "ROSTERED",
-        "is_jason_x": false
+        "is_jason_x": false,
+        "injury": {
+          "designation": "QUESTIONABLE",
+          "nfl_status": "Questionable",
+          "on_nfl_ir": false,
+          "expected_return": "2027-01-03",
+          "expected_return_label": "Jan 3",
+          "injury_type": "Calf"
+        },
+        "on_nfl_ir": false
       },
       {
         "player_id": 4258173,
@@ -5481,7 +5508,16 @@
         "owner_label": "Nicole's Gnarly Team",
         "owner_team_id": 9,
         "fantasy_status": "ROSTERED",
-        "is_jason_x": false
+        "is_jason_x": false,
+        "injury": {
+          "designation": "QUESTIONABLE",
+          "nfl_status": "Questionable",
+          "on_nfl_ir": false,
+          "expected_return": "2027-01-03",
+          "expected_return_label": "Jan 3",
+          "injury_type": "Foot"
+        },
+        "on_nfl_ir": false
       },
       {
         "player_id": 4361307,
@@ -5509,7 +5545,16 @@
         "owner_label": "From Puka with Love",
         "owner_team_id": 6,
         "fantasy_status": "ROSTERED",
-        "is_jason_x": false
+        "is_jason_x": false,
+        "injury": {
+          "designation": "QUESTIONABLE",
+          "nfl_status": "Questionable",
+          "on_nfl_ir": false,
+          "expected_return": "2027-01-03",
+          "expected_return_label": "Jan 3",
+          "injury_type": "Knee"
+        },
+        "on_nfl_ir": false
       },
       {
         "player_id": 4242557,
@@ -7087,5 +7132,5 @@
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 17,
-  "fetched_at": "2026-12-30T18:12:38.415787+00:00"
+  "fetched_at": "2026-12-31T00:27:04.899035+00:00"
 }
