@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-31T06:18:53.888758+00:00` |
-| Fetched at (CT) | **Thu Dec 31, 12:18 AM CST** |
+| Fetched at (UTC) | `2026-12-31T12:15:25.688066+00:00` |
+| Fetched at (CT) | **Thu Dec 31, 6:15 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **17** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 193 |
 | Available players (FA + waivers) | 879 |
 | Players in lookup index | 1072 |
-| Fetch duration | 17.23s |
+| Fetch duration | 15.88s |
 | ESPN calls | 56 |
-| Workflow run | `52914778132` |
+| Workflow run | `52962762897` |
 
 ## Freshness and completeness gates
 
@@ -130,13 +130,7 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Wed Dec 30, 6:27 PM CST`: 1 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
-
-**Injury changes**
-
-| Name | From | To | Expected Return | Fantasy Team |
-| --- | --- | --- | --- | --- |
-| Wan'Dale Robinson | IR | - | - | - |
+Compared with the snapshot taken `Thu Dec 31, 12:18 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 ## Jason X
 
