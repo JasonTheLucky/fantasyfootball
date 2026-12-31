@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-31T12:15:25.688066+00:00` |
-| Fetched at (CT) | **Thu Dec 31, 6:15 AM CST** |
+| Fetched at (UTC) | `2026-12-31T18:12:23.209714+00:00` |
+| Fetched at (CT) | **Thu Dec 31, 12:12 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **17** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 193 |
 | Available players (FA + waivers) | 879 |
 | Players in lookup index | 1072 |
-| Fetch duration | 15.88s |
+| Fetch duration | 16.83s |
 | ESPN calls | 56 |
-| Workflow run | `52962762897` |
+| Workflow run | `53014727855` |
 
 ## Freshness and completeness gates
 
@@ -130,13 +130,22 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Thu Dec 31, 12:18 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Thu Dec 31, 6:15 AM CST`: 4 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+
+**Injury changes**
+
+| Name | From | To | Expected Return | Fantasy Team |
+| --- | --- | --- | --- | --- |
+| Alec Pierce | IR | - | - | Connor’s Team |
+| Treylon Burks | QUESTIONABLE | OUT | Jan 10 | - |
+| Xavier Legette | IR | - | - | - |
+| Zavier Scott | IR-R | - | - | - |
 
 ## Jason X
 
 Record 8-6 · FAAB **$0** of $200 · waiver rank 12 · bench open **0** · IR open 1
 
-**This week:** vs Giant Packer Fan — projected 136.13 to 133.11 (margin 3.02), win probability 0.51. Posture: **coin flip**. Close matchup: small edges decide it, so weigh projection and matchup carefully.
+**This week:** vs Giant Packer Fan — projected 136.0 to 133.13 (margin 2.87), win probability 0.51. Posture: **coin flip**. Close matchup: small edges decide it, so weigh projection and matchup carefully.
 
 **FAAB plan** — $0 remaining, $0 reserve, **$0 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -157,19 +166,18 @@ No open bench spot: any add needs a drop.
 | WR | Jaxon Smith-Njigba | WR | W11 | @ CAR | 22.37 | - |
 | WR | Christian Watson | WR | W11 | vs HOU | 15.18 | - |
 | TE | Brock Bowers | TE | W13 | @ ARI | 18.05 | - |
-| FLEX | Amon-Ra St. Brown | WR | W6 | @ CHI | 18.98 | - |
+| FLEX | Amon-Ra St. Brown | WR | W6 | @ CHI | 19.01 | - |
 | K | Jason Sanders | K | W13 | vs MIN | 11.76 | - |
-| D/ST | Browns D/ST | D/ST | W11 | vs IND | 6.35 | - |
+| D/ST | Browns D/ST | D/ST | W11 | vs IND | 6.2 | - |
 
 ## Injuries and IR
 
-78 players in this league's pool carry an NFL designation; 23 are on injured reserve (5 of them rostered). 2 affect Jason X.
+75 players in this league's pool carry an NFL designation; 20 are on injured reserve (4 of them rostered). 2 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
 | Player | Fantasy team | Expected return |
 | --- | --- | --- |
-| Alec Pierce | Connor’s Team | 2027-01-10 |
 | Davante Adams | Connor’s Team | 2027-01-10 |
 | Tyler Shough | Auto Draft Champion | 2027-02-15 |
 
@@ -189,7 +197,7 @@ Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]. R
 | Pos | Limit | Qualifying | Ranked | At limit |
 | --- | --- | --- | --- | --- |
 | QB | 24 | 63 | 24 | yes |
-| RB | 60 | 148 | 60 | yes |
+| RB | 60 | 149 | 60 | yes |
 | WR | 60 | 226 | 60 | yes |
 | TE | 24 | 138 | 24 | yes |
 | K | 24 | 38 | 24 | yes |

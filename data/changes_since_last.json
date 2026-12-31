@@ -1,18 +1,75 @@
 {
   "usage": "What changed since the previous snapshot, which is the delta the daily report's 'last ~24 hours' framing needs. Compared against the player_index.json present when this run started, so the window is one snapshot interval (roughly six hours), not exactly 24 hours: previous_snapshot_at says when. injury_changes is the highest-value list and is sorted with Jason X players first; direction is new, changed or cleared. became_available are players dropped by a rival and now addable. became_rostered are players claimed, which is how a target you were considering disappears. changed_team is a trade or a waiver move between teams. comparable is false on a first run or when no previous snapshot was present, in which case every list is empty and absence of change must not be reported as stability.",
   "comparable": true,
-  "previous_snapshot_at": "2026-12-31T06:18:53.888758+00:00",
-  "previous_snapshot_at_ct": "Thu Dec 31, 12:18 AM CST",
+  "previous_snapshot_at": "2026-12-31T12:15:25.688066+00:00",
+  "previous_snapshot_at_ct": "Thu Dec 31, 6:15 AM CST",
   "previous_scoring_period_id": 17,
   "counts": {
-    "injury_changes": 0,
+    "injury_changes": 4,
     "jason_x_injury_changes": 0,
     "became_available": 0,
     "became_rostered": 0,
     "changed_team": 0,
     "new_to_pool": 0
   },
-  "injury_changes": [],
+  "injury_changes": [
+    {
+      "player_id": 4360078,
+      "name": "Alec Pierce",
+      "position": "WR",
+      "pro_team": "IND",
+      "from": "IR",
+      "to": null,
+      "expected_return": null,
+      "on_nfl_ir": false,
+      "fantasy_status": "ROSTERED",
+      "fantasy_team": "Connor\u2019s Team",
+      "is_jason_x": false,
+      "direction": "cleared"
+    },
+    {
+      "player_id": 4567156,
+      "name": "Treylon Burks",
+      "position": "WR",
+      "pro_team": "WSH",
+      "from": "QUESTIONABLE",
+      "to": "OUT",
+      "expected_return": "Jan 10",
+      "on_nfl_ir": false,
+      "fantasy_status": "AVAILABLE",
+      "fantasy_team": null,
+      "is_jason_x": false,
+      "direction": "changed"
+    },
+    {
+      "player_id": 4430034,
+      "name": "Xavier Legette",
+      "position": "WR",
+      "pro_team": "CAR",
+      "from": "IR",
+      "to": null,
+      "expected_return": null,
+      "on_nfl_ir": false,
+      "fantasy_status": "AVAILABLE",
+      "fantasy_team": null,
+      "is_jason_x": false,
+      "direction": "cleared"
+    },
+    {
+      "player_id": 4257364,
+      "name": "Zavier Scott",
+      "position": "RB",
+      "pro_team": "CHI",
+      "from": "IR-R",
+      "to": null,
+      "expected_return": null,
+      "on_nfl_ir": false,
+      "fantasy_status": "AVAILABLE",
+      "fantasy_team": null,
+      "is_jason_x": false,
+      "direction": "cleared"
+    }
+  ],
   "jason_x_injury_changes": [],
   "became_available": [],
   "became_rostered": [],
@@ -21,6 +78,6 @@
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 17,
-  "fetched_at": "2026-12-31T12:15:09.808045+00:00",
-  "fetched_at_ct_label": "Thu Dec 31, 6:15 AM CST"
+  "fetched_at": "2026-12-31T18:12:06.381730+00:00",
+  "fetched_at_ct_label": "Thu Dec 31, 12:12 PM CST"
 }
