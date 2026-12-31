@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-31T00:27:20.511466+00:00` |
-| Fetched at (CT) | **Wed Dec 30, 6:27 PM CST** |
+| Fetched at (UTC) | `2026-12-31T06:18:53.888758+00:00` |
+| Fetched at (CT) | **Thu Dec 31, 12:18 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **17** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 193 |
 | Available players (FA + waivers) | 879 |
 | Players in lookup index | 1072 |
-| Fetch duration | 15.61s |
+| Fetch duration | 17.23s |
 | ESPN calls | 56 |
-| Workflow run | `52870415571` |
+| Workflow run | `52914778132` |
 
 ## Freshness and completeness gates
 
@@ -88,8 +88,8 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | --- | --- | --- | --- | --- | --- |
 | Jason X | Ollie Gordon II | RB | QUESTIONABLE | RB | yes |
 | Jason X | Emanuel Wilson | RB | QUESTIONABLE | BENCH | NO |
-| The Bye Week Boys | DeVonta Smith | WR | QUESTIONABLE | WR | yes |
 | The Bye Week Boys | DJ Moore | WR | QUESTIONABLE | WR | yes |
+| The Bye Week Boys | DeVonta Smith | WR | QUESTIONABLE | BENCH | NO |
 | Auto Draft Champion | Michael Wilson | WR | INJURY_RESERVE | BENCH | NO |
 | Auto Draft Champion | Travis Hunter | WR | QUESTIONABLE | BENCH | NO |
 | Auto Draft Champion | Tyler Shough | QB | INJURY_RESERVE | BENCH | NO |
@@ -130,24 +130,13 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Wed Dec 30, 12:12 PM CST`: 32 injury change(s) (2 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Wed Dec 30, 6:27 PM CST`: 1 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| **Emanuel Wilson** | - | QUESTIONABLE | Jan 3 | Jason X |
-| **Ollie Gordon II** | - | QUESTIONABLE | Jan 3 | Jason X |
-| Audric Estime | - | QUESTIONABLE | Jan 3 | Burrow's Bunch |
-| Barion Brown | DOUBTFUL | QUESTIONABLE | Jan 3 | - |
-| Bijan Robinson | QUESTIONABLE | - | - | From Puka with Love |
-| Chris Boswell | - | QUESTIONABLE | Jan 3 | Kelli's Top-Notch Team |
-| Chris Rodriguez Jr. | QUESTIONABLE | - | - | - |
-| Darnell Mooney | QUESTIONABLE | - | - | - |
-| Dawson Knox | - | QUESTIONABLE | Jan 3 | - |
-| De'Zhaun Stribling | IR | IR-R | Jan 3 | - |
-| DeVonta Smith | - | QUESTIONABLE | Jan 3 | The Bye Week Boys |
-| DeeJay Dallas | - | QUESTIONABLE | Jan 3 | - |
+| Wan'Dale Robinson | IR | - | - | - |
 
 ## Jason X
 
@@ -180,7 +169,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-79 players in this league's pool carry an NFL designation; 24 are on injured reserve (5 of them rostered). 2 affect Jason X.
+78 players in this league's pool carry an NFL designation; 23 are on injured reserve (5 of them rostered). 2 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -207,7 +196,7 @@ Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]. R
 | --- | --- | --- | --- | --- |
 | QB | 24 | 63 | 24 | yes |
 | RB | 60 | 148 | 60 | yes |
-| WR | 60 | 225 | 60 | yes |
+| WR | 60 | 226 | 60 | yes |
 | TE | 24 | 138 | 24 | yes |
 | K | 24 | 38 | 24 | yes |
 | D/ST | 20 | 32 | 20 | yes |
@@ -230,7 +219,7 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1481 total | 401 executed ownership changes | 793 lineup-only moves | 192 draft picks | 0 pending
+1485 total | 401 executed ownership changes | 797 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
