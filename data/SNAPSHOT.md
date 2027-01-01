@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2027-01-01T12:15:37.899899+00:00` |
-| Fetched at (CT) | **Fri Jan 1, 6:15 AM CST** |
+| Fetched at (UTC) | `2027-01-01T18:11:59.467997+00:00` |
+| Fetched at (CT) | **Fri Jan 1, 12:11 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **17** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 193 |
 | Available players (FA + waivers) | 879 |
 | Players in lookup index | 1072 |
-| Fetch duration | 15.28s |
+| Fetch duration | 14.15s |
 | ESPN calls | 56 |
-| Workflow run | `53137026311` |
+| Workflow run | `53178553230` |
 
 ## Freshness and completeness gates
 
@@ -82,7 +82,7 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (36)
+## Injury designations (34)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
@@ -100,7 +100,7 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | From Puka with Love | Deebo Samuel Sr. | WR | QUESTIONABLE | WR | yes |
 | From Puka with Love | Tank Dell | WR | QUESTIONABLE | BENCH | NO |
 | Connor’s Team | Dalton Kincaid | TE | QUESTIONABLE | TE | yes |
-| Connor’s Team | Carnell Tate | WR | QUESTIONABLE | WR | yes |
+| Connor’s Team | Carnell Tate | WR | OUT | WR | yes |
 | Connor’s Team | A.J. Brown | WR | INJURY_RESERVE | BENCH | NO |
 | Connor’s Team | Davante Adams | WR | INJURY_RESERVE | BENCH | NO |
 | Connor’s Team | Drake Maye | QB | OUT | BENCH | NO |
@@ -110,14 +110,12 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Giant Packer Fan | Denzel Boston | WR | QUESTIONABLE | WR | yes |
 | Giant Packer Fan | Bucky Irving | RB | OUT | BENCH | NO |
 | Giant Packer Fan | Xavier Worthy | WR | OUT | BENCH | NO |
-| Nicole's Gnarly Team | CeeDee Lamb | WR | QUESTIONABLE | FLEX | yes |
-| Nicole's Gnarly Team | Kyle Pitts Sr. | TE | QUESTIONABLE | TE | yes |
+| Nicole's Gnarly Team | CeeDee Lamb | WR | DOUBTFUL | FLEX | yes |
 | Nicole's Gnarly Team | Mike Evans | WR | QUESTIONABLE | BENCH | NO |
 | Nicole's Gnarly Team | Tucker Kraft | TE | INJURY_RESERVE | BENCH | NO |
 | Kelli's Top-Notch Team | Saquon Barkley | RB | INJURY_RESERVE | BENCH | NO |
 | Kelli's Top-Notch Team | Chris Boswell | K | QUESTIONABLE | BENCH | NO |
 | Kelli's Top-Notch Team | J.J. McCarthy | QB | OUT | BENCH | NO |
-| 🔥Certified Dumpster Fire 🔥 | Drake London | WR | QUESTIONABLE | BENCH | NO |
 | 🔥Certified Dumpster Fire 🔥 | Stefon Diggs | WR | QUESTIONABLE | BENCH | NO |
 | Commanders of Chaos | Rhamondre Stevenson | RB | QUESTIONABLE | RB | yes |
 | Commanders of Chaos | Kyle Monangai | RB | OUT | BENCH | NO |
@@ -133,13 +131,22 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Fri Jan 1, 12:19 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Fri Jan 1, 6:15 AM CST`: 4 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+
+**Injury changes**
+
+| Name | From | To | Expected Return | Fantasy Team |
+| --- | --- | --- | --- | --- |
+| Carnell Tate | QUESTIONABLE | OUT | Jan 10 | Connor’s Team |
+| CeeDee Lamb | QUESTIONABLE | DOUBTFUL | Jan 3 | Nicole's Gnarly Team |
+| Kyle Pitts Sr. | QUESTIONABLE | Questionable | - | Nicole's Gnarly Team |
+| Sam Roush | QUESTIONABLE | OUT | Jan 10 | - |
 
 ## Jason X
 
 Record 8-6 · FAAB **$0** of $200 · waiver rank 12 · bench open **0** · IR open 1
 
-**This week:** vs Giant Packer Fan — projected 135.99 to 133.13 (margin 2.86), win probability 0.51. Posture: **coin flip**. Close matchup: small edges decide it, so weigh projection and matchup carefully.
+**This week:** vs Giant Packer Fan — projected 136.07 to 139.91 (margin -3.84), win probability 0.48. Posture: **coin flip**. Close matchup: small edges decide it, so weigh projection and matchup carefully.
 
 **FAAB plan** — $0 remaining, $0 reserve, **$0 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -162,7 +169,7 @@ No open bench spot: any add needs a drop.
 | TE | Brock Bowers | TE | W13 | @ ARI | 18.05 | - |
 | FLEX | Amon-Ra St. Brown | WR | W6 | @ CHI | 19.01 | - |
 | K | Jason Sanders | K | W13 | vs MIN | 11.76 | - |
-| D/ST | Browns D/ST | D/ST | W11 | vs IND | 6.2 | - |
+| D/ST | Browns D/ST | D/ST | W11 | vs IND | 6.29 | - |
 
 ## Injuries and IR
 
@@ -208,7 +215,7 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1488 total | 401 executed ownership changes | 800 lineup-only moves | 192 draft picks | 0 pending
+1489 total | 401 executed ownership changes | 801 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
