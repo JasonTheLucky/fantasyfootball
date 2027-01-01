@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2026-12-31T18:12:23.209714+00:00` |
-| Fetched at (CT) | **Thu Dec 31, 12:12 PM CST** |
+| Fetched at (UTC) | `2027-01-01T00:31:08.766411+00:00` |
+| Fetched at (CT) | **Thu Dec 31, 6:31 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **17** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 193 |
 | Available players (FA + waivers) | 879 |
 | Players in lookup index | 1072 |
-| Fetch duration | 16.83s |
+| Fetch duration | 17.13s |
 | ESPN calls | 56 |
-| Workflow run | `53014727855` |
+| Workflow run | `53062561515` |
 
 ## Freshness and completeness gates
 
@@ -82,20 +82,21 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (33)
+## Injury designations (36)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
-| Jason X | Ollie Gordon II | RB | QUESTIONABLE | RB | yes |
-| Jason X | Emanuel Wilson | RB | QUESTIONABLE | BENCH | NO |
 | The Bye Week Boys | DJ Moore | WR | QUESTIONABLE | WR | yes |
 | The Bye Week Boys | DeVonta Smith | WR | QUESTIONABLE | BENCH | NO |
+| Auto Draft Champion | Christian McCaffrey | RB | DOUBTFUL | RB | yes |
 | Auto Draft Champion | Michael Wilson | WR | INJURY_RESERVE | BENCH | NO |
 | Auto Draft Champion | Travis Hunter | WR | QUESTIONABLE | BENCH | NO |
 | Auto Draft Champion | Tyler Shough | QB | INJURY_RESERVE | BENCH | NO |
+| Broken Hand Club | Josh Jacobs | RB | QUESTIONABLE | RB | yes |
 | Broken Hand Club | Lamar Jackson | QB | INJURY_RESERVE | IR | NO |
 | Burrow's Bunch | Audric Estime | RB | QUESTIONABLE | BENCH | NO |
 | From Puka with Love | Trey McBride | TE | QUESTIONABLE | TE | yes |
+| From Puka with Love | Woody Marks | RB | QUESTIONABLE | FLEX | yes |
 | From Puka with Love | Deebo Samuel Sr. | WR | QUESTIONABLE | WR | yes |
 | From Puka with Love | Tank Dell | WR | QUESTIONABLE | BENCH | NO |
 | Connor’s Team | Dalton Kincaid | TE | QUESTIONABLE | TE | yes |
@@ -105,8 +106,10 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Connor’s Team | Drake Maye | QB | OUT | BENCH | NO |
 | Connor’s Team | Alec Pierce | WR | INJURY_RESERVE | BENCH | NO |
 | Connor’s Team | Kenny Gainwell | RB | INJURY_RESERVE | IR | NO |
+| Giant Packer Fan | Jahmyr Gibbs | RB | QUESTIONABLE | RB | yes |
+| Giant Packer Fan | Denzel Boston | WR | QUESTIONABLE | WR | yes |
 | Giant Packer Fan | Bucky Irving | RB | OUT | BENCH | NO |
-| Giant Packer Fan | Xavier Worthy | WR | QUESTIONABLE | BENCH | NO |
+| Giant Packer Fan | Xavier Worthy | WR | OUT | BENCH | NO |
 | Nicole's Gnarly Team | CeeDee Lamb | WR | QUESTIONABLE | FLEX | yes |
 | Nicole's Gnarly Team | Kyle Pitts Sr. | TE | QUESTIONABLE | TE | yes |
 | Nicole's Gnarly Team | Mike Evans | WR | QUESTIONABLE | BENCH | NO |
@@ -130,22 +133,30 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Thu Dec 31, 6:15 AM CST`: 4 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Thu Dec 31, 12:12 PM CST`: 18 injury change(s) (2 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| Alec Pierce | IR | - | - | Connor’s Team |
-| Treylon Burks | QUESTIONABLE | OUT | Jan 10 | - |
-| Xavier Legette | IR | - | - | - |
-| Zavier Scott | IR-R | - | - | - |
+| **Emanuel Wilson** | QUESTIONABLE | - | - | Jason X |
+| **Ollie Gordon II** | QUESTIONABLE | - | - | Jason X |
+| Brian Thomas Jr. | QUESTIONABLE | OUT | Jan 10 | - |
+| Camden Brown | IR | - | - | - |
+| Christian McCaffrey | - | DOUBTFUL | Jan 3 | Auto Draft Champion |
+| Darnell Mooney | - | QUESTIONABLE | Jan 3 | - |
+| Denzel Boston | - | QUESTIONABLE | Jan 3 | Giant Packer Fan |
+| Jahmyr Gibbs | - | QUESTIONABLE | Jan 3 | Giant Packer Fan |
+| Jalen Reagor | QUESTIONABLE | - | - | - |
+| Jonathan Mingo | OUT | IR | out for the season | - |
+| Josh Cameron | QUESTIONABLE | - | - | - |
+| Josh Jacobs | - | QUESTIONABLE | Jan 4 | Broken Hand Club |
 
 ## Jason X
 
 Record 8-6 · FAAB **$0** of $200 · waiver rank 12 · bench open **0** · IR open 1
 
-**This week:** vs Giant Packer Fan — projected 136.0 to 133.13 (margin 2.87), win probability 0.51. Posture: **coin flip**. Close matchup: small edges decide it, so weigh projection and matchup carefully.
+**This week:** vs Giant Packer Fan — projected 135.99 to 133.13 (margin 2.86), win probability 0.51. Posture: **coin flip**. Close matchup: small edges decide it, so weigh projection and matchup carefully.
 
 **FAAB plan** — $0 remaining, $0 reserve, **$0 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -161,8 +172,8 @@ No open bench spot: any add needs a drop.
 | Slot | Player | Pos | Bye | Next | Proj | Status |
 | --- | --- | --- | --- | --- | --- | --- |
 | QB | Spencer Rattler | QB | W8 | @ ATL | 16.67 | - |
-| RB | Bhayshul Tuten | RB | W7 | vs WSH | 13.19 | - |
-| RB | Ollie Gordon II | RB | W6 | vs BUF | 13.58 | QUESTIONABLE (back Jan 3) |
+| RB | Bhayshul Tuten | RB | W7 | vs WSH | 13.17 | - |
+| RB | Ollie Gordon II | RB | W6 | vs BUF | 13.58 | - |
 | WR | Jaxon Smith-Njigba | WR | W11 | @ CAR | 22.37 | - |
 | WR | Christian Watson | WR | W11 | vs HOU | 15.18 | - |
 | TE | Brock Bowers | TE | W13 | @ ARI | 18.05 | - |
@@ -172,7 +183,7 @@ No open bench spot: any add needs a drop.
 
 ## Injuries and IR
 
-75 players in this league's pool carry an NFL designation; 20 are on injured reserve (4 of them rostered). 2 affect Jason X.
+77 players in this league's pool carry an NFL designation; 21 are on injured reserve (4 of them rostered). 0 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
@@ -183,13 +194,6 @@ No open bench spot: any add needs a drop.
 
 **In a fantasy IR slot without an NFL IR designation:** Isiah Pacheco (Auto Draft Champion).
 
-Jason X players with a designation:
-
-| Player | Slot | Designation | Expected return | Injury |
-| --- | --- | --- | --- | --- |
-| Emanuel Wilson | BENCH | QUESTIONABLE | Jan 3 | Shoulder |
-| Ollie Gordon II | RB | QUESTIONABLE | Jan 3 | Ankle |
-
 ## Recent form (last 3 completed games)
 
 Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]. Ranked 212 of 212 expected.
@@ -198,7 +202,7 @@ Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]. R
 | --- | --- | --- | --- | --- |
 | QB | 24 | 63 | 24 | yes |
 | RB | 60 | 149 | 60 | yes |
-| WR | 60 | 226 | 60 | yes |
+| WR | 60 | 227 | 60 | yes |
 | TE | 24 | 138 | 24 | yes |
 | K | 24 | 38 | 24 | yes |
 | D/ST | 20 | 32 | 20 | yes |

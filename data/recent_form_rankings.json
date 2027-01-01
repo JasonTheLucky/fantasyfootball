@@ -100,7 +100,7 @@
     },
     "WR": {
       "limit": 60,
-      "qualifying": 226,
+      "qualifying": 227,
       "ranked": 60,
       "sufficient": true,
       "weeks_used": [
@@ -200,7 +200,7 @@
   "diagnostics": {
     "players_seen": 1072,
     "weekly_values_collected": 7332,
-    "excluded_out_for_season": 13,
+    "excluded_out_for_season": 12,
     "espn_requests": 34,
     "page_size": 1000,
     "invalid_values": 0,
@@ -268,7 +268,7 @@
       "player_id": 4372096,
       "name": "Luke Schoonmaker",
       "position": "TE",
-      "designation": "OUT",
+      "designation": "IR",
       "expected_return": "2027-02-15"
     },
     {
@@ -286,17 +286,10 @@
       "expected_return": "2027-02-15"
     },
     {
-      "player_id": 4808759,
-      "name": "Camden Brown",
-      "position": "WR",
-      "designation": "IR",
-      "expected_return": "2027-02-15"
-    },
-    {
       "player_id": 4426485,
       "name": "Jonathan Mingo",
       "position": "WR",
-      "designation": "OUT",
+      "designation": "IR",
       "expected_return": "2027-02-15"
     }
   ],
@@ -674,6 +667,7 @@
       4613202,
       4382466,
       4602667,
+      4808759,
       4565185,
       4683062,
       3926231,
@@ -1699,7 +1693,16 @@
         "owner_label": "Giant Packer Fan",
         "owner_team_id": 8,
         "fantasy_status": "ROSTERED",
-        "is_jason_x": false
+        "is_jason_x": false,
+        "injury": {
+          "designation": "QUESTIONABLE",
+          "nfl_status": "Questionable",
+          "on_nfl_ir": false,
+          "expected_return": "2027-01-03",
+          "expected_return_label": "Jan 3",
+          "injury_type": "Ankle"
+        },
+        "on_nfl_ir": false
       },
       {
         "player_id": 3916148,
@@ -1820,7 +1823,16 @@
         "owner_label": "Auto Draft Champion",
         "owner_team_id": 3,
         "fantasy_status": "ROSTERED",
-        "is_jason_x": false
+        "is_jason_x": false,
+        "injury": {
+          "designation": "DOUBTFUL",
+          "nfl_status": "Doubtful",
+          "on_nfl_ir": false,
+          "expected_return": "2027-01-03",
+          "expected_return_label": "Jan 3",
+          "injury_type": "Abdomen"
+        },
+        "on_nfl_ir": false
       },
       {
         "player_id": 4567048,
@@ -2202,7 +2214,16 @@
         "owner_label": "Broken Hand Club",
         "owner_team_id": 4,
         "fantasy_status": "ROSTERED",
-        "is_jason_x": false
+        "is_jason_x": false,
+        "injury": {
+          "designation": "QUESTIONABLE",
+          "nfl_status": "Questionable",
+          "on_nfl_ir": false,
+          "expected_return": "2027-01-04",
+          "expected_return_label": "Jan 4",
+          "injury_type": "Quadriceps"
+        },
+        "on_nfl_ir": false
       },
       {
         "player_id": 4430807,
@@ -2342,16 +2363,7 @@
         "owner_label": "Jason X",
         "owner_team_id": 1,
         "fantasy_status": "ROSTERED",
-        "is_jason_x": true,
-        "injury": {
-          "designation": "QUESTIONABLE",
-          "nfl_status": "Questionable",
-          "on_nfl_ir": false,
-          "expected_return": "2027-01-03",
-          "expected_return_label": "Jan 3",
-          "injury_type": "Ankle"
-        },
-        "on_nfl_ir": false
+        "is_jason_x": true
       },
       {
         "player_id": 3929630,
@@ -2556,16 +2568,7 @@
         "owner_label": "Jason X",
         "owner_team_id": 1,
         "fantasy_status": "ROSTERED",
-        "is_jason_x": true,
-        "injury": {
-          "designation": "QUESTIONABLE",
-          "nfl_status": "Questionable",
-          "on_nfl_ir": false,
-          "expected_return": "2027-01-03",
-          "expected_return_label": "Jan 3",
-          "injury_type": "Shoulder"
-        },
-        "on_nfl_ir": false
+        "is_jason_x": true
       },
       {
         "player_id": 5081397,
@@ -3022,7 +3025,16 @@
         "owner_label": "From Puka with Love",
         "owner_team_id": 6,
         "fantasy_status": "ROSTERED",
-        "is_jason_x": false
+        "is_jason_x": false,
+        "injury": {
+          "designation": "QUESTIONABLE",
+          "nfl_status": "Questionable",
+          "on_nfl_ir": false,
+          "expected_return": "2027-01-04",
+          "expected_return_label": "Jan 4",
+          "injury_type": "Ankle"
+        },
+        "on_nfl_ir": false
       },
       {
         "player_id": 4427366,
@@ -7129,5 +7141,5 @@
   "league_id": "1787259003",
   "season": 2026,
   "scoring_period_id": 17,
-  "fetched_at": "2026-12-31T18:12:06.381730+00:00"
+  "fetched_at": "2027-01-01T00:30:51.632899+00:00"
 }
