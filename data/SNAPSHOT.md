@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2027-01-01T06:19:50.470565+00:00` |
-| Fetched at (CT) | **Fri Jan 1, 12:19 AM CST** |
+| Fetched at (UTC) | `2027-01-01T12:15:37.899899+00:00` |
+| Fetched at (CT) | **Fri Jan 1, 6:15 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **17** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 193 |
 | Available players (FA + waivers) | 879 |
 | Players in lookup index | 1072 |
-| Fetch duration | 15.3s |
+| Fetch duration | 15.28s |
 | ESPN calls | 56 |
-| Workflow run | `53099705260` |
+| Workflow run | `53137026311` |
 
 ## Freshness and completeness gates
 
@@ -133,13 +133,7 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Thu Dec 31, 6:31 PM CST`: 1 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
-
-**Injury changes**
-
-| Name | From | To | Expected Return | Fantasy Team |
-| --- | --- | --- | --- | --- |
-| Isaac Guerendo | - | PUP-R | Jan 3 | - |
+Compared with the snapshot taken `Fri Jan 1, 12:19 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 ## Jason X
 
