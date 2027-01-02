@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2027-01-02T00:25:51.028761+00:00` |
-| Fetched at (CT) | **Fri Jan 1, 6:25 PM CST** |
+| Fetched at (UTC) | `2027-01-02T06:16:08.105959+00:00` |
+| Fetched at (CT) | **Sat Jan 2, 12:16 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **17** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 193 |
 | Available players (FA + waivers) | 879 |
 | Players in lookup index | 1072 |
-| Fetch duration | 18.84s |
+| Fetch duration | 16.47s |
 | ESPN calls | 56 |
-| Workflow run | `53222661616` |
+| Workflow run | `53258930314` |
 
 ## Freshness and completeness gates
 
@@ -88,7 +88,7 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | --- | --- | --- | --- | --- | --- |
 | The Bye Week Boys | DeVonta Smith | WR | OUT | WR | yes |
 | The Bye Week Boys | DJ Moore | WR | OUT | BENCH | NO |
-| Auto Draft Champion | Christian McCaffrey | RB | OUT | RB | yes |
+| Auto Draft Champion | Christian McCaffrey | RB | OUT | BENCH | NO |
 | Auto Draft Champion | Michael Wilson | WR | INJURY_RESERVE | BENCH | NO |
 | Auto Draft Champion | Travis Hunter | WR | QUESTIONABLE | BENCH | NO |
 | Auto Draft Champion | Tyler Shough | QB | INJURY_RESERVE | BENCH | NO |
@@ -127,36 +127,7 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Fri Jan 1, 12:11 PM CST`: 35 injury change(s) (0 affecting Jason X), 1 newly available, 1 claimed, 0 moved between teams.
-
-**Injury changes**
-
-| Name | From | To | Expected Return | Fantasy Team |
-| --- | --- | --- | --- | --- |
-| Barion Brown | QUESTIONABLE | - | - | - |
-| Blake Whiteheart | - | QUESTIONABLE | Jan 3 | - |
-| Chris Boswell | QUESTIONABLE | - | - | Kelli's Top-Notch Team |
-| Christian McCaffrey | DOUBTFUL | OUT | Jan 10 | Auto Draft Champion |
-| Colby Parkinson | QUESTIONABLE | - | - | - |
-| DJ Moore | QUESTIONABLE | OUT | Jan 10 | The Bye Week Boys |
-| Darnell Mooney | QUESTIONABLE | - | - | - |
-| Darren Waller | QUESTIONABLE | OUT | Jan 10 | - |
-| Dawson Knox | QUESTIONABLE | OUT | Jan 10 | - |
-| DeVonta Smith | QUESTIONABLE | OUT | Jan 10 | The Bye Week Boys |
-| DeeJay Dallas | QUESTIONABLE | - | - | - |
-| Deebo Samuel Sr. | QUESTIONABLE | OUT | Jan 10 | From Puka with Love |
-
-**Newly available**
-
-| Name | Position | Pro Team | Dropped By |
-| --- | --- | --- | --- |
-| Joe Mixon | RB | SEA | The Bye Week Boys |
-
-**Claimed**
-
-| Name | Position | Pro Team | Added By |
-| --- | --- | --- | --- |
-| Konata Mumpfield | WR | LAR | The Bye Week Boys |
+Compared with the snapshot taken `Fri Jan 1, 6:25 PM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 ## Jason X
 
@@ -232,7 +203,7 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1493 total | 402 executed ownership changes | 804 lineup-only moves | 192 draft picks | 0 pending
+1494 total | 402 executed ownership changes | 805 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
