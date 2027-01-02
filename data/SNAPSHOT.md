@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2027-01-02T06:16:08.105959+00:00` |
-| Fetched at (CT) | **Sat Jan 2, 12:16 AM CST** |
+| Fetched at (UTC) | `2027-01-02T12:13:51.659978+00:00` |
+| Fetched at (CT) | **Sat Jan 2, 6:13 AM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **17** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 193 |
 | Available players (FA + waivers) | 879 |
 | Players in lookup index | 1072 |
-| Fetch duration | 16.47s |
+| Fetch duration | 16.28s |
 | ESPN calls | 56 |
-| Workflow run | `53258930314` |
+| Workflow run | `53295759533` |
 
 ## Freshness and completeness gates
 
@@ -127,7 +127,7 @@ This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Ava
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Fri Jan 1, 6:25 PM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Sat Jan 2, 12:16 AM CST`: 0 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
 
 ## Jason X
 
