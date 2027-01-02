@@ -4,8 +4,8 @@
 
 | Field | Value |
 | --- | --- |
-| Fetched at (UTC) | `2027-01-01T18:11:59.467997+00:00` |
-| Fetched at (CT) | **Fri Jan 1, 12:11 PM CST** |
+| Fetched at (UTC) | `2027-01-02T00:25:51.028761+00:00` |
+| Fetched at (CT) | **Fri Jan 1, 6:25 PM CST** |
 | DATA STATUS | **PASS** |
 | Scoring period (week) | **17** |
 | League id | `1787259003` |
@@ -13,9 +13,9 @@
 | Rostered players | 193 |
 | Available players (FA + waivers) | 879 |
 | Players in lookup index | 1072 |
-| Fetch duration | 14.15s |
+| Fetch duration | 18.84s |
 | ESPN calls | 56 |
-| Workflow run | `53178553230` |
+| Workflow run | `53222661616` |
 
 ## Freshness and completeness gates
 
@@ -82,22 +82,21 @@
 
 Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY. Waiver rank breaks ties between equal bids.
 
-## Injury designations (34)
+## Injury designations (30)
 
 | Team | Player | Pos | Status | Slot | Starting |
 | --- | --- | --- | --- | --- | --- |
-| The Bye Week Boys | DJ Moore | WR | QUESTIONABLE | WR | yes |
-| The Bye Week Boys | DeVonta Smith | WR | QUESTIONABLE | BENCH | NO |
-| Auto Draft Champion | Christian McCaffrey | RB | DOUBTFUL | RB | yes |
+| The Bye Week Boys | DeVonta Smith | WR | OUT | WR | yes |
+| The Bye Week Boys | DJ Moore | WR | OUT | BENCH | NO |
+| Auto Draft Champion | Christian McCaffrey | RB | OUT | RB | yes |
 | Auto Draft Champion | Michael Wilson | WR | INJURY_RESERVE | BENCH | NO |
 | Auto Draft Champion | Travis Hunter | WR | QUESTIONABLE | BENCH | NO |
 | Auto Draft Champion | Tyler Shough | QB | INJURY_RESERVE | BENCH | NO |
 | Broken Hand Club | Josh Jacobs | RB | QUESTIONABLE | RB | yes |
 | Broken Hand Club | Lamar Jackson | QB | INJURY_RESERVE | IR | NO |
 | Burrow's Bunch | Audric Estime | RB | QUESTIONABLE | BENCH | NO |
-| From Puka with Love | Trey McBride | TE | QUESTIONABLE | TE | yes |
 | From Puka with Love | Woody Marks | RB | QUESTIONABLE | FLEX | yes |
-| From Puka with Love | Deebo Samuel Sr. | WR | QUESTIONABLE | WR | yes |
+| From Puka with Love | Deebo Samuel Sr. | WR | OUT | WR | yes |
 | From Puka with Love | Tank Dell | WR | QUESTIONABLE | BENCH | NO |
 | Connor’s Team | Dalton Kincaid | TE | QUESTIONABLE | TE | yes |
 | Connor’s Team | Carnell Tate | WR | OUT | WR | yes |
@@ -107,46 +106,63 @@ Minimum bid $0. Waivers process at 11:00 UTC on MONDAY, WEDNESDAY, THURSDAY, FRI
 | Connor’s Team | Alec Pierce | WR | INJURY_RESERVE | BENCH | NO |
 | Connor’s Team | Kenny Gainwell | RB | INJURY_RESERVE | IR | NO |
 | Giant Packer Fan | Jahmyr Gibbs | RB | QUESTIONABLE | RB | yes |
-| Giant Packer Fan | Denzel Boston | WR | QUESTIONABLE | WR | yes |
 | Giant Packer Fan | Bucky Irving | RB | OUT | BENCH | NO |
 | Giant Packer Fan | Xavier Worthy | WR | OUT | BENCH | NO |
 | Nicole's Gnarly Team | CeeDee Lamb | WR | DOUBTFUL | FLEX | yes |
-| Nicole's Gnarly Team | Mike Evans | WR | QUESTIONABLE | BENCH | NO |
+| Nicole's Gnarly Team | Mike Evans | WR | OUT | BENCH | NO |
 | Nicole's Gnarly Team | Tucker Kraft | TE | INJURY_RESERVE | BENCH | NO |
 | Kelli's Top-Notch Team | Saquon Barkley | RB | INJURY_RESERVE | BENCH | NO |
-| Kelli's Top-Notch Team | Chris Boswell | K | QUESTIONABLE | BENCH | NO |
-| Kelli's Top-Notch Team | J.J. McCarthy | QB | OUT | BENCH | NO |
+| Kelli's Top-Notch Team | J.J. McCarthy | QB | INJURY_RESERVE | BENCH | NO |
 | 🔥Certified Dumpster Fire 🔥 | Stefon Diggs | WR | QUESTIONABLE | BENCH | NO |
 | Commanders of Chaos | Rhamondre Stevenson | RB | QUESTIONABLE | RB | yes |
 | Commanders of Chaos | Kyle Monangai | RB | OUT | BENCH | NO |
-| Commanders of Chaos | Zach Charbonnet | RB | QUESTIONABLE | BENCH | NO |
 
 ## Available player pool by position
 
 | D/ST | K | QB | RB | TE | WR | Total |
 | --- | --- | --- | --- | --- | --- | --- |
-| 15 | 44 | 106 | 192 | 191 | 331 | 879 |
+| 15 | 44 | 106 | 193 | 191 | 330 | 879 |
 
 This pool comes from ESPN's own `filterStatus` of `FREEAGENT` and `WAIVERS`. Availability is never inferred from a player's absence from the rosters above.
 
 ## What changed since the last snapshot
 
-Compared with the snapshot taken `Fri Jan 1, 6:15 AM CST`: 4 injury change(s) (0 affecting Jason X), 0 newly available, 0 claimed, 0 moved between teams.
+Compared with the snapshot taken `Fri Jan 1, 12:11 PM CST`: 35 injury change(s) (0 affecting Jason X), 1 newly available, 1 claimed, 0 moved between teams.
 
 **Injury changes**
 
 | Name | From | To | Expected Return | Fantasy Team |
 | --- | --- | --- | --- | --- |
-| Carnell Tate | QUESTIONABLE | OUT | Jan 10 | Connor’s Team |
-| CeeDee Lamb | QUESTIONABLE | DOUBTFUL | Jan 3 | Nicole's Gnarly Team |
-| Kyle Pitts Sr. | QUESTIONABLE | Questionable | - | Nicole's Gnarly Team |
-| Sam Roush | QUESTIONABLE | OUT | Jan 10 | - |
+| Barion Brown | QUESTIONABLE | - | - | - |
+| Blake Whiteheart | - | QUESTIONABLE | Jan 3 | - |
+| Chris Boswell | QUESTIONABLE | - | - | Kelli's Top-Notch Team |
+| Christian McCaffrey | DOUBTFUL | OUT | Jan 10 | Auto Draft Champion |
+| Colby Parkinson | QUESTIONABLE | - | - | - |
+| DJ Moore | QUESTIONABLE | OUT | Jan 10 | The Bye Week Boys |
+| Darnell Mooney | QUESTIONABLE | - | - | - |
+| Darren Waller | QUESTIONABLE | OUT | Jan 10 | - |
+| Dawson Knox | QUESTIONABLE | OUT | Jan 10 | - |
+| DeVonta Smith | QUESTIONABLE | OUT | Jan 10 | The Bye Week Boys |
+| DeeJay Dallas | QUESTIONABLE | - | - | - |
+| Deebo Samuel Sr. | QUESTIONABLE | OUT | Jan 10 | From Puka with Love |
+
+**Newly available**
+
+| Name | Position | Pro Team | Dropped By |
+| --- | --- | --- | --- |
+| Joe Mixon | RB | SEA | The Bye Week Boys |
+
+**Claimed**
+
+| Name | Position | Pro Team | Added By |
+| --- | --- | --- | --- |
+| Konata Mumpfield | WR | LAR | The Bye Week Boys |
 
 ## Jason X
 
 Record 8-6 · FAAB **$0** of $200 · waiver rank 12 · bench open **0** · IR open 1
 
-**This week:** vs Giant Packer Fan — projected 136.07 to 139.91 (margin -3.84), win probability 0.48. Posture: **coin flip**. Close matchup: small edges decide it, so weigh projection and matchup carefully.
+**This week:** vs Giant Packer Fan — projected 136.78 to 139.91 (margin -3.13), win probability 0.49. Posture: **coin flip**. Close matchup: small edges decide it, so weigh projection and matchup carefully.
 
 **FAAB plan** — $0 remaining, $0 reserve, **$0 discretionary**. Tiers are shares of remaining, already costed:
 
@@ -161,28 +177,29 @@ No open bench spot: any add needs a drop.
 
 | Slot | Player | Pos | Bye | Next | Proj | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| QB | Spencer Rattler | QB | W8 | @ ATL | 16.67 | - |
+| QB | Spencer Rattler | QB | W8 | @ ATL | 16.66 | - |
 | RB | Bhayshul Tuten | RB | W7 | vs WSH | 13.17 | - |
 | RB | Ollie Gordon II | RB | W6 | vs BUF | 13.58 | - |
 | WR | Jaxon Smith-Njigba | WR | W11 | @ CAR | 22.37 | - |
 | WR | Christian Watson | WR | W11 | vs HOU | 15.18 | - |
-| TE | Brock Bowers | TE | W13 | @ ARI | 18.05 | - |
+| TE | Brock Bowers | TE | W13 | @ ARI | 18.76 | - |
 | FLEX | Amon-Ra St. Brown | WR | W6 | @ CHI | 19.01 | - |
 | K | Jason Sanders | K | W13 | vs MIN | 11.76 | - |
 | D/ST | Browns D/ST | D/ST | W11 | vs IND | 6.29 | - |
 
 ## Injuries and IR
 
-78 players in this league's pool carry an NFL designation; 21 are on injured reserve (4 of them rostered). 0 affect Jason X.
+69 players in this league's pool carry an NFL designation; 23 are on injured reserve (4 of them rostered). 0 affect Jason X.
 
 **On NFL injured reserve while holding an active roster spot** - these could be moved to the fantasy IR slot:
 
 | Player | Fantasy team | Expected return |
 | --- | --- | --- |
 | Davante Adams | Connor’s Team | 2027-01-10 |
+| J.J. McCarthy | Kelli's Top-Notch Team | 2027-01-31 |
 | Tyler Shough | Auto Draft Champion | 2027-02-15 |
 
-**In a fantasy IR slot without an NFL IR designation:** Isiah Pacheco (Auto Draft Champion).
+**In a fantasy IR slot without an NFL IR designation:** Isiah Pacheco (Auto Draft Champion), Lamar Jackson (Broken Hand Club).
 
 ## Recent form (last 3 completed games)
 
@@ -190,9 +207,9 @@ Weeks considered: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]. R
 
 | Pos | Limit | Qualifying | Ranked | At limit |
 | --- | --- | --- | --- | --- |
-| QB | 24 | 63 | 24 | yes |
+| QB | 24 | 64 | 24 | yes |
 | RB | 60 | 149 | 60 | yes |
-| WR | 60 | 227 | 60 | yes |
+| WR | 60 | 226 | 60 | yes |
 | TE | 24 | 138 | 24 | yes |
 | K | 24 | 38 | 24 | yes |
 | D/ST | 20 | 32 | 20 | yes |
@@ -215,12 +232,13 @@ Owner in **bold** means `is_jason_x` is true.
 
 ## Transactions
 
-1489 total | 401 executed ownership changes | 801 lineup-only moves | 192 draft picks | 0 pending
+1493 total | 402 executed ownership changes | 804 lineup-only moves | 192 draft picks | 0 pending
 
 Most recent ownership changes:
 
 | When | Team | Type | Moves |
 | --- | --- | --- | --- |
+| 2027-01-01T20:37 | The Bye Week Boys | FREEAGENT | ADD Konata Mumpfield, DROP Joe Mixon |
 | 2026-12-30T14:57 | Burrow's Bunch | FREEAGENT | ADD Caleb Douglas, DROP Jordan Mason |
 | 2026-12-30T08:25 | Burrow's Bunch | WAIVER | ADD Audric Estime, DROP Jason Myers |
 | 2026-12-30T08:25 | Jason X | WAIVER | ADD Spencer Rattler, DROP Xavier Restrepo |
@@ -232,7 +250,6 @@ Most recent ownership changes:
 | 2026-12-23T14:07 | Jason X | FREEAGENT | ADD Xavier Restrepo, DROP Jaylen Wright |
 | 2026-12-23T14:07 | Jason X | FREEAGENT | ADD Rico Dowdle, DROP Raheim Sanders |
 | 2026-12-23T08:18 | Burrow's Bunch | WAIVER | ADD Jason Myers, DROP Spencer Shrader |
-| 2026-12-23T08:18 | Burrow's Bunch | WAIVER | ADD Chargers D/ST, DROP Brenton Strange |
 
 ## League format
 
